@@ -35,7 +35,9 @@
       "relatedCardIds": [
         "defuse"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "defuse-example"
+      ],
       "variants": []
     },
     {
@@ -50,7 +52,9 @@
       "relatedCardIds": [
         "exploding-kitten"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "defuse-example"
+      ],
       "variants": []
     },
     {
@@ -66,7 +70,9 @@
         "skip",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "attack-skip"
+      ],
       "variants": []
     },
     {
@@ -82,7 +88,9 @@
         "attack",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "attack-skip"
+      ],
       "variants": []
     },
     {
@@ -98,7 +106,9 @@
         "cat-cards",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "favor-pair"
+      ],
       "variants": []
     },
     {
@@ -113,7 +123,9 @@
         "see-the-future",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "peek-nope-shuffle"
+      ],
       "variants": []
     },
     {
@@ -130,7 +142,9 @@
         "skip",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "peek-nope-shuffle"
+      ],
       "variants": []
     },
     {
@@ -150,7 +164,9 @@
         "see-the-future",
         "cat-cards"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "peek-nope-shuffle"
+      ],
       "variants": []
     },
     {
@@ -166,7 +182,9 @@
         "favor",
         "nope"
       ],
-      "exampleIds": [],
+      "exampleIds": [
+        "favor-pair"
+      ],
       "variants": [
         {
           "id": "tacocat",
