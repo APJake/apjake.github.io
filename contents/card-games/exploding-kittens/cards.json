@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "danger",
+      "labelMm": "အန္တရာယ်"
+    },
+    {
+      "id": "survival",
+      "labelMm": "ကယ်တင်ရေး"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်"
+    },
+    {
+      "id": "reaction",
+      "labelMm": "တုံ့ပြန်ချက်"
+    },
+    {
+      "id": "combo",
+      "labelMm": "အတွဲကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "exploding-kitten",
+      "name": "Exploding Kitten",
+      "categoryId": "danger",
+      "tags": [
+        "draw",
+        "elimination"
+      ],
+      "descriptionMm": "ဒီကတ်ကို ဆွဲမိရင် ချက်ချင်း ပြပါ။ Defuse မသုံးနိုင်ရင် ကစားပွဲမှ ထွက်ရမယ်။ ဆွဲမိတဲ့ကတ်ကို ရှေ့မှာ မှောက်မထားဘဲ ပြထားပြီး ကျန်လက်ထဲကကတ်တွေကို မှောက်ထားပါ။",
+      "relatedCardIds": [
+        "defuse"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "defuse",
+      "name": "Defuse",
+      "categoryId": "survival",
+      "tags": [
+        "draw",
+        "defense"
+      ],
+      "descriptionMm": "Exploding Kitten ဆွဲမိတဲ့အချိန် အသုံးပြုနိုင်တယ်။ Defuse ကို စွန့်ပစ်ပြီး ကြောင်ကတ်ကို မူလကတ်ပုံထဲက အခြားကတ်တွေရဲ့ အစီအစဉ် မပြောင်းဘဲ လျှို့ဝှက် ပြန်ထည့်ပါ။ အဲဒီအလှည့် ပြီးသွားမယ်။",
+      "relatedCardIds": [
+        "exploding-kitten"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "attack",
+      "name": "Attack (2x)",
+      "categoryId": "action",
+      "tags": [
+        "turn",
+        "stacking"
+      ],
+      "descriptionMm": "ကတ်မဆွဲဘဲ ကိုယ့်အလှည့်တွေ အဆုံးသတ်ပြီး နောက်လူကို ၂ လှည့် ကစားစေတယ်။ Attack ခံထားသူက ထပ်သုံးရင် မပြီးသေးတဲ့အလှည့်တွေနဲ့ နောက်ထပ် ၂ လှည့်ကို နောက်လူဆီ လွှဲပေးမယ်။",
+      "relatedCardIds": [
+        "skip",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "skip",
+      "name": "Skip",
+      "categoryId": "action",
+      "tags": [
+        "turn",
+        "defense"
+      ],
+      "descriptionMm": "ကတ်မဆွဲဘဲ လက်ရှိအလှည့်တစ်လှည့်ကို အဆုံးသတ်ပေးတယ်။ Attack ကြောင့် အလှည့်ကျန်နေသေးရင် အားလုံးကို မပယ်ဖျက်ပေးဘူး။",
+      "relatedCardIds": [
+        "attack",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "favor",
+      "name": "Favor",
+      "categoryId": "action",
+      "tags": [
+        "hand",
+        "steal"
+      ],
+      "descriptionMm": "အခြားကစားသူတစ်ယောက်ကို ရွေးပြီး သူ့လက်ထဲက ကတ်တစ်ကတ် တောင်းယူပါ။ ဘယ်ကတ်ပေးမလဲဆိုတာ ပေးရမယ့်သူက ရွေးတယ်။",
+      "relatedCardIds": [
+        "cat-cards",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "shuffle",
+      "name": "Shuffle",
+      "categoryId": "action",
+      "tags": [
+        "deck"
+      ],
+      "descriptionMm": "ဆွဲမယ့်ကတ်ပုံကို မည်သူမျှ အစီအစဉ်မသိနိုင်အောင် မွှေပါ။ အဲဒီနောက် ကိုယ့်အလှည့် ဆက်ကစားပါ။",
+      "relatedCardIds": [
+        "see-the-future",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "see-the-future",
+      "name": "See the Future (3x)",
+      "categoryId": "action",
+      "tags": [
+        "deck",
+        "information"
+      ],
+      "descriptionMm": "ကတ်ပုံထိပ်က ကတ် ၃ ကတ်ကို ကိုယ်တစ်ယောက်တည်း ကြည့်ပြီး မူလအစီအစဉ်အတိုင်း ပြန်ထားပါ။ အလှည့်မပြီးသေးပါ။",
+      "relatedCardIds": [
+        "shuffle",
+        "skip",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "nope",
+      "name": "Nope",
+      "categoryId": "reaction",
+      "tags": [
+        "defense",
+        "combo"
+      ],
+      "descriptionMm": "အခြားကတ်ရဲ့ လုပ်ဆောင်ချက် မစခင် ပယ်ဖျက်နိုင်တယ်။ ကိုယ့်အလှည့် မဟုတ်ချိန်မှာလည်း သုံးနိုင်တယ်။ Exploding Kitten နဲ့ Defuse ကိုတော့ မပယ်ဖျက်နိုင်ဘူး။ Nope တစ်ခုကို နောက် Nope နဲ့ ပြန်ပယ်ဖျက်နိုင်တယ်။",
+      "relatedCardIds": [
+        "attack",
+        "skip",
+        "favor",
+        "shuffle",
+        "see-the-future",
+        "cat-cards"
+      ],
+      "exampleIds": [],
+      "variants": []
+    },
+    {
+      "id": "cat-cards",
+      "name": "Cat Cards",
+      "categoryId": "combo",
+      "tags": [
+        "hand",
+        "combo"
+      ],
+      "descriptionMm": "တစ်ကတ်တည်းနဲ့ အကျိုးသက်ရောက်မှု မရှိဘူး။ အမည်တူကြောင်ကတ်နှစ်ကတ်ကို တွဲသုံးရင် အခြားကစားသူတစ်ယောက်ဆီက ကတ်တစ်ကတ်ကို ကျပန်းယူနိုင်တယ်။ မတူတဲ့ကြောင်ပုံစံနှစ်မျိုးကို အတွဲလို့ မယူဆရပါ။",
+      "relatedCardIds": [
+        "favor",
+        "nope"
+      ],
+      "exampleIds": [],
+      "variants": [
+        {
+          "id": "tacocat",
+          "name": "Tacocat"
+        },
+        {
+          "id": "cattermelon",
+          "name": "Cattermelon"
+        },
+        {
+          "id": "hairy-potato-cat",
+          "name": "Hairy Potato Cat"
+        },
+        {
+          "id": "beard-cat",
+          "name": "Beard Cat"
+        },
+        {
+          "id": "rainbow-ralphing-cat",
+          "name": "Rainbow-Ralphing Cat"
+        }
+      ]
+    }
+  ]
+}

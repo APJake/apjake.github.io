@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "slug": "exploding-kittens",
+  "title": "Exploding Kittens",
+  "descriptionMm": "ကတ်ဆွဲရင်း ပေါက်ကွဲမယ့် ကြောင်ကို ရှောင်ပြီး နောက်ဆုံးကျန်ရစ်သူဖြစ်အောင် ကစားရတဲ့ ပျော်စရာကတ်ဂိမ်း။",
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "duration": {
+    "min": 15,
+    "max": 15
+  },
+  "status": "draft",
+  "contentRevision": "draft-2025-1",
+  "ruleSource": {
+    "edition": "Original Edition — 2025 rule sheet (LONS-202504-79)",
+    "url": "https://www.explodingkittens.com/pages/rules-kittens"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ]
+  },
+  "lastReviewedAt": "2026-11-29"
+}
