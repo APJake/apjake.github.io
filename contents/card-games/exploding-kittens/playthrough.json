@@ -725,6 +725,8 @@
           "type": "shuffleDeck",
           "zoneId": "deck",
           "cardIds": [
+            "hairy-potato-cat-3",
+            "rainbow-ralphing-cat-3",
             "exploding-kitten-1",
             "attack-4",
             "favor-3",
@@ -749,14 +751,12 @@
             "cattermelon-4",
             "hairy-potato-cat-1",
             "hairy-potato-cat-2",
-            "hairy-potato-cat-3",
             "hairy-potato-cat-4",
             "beard-cat-2",
             "beard-cat-3",
             "beard-cat-4",
             "rainbow-ralphing-cat-1",
             "rainbow-ralphing-cat-2",
-            "rainbow-ralphing-cat-3",
             "rainbow-ralphing-cat-4",
             "defuse-3",
             "defuse-4"
@@ -769,6 +769,66 @@
         }
       ],
       "checkpoint": true
+    },
+    {
+      "id": "normal-may",
+      "narration": {
+        "before": "ကတ်မသုံးဘဲ တစ်ကတ်ဆွဲမယ်။",
+        "during": "ကတ်ကို ကိုယ့်လက်ထဲ ထည့်ပါ။",
+        "after": "ပေါက်ကွဲကတ်မဟုတ်လို့ အလှည့်ပြီးပါပြီ။"
+      },
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "hairy-potato-cat-3",
+          "from": "deck",
+          "to": "hand-may"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "hairy-potato-cat-3"
+          ],
+          "visibleTo": [
+            "may"
+          ]
+        },
+        {
+          "type": "setTurn",
+          "playerId": "min",
+          "pending": 1
+        }
+      ]
+    },
+    {
+      "id": "normal-min",
+      "narration": {
+        "before": "ကတ်မသုံးဘဲ တစ်ကတ်ဆွဲမယ်။",
+        "during": "ကတ်ကို ကိုယ့်လက်ထဲ ထည့်ပါ။",
+        "after": "ပေါက်ကွဲကတ်မဟုတ်လို့ အလှည့်ပြီးပါပြီ။"
+      },
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "rainbow-ralphing-cat-3",
+          "from": "deck",
+          "to": "hand-min"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "rainbow-ralphing-cat-3"
+          ],
+          "visibleTo": [
+            "min"
+          ]
+        },
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 1
+        }
+      ]
     },
     {
       "id": "peek",
@@ -861,8 +921,8 @@
             "exploding-kitten-1",
             "attack-4",
             "favor-3",
-            "favor-4",
             "nope-2",
+            "favor-4",
             "nope-3",
             "nope-4",
             "nope-5",
@@ -882,14 +942,12 @@
             "cattermelon-4",
             "hairy-potato-cat-1",
             "hairy-potato-cat-2",
-            "hairy-potato-cat-3",
             "hairy-potato-cat-4",
             "beard-cat-2",
             "beard-cat-3",
             "beard-cat-4",
             "rainbow-ralphing-cat-1",
             "rainbow-ralphing-cat-2",
-            "rainbow-ralphing-cat-3",
             "rainbow-ralphing-cat-4",
             "defuse-3",
             "defuse-4"
@@ -1183,6 +1241,11 @@
           "type": "flipCard",
           "cardId": "exploding-kitten-1",
           "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "rainbow-ralphing-cat-3",
+          "faceUp": false
         },
         {
           "type": "flipCard",
