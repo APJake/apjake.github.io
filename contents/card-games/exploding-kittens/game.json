@@ -12,7 +12,7 @@
     "max": 15
   },
   "status": "draft",
-  "contentRevision": "draft-2025-2",
+  "contentRevision": "draft-2025-3",
   "ruleSource": {
     "edition": "Original Edition — 2025 rule sheet (LONS-202504-79)",
     "url": "https://www.explodingkittens.com/pages/rules-kittens"
@@ -41,6 +41,12 @@
     ],
     "playthrough": [
       "playthrough.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
     ]
   },
   "lastReviewedAt": "2026-11-29"
