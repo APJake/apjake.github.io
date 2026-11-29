@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "category": "setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "defuse",
+        "players"
+      ],
+      "summaryMm": "Exploding Kitten နှင့် Defuse အားလုံးကို ခဏဖယ်ပါ။ တစ်ယောက် Defuse တစ်ကတ်စီပေး၍ Defuse အပိုနှစ်ကတ်ကို ပြန်ရောပါ။ တစ်ယောက် ခုနစ်ကတ်စီ ထပ်ဝေပြီး လူအရေအတွက်ထက် တစ်ကတ်နည်းသော Exploding Kitten များကို ပြန်ထည့်ကာ မွှေပါ။",
+      "relatedCardIds": [
+        "defuse",
+        "exploding-kitten"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "normal-turn",
+      "title": "Normal turn",
+      "category": "turns",
+      "keywords": [
+        "draw",
+        "turn",
+        "pass"
+      ],
+      "summaryMm": "ကတ်မသုံးဘဲ နေနိုင်သလို ကတ်များ သုံးနိုင်ပါသည်။ ကတ်တစ်ကတ်ဆွဲခြင်းဖြင့် ပုံမှန်အလှည့်ကို အဆုံးသတ်ပါ။",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "attack",
+      "title": "Attack (2x)",
+      "category": "actions",
+      "keywords": [
+        "attack",
+        "stack",
+        "two turns"
+      ],
+      "summaryMm": "ကတ်မဆွဲဘဲ အလှည့်အားလုံး အဆုံးသတ်ပါ။ နောက်လူ နှစ်လှည့် ကစားရပါမည်။ Attack ခံထားသူ ထပ်သုံးလျှင် ကျန်အလှည့်နှင့် နှစ်လှည့် ထပ်ပေါင်း၍ လွှဲပါ။",
+      "relatedCardIds": [
+        "attack"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "skip-after-attack",
+      "title": "Skip after Attack",
+      "category": "actions",
+      "keywords": [
+        "skip",
+        "attack",
+        "remaining turn"
+      ],
+      "summaryMm": "Skip တစ်ကတ်သည် တစ်လှည့်သာ အဆုံးသတ်သည်။ နှစ်လှည့်ကျန်လျှင် Skip တစ်ကတ်သုံးပြီးနောက် တစ်လှည့်ကျန်သည်။",
+      "relatedCardIds": [
+        "skip",
+        "attack"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "defuse",
+      "title": "Defuse and reinsertion",
+      "category": "survival",
+      "keywords": [
+        "defuse",
+        "exploding kitten",
+        "reinsert"
+      ],
+      "summaryMm": "Exploding Kitten ဆွဲမိလျှင် ပြပါ။ Defuse သုံးနိုင်လျှင် စွန့်ပစ်ပြီး ကြောင်ကတ်ကို အခြားကတ်များ၏ အစီအစဉ် မပြောင်းဘဲ ကတ်ပုံထဲ လျှို့ဝှက်ပြန်ထည့်ပါ။ အလှည့်ပြီးပါပြီ။",
+      "relatedCardIds": [
+        "defuse",
+        "exploding-kitten"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "nope",
+      "title": "Nope",
+      "category": "reactions",
+      "keywords": [
+        "nope",
+        "cancel",
+        "reaction"
+      ],
+      "summaryMm": "လုပ်ဆောင်ချက် မစတင်မီ Nope ဖြင့် ပယ်ဖျက်နိုင်ပါသည်။ အခြား Nope ကိုလည်း ပယ်ဖျက်နိုင်သော်လည်း Exploding Kitten နှင့် Defuse ကို မပယ်ဖျက်နိုင်ပါ။",
+      "relatedCardIds": [
+        "nope"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "shuffle",
+      "title": "Shuffle",
+      "category": "actions",
+      "keywords": [
+        "shuffle",
+        "deck"
+      ],
+      "summaryMm": "ဆွဲမည့်ကတ်ပုံကို အစီအစဉ် မသိနိုင်အောင် မွှေပြီး အလှည့်ဆက်ပါ။",
+      "relatedCardIds": [
+        "shuffle"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "see-future",
+      "title": "See the Future (3x)",
+      "category": "actions",
+      "keywords": [
+        "see the future",
+        "top three",
+        "peek"
+      ],
+      "summaryMm": "ထိပ်ကတ် သုံးကတ်ကို ကိုယ်တစ်ယောက်တည်း ကြည့်၍ အစီအစဉ်မပြောင်းဘဲ ပြန်ထားပါ။",
+      "relatedCardIds": [
+        "see-the-future"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "favor",
+      "title": "Favor",
+      "category": "actions",
+      "keywords": [
+        "favor",
+        "give",
+        "choose"
+      ],
+      "summaryMm": "ရွေးထားသည့် ကစားသူက သူပေးလိုသည့် ကတ်တစ်ကတ်ကို ရွေး၍ ပေးရပါမည်။",
+      "relatedCardIds": [
+        "favor"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "combos",
+      "title": "Two and three of a kind",
+      "category": "combos",
+      "keywords": [
+        "pair",
+        "three",
+        "same title",
+        "cat cards"
+      ],
+      "summaryMm": "အမည်တူကတ် နှစ်ကတ်ဖြင့် ရွေးထားသူထံမှ ကျပန်းကတ်တစ်ကတ် ယူနိုင်ပါသည်။ အမည်တူကတ် သုံးကတ်ဖြင့် လိုချင်သည့် ကတ်အမည်ကို တောင်းနိုင်ပြီး မရှိလျှင် မရပါ။ ကတ်တစ်ကတ်၏ ပုံမှန်လုပ်ဆောင်ချက်ကို အတွဲအဖြစ် မသုံးပါ။",
+      "relatedCardIds": [
+        "cat-cards"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "win",
+      "title": "Elimination and winning",
+      "category": "survival",
+      "keywords": [
+        "winner",
+        "elimination",
+        "last survivor"
+      ],
+      "summaryMm": "Defuse မသုံးနိုင်ဘဲ Exploding Kitten ဆွဲမိသူ ပွဲမှထွက်ပါ။ ကြောင်ကတ်ကို ပြထား၍ အခြားလက်ကတ်များ မှောက်ထားပါ။ နောက်ဆုံးကျန်ရစ်သူ အနိုင်ရပါသည်။",
+      "relatedCardIds": [
+        "exploding-kitten",
+        "defuse"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    },
+    {
+      "id": "faq-no-draw",
+      "title": "Can I finish without drawing?",
+      "category": "faq",
+      "keywords": [
+        "faq",
+        "draw",
+        "skip",
+        "attack"
+      ],
+      "summaryMm": "ရပါသည်။ Skip သို့မဟုတ် Attack ကဲ့သို့ အလှည့်အဆုံးသတ်စေသော လုပ်ဆောင်ချက်ဖြင့် ကတ်မဆွဲဘဲ အဆုံးသတ်နိုင်ပါသည်။",
+      "relatedCardIds": [
+        "skip",
+        "attack"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Original Edition 2025 · LONS-202504-79"
+    }
+  ]
+}

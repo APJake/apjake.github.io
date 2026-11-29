@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "starting-hand",
+      "type": "quiz",
+      "promptMm": "စတင်ချိန် လူတစ်ယောက်လျှင် ကတ်ဘယ်နှကတ်ရမလဲ။",
+      "options": [
+        {
+          "id": "seven",
+          "textMm": "၇"
+        },
+        {
+          "id": "eight",
+          "textMm": "၈"
+        },
+        {
+          "id": "nine",
+          "textMm": "၉"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "eight"
+      ],
+      "feedbackMm": "Defuse တစ်ကတ်နှင့် အခြားခုနစ်ကတ် ရရှိပါသည်။",
+      "relatedRuleIds": [
+        "setup"
+      ],
+      "relatedCardIds": [
+        "defuse"
+      ]
+    },
+    {
+      "id": "attack-skip",
+      "type": "prediction",
+      "promptMm": "Attack ကြောင့် နှစ်လှည့်ရှိသူက Skip တစ်ကတ်သုံးလျှင် ဘာဖြစ်မလဲ။",
+      "options": [
+        {
+          "id": "zero",
+          "textMm": "အလှည့်မကျန်"
+        },
+        {
+          "id": "one",
+          "textMm": "တစ်လှည့်ကျန်"
+        },
+        {
+          "id": "two",
+          "textMm": "နှစ်လှည့်ကျန်"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "one"
+      ],
+      "feedbackMm": "Skip တစ်ကတ်သည် တစ်လှည့်သာ အဆုံးသတ်သည်။",
+      "relatedRuleIds": [
+        "skip-after-attack"
+      ],
+      "relatedCardIds": [
+        "attack",
+        "skip"
+      ],
+      "sceneId": "attack-skip"
+    },
+    {
+      "id": "nope",
+      "type": "quiz",
+      "promptMm": "Nope ဖြင့် မပယ်ဖျက်နိုင်သော ကတ်ကို ရွေးပါ။",
+      "options": [
+        {
+          "id": "defuse",
+          "textMm": "Defuse"
+        },
+        {
+          "id": "kitten",
+          "textMm": "Exploding Kitten"
+        },
+        {
+          "id": "favor",
+          "textMm": "Favor"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "defuse",
+        "kitten"
+      ],
+      "feedbackMm": "Defuse နှင့် Exploding Kitten နှစ်မျိုးလုံးကို Nope မလုပ်နိုင်ပါ။",
+      "relatedRuleIds": [
+        "nope"
+      ],
+      "relatedCardIds": [
+        "nope",
+        "defuse",
+        "exploding-kitten"
+      ]
+    },
+    {
+      "id": "defuse-order",
+      "type": "sequence",
+      "promptMm": "Exploding Kitten ဆွဲမိပြီး Defuse ရှိပါက အစီအစဉ်တကျ ရွေးပါ။",
+      "items": [
+        {
+          "id": "insert",
+          "textMm": "ကြောင်ကတ်ကို လျှို့ဝှက်ပြန်ထည့်"
+        },
+        {
+          "id": "show",
+          "textMm": "ကြောင်ကတ်ကို ပြ"
+        },
+        {
+          "id": "discard",
+          "textMm": "Defuse စွန့်ပစ်"
+        },
+        {
+          "id": "end",
+          "textMm": "အလှည့်ဆုံး"
+        }
+      ],
+      "acceptedSequences": [
+        [
+          "show",
+          "discard",
+          "insert",
+          "end"
+        ]
+      ],
+      "feedbackMm": "ကြောင်ကို ပြပြီး Defuse သုံးကာ ကတ်ပုံထဲ ပြန်ထည့်ပြီးမှ အလှည့်ဆုံးပါ။",
+      "relatedCardIds": [
+        "defuse",
+        "exploding-kitten"
+      ],
+      "relatedRuleIds": [
+        "defuse"
+      ]
+    },
+    {
+      "id": "favor",
+      "type": "quiz",
+      "promptMm": "Favor သုံးလျှင် ပေးရမည့်ကတ်ကို ဘယ်သူရွေးသလဲ။",
+      "options": [
+        {
+          "id": "requester",
+          "textMm": "တောင်းသူ"
+        },
+        {
+          "id": "giver",
+          "textMm": "ပေးသူ"
+        },
+        {
+          "id": "random",
+          "textMm": "ကျပန်း"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "giver"
+      ],
+      "feedbackMm": "ပေးရမည့်သူက ကတ်ကို ရွေးပါသည်။",
+      "relatedRuleIds": [
+        "favor"
+      ],
+      "relatedCardIds": [
+        "favor"
+      ]
+    },
+    {
+      "id": "peek",
+      "type": "quiz",
+      "promptMm": "See the Future သုံးပြီး ကတ်အစီအစဉ်ကို ဘာလုပ်ရမလဲ။",
+      "options": [
+        {
+          "id": "same",
+          "textMm": "မပြောင်းဘဲ ပြန်ထား"
+        },
+        {
+          "id": "reverse",
+          "textMm": "ပြောင်းပြန်ထား"
+        },
+        {
+          "id": "shuffle",
+          "textMm": "မွှေ"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "same"
+      ],
+      "feedbackMm": "မူလအစီအစဉ်ကို ထိန်းထားပါ။",
+      "relatedRuleIds": [
+        "see-future"
+      ],
+      "relatedCardIds": [
+        "see-the-future"
+      ]
+    },
+    {
+      "id": "stacking",
+      "type": "quiz",
+      "promptMm": "Attack ခံထားသူ နှစ်လှည့်ကျန်စဉ် Attack ထပ်သုံးလျှင် နောက်လူ ဘယ်နှလှည့် ကစားရမလဲ။",
+      "options": [
+        {
+          "id": "two",
+          "textMm": "၂"
+        },
+        {
+          "id": "three",
+          "textMm": "၃"
+        },
+        {
+          "id": "four",
+          "textMm": "၄"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "four"
+      ],
+      "feedbackMm": "ကျန်နှစ်လှည့်နှင့် နောက်ထပ်နှစ်လှည့် ပေါင်းပါ။",
+      "relatedRuleIds": [
+        "attack"
+      ],
+      "relatedCardIds": [
+        "attack"
+      ]
+    },
+    {
+      "id": "combo",
+      "type": "quiz",
+      "promptMm": "အမည်မတူသော ကြောင်ကတ်နှစ်ကတ်ကို အတွဲအဖြစ် သုံးနိုင်ပါသလား။",
+      "options": [
+        {
+          "id": "yes",
+          "textMm": "သုံးနိုင်"
+        },
+        {
+          "id": "no",
+          "textMm": "မသုံးနိုင်"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "no"
+      ],
+      "feedbackMm": "အတွဲကတ်များ အမည်တူရပါမည်။",
+      "relatedRuleIds": [
+        "combos"
+      ],
+      "relatedCardIds": [
+        "cat-cards"
+      ]
+    },
+    {
+      "id": "normal",
+      "type": "quiz",
+      "promptMm": "ပုံမှန်အလှည့်ကို ဘာဖြင့် အဆုံးသတ်သလဲ။",
+      "options": [
+        {
+          "id": "draw",
+          "textMm": "ကတ်ဆွဲခြင်း"
+        },
+        {
+          "id": "peek",
+          "textMm": "See the Future"
+        },
+        {
+          "id": "favor",
+          "textMm": "Favor"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "draw"
+      ],
+      "feedbackMm": "ကတ်ဆွဲခြင်းသည် ပုံမှန်အလှည့်၏ အဆုံးဖြစ်သည်။",
+      "relatedRuleIds": [
+        "normal-turn"
+      ],
+      "relatedCardIds": []
+    },
+    {
+      "id": "winner",
+      "type": "quiz",
+      "promptMm": "Defuse မရှိဘဲ ကြောင်ကတ်ဆွဲမိလျှင် ဘာဖြစ်မလဲ။",
+      "options": [
+        {
+          "id": "out",
+          "textMm": "ပွဲမှထွက်"
+        },
+        {
+          "id": "pass",
+          "textMm": "အလှည့်သာဆုံး"
+        },
+        {
+          "id": "draw",
+          "textMm": "ထပ်ဆွဲ"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "out"
+      ],
+      "feedbackMm": "ကြောင်ပေါက်ကွဲ၍ ပွဲမှ ထွက်ပါသည်။ နောက်ဆုံးကျန်သူ အနိုင်ရသည်။",
+      "relatedRuleIds": [
+        "win"
+      ],
+      "relatedCardIds": [
+        "exploding-kitten",
+        "defuse"
+      ]
+    }
+  ]
+}
