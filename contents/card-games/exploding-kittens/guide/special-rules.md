@@ -14,3 +14,7 @@
 Special Combo သုံးတဲ့အချိန် ကတ်ပေါ်က သီးခြားလုပ်ဆောင်ချက်ကို မသုံးပါ။ {{card:cat-cards}} ရဲ့ မတူတဲ့ အမည်တွေကို တူတယ်လို့ မယူဆပါနဲ့။ Combo ကိုလည်း Nope နဲ့ တားနိုင်ပါတယ်။
 
 [တရားဝင် Original Edition စည်းမျဉ်းများ](https://www.explodingkittens.com/pages/rules-kittens)
+
+{{animation:attack-skip}}
+
+{{animation:favor-pair}}

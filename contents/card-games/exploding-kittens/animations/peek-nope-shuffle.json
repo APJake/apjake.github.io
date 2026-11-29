@@ -1,0 +1,653 @@
+{
+  "schemaVersion": 1,
+  "relatedRuleIds": [],
+  "presentation": {
+    "mode": "manual",
+    "perspective": "focus",
+    "viewerId": "may",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "min",
+        "name": "မင်း"
+      }
+    ],
+    "instances": [
+      {
+        "id": "exploding-kitten-1",
+        "cardId": "exploding-kitten",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "exploding-kitten-2",
+        "cardId": "exploding-kitten",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "exploding-kitten-3",
+        "cardId": "exploding-kitten",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "exploding-kitten-4",
+        "cardId": "exploding-kitten",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "defuse-1",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "defuse-2",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "defuse-3",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "defuse-4",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "defuse-5",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "defuse-6",
+        "cardId": "defuse",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "attack-1",
+        "cardId": "attack",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "attack-2",
+        "cardId": "attack",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "attack-3",
+        "cardId": "attack",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "attack-4",
+        "cardId": "attack",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "favor-1",
+        "cardId": "favor",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "favor-2",
+        "cardId": "favor",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "favor-3",
+        "cardId": "favor",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "favor-4",
+        "cardId": "favor",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nope-1",
+        "cardId": "nope",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "nope-2",
+        "cardId": "nope",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nope-3",
+        "cardId": "nope",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nope-4",
+        "cardId": "nope",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nope-5",
+        "cardId": "nope",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "shuffle-1",
+        "cardId": "shuffle",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "shuffle-2",
+        "cardId": "shuffle",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "shuffle-3",
+        "cardId": "shuffle",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "shuffle-4",
+        "cardId": "shuffle",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "skip-1",
+        "cardId": "skip",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "skip-2",
+        "cardId": "skip",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "skip-3",
+        "cardId": "skip",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "skip-4",
+        "cardId": "skip",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "see-the-future-1",
+        "cardId": "see-the-future",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "see-the-future-2",
+        "cardId": "see-the-future",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "see-the-future-3",
+        "cardId": "see-the-future",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "see-the-future-4",
+        "cardId": "see-the-future",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "see-the-future-5",
+        "cardId": "see-the-future",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "tacocat-1",
+        "cardId": "cat-cards",
+        "variantId": "tacocat",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "tacocat-2",
+        "cardId": "cat-cards",
+        "variantId": "tacocat",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "tacocat-3",
+        "cardId": "cat-cards",
+        "variantId": "tacocat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "tacocat-4",
+        "cardId": "cat-cards",
+        "variantId": "tacocat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "cattermelon-1",
+        "cardId": "cat-cards",
+        "variantId": "cattermelon",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "cattermelon-2",
+        "cardId": "cat-cards",
+        "variantId": "cattermelon",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "cattermelon-3",
+        "cardId": "cat-cards",
+        "variantId": "cattermelon",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "cattermelon-4",
+        "cardId": "cat-cards",
+        "variantId": "cattermelon",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "hairy-potato-cat-1",
+        "cardId": "cat-cards",
+        "variantId": "hairy-potato-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "hairy-potato-cat-2",
+        "cardId": "cat-cards",
+        "variantId": "hairy-potato-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "hairy-potato-cat-3",
+        "cardId": "cat-cards",
+        "variantId": "hairy-potato-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "hairy-potato-cat-4",
+        "cardId": "cat-cards",
+        "variantId": "hairy-potato-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "beard-cat-1",
+        "cardId": "cat-cards",
+        "variantId": "beard-cat",
+        "faceUp": false,
+        "visibleTo": [
+          "min"
+        ]
+      },
+      {
+        "id": "beard-cat-2",
+        "cardId": "cat-cards",
+        "variantId": "beard-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "beard-cat-3",
+        "cardId": "cat-cards",
+        "variantId": "beard-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "beard-cat-4",
+        "cardId": "cat-cards",
+        "variantId": "beard-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "rainbow-ralphing-cat-1",
+        "cardId": "cat-cards",
+        "variantId": "rainbow-ralphing-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "rainbow-ralphing-cat-2",
+        "cardId": "cat-cards",
+        "variantId": "rainbow-ralphing-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "rainbow-ralphing-cat-3",
+        "cardId": "cat-cards",
+        "variantId": "rainbow-ralphing-cat",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "rainbow-ralphing-cat-4",
+        "cardId": "cat-cards",
+        "variantId": "rainbow-ralphing-cat",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "deck",
+        "labelMm": "ဆွဲမည့်ကတ်ပုံ",
+        "cardIds": [
+          "exploding-kitten-1",
+          "attack-4",
+          "favor-3",
+          "favor-4",
+          "nope-2",
+          "nope-3",
+          "nope-4",
+          "nope-5",
+          "shuffle-3",
+          "shuffle-4",
+          "skip-2",
+          "skip-3",
+          "skip-4",
+          "see-the-future-2",
+          "see-the-future-3",
+          "see-the-future-4",
+          "see-the-future-5",
+          "tacocat-3",
+          "tacocat-4",
+          "cattermelon-2",
+          "cattermelon-3",
+          "cattermelon-4",
+          "hairy-potato-cat-1",
+          "hairy-potato-cat-2",
+          "hairy-potato-cat-3",
+          "hairy-potato-cat-4",
+          "beard-cat-2",
+          "beard-cat-3",
+          "beard-cat-4",
+          "rainbow-ralphing-cat-1",
+          "rainbow-ralphing-cat-2",
+          "rainbow-ralphing-cat-3",
+          "rainbow-ralphing-cat-4",
+          "defuse-3",
+          "defuse-4"
+        ]
+      },
+      {
+        "id": "reserve",
+        "labelMm": "ခဏဖယ်ထားသောကတ်",
+        "cardIds": []
+      },
+      {
+        "id": "removed",
+        "labelMm": "ပွဲမှဖယ်ထားသောကတ်",
+        "cardIds": [
+          "defuse-5",
+          "defuse-6",
+          "exploding-kitten-2",
+          "exploding-kitten-3",
+          "exploding-kitten-4"
+        ]
+      },
+      {
+        "id": "hand-may",
+        "ownerId": "may",
+        "labelMm": "လက်ထဲကတ်",
+        "cardIds": [
+          "defuse-1",
+          "see-the-future-1",
+          "attack-1",
+          "shuffle-1",
+          "attack-2",
+          "favor-1",
+          "tacocat-1",
+          "tacocat-2"
+        ]
+      },
+      {
+        "id": "hand-min",
+        "ownerId": "min",
+        "labelMm": "လက်ထဲကတ်",
+        "cardIds": [
+          "defuse-2",
+          "nope-1",
+          "skip-1",
+          "attack-3",
+          "cattermelon-1",
+          "beard-cat-1",
+          "shuffle-2",
+          "favor-2"
+        ]
+      },
+      {
+        "id": "discard",
+        "labelMm": "စွန့်ပစ်ကတ်",
+        "cardIds": []
+      },
+      {
+        "id": "eliminated",
+        "labelMm": "ပေါက်ကွဲကတ်",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 1
+  },
+  "id": "peek-nope-shuffle",
+  "title": "See the Future၊ Nope နှင့် Shuffle",
+  "steps": [
+    {
+      "id": "peek",
+      "narration": {
+        "before": "မေရဲ့အလှည့် စပြီ။",
+        "during": "See the Future သုံးပြီး ထိပ်က သုံးကတ်ကို မေတစ်ယောက်တည်း ကြည့်မယ်။",
+        "after": "ကတ်အစီအစဉ် မပြောင်းဘူး။"
+      },
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "see-the-future-1",
+          "from": "hand-may",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "see-the-future-1",
+          "faceUp": true
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "exploding-kitten-1",
+            "attack-4",
+            "favor-3"
+          ],
+          "visibleTo": [
+            "may"
+          ]
+        }
+      ],
+      "checkpoint": false
+    },
+    {
+      "id": "nope",
+      "narration": {
+        "before": "မေ Attack သုံးဖို့ ရွေးတယ်။",
+        "during": "မင်းက လုပ်ဆောင်ချက်မစခင် Nope နဲ့ တားတယ်။",
+        "after": "Attack ပယ်ဖျက်ခံရလို့ မေရဲ့ အလှည့်ပဲ ဖြစ်နေသေးတယ်။"
+      },
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "attack-1",
+          "from": "hand-may",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "attack-1",
+          "faceUp": true
+        },
+        {
+          "type": "moveCard",
+          "cardId": "nope-1",
+          "from": "hand-min",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "nope-1",
+          "faceUp": true
+        }
+      ],
+      "checkpoint": false
+    },
+    {
+      "id": "shuffle",
+      "narration": {
+        "before": "မေ Shuffle သုံးတယ်။",
+        "during": "ကတ်ပုံကို မည်သူမျှ အစီအစဉ်မသိအောင် မွှေတယ်။",
+        "after": "မေရဲ့အလှည့် မပြီးသေးဘူး။"
+      },
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "shuffle-1",
+          "from": "hand-may",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "shuffle-1",
+          "faceUp": true
+        },
+        {
+          "type": "shuffleDeck",
+          "zoneId": "deck",
+          "cardIds": [
+            "exploding-kitten-1",
+            "attack-4",
+            "favor-3",
+            "favor-4",
+            "nope-2",
+            "nope-3",
+            "nope-4",
+            "nope-5",
+            "shuffle-3",
+            "shuffle-4",
+            "skip-2",
+            "skip-3",
+            "skip-4",
+            "see-the-future-2",
+            "see-the-future-3",
+            "see-the-future-4",
+            "see-the-future-5",
+            "tacocat-3",
+            "tacocat-4",
+            "cattermelon-2",
+            "cattermelon-3",
+            "cattermelon-4",
+            "hairy-potato-cat-1",
+            "hairy-potato-cat-2",
+            "hairy-potato-cat-3",
+            "hairy-potato-cat-4",
+            "beard-cat-2",
+            "beard-cat-3",
+            "beard-cat-4",
+            "rainbow-ralphing-cat-1",
+            "rainbow-ralphing-cat-2",
+            "rainbow-ralphing-cat-3",
+            "rainbow-ralphing-cat-4",
+            "defuse-3",
+            "defuse-4"
+          ]
+        }
+      ],
+      "checkpoint": false
+    }
+  ],
+  "relatedCardIds": [
+    "see-the-future",
+    "attack",
+    "nope",
+    "shuffle"
+  ],
+  "staticExplanationMm": "See the Future သုံးလျှင် ထိပ်က သုံးကတ်ကို သီးသန့်ကြည့်နိုင်သည်။ Nope သည် မစတင်သေးသော Attack ကို ပယ်ဖျက်နိုင်သည်။ Shuffle သုံးပြီး အလှည့် ဆက်ကစားပါ။"
+}
