@@ -49,5 +49,9 @@
       "challenges.json"
     ]
   },
-  "lastReviewedAt": "2026-11-29"
+  "lastReviewedAt": "2026-11-29",
+  "cover": {
+    "path": "assets/cover.png",
+    "rights": "simplified"
+  }
 }
