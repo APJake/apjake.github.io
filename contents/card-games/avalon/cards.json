@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "good",
+      "labelMm": "Good ဘက်"
+    },
+    {
+      "id": "evil",
+      "labelMm": "Evil ဘက်"
+    },
+    {
+      "id": "vote",
+      "labelMm": "အဖွဲ့ မဲပြားများ"
+    },
+    {
+      "id": "quest",
+      "labelMm": "Quest ကတ်များ"
+    },
+    {
+      "id": "team",
+      "labelMm": "Team Token"
+    }
+  ],
+  "cards": [
+    {
+      "id": "merlin",
+      "name": "Merlin",
+      "categoryId": "good",
+      "descriptionMm": "ပွဲအစမှာ Evil ဘက်က ဘယ်သူတွေလဲ မြင်ရတယ်။ Mordred ပါရင် သူ့ကို မမြင်ရဘူး။ ကိုယ်သိတာကို အသုံးချရင်း Assassin မှန်းမိလောက်အောင် ကိုယ့် Role မပေါ်ဖို့ ဂရုစိုက်ပါ။",
+      "tags": [
+        "base",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "assassin",
+        "percival",
+        "mordred"
+      ],
+      "exampleIds": [
+        "setup",
+        "assassin-guess"
+      ]
+    },
+    {
+      "id": "loyal-servant",
+      "name": "Loyal Servant of Arthur",
+      "categoryId": "good",
+      "descriptionMm": "ပွဲအစမှာ ကိုယ့်ဘက်ကို သိတယ်။ မဲနဲ့ Quest ရလဒ်တွေကနေ ဘယ်သူ့ကို ယုံမလဲ ဆုံးဖြတ်ပါ။ Quest ရွေးခံရရင် Success ချရတယ်။",
+      "tags": [
+        "base",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "merlin",
+        "success"
+      ],
+      "exampleIds": [
+        "setup"
+      ]
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "categoryId": "evil",
+      "descriptionMm": "Good က Quest ၃ ခုအောင်ရင် Evil တွေ တိုင်ပင်ပြီး Assassin က Good ထဲက တစ်ယောက်ကို Merlin လို့ ရွေးတယ်။ မှန်ရင် Evil နိုင်တယ်။",
+      "tags": [
+        "base",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "merlin",
+        "minion"
+      ],
+      "exampleIds": [
+        "setup",
+        "assassin-guess"
+      ]
+    },
+    {
+      "id": "minion",
+      "name": "Minion of Mordred",
+      "categoryId": "evil",
+      "descriptionMm": "အစမှာ အခြား Evil တွေကို မြင်ရတယ်။ Oberon ပါရင် သူ့ကို မမြင်ရဘူး။ Quest မှာ Success ချပြီး ယုံကြည်မှုယူနိုင်သလို Fail နဲ့ ဖျက်လို့လည်းရတယ်။",
+      "tags": [
+        "base",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "assassin",
+        "fail",
+        "oberon"
+      ],
+      "exampleIds": [
+        "setup"
+      ]
+    },
+    {
+      "id": "percival",
+      "name": "Percival",
+      "categoryId": "good",
+      "descriptionMm": "Loyal Servant တစ်ယောက်နေရာမှာ ထည့်နိုင်တယ်။ အစမှာ Merlin ကို မြင်ရတယ်။ Morgana ပါရင် နှစ်ယောက်လုံးကို မြင်ပေမယ့် ဘယ်သူအစစ်လဲ ခွဲရမယ်။",
+      "tags": [
+        "optional",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "merlin",
+        "morgana"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "morgana",
+      "name": "Morgana",
+      "categoryId": "evil",
+      "descriptionMm": "Minion တစ်ယောက်နေရာမှာ ထည့်နိုင်တယ်။ Percival အတွက် အစမှာ Merlin နဲ့အတူ လက်မထောင်ပေးရတယ်။",
+      "tags": [
+        "optional",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "percival",
+        "merlin"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "mordred",
+      "name": "Mordred",
+      "categoryId": "evil",
+      "descriptionMm": "Minion တစ်ယောက်နေရာမှာ ထည့်နိုင်တယ်။ အခြား Evil တွေနဲ့ အချင်းချင်း သိတယ်။ Merlin ကို ပြတဲ့အဆင့်မှာ သူ့ကို ဖော်မပြဘူး။",
+      "tags": [
+        "optional",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "merlin",
+        "minion"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "oberon",
+      "name": "Oberon",
+      "categoryId": "evil",
+      "descriptionMm": "Minion တစ်ယောက်နေရာမှာ ထည့်နိုင်တယ်။ Oberon နဲ့ ကျန်တဲ့ Evil တွေ အစမှာ အချင်းချင်း မသိကြဘူး။ ၂၀၁၂ စာအုပ်ပါ ညအစီအစဉ်အရ Merlin က Oberon ကို Evil အဖြစ် မြင်ရတယ်။",
+      "tags": [
+        "optional",
+        "role"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "minion",
+        "merlin"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "approve",
+      "name": "Approve",
+      "categoryId": "vote",
+      "descriptionMm": "Leader အဆိုပြုထားတဲ့ အဖွဲ့ကို ထောက်ခံတဲ့ မဲပြား။ လူအများစု Approve ပေးရင် အဖွဲ့ အတည်ပြုတယ်။",
+      "tags": [
+        "vote",
+        "team"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "reject",
+        "team-token"
+      ],
+      "exampleIds": [
+        "team-vote"
+      ]
+    },
+    {
+      "id": "reject",
+      "name": "Reject",
+      "categoryId": "vote",
+      "descriptionMm": "အဖွဲ့ကို ပယ်ချတဲ့ မဲပြား။ မဲတူရင်လည်း အဖွဲ့ပယ်တယ်။ Quest တစ်ခုတည်းမှာ အဖွဲ့ ၅ ဖွဲ့ဆက်တိုက် ပယ်ခံရရင် Evil နိုင်တယ်။",
+      "tags": [
+        "vote",
+        "team"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "approve",
+        "team-token"
+      ],
+      "exampleIds": [
+        "team-vote"
+      ]
+    },
+    {
+      "id": "success",
+      "name": "Success",
+      "categoryId": "quest",
+      "descriptionMm": "ရွေးခံရတဲ့ Good အားလုံး ဒီကတ်ချရတယ်။ Evil လည်း လိုသလို ချနိုင်တယ်။ Quest ၃ ခုအောင်ရင် Assassin ရဲ့ နောက်ဆုံးအခွင့်အရေး ရောက်လာတယ်။",
+      "tags": [
+        "quest",
+        "result"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "fail",
+        "assassin"
+      ],
+      "exampleIds": [
+        "quest-reveal",
+        "assassin-guess"
+      ]
+    },
+    {
+      "id": "fail",
+      "name": "Fail",
+      "categoryId": "quest",
+      "descriptionMm": "Evil တွေပဲ ချလို့ရတယ်။ ပုံမှန်အားဖြင့် တစ်ကတ်နဲ့ Quest ကျပြီး လူ ၇–၁၀ ယောက်ပွဲရဲ့ Quest ၄ မှာတော့ နှစ်ကတ်လိုတယ်။",
+      "tags": [
+        "quest",
+        "result"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "success",
+        "minion"
+      ],
+      "exampleIds": [
+        "quest-reveal"
+      ]
+    },
+    {
+      "id": "team-token",
+      "name": "Team Token",
+      "categoryId": "team",
+      "descriptionMm": "Leader ရွေးလိုက်တဲ့သူတိုင်း တစ်ယောက်တစ်ပြား ရတယ်။ လူအများစုက အဖွဲ့ကို ထောက်ခံပြီးမှ Token ရထားသူတွေ Quest သွားကြတယ်။",
+      "tags": [
+        "team",
+        "token"
+      ],
+      "variants": [],
+      "relatedCardIds": [
+        "approve",
+        "reject"
+      ],
+      "exampleIds": [
+        "team-vote"
+      ]
+    }
+  ]
+}

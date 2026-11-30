@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "id": "setup",
+  "title": "ကတ်ဝေပြီး Merlin ဘာမြင်လဲ",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      },
+      {
+        "id": "htet",
+        "name": "ထက်"
+      },
+      {
+        "id": "linn",
+        "name": "လင်း"
+      }
+    ],
+    "instances": [
+      {
+        "id": "role-may",
+        "cardId": "merlin",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-ye",
+        "cardId": "loyal-servant",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-nwe",
+        "cardId": "loyal-servant",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-htet",
+        "cardId": "assassin",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-linn",
+        "cardId": "minion",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "roles",
+        "labelMm": "Role Card ပုံ",
+        "cardIds": [
+          "role-may",
+          "role-ye",
+          "role-nwe",
+          "role-htet",
+          "role-linn"
+        ]
+      },
+      {
+        "id": "seat-may",
+        "labelMm": "Role Card",
+        "cardIds": [],
+        "ownerId": "may"
+      },
+      {
+        "id": "seat-ye",
+        "labelMm": "Role Card",
+        "cardIds": [],
+        "ownerId": "ye"
+      },
+      {
+        "id": "seat-nwe",
+        "labelMm": "Role Card",
+        "cardIds": [],
+        "ownerId": "nwe"
+      },
+      {
+        "id": "seat-htet",
+        "labelMm": "Role Card",
+        "cardIds": [],
+        "ownerId": "htet"
+      },
+      {
+        "id": "seat-linn",
+        "labelMm": "Role Card",
+        "cardIds": [],
+        "ownerId": "linn"
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "deal-roles",
+      "actions": [
+        {
+          "type": "shuffleDeck",
+          "zoneId": "roles",
+          "cardIds": [
+            "role-linn",
+            "role-nwe",
+            "role-may",
+            "role-htet",
+            "role-ye"
+          ]
+        },
+        {
+          "type": "moveCard",
+          "cardId": "role-may",
+          "from": "roles",
+          "to": "seat-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "role-ye",
+          "from": "roles",
+          "to": "seat-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "role-nwe",
+          "from": "roles",
+          "to": "seat-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "role-htet",
+          "from": "roles",
+          "to": "seat-htet"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "role-linn",
+          "from": "roles",
+          "to": "seat-linn"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "role-may"
+          ],
+          "visibleTo": [
+            "may"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "၅ ယောက်အတွက် Merlin၊ Loyal Servant ၂ ယောက်၊ Assassin နဲ့ Minion ပြင်ထားတယ်။",
+        "during": "Role Card တွေ ရောပြီး တစ်ယောက်တစ်ကတ် မှောက်ဝေနေတယ်။",
+        "after": "ကိုယ့်ကတ်ကိုပဲ ကြည့်ပါ။ ဒီဥပမာမှာ မေက Merlin ပါ။"
+      }
+    },
+    {
+      "id": "evil-look",
+      "actions": [
+        {
+          "type": "highlight",
+          "cardIds": []
+        }
+      ],
+      "narration": {
+        "before": "အားလုံး မျက်စိမှိတ်ထားကြတယ်။",
+        "during": "Evil တွေ ခဏ မျက်စိဖွင့်ကြည့်တယ်။",
+        "after": "ထက်နဲ့ လင်းက အချင်းချင်း တွေ့သွားတယ်။ မေက မျက်စိမှိတ်ထားတုန်းပဲ။"
+      }
+    },
+    {
+      "id": "merlin-looks",
+      "actions": [
+        {
+          "type": "highlight",
+          "cardIds": [
+            "role-may"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "Evil တွေ မျက်စိပြန်မှိတ်ပြီး လက်မထောင်ကြတယ်။",
+        "during": "မေက မျက်စိဖွင့်ပြီး လက်မထောင်ထားတဲ့သူတွေကို ကြည့်နေတယ်။",
+        "after": "မေက ထက်နဲ့ လင်း Evil ဖြစ်တာကို သိသွားတယ်။ သူတို့ရဲ့ Role Card ကိုတော့ မမြင်ရဘူး။"
+      },
+      "checkpoint": true
+    }
+  ],
+  "staticExplanationMm": "၅ ယောက်ပွဲမှာ Good ၃၊ Evil ၂ ပါတယ်။ ကိုယ့် Role ကို တိတ်တိတ်ကြည့်ပြီး Evil တွေ အချင်းချင်း သိအောင်လုပ်တယ်။ Merlin တစ်ယောက်က Evil ဘက်ကို သိရတယ်။ ဒီဥပမာကို မေ့နေရာကနေ မြင်ရမယ်။",
+  "relatedCardIds": [
+    "merlin",
+    "loyal-servant",
+    "assassin",
+    "minion"
+  ],
+  "relatedRuleIds": [
+    "role-count",
+    "night-reveal"
+  ],
+  "presentation": {
+    "perspective": "table",
+    "mode": "continuous",
+    "allowSeek": true,
+    "viewerId": "may"
+  }
+}

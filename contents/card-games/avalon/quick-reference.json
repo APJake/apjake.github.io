@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "role-count",
+      "title": "Player counts and roles",
+      "keywords": [
+        "players",
+        "setup",
+        "roles",
+        "good",
+        "evil"
+      ],
+      "summaryMm": "၅ ယောက် → Good ၃ / Evil ၂။ ၆ → ၄/၂၊ ၇ → ၄/၃၊ ၈ → ၅/၃၊ ၉ → ၆/၃၊ ၁၀ → ၆/၄။ Good ထဲ Merlin တစ်ယောက်၊ Evil ထဲ Assassin တစ်ယောက် ထည့်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [
+        "merlin",
+        "loyal-servant",
+        "assassin",
+        "minion"
+      ],
+      "relatedRuleIds": [
+        "night-reveal",
+        "optional-roles"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 1 · Set Up"
+    },
+    {
+      "id": "night-reveal",
+      "title": "Who knows whom?",
+      "keywords": [
+        "night",
+        "reveal",
+        "merlin",
+        "evil",
+        "knowledge",
+        "setup"
+      ],
+      "summaryMm": "အခြေခံပွဲမှာ Evil တွေ အချင်းချင်း ကြည့်တယ်။ ပြီးမှ Evil တွေ လက်မထောင်ပြီး Merlin တစ်ယောက်တည်း ကြည့်တယ်။",
+      "category": "setup",
+      "relatedCardIds": [
+        "merlin",
+        "assassin",
+        "minion"
+      ],
+      "relatedRuleIds": [
+        "role-count",
+        "optional-roles"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 1 · Set Up"
+    },
+    {
+      "id": "team-size",
+      "title": "Quest team sizes",
+      "keywords": [
+        "team",
+        "size",
+        "board",
+        "table",
+        "quest",
+        "players"
+      ],
+      "summaryMm": "Quest ၁ ကနေ ၅ အထိ လူဦးရေ — ၅ ယောက်ပွဲမှာ ၂/၃/၂/၃/၃၊ ၆ မှာ ၂/၃/၄/၃/၄၊ ၇ မှာ ၂/၃/၃/၄/၄၊ ၈–၁၀ မှာ ၃/၄/၄/၅/၅။",
+      "category": "team",
+      "relatedCardIds": [
+        "team-token"
+      ],
+      "relatedRuleIds": [
+        "team-vote",
+        "fourth-quest"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 2 · Team Building Phase"
+    },
+    {
+      "id": "team-vote",
+      "title": "Approve or reject a team",
+      "keywords": [
+        "vote",
+        "approve",
+        "reject",
+        "majority",
+        "tie",
+        "leader",
+        "team"
+      ],
+      "summaryMm": "Leader အပါအဝင် အားလုံး မဲပေးတယ်။ Approve တစ်ဝက်ထက်ပိုမှ အဖွဲ့ အတည်ပြုတယ်။ မဲတူရင် အဖွဲ့ပယ်ပြီး Leader လွှဲတယ်။",
+      "category": "team",
+      "relatedCardIds": [
+        "team-token",
+        "approve",
+        "reject"
+      ],
+      "relatedRuleIds": [
+        "team-size",
+        "five-rejects"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 2 · Team Building Phase"
+    },
+    {
+      "id": "five-rejects",
+      "title": "Five rejections in one round",
+      "keywords": [
+        "five",
+        "rejects",
+        "rejection",
+        "vote",
+        "track",
+        "victory"
+      ],
+      "summaryMm": "Quest တစ်ခုတည်းအတွက် အဖွဲ့ ၅ ဖွဲ့ဆက်တိုက် ပယ်ခံရရင် Evil ချက်ချင်းနိုင်တယ်။",
+      "category": "team",
+      "relatedCardIds": [
+        "reject"
+      ],
+      "relatedRuleIds": [
+        "team-vote",
+        "win-conditions"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 2 · Team Building Phase"
+    },
+    {
+      "id": "quest-cards",
+      "title": "Play and reveal quest cards",
+      "keywords": [
+        "quest",
+        "success",
+        "fail",
+        "mission",
+        "shuffle",
+        "anonymous"
+      ],
+      "summaryMm": "အတည်ပြုခံရတဲ့ အဖွဲ့ဝင်တွေပဲ ကတ်ချတယ်။ Good က Success ချရပြီး Evil က ကြိုက်တဲ့တစ်ကတ် ရွေးနိုင်တယ်။ ချထားတဲ့ကတ်တွေကို ရောပြီးမှ အားလုံးကို ပြတယ်။",
+      "category": "quest",
+      "relatedCardIds": [
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "fourth-quest",
+        "win-conditions"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 3 · Quest Phase"
+    },
+    {
+      "id": "fourth-quest",
+      "title": "Two-Fail exception",
+      "keywords": [
+        "two",
+        "fail",
+        "fourth",
+        "quest",
+        "seven",
+        "exception",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "summaryMm": "လူ ၇–၁၀ ယောက်ပွဲမှာ Quest ၄ ကျဖို့ Fail အနည်းဆုံး ၂ ကတ်လိုတယ်။ ကျန်တဲ့ Quest တွေမှာ Fail တစ်ကတ်နဲ့ ကျတယ်။",
+      "category": "quest",
+      "relatedCardIds": [
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "team-size",
+        "quest-cards"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 3 · Quest Phase"
+    },
+    {
+      "id": "win-conditions",
+      "title": "How each side wins",
+      "keywords": [
+        "win",
+        "victory",
+        "evil",
+        "good",
+        "three",
+        "quests",
+        "score",
+        "ending"
+      ],
+      "summaryMm": "Quest ၃ ခုကျရင် သို့မဟုတ် Quest တစ်ခုမှာ အဖွဲ့ ၅ ဖွဲ့ဆက်တိုက်ပယ်ခံရရင် Evil နိုင်တယ်။ Quest ၃ ခုအောင်ရင် Assassin က Merlin ကို ရွေးရတယ်။",
+      "category": "ending",
+      "relatedCardIds": [
+        "assassin",
+        "merlin",
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "five-rejects",
+        "assassin-guess"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 3 · Game End"
+    },
+    {
+      "id": "assassin-guess",
+      "title": "Assassin's final guess",
+      "keywords": [
+        "assassin",
+        "merlin",
+        "guess",
+        "final",
+        "identify"
+      ],
+      "summaryMm": "Quest ၃ ခုအောင်ပြီးမှ Evil တွေ တိုင်ပင်တယ်။ Assassin က Good ထဲမှ တစ်ယောက်ကို Merlin လို့ ရွေးတယ်။ မှန်ရင် Evil နိုင်တယ်။ လွဲရင် Good နိုင်တယ်။",
+      "category": "ending",
+      "relatedCardIds": [
+        "assassin",
+        "merlin"
+      ],
+      "relatedRuleIds": [
+        "win-conditions",
+        "night-reveal"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 3 · Assassinate Merlin"
+    },
+    {
+      "id": "optional-roles",
+      "title": "Optional character cards",
+      "keywords": [
+        "optional",
+        "percival",
+        "morgana",
+        "mordred",
+        "oberon",
+        "special"
+      ],
+      "summaryMm": "ဘက်တူကတ်ကို အစားထိုးပါ။ Percival က Merlin ကို မြင်တယ်။ Morgana ပါရင် သူ့ကိုပါ မြင်တယ်။ Merlin က Mordred ကို မမြင်ဘူး။ Oberon နဲ့ ကျန် Evil အချင်းချင်း မမြင်ကြဘူး။",
+      "category": "roles",
+      "relatedCardIds": [
+        "percival",
+        "morgana",
+        "mordred",
+        "oberon"
+      ],
+      "relatedRuleIds": [
+        "role-count",
+        "night-reveal"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 4 · Optional Characters"
+    },
+    {
+      "id": "role-claims",
+      "title": "Can I claim a role?",
+      "keywords": [
+        "show",
+        "reveal",
+        "card",
+        "claim",
+        "bluff",
+        "discussion",
+        "faq"
+      ],
+      "summaryMm": "ပြောလို့ရတယ်။ Role အစစ်ကို ပြောနိုင်သလို လိမ်ပြောလို့လည်းရတယ်။ ကိုယ့် Role Card ကို လှန်ပြတာ၊ ကတ်ပုံကို ဖော်ပြတာကိုတော့ စည်းမျဉ်းက တားထားတယ်။",
+      "category": "faq",
+      "relatedCardIds": [
+        "merlin",
+        "assassin"
+      ],
+      "relatedRuleIds": [
+        "night-reveal"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 1 · The Cards & Tokens"
+    },
+    {
+      "id": "evil-success",
+      "title": "Can Evil play Success?",
+      "keywords": [
+        "evil",
+        "success",
+        "good",
+        "fail",
+        "bluff",
+        "faq"
+      ],
+      "summaryMm": "ချလို့ရတယ်။ Evil က Quest မှာ Success/Fail တစ်ကတ် ကြိုက်တာရွေးနိုင်တယ်။ Quest အောင်တာက အဲဒီအဖွဲ့ထဲက လူတိုင်း Good ဖြစ်ကြောင်း သက်သေမပြဘူး။",
+      "category": "faq",
+      "relatedCardIds": [
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "quest-cards"
+      ],
+      "sourceRef": "2012 Original Rulebook · p. 3 · Quest Phase"
+    }
+  ]
+}
