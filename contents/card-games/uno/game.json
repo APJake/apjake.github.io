@@ -12,7 +12,7 @@
     "max": 30
   },
   "status": "draft",
-  "contentRevision": "classic-108-draft-1",
+  "contentRevision": "classic-108-draft-2",
   "ruleSource": {
     "edition": "Mattel 53641 — 108-card UNO (2001)",
     "url": "https://service.mattel.com/instruction_sheets/53641.pdf"
@@ -35,6 +35,13 @@
     ],
     "challenges": [
       "challenges.json"
+    ],
+    "setup": [
+      "animations/setup.json"
+    ],
+    "scenarios": [
+      "animations/match-and-draw.json",
+      "animations/draw-two-penalty.json"
     ]
   }
 }
