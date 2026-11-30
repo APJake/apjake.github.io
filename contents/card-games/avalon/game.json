@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "slug": "avalon",
+  "title": "The Resistance: Avalon",
+  "descriptionMm": "သူငယ်ချင်းတွေထဲက ဘယ်သူ့ကို Quest လွှတ်မလဲ။ Merlin ကို ဖော်မပြဘဲ သုံးခုအောင်အောင် လုပ်ရတဲ့ လျှို့ဝှက်အဖွဲ့ဂိမ်း။",
+  "players": {
+    "min": 5,
+    "max": 10
+  },
+  "duration": {
+    "min": 30,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "2012-1",
+  "lastReviewedAt": "2026-11-30",
+  "ruleSource": {
+    "edition": "The Resistance: Avalon (2012) — Original Rulebook",
+    "url": "https://avalon.fun/pdfs/rules.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "setup": [
+      "animations/setup.json"
+    ],
+    "scenarios": [
+      "animations/team-vote.json",
+      "animations/quest-reveal.json",
+      "animations/assassin-guess.json"
+    ],
+    "playthrough": [
+      "playthrough.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "team-vote",
+  "title": "လူရွေးပြီး မဲလှန်ကြည့်မယ်",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      },
+      {
+        "id": "htet",
+        "name": "ထက်"
+      },
+      {
+        "id": "linn",
+        "name": "လင်း"
+      }
+    ],
+    "instances": [
+      {
+        "id": "may-approve",
+        "cardId": "approve",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "may-reject",
+        "cardId": "reject",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "ye-approve",
+        "cardId": "approve",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "ye-reject",
+        "cardId": "reject",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nwe-approve",
+        "cardId": "approve",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "nwe-reject",
+        "cardId": "reject",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "htet-approve",
+        "cardId": "approve",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "htet-reject",
+        "cardId": "reject",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "linn-approve",
+        "cardId": "approve",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "linn-reject",
+        "cardId": "reject",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "token-1",
+        "cardId": "team-token",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "token-2",
+        "cardId": "team-token",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "token-3",
+        "cardId": "team-token",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "team-pool",
+        "labelMm": "Team Token",
+        "cardIds": [
+          "token-1",
+          "token-2",
+          "token-3"
+        ]
+      },
+      {
+        "id": "seat-may",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [
+          "may-approve",
+          "may-reject"
+        ],
+        "ownerId": "may"
+      },
+      {
+        "id": "seat-ye",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [
+          "ye-approve",
+          "ye-reject"
+        ],
+        "ownerId": "ye"
+      },
+      {
+        "id": "seat-nwe",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [
+          "nwe-approve",
+          "nwe-reject"
+        ],
+        "ownerId": "nwe"
+      },
+      {
+        "id": "seat-htet",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [
+          "htet-approve",
+          "htet-reject"
+        ],
+        "ownerId": "htet"
+      },
+      {
+        "id": "seat-linn",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [
+          "linn-approve",
+          "linn-reject"
+        ],
+        "ownerId": "linn"
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 2
+  },
+  "steps": [
+    {
+      "id": "may-nominates",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "token-1",
+          "from": "team-pool",
+          "to": "seat-ye"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-1",
+          "faceUp": true
+        },
+        {
+          "type": "moveCard",
+          "cardId": "token-2",
+          "from": "team-pool",
+          "to": "seat-htet"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-2",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက ပထမဆုံး Leader ပါ။",
+        "during": "မေက Team Token ကို ရဲနဲ့ ထက်ဆီ ရွှေ့ပေးတယ်။",
+        "after": "မေက ရဲနဲ့ ထက်ကို ရွေးလိုက်တယ်။ ဒီနှစ်ယောက် Quest သွားသင့်လား။"
+      }
+    },
+    {
+      "id": "reject-team",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "may-reject",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "ye-approve",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "nwe-reject",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "htet-approve",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "linn-reject",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "အဖွဲ့ထဲ မပါလည်း မဲပေးရမယ်။",
+        "during": "၅ ယောက်လုံး မဲပြားတွေ တစ်ပြိုင်တည်း လှန်ကြတယ်။",
+        "after": "Approve ၂၊ Reject ၃။ အဖွဲ့ပယ်ခံရတယ်။ Quest ၁ မှာပဲ ဆက်နေမယ်။"
+      },
+      "checkpoint": true
+    },
+    {
+      "id": "ye-nominates",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "may-approve",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "may-reject",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "ye-approve",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "ye-reject",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "nwe-approve",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "nwe-reject",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "htet-approve",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "htet-reject",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "linn-approve",
+          "faceUp": false
+        },
+        {
+          "type": "flipCard",
+          "cardId": "linn-reject",
+          "faceUp": false
+        },
+        {
+          "type": "moveCard",
+          "cardId": "token-1",
+          "from": "seat-ye",
+          "to": "team-pool"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-1",
+          "faceUp": true
+        },
+        {
+          "type": "moveCard",
+          "cardId": "token-2",
+          "from": "seat-htet",
+          "to": "team-pool"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-2",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "ye",
+          "pending": 0
+        },
+        {
+          "type": "moveCard",
+          "cardId": "token-1",
+          "from": "team-pool",
+          "to": "seat-may"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-1",
+          "faceUp": true
+        },
+        {
+          "type": "moveCard",
+          "cardId": "token-2",
+          "from": "team-pool",
+          "to": "seat-ye"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "token-2",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "Leader က နာရီလက်တံအတိုင်း ရဲဆီ ရောက်တယ်။",
+        "during": "ရဲက Team Token နှစ်ခုကို မေနဲ့ သူ့ဆီ ရွှေ့တယ်။",
+        "after": "မေနဲ့ ရဲကို Quest ၁ အတွက် ပြန်မဲပေးမယ်။"
+      }
+    },
+    {
+      "id": "approve-team",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "may-approve",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "ye-approve",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "nwe-approve",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "htet-reject",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "linn-reject",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ဒီအဖွဲ့ကို Approve အနည်းဆုံး ၃ မဲ လိုတယ်။",
+        "during": "လူတိုင်း မဲပြားတွေ လှန်ပြနေကြတယ်။",
+        "after": "Approve ၃၊ Reject ၂။ မေနဲ့ ရဲ Quest သွားမယ်။"
+      },
+      "checkpoint": true
+    }
+  ],
+  "staticExplanationMm": "၅ ယောက်ပွဲရဲ့ Quest ၁ အတွက် လူ ၂ ယောက်ရွေးတယ်။ Leader အပါအဝင် လူတိုင်း မဲပေးတယ်။ ပထမအဖွဲ့က Approve ၂ မဲနဲ့ ပယ်ခံရပြီး နောက်အဖွဲ့က ၃ မဲနဲ့ အတည်ပြုခံရတယ်။",
+  "relatedCardIds": [
+    "team-token",
+    "approve",
+    "reject"
+  ],
+  "relatedRuleIds": [
+    "team-size",
+    "team-vote",
+    "five-rejects"
+  ],
+  "presentation": {
+    "perspective": "focus",
+    "mode": "continuous",
+    "allowSeek": true
+  }
+}

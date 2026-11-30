@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "quest-reveal",
+  "title": "Fail ကတ်တစ်ကတ် ထွက်လာရင်",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      },
+      {
+        "id": "htet",
+        "name": "ထက်"
+      },
+      {
+        "id": "linn",
+        "name": "လင်း"
+      }
+    ],
+    "instances": [
+      {
+        "id": "result-a",
+        "cardId": "success",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "result-b",
+        "cardId": "fail",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "result-c",
+        "cardId": "success",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "quest-supply",
+        "labelMm": "Quest ကတ်များ",
+        "cardIds": [
+          "result-a",
+          "result-b",
+          "result-c"
+        ]
+      },
+      {
+        "id": "quest-pile",
+        "labelMm": "အလယ်က Quest ကတ်များ",
+        "cardIds": []
+      },
+      {
+        "id": "seat-may",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [],
+        "ownerId": "may"
+      },
+      {
+        "id": "seat-ye",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [],
+        "ownerId": "ye"
+      },
+      {
+        "id": "seat-nwe",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [],
+        "ownerId": "nwe"
+      },
+      {
+        "id": "seat-htet",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [],
+        "ownerId": "htet"
+      },
+      {
+        "id": "seat-linn",
+        "labelMm": "ကစားသူရှေ့",
+        "cardIds": [],
+        "ownerId": "linn"
+      }
+    ],
+    "turnPlayerId": "ye",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "submit",
+      "actions": [
+        {
+          "type": "dealCards",
+          "cardIds": [
+            "result-a",
+            "result-b",
+            "result-c"
+          ],
+          "from": "quest-supply",
+          "to": "quest-pile"
+        }
+      ],
+      "narration": {
+        "before": "ရဲ၊ နွယ်နဲ့ ထက် ပါတဲ့အဖွဲ့ မဲအောင်ထားတယ်။",
+        "during": "ရွေးခံရသူ ၃ ယောက်က တစ်ယောက်တစ်ကတ် မှောက်ချတယ်။",
+        "after": "ချထားတဲ့ ၃ ကတ်ကို အလယ်မှာ စုထားတယ်။"
+      }
+    },
+    {
+      "id": "mix",
+      "actions": [
+        {
+          "type": "shuffleDeck",
+          "zoneId": "quest-pile",
+          "cardIds": [
+            "result-c",
+            "result-b",
+            "result-a"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "အသုံးမပြုတဲ့ ကတ်တွေကို သီးသန့်ပြန်အပ်ထားတယ်။",
+        "during": "Leader က ချထားတဲ့ ၃ ကတ်ကို ရောနေတယ်။",
+        "after": "ကတ်တွေ ရောပြီးပြီ။ လှန်တဲ့အခါ ဘယ်သူရွေးခဲ့တဲ့ကတ်လဲ မမြင်ရတော့ဘူး။"
+      }
+    },
+    {
+      "id": "result",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "result-c",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "result-b",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "result-a",
+          "faceUp": true
+        },
+        {
+          "type": "highlight",
+          "cardIds": [
+            "result-c",
+            "result-b",
+            "result-a"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "အလယ်က ၃ ကတ်ကို ဖွင့်မယ်။",
+        "during": "Success၊ Fail၊ Success ပေါ်လာတယ်။",
+        "after": "Fail တစ်ကတ်နဲ့ Quest ကျသွားပြီ။ ရဲ၊ နွယ်၊ ထက် ထဲက အနည်းဆုံးတစ်ယောက် Evil ဖြစ်တယ်။"
+      },
+      "checkpoint": true
+    }
+  ],
+  "staticExplanationMm": "၅ ယောက်ပွဲရဲ့ Quest ၂ ကို ရဲ၊ နွယ်နဲ့ ထက် သွားကြတယ်။ သူတို့ချတဲ့ ကတ် ၃ ကတ်ကို ရောပြီးမှ ဖွင့်ကြည့်တဲ့အခါ Fail တစ်ကတ် ပေါ်လာလို့ Quest ကျတယ်။ ဘယ်သူချခဲ့လဲဆိုတာကို ကတ်ဖွင့်ချိန်မှာ မပြဘူး။",
+  "relatedCardIds": [
+    "success",
+    "fail"
+  ],
+  "relatedRuleIds": [
+    "quest-cards",
+    "fourth-quest"
+  ],
+  "presentation": {
+    "perspective": "focus",
+    "mode": "continuous",
+    "allowSeek": true
+  }
+}

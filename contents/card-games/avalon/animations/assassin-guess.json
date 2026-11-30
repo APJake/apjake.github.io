@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "assassin-guess",
+  "title": "Quest သုံးခုအောင်ပြီးမှ လှည့်သွားတဲ့ပွဲ",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      },
+      {
+        "id": "htet",
+        "name": "ထက်"
+      },
+      {
+        "id": "linn",
+        "name": "လင်း"
+      }
+    ],
+    "instances": [
+      {
+        "id": "role-may",
+        "cardId": "merlin",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-ye",
+        "cardId": "loyal-servant",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-nwe",
+        "cardId": "loyal-servant",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-htet",
+        "cardId": "assassin",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "role-linn",
+        "cardId": "minion",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "seat-may",
+        "labelMm": "Role Card",
+        "cardIds": [
+          "role-may"
+        ],
+        "ownerId": "may"
+      },
+      {
+        "id": "seat-ye",
+        "labelMm": "Role Card",
+        "cardIds": [
+          "role-ye"
+        ],
+        "ownerId": "ye"
+      },
+      {
+        "id": "seat-nwe",
+        "labelMm": "Role Card",
+        "cardIds": [
+          "role-nwe"
+        ],
+        "ownerId": "nwe"
+      },
+      {
+        "id": "seat-htet",
+        "labelMm": "Role Card",
+        "cardIds": [
+          "role-htet"
+        ],
+        "ownerId": "htet"
+      },
+      {
+        "id": "seat-linn",
+        "labelMm": "Role Card",
+        "cardIds": [
+          "role-linn"
+        ],
+        "ownerId": "linn"
+      }
+    ],
+    "turnPlayerId": "htet",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "name-merlin",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "htet",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Good က Quest ၃ ခု အောင်ထားတယ်။",
+        "during": "Evil တွေ ဆွေးနွေးပြီး ထက်က မေ့နာမည်ကို ပြောလိုက်တယ်။",
+        "after": "ထက်က «မေက Merlin» လို့ ရွေးလိုက်တယ်။ အခုမှ မှန်၊ မမှန် ကြည့်မယ်။"
+      }
+    },
+    {
+      "id": "confirm-guess",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "role-may",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "role-htet",
+          "faceUp": true
+        },
+        {
+          "type": "highlight",
+          "cardIds": [
+            "role-may",
+            "role-htet"
+          ]
+        },
+        {
+          "type": "setWinner",
+          "playerId": "htet"
+        }
+      ],
+      "narration": {
+        "before": "ရွေးပြီးပြီ။",
+        "during": "ပွဲအဆုံးသတ် ရလဒ်အတွက် မေနဲ့ ထက်ရဲ့ Role ကို ပြတယ်။",
+        "after": "မေက Merlin အစစ်ပါ။ Quest ၃ ခု အောင်ထားပေမယ့် ဒီပွဲကို ထက်နဲ့ လင်းတို့ Evil ဘက်က နိုင်တယ်။"
+      },
+      "checkpoint": true
+    }
+  ],
+  "staticExplanationMm": "Good က Quest ၃ ခုအောင်ထားတယ်။ Assassin က Merlin ကို မှန်အောင်ရွေးနိုင်ရင် Evil နိုင်သေးတယ်။ ဒီဥပမာမှာ ထက်က မေလို့ ရွေးလိုက်တယ်။",
+  "relatedCardIds": [
+    "assassin",
+    "merlin",
+    "success"
+  ],
+  "relatedRuleIds": [
+    "win-conditions",
+    "assassin-guess"
+  ],
+  "presentation": {
+    "perspective": "focus",
+    "mode": "continuous",
+    "allowSeek": true
+  }
+}

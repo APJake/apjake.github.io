@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "tied-vote",
+      "type": "quiz",
+      "promptMm": "၆ ယောက်ပွဲမှာ Approve ၃ မဲ၊ Reject ၃ မဲ ရတယ်။ ဘာဆက်လုပ်မလဲ။",
+      "feedbackMm": "Approve က တစ်ဝက်ထက် ကျော်ရတယ်။ မဲတူရင် အဖွဲ့ပယ်ပြီး လက်ရှိ Quest အတွက် ပြန်ရွေးတယ်။",
+      "relatedCardIds": [
+        "approve",
+        "reject"
+      ],
+      "relatedRuleIds": [
+        "team-vote"
+      ],
+      "options": [
+        {
+          "id": "quest",
+          "textMm": "အဖွဲ့ အတည်ပြုပြီး Quest သွားမယ်။"
+        },
+        {
+          "id": "pass",
+          "textMm": "Leader လွှဲပြီး ဒီ Quest အတွက် အဖွဲ့အသစ်ရွေးမယ်။"
+        },
+        {
+          "id": "skip",
+          "textMm": "နောက် Quest ကို ရွှေ့မယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "pass"
+      ]
+    },
+    {
+      "id": "one-fail",
+      "type": "prediction",
+      "promptMm": "၇ ယောက်ပွဲရဲ့ Quest ၄။ Success ၃ ကတ်နဲ့ Fail ၁ ကတ် ထွက်လာတယ်။ Quest ရလဒ်က ဘာလဲ။",
+      "feedbackMm": "၇ ယောက်နဲ့အထက်ပွဲမှာ Quest ၄ ကျဖို့ Fail အနည်းဆုံး ၂ ကတ်လိုတယ်။ Fail တစ်ကတ်ထွက်တာက Evil အနည်းဆုံးတစ်ယောက် အဖွဲ့ထဲ ပါခဲ့တာကို ပြတယ်။",
+      "relatedCardIds": [
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "fourth-quest"
+      ],
+      "options": [
+        {
+          "id": "fails",
+          "textMm": "Quest ကျမယ်။"
+        },
+        {
+          "id": "recount",
+          "textMm": "အဖွဲ့ကို ပြန်မဲပေးမယ်။"
+        },
+        {
+          "id": "succeeds",
+          "textMm": "Quest အောင်မယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "succeeds"
+      ]
+    },
+    {
+      "id": "order-a-round",
+      "type": "sequence",
+      "promptMm": "Leader လူရွေးပြီးကတည်းက Quest ရလဒ် သိရတဲ့အထိ အစီအစဉ်ကို စီကြည့်ပါ။ ဒီအဖွဲ့က မဲအောင်တယ်လို့ ယူဆပါ။",
+      "feedbackMm": "အဖွဲ့ကို လူတိုင်း မဲပေးပြီး အတည်ပြုတယ်။ ပြီးမှ အဖွဲ့ဝင်တွေပဲ Quest ကတ်ချပြီး အလယ်မှာ ကတ်တွေ စုရောတယ်။",
+      "relatedCardIds": [
+        "team-token",
+        "approve",
+        "success",
+        "fail"
+      ],
+      "relatedRuleIds": [
+        "team-vote",
+        "quest-cards"
+      ],
+      "items": [
+        {
+          "id": "mix",
+          "textMm": "Quest ကတ်တွေ စုရောပြီး ရလဒ်ဖွင့်တယ်။"
+        },
+        {
+          "id": "select",
+          "textMm": "Leader က Quest အဖွဲ့ကို ရွေးတယ်။"
+        },
+        {
+          "id": "play",
+          "textMm": "ရွေးခံရသူတွေက Quest ကတ်ကို မှောက်ချတယ်။"
+        },
+        {
+          "id": "vote",
+          "textMm": "လူတိုင်း မဲပေးပြီး မဲပြားတွေ လှန်ပြတယ်။"
+        }
+      ],
+      "acceptedSequences": [
+        [
+          "select",
+          "vote",
+          "play",
+          "mix"
+        ]
+      ]
+    },
+    {
+      "id": "last-chance",
+      "type": "quiz",
+      "promptMm": "Good က Quest ၃ ခုအောင်တယ်။ Assassin က Loyal Servant တစ်ယောက်ကို Merlin လို့ ရွေးလိုက်တယ်။ ဘယ်ဘက်နိုင်လဲ။",
+      "feedbackMm": "Assassin ရွေးတဲ့သူက Merlin အစစ်ဖြစ်မှ Evil နိုင်တယ်။ လွဲသွားတာနဲ့ Good နိုင်တယ်။",
+      "relatedCardIds": [
+        "assassin",
+        "merlin",
+        "loyal-servant"
+      ],
+      "relatedRuleIds": [
+        "assassin-guess"
+      ],
+      "options": [
+        {
+          "id": "evil",
+          "textMm": "Evil နိုင်တယ်။"
+        },
+        {
+          "id": "good",
+          "textMm": "Good နိုင်တယ်။"
+        },
+        {
+          "id": "next",
+          "textMm": "နောက် Quest ဆက်ကစားရမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "good"
+      ]
+    },
+    {
+      "id": "fifth-rejection",
+      "type": "quiz",
+      "promptMm": "Quest ၂ အတွက် အဖွဲ့ ၄ ဖွဲ့ဆက်တိုက် ပယ်ခံထားရတယ်။ နောက်အဖွဲ့ပါ ပယ်ခံရရင် ဘာဖြစ်မလဲ။",
+      "feedbackMm": "Quest တစ်ခုတည်းမှာ အဖွဲ့ ၅ ဖွဲ့ ဆက်တိုက်ပယ်ခံရတာနဲ့ Evil နိုင်တယ်။",
+      "relatedCardIds": [
+        "reject"
+      ],
+      "relatedRuleIds": [
+        "five-rejects"
+      ],
+      "options": [
+        {
+          "id": "evil",
+          "textMm": "Evil ချက်ချင်းနိုင်တယ်။"
+        },
+        {
+          "id": "next",
+          "textMm": "Quest ၃ ကို ရွှေ့မယ်။"
+        },
+        {
+          "id": "force",
+          "textMm": "ဒီအဖွဲ့ကို Quest အတင်းလွှတ်မယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "evil"
+      ]
+    }
+  ]
+}
