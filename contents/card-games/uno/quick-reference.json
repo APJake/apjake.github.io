@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "matching",
+      "title": "Matching cards",
+      "category": "turn",
+      "keywords": [
+        "matching",
+        "cards"
+      ],
+      "summaryMm": "အရောင်၊ နံပါတ် သို့မဟုတ် Action သင်္ကေတ တူရင် ချနိုင်သည်။ Wild ကတ်များ၏ သီးခြားကန့်သတ်ချက်ကိုလည်း လိုက်နာရမည်။",
+      "relatedCardIds": [
+        "number-7",
+        "wild"
+      ],
+      "relatedRuleIds": [
+        "draw"
+      ],
+      "sourceRef": "Mattel 53641 (2001) · How to Play"
+    },
+    {
+      "id": "draw",
+      "title": "Drawing a card",
+      "category": "turn",
+      "keywords": [
+        "drawing",
+        "a",
+        "card"
+      ],
+      "summaryMm": "မချနိုင်လျှင် တစ်ကတ်ယူပါ။ ယူလာသောကတ် ကိုက်လျှင် ထိုအလှည့်မှာ ချနိုင်သည်။ လက်ထဲရှိ အခြားကတ်ကို မချရ။",
+      "relatedCardIds": [],
+      "relatedRuleIds": [
+        "matching"
+      ],
+      "sourceRef": "Mattel 53641 (2001) · How to Play"
+    },
+    {
+      "id": "setup",
+      "title": "Starting a round",
+      "category": "setup",
+      "keywords": [
+        "starting",
+        "a",
+        "round"
+      ],
+      "summaryMm": "တစ်ယောက် ခုနစ်ကတ်ဝေ၊ ကျန်ကတ်များကို မှောက်ထားပြီး အပေါ်ဆုံးတစ်ကတ်ကို ဖွင့်ပါ။ အစကတ် Action ဖြစ်လျှင် အထူးစည်းမျဉ်းရှိသည်။",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Mattel 53641 (2001) · How to Play"
+    },
+    {
+      "id": "draw-two",
+      "title": "Draw Two and stacking",
+      "category": "effects",
+      "keywords": [
+        "draw",
+        "two",
+        "and",
+        "stacking"
+      ],
+      "summaryMm": "နောက်လူ နှစ်ကတ်ယူပြီး အလှည့်ကျော်ရသည်။ ပုံမှန်စည်းမျဉ်းတွင် +2 ကတ်ဖြင့် ပြန်ခုခံ၍ ထပ်ပေါင်းခြင်း မပါဝင်ပါ။",
+      "relatedCardIds": [
+        "draw-two"
+      ],
+      "relatedRuleIds": [
+        "wild-four"
+      ],
+      "sourceRef": "Mattel 53641 (2001) · Functions of Action Cards"
+    },
+    {
+      "id": "direction",
+      "title": "Skip and Reverse",
+      "category": "effects",
+      "keywords": [
+        "skip",
+        "and",
+        "reverse"
+      ],
+      "summaryMm": "Skip က နောက်လူကိုကျော်ပြီး Reverse က ဦးတည်ချက်ပြောင်းသည်။ နှစ်ယောက်ပွဲတွင် နှစ်ကတ်လုံးသည် ကိုယ့်အလှည့် ပြန်ရစေသည်။",
+      "relatedCardIds": [
+        "skip",
+        "reverse"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Mattel 53641 (2001) · Functions of Action Cards; Two-Handed Play"
+    },
+    {
+      "id": "wild-four",
+      "title": "Wild Draw Four challenge",
+      "category": "effects",
+      "keywords": [
+        "wild",
+        "draw",
+        "four",
+        "challenge"
+      ],
+      "summaryMm": "လက်ရှိအရောင်ရှိနေစဉ် +4 မချရ။ ခံရသူသာ Challenge လုပ်နိုင်သည်။ မမှန်ကန်စွာ ချခဲ့လျှင် ချသူက ၄ ကတ်ယူရပြီး တရားဝင်ချခဲ့လျှင် Challenge လုပ်သူက ၆ ကတ်ယူရသည်။",
+      "relatedCardIds": [
+        "wild-draw-four"
+      ],
+      "relatedRuleIds": [
+        "draw-two"
+      ],
+      "sourceRef": "Mattel 53641 (2001) · Penalties"
+    },
+    {
+      "id": "call-uno",
+      "title": "Calling UNO",
+      "category": "penalty",
+      "keywords": [
+        "calling",
+        "uno"
+      ],
+      "summaryMm": "တစ်ကတ်ကျန်တော့မည့်အချိန် UNO ဟုပြောပါ။ မပြောမိဘဲ နောက်လူအလှည့်မစမီ ဖမ်းမိလျှင် နှစ်ကတ်ယူရသည်။",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Mattel 53641 (2001) · Going Out; Penalties"
+    },
+    {
+      "id": "score",
+      "title": "Round and match scoring",
+      "category": "winning",
+      "keywords": [
+        "round",
+        "and",
+        "match",
+        "scoring"
+      ],
+      "summaryMm": "လက်ထဲကတ်ကုန်သူသည် အခြားသူများ၏ ကျန်ကတ်များအတွက် အမှတ်ရသည်။ နံပါတ်ကတ် တန်ဖိုးအတိုင်း၊ +2/Skip/Reverse ၂၀၊ Wild/+4 ၅၀ မှတ်။ ၅၀၀ မှတ်အရင်ပြည့်သူနိုင်သည်။",
+      "relatedCardIds": [
+        "draw-two",
+        "skip",
+        "reverse",
+        "wild",
+        "wild-draw-four"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Mattel 53641 (2001) · Scoring; Winning the Game"
+    },
+    {
+      "id": "final-penalty",
+      "title": "Final action card",
+      "category": "winning",
+      "keywords": [
+        "final",
+        "action",
+        "card"
+      ],
+      "summaryMm": "နောက်ဆုံးချသောကတ် +2 သို့မဟုတ် +4 ဖြစ်လျှင် ခံရသူက သက်ဆိုင်ရာ ကတ်များ ယူပြီးမှ အမှတ်တွက်သည်။",
+      "relatedCardIds": [
+        "draw-two",
+        "wild-draw-four"
+      ],
+      "relatedRuleIds": [
+        "score"
+      ],
+      "sourceRef": "Mattel 53641 (2001) · Going Out"
+    }
+  ]
+}
