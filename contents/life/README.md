@@ -1,11 +1,5 @@
 ---
-blogs:
-  - id: life-1
-    title: "How to play Exploding Kittens"
-    description: "The rules in five minutes: what every card does, how a turn works, and a few tips so you're not the first one to explode."
-    coverImageUrl: /life/blogs/life-1/cover.svg
-    date: 2026-10-19
-    category: games
+blogs: []
 ---
 
 # Life
@@ -22,9 +16,22 @@ Each entry's `category` is one of:
 
 | id | Shown as |
 | --- | --- |
-| `games` | Games & Play |
+| `games` | Play |
 | `food` | Food |
 | `travel` | Travel |
 | `life` | Life & Notes |
 
 A post with no category (or one not in this list) is listed under "Other".
+
+Archived stories are kept in `archive/life/` (markdown and cover) and are not
+published. To bring one back, move its files back here and into
+`public/life/blogs/<id>/`, and restore its entry above:
+
+```yaml
+  - id: life-1
+    title: "How to play Exploding Kittens"
+    description: "The rules in five minutes: what every card does, how a turn works, and a few tips so you're not the first one to explode."
+    coverImageUrl: /life/blogs/life-1/cover.svg
+    date: 2026-10-19
+    category: games
+```
