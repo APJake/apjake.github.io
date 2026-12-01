@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "munchkin",
+  "title": "Munchkin",
+  "descriptionMm": "တံခါးဖွင့်လိုက်တော့ Monster တွေ့တယ်။ ကိုယ်တစ်ယောက်တည်း မနိုင်ရင် Treasure မျှပေးပြီး မိတ်ဖက်ခေါ်လို့ရတယ်။ Level ၁ ကနေ စပြီး စည်းမျဉ်းအတိုင်း Level ၁၀ အရင်ရောက်သူ နိုင်တယ်။",
+  "players": {
+    "min": 3,
+    "max": 6
+  },
+  "duration": {
+    "min": 60,
+    "max": 120
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Steve Jackson Games original base game, first edition rules",
+    "url": "https://munchkin.game/site-munchkin/assets/files/1138/munchkin_rules-1.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "equipment",
+      "labelMm": "ပစ္စည်းကတ်များ"
+    },
+    {
+      "id": "roles",
+      "labelMm": "လျှို့ဝှက် Role များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "bang",
+      "name": "BANG!",
+      "categoryId": "action",
+      "descriptionMm": "Range အတွင်းက ပြိုင်ဘက်တစ်ယောက်ကို ပစ်မှတ်ထားတယ်။ Missed! မတားရင် Life တစ်မှတ်ဆုံးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "missed",
+      "name": "Missed!",
+      "categoryId": "action",
+      "descriptionMm": "ကိုယ့်ကို လာတဲ့ BANG! ကို ဖြေရှင်းချိန်မှာ လက်ထဲကနေ သုံးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "bang"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "beer",
+      "name": "Beer",
+      "categoryId": "action",
+      "descriptionMm": "Life တစ်မှတ်ပြန်ရတယ်။ Character ရဲ့ အမြင့်ဆုံး Life ထက် ပိုမရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "weapon",
+      "name": "Weapon",
+      "categoryId": "equipment",
+      "descriptionMm": "လက်နက်အသစ်တင်ရင် အရင်လက်နက်ကို ပယ်ပါ။ လက်နက်မတင်ထားရင် အခြေခံ Range က ၁။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "categoryId": "equipment",
+      "descriptionMm": "BANG! လာရင် Deck အပေါ်က ကတ်စစ်နိုင်တယ်။ Hearts ထွက်ရင် Missed! အဖြစ် တားပေးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "role",
+      "name": "Role",
+      "categoryId": "roles",
+      "descriptionMm": "Sheriff က ဖွင့်ထားတယ်။ ကျန် Role တွေကို ကစားသူ ထွက်တဲ့အခါ ဖွင့်ပြတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

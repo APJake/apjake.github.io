@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "စားပွဲပေါ် မှောက်ထားတဲ့ အဝိုင်းတွေထဲက ပန်း ဘယ်နှချပ် ဆက်တိုက်ဖွင့်ရဲလဲ။ Bid ပိုမြင့်နိုင်ပေမယ့် Skull တစ်ချပ်ပဲတွေ့ရင် ရှုံးတယ်။ အချီနှစ်ချီနိုင်သူ သို့မဟုတ် နောက်ဆုံးကျန်သူက ပွဲနိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "တစ်ယောက်စီ Mat တစ်ခု၊ Flower သုံးချပ်နဲ့ Skull တစ်ချပ် ယူပါ။ Mat ကို အလွတ်မျက်နှာဘက်ထားပါ။ နောက်ဆုံး ပန်းပေးဖူးသူ စတင်သူဖြစ်တယ်။ အချီအစမှာ အားလုံး တစ်ချပ်စီ မှောက်ချပြီး စတင်သူက နောက်ဆုံးမှ ချပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "နာရီလက်တံအတိုင်း အလှည့်ယူပြီး ကိုယ့် Mat ပေါ်မှာ တစ်ချပ်ထပ်တင်တာ သို့မဟုတ် Bid စတာ တစ်ခုလုပ်ပါ။ Bid စပြီးရင် ဘယ်သူမှ အဝိုင်းထပ်မချရဘူး။ ဂဏန်းတိုး Bid လုပ်တာ သို့မဟုတ် Pass လုပ်တာပဲ ရတယ်။ တစ်ယောက်ပဲ မကျော်ဘဲ ကျန်ရင် Challenger ဖြစ်တယ်။ ကိုယ့် Mat ပေါ်က အချပ်အားလုံးကို အပေါ်ကစပြီး ဖွင့်ပြီးမှ အခြား Mat တွေရဲ့ အပေါ်ဆုံးအချပ်တွေကို ရွေးဖွင့်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Reveal your own discs first",
+      "keywords": [
+        "bid",
+        "challenger",
+        "reveal"
+      ],
+      "summaryMm": "တခြားသူရဲ့ Mat ပေါ်က အချပ် မဖွင့်ခင် ကိုယ့် Mat က အချပ်အားလုံးကို အပေါ်ကစဖွင့်ပါ။",
+      "category": "special",
+      "sourceRef": "Resolve the Challenge",
+      "relatedCardIds": [
+        "skull",
+        "flower"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

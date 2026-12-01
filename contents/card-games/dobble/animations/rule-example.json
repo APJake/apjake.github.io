@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A match changes the Tower",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "symbol-card",
+        "faceUp": true,
+        "visibleTo": [],
+        "variantId": "example-a"
+      },
+      {
+        "id": "prop",
+        "cardId": "symbol-card",
+        "faceUp": true,
+        "visibleTo": [],
+        "variantId": "example-b"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "အလယ်ကတ်ပုံ",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ ကိုယ်ပိုင်ပုံ",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ပုံဥပမာအနေနဲ့ အလယ်ကတ်နဲ့ မေ့ကတ်နှစ်ခုလုံးမှာ အရွယ်မတူတဲ့ ကြယ်ပုံ ပါတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက ကြယ်လို့ အရင်ခေါ်ပြီး အလယ်ကတ်ကိုယူတယ်။",
+        "after": "နောက်တစ်ကြိမ်ရှာရင် မေက အခုယူထားတဲ့ ကတ်နဲ့ အလယ်ပုံရဲ့ ထိပ်ကတ်အသစ်ကို တိုက်မယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ပုံဥပမာအနေနဲ့ အလယ်ကတ်နဲ့ မေ့ကတ်နှစ်ခုလုံးမှာ အရွယ်မတူတဲ့ ကြယ်ပုံ ပါတယ်။ မေက ကြယ်လို့ အရင်ခေါ်ပြီး အလယ်ကတ်ကိုယူတယ်။ နောက်တစ်ကြိမ်ရှာရင် မေက အခုယူထားတဲ့ ကတ်နဲ့ အလယ်ပုံရဲ့ ထိပ်ကတ်အသစ်ကို တိုက်မယ်။",
+  "relatedCardIds": [
+    "symbol-card"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

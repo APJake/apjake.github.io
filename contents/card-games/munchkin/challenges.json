@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "အထူး Ability မရှိတဲ့ ကစားသူနဲ့ Monster တို့ Strength တူတယ်။ ဒီရလဒ်နဲ့ Monster ကို အနိုင်ရပြီလား။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "တူရင် ကစားသူနိုင်တယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "မရသေးဘူး။ ကစားသူရဲ့ Strength က ပိုကြီးရမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Warrior လို ခြွင်းချက်မရှိရင် Monster ထက် ပိုမြင့်ဖို့ လိုတယ်။",
+      "relatedCardIds": [
+        "monster"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A spoken word matches",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "word",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "cat"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ Draw Pile",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "အလယ်ပုံ",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ဒီအလှည့်မှာ မေပြောရမယ့်စကားက Cat ပါ။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ကတ်လှန်ချိန် Cat ကတ်ပဲ ထွက်လာတယ်။",
+        "after": "Match ဖြစ်လို့ အားလုံး လက်တင်ရတယ်။ နောက်ဆုံးသူက အလယ်ပုံကို ယူတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ဒီအလှည့်မှာ မေပြောရမယ့်စကားက Cat ပါ။ ကတ်လှန်ချိန် Cat ကတ်ပဲ ထွက်လာတယ်။ Match ဖြစ်လို့ အားလုံး လက်တင်ရတယ်။ နောက်ဆုံးသူက အလယ်ပုံကို ယူတယ်။",
+  "relatedCardIds": [
+    "word"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ရဲက «ပိုးဟပ်» လို့ ပြောတယ်။ မေက «မဟုတ်ဘူး» လို့ဖြေပြီး ဖွင့်တော့ ပင့်ကူတွေ့တယ်။ ဘယ်သူယူရမလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "မေ။"
+        },
+        {
+          "id": "correct",
+          "textMm": "ရဲ။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "မှန်တဲ့စိန်ခေါ်ချက်ဖြစ်လို့ နောက်ဆုံးကမ်းပေးသူ ယူရတယ်။",
+      "relatedCardIds": [
+        "spider"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

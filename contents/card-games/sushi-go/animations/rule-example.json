@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Wasabi makes six",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "nigiri",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "salmon"
+      },
+      {
+        "id": "prop",
+        "cardId": "wasabi",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "Wasabi ပါတဲ့ စားပွဲနေရာ",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေ့ရှေ့မှာ အရင်ချထားတဲ့ Wasabi အလွတ်တစ်ကတ် ရှိနေတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Salmon Nigiri ကို ရွေးပြီး အားလုံးနဲ့အတူ ဖွင့်တယ်။",
+        "after": "Salmon ကို Wasabi ပေါ် တင်ရလို့ ၂ မှတ်က ၆ မှတ်ဖြစ်သွားတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေ့ရှေ့မှာ အရင်ချထားတဲ့ Wasabi အလွတ်တစ်ကတ် ရှိနေတယ်။ မေက Salmon Nigiri ကို ရွေးပြီး အားလုံးနဲ့အတူ ဖွင့်တယ်။ Salmon ကို Wasabi ပေါ် တင်ရလို့ ၂ မှတ်က ၆ မှတ်ဖြစ်သွားတယ်။",
+  "relatedCardIds": [
+    "nigiri",
+    "wasabi"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

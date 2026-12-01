@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "cockroach-poker",
+  "title": "Cockroach Poker",
+  "descriptionMm": "«ပိုးဟပ်ပါ» လို့ပြောပြီး မှောက်ကတ်တစ်ကတ် လှမ်းပေးလာတယ်။ ဟုတ်မဟုတ် ဆုံးဖြတ်မလား၊ ကြည့်ပြီး တခြားလူဆီ ဆက်ပေးမလား။ သတ္တဝါတစ်မျိုးတည်း လေးကတ် အရင်စုမိသူ ရှုံးတယ်။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 20,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Drei Magier standard game (40829)",
+    "url": "https://www.dreimagier.de/files/Onlinespiele/Produkte/40829%20-%20Kakerlakenpoker/40829_Kakerlakenpoker_DE_GB_FR_IT.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

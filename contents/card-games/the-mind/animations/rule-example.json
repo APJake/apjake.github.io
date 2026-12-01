@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A number played too early",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "twenty-seven"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "ရဲရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ပယ်ထားသောကတ်များ",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက ၄၂ ကို ချလိုက်တယ်။ ရဲမှာ ၂၇ ကျန်နေသေးတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ရဲက ၄၂ ထက်ငယ်တဲ့ ၂၇ ကို ဖွင့်ပယ်တယ်။",
+        "after": "အဖွဲ့ Life တစ်ခု ဆုံးတယ်။ Life ရှိသေးလို့ လက်ရှိ Level ဆက်ကစားတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက ၄၂ ကို ချလိုက်တယ်။ ရဲမှာ ၂၇ ကျန်နေသေးတယ်။ ရဲက ၄၂ ထက်ငယ်တဲ့ ၂၇ ကို ဖွင့်ပယ်တယ်။ အဖွဲ့ Life တစ်ခု ဆုံးတယ်။ Life ရှိသေးလို့ လက်ရှိ Level ဆက်ကစားတယ်။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

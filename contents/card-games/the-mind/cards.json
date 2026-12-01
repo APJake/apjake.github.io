@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "team",
+      "labelMm": "အဖွဲ့သုံးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "၁ မှ ၁၀၀ အတွင်း နံပါတ်တစ်ခုစီရှိတယ်။ တစ်ဖွဲ့လုံး အစဉ်လိုက်ချပါ။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "twenty-seven",
+          "name": "27"
+        },
+        {
+          "id": "forty-two",
+          "name": "42"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "level",
+      "name": "Level Card",
+      "categoryId": "team",
+      "descriptionMm": "အချီနံပါတ်က တစ်ယောက်ချင်းစီ ဝေရမယ့် ကတ်အရေအတွက်ကို ပြတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "life",
+      "name": "Life",
+      "categoryId": "team",
+      "descriptionMm": "အစဉ်ကျော်သွားတဲ့ ဖြစ်ရပ်တစ်ခုအတွက် အဖွဲ့ Life တစ်ခု ဆုံးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "star",
+      "name": "Throwing Star",
+      "categoryId": "team",
+      "descriptionMm": "အဖွဲ့ သဘောတူရင် လက်ကတ်ရှိသူတိုင်း အငယ်ဆုံးကတ်ကို ဖွင့်ပယ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

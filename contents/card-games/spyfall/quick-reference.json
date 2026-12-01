@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "«ဒီနေရာကို ရောက်ဖို့ ကြာလား» ဆိုတဲ့ မေးခွန်းက Spy အတွက် သဲလွန်စ ဖြစ်နိုင်တယ်။ တစ်ယောက်တည်းက နေရာမသိဘဲ ကျန်သူတွေနဲ့ ရောနေတယ်။ သူ့ကိုဖော်ထုတ်မလား၊ သူက နေရာကို အရင်သိသွားမလား။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ပွဲမစခင် ကစားမယ့် အချီအရေအတွက် သတ်မှတ်ပါ။ Dealer က ကျပန်း Location pack တစ်ခုကို ရွေးပြီး Spy တစ်ကတ်နဲ့ လူအရေအတွက်ပြည့်ဖို့ လိုသလောက် အဲဒီ Location ကတ်တွေ ရောဝေပါ။ လူတိုင်း ကိုယ့်ကတ်ကိုသာကြည့်ပြီး ရှစ်မိနစ် Timer စပါ။ ပထမပွဲမှာ Location ကတ်က ရေးထားတဲ့ Role မသုံးဘဲ နေရာအချက်အလက်နဲ့ပဲ ကစားနိုင်တယ်။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Dealer က တစ်ယောက်ကို ရွေးပြီး မေးတယ်။ ဖြေပြီးသူက နောက်တစ်ယောက်ကို မေးရတယ်။ မေးခဲ့တဲ့သူကို ချက်ချင်း ပြန်မမေးရဘူး။ အချိန်မကုန်ခင် ကစားသူတစ်ယောက်စီ တစ်ချီမှာ တစ်ခါ စွပ်စွဲဖို့ ရပ်ခိုင်းနိုင်တယ်။ စွပ်စွဲခံရသူကို ချန်ပြီး ကျန်သူအားလုံး သဘောတူမှ ကတ်ဖွင့်ပါ။ မဲမပြည့်ရင် အချိန်ပြန်စပြီး ဆက်မေးပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Unanimous accusation",
+      "keywords": [
+        "spy",
+        "vote",
+        "accusation"
+      ],
+      "summaryMm": "စွပ်စွဲခံရသူ မဲမပေးဘူး။ ကျန်သူအားလုံး သဘောတူမှ စွပ်စွဲချက် အတည်ဖြစ်တယ်။",
+      "category": "special",
+      "sourceRef": "Interrupting a Round",
+      "relatedCardIds": [
+        "spy",
+        "location"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကတ်နှစ်ကတ်မှာ ပုံသဏ္ဌာန်နဲ့ အရောင်တူပေမယ့် အရွယ်မတူဘူး။ Match ဖြစ်သလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ဖြစ်တယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "အရွယ်တူမှ ဖြစ်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဒီဂိမ်းမှာ အရွယ်အစား ကွာနိုင်တယ်။",
+      "relatedCardIds": [
+        "symbol-card"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

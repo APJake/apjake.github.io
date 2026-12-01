@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကိုယ့်လက်ထဲမှာ ၃၁ ရှိတယ်။ တစ်ဖက်လူမှာ ၃၀ ထက်နည်းတဲ့ကတ် ရှိမရှိ မမေးရဘူး။ စကားမပြောဘဲ တစ်ဖွဲ့လုံးရဲ့ ကတ်တွေကို အငယ်ကနေ အကြီးဆီ အစဉ်လိုက် ချရတယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "နံပါတ် ၁–၁၀၀ ကတ်တွေကို မွှေပါ။ လူ ၂၊ ၃၊ ၄ ယောက်အတွက် အမြင့်ဆုံး Level က ၁၂၊ ၁၀၊ ၈ အသီးသီးပါ။ လူအရေအတွက်အတိုင်း Life ကတ်ယူပြီး Throwing Star တစ်ကတ် ထားပါ။ Level 1 မှာ တစ်ယောက်တစ်ကတ်ဝေပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အလှည့်သတ်သတ်မှတ်မှတ် မရှိဘူး။ အသင့်ဖြစ်တဲ့သူက ကိုယ့်လက်ထဲက အနည်းဆုံးကတ်ကို အလယ်မှာ ဖွင့်ချနိုင်တယ်။ တစ်ဖွဲ့လုံး ပိုငယ်တဲ့ကတ် မကျန်တော့တဲ့အချိန် ချဖို့ကြိုးစားပါ။ ကတ်နံပါတ်ကို စကား သို့မဟုတ် အချက်ပြနည်းနဲ့ မပြောရဘူး။ Level ပြီးရင် အဲဒီ Level ရဲ့ အပို Life သို့မဟုတ် Star ရှိမရှိ ကြည့်ပြီး နံပါတ်ကတ်အားလုံး ပြန်မွှေပါ။ နောက် Level နံပါတ်အတိုင်း လူတိုင်းကို ဝေပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Throwing Star consent",
+      "keywords": [
+        "star",
+        "discard",
+        "lowest"
+      ],
+      "summaryMm": "အားလုံး သဘောတူမှ Star သုံးပါ။ တစ်ယောက်စီက အနည်းဆုံးလက်ကတ် တစ်ကတ်ကို ဖွင့်ပယ်တယ်။",
+      "category": "special",
+      "sourceRef": "Throwing Star",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

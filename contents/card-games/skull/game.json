@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "skull",
+  "title": "Skull",
+  "descriptionMm": "စားပွဲပေါ် မှောက်ထားတဲ့ အဝိုင်းတွေထဲက ပန်း ဘယ်နှချပ် ဆက်တိုက်ဖွင့်ရဲလဲ။ Bid ပိုမြင့်နိုင်ပေမယ့် Skull တစ်ချပ်ပဲတွေ့ရင် ရှုံးတယ်။ အချီနှစ်ချီနိုင်သူ သို့မဟုတ် နောက်ဆုံးကျန်သူက ပွဲနိုင်တယ်။",
+  "players": {
+    "min": 3,
+    "max": 6
+  },
+  "duration": {
+    "min": 15,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Space Cowboys 2023 standard game",
+    "url": "https://www.sutherlandshire.nsw.gov.au/__data/assets/pdf_file/0034/79369/Skull-rulebook.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

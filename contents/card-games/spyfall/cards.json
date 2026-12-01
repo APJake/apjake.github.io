@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "roles",
+      "labelMm": "လျှို့ဝှက် Role များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "location",
+      "name": "Location Card",
+      "categoryId": "roles",
+      "descriptionMm": "Non-Spy ကတ်တွေက အချီရဲ့ နေရာတူကို ပြတယ်။ Role နာမည်က advanced option အတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "spy",
+      "name": "Spy Card",
+      "categoryId": "roles",
+      "descriptionMm": "ကိုင်ထားသူကို နေရာမပြဘူး။ အခြားသူတွေရဲ့ အမေးအဖြေကနေ ခန့်မှန်းပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "location"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

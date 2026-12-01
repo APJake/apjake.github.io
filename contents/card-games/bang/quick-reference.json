@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "Sheriff တစ်ယောက်ကို အားလုံးသိတယ်။ ကျန်သူတွေက ကိုယ့် Role ကို ဝှက်ထားကြလို့ မိတ်ဖက်ဘယ်သူလဲ ချက်ချင်းမသိနိုင်ဘူး။ Sheriff နဲ့ Deputy တွေက Outlaw နဲ့ Renegade ကို ဖယ်ရှားဖို့၊ Outlaw တွေက Sheriff ကို ဖယ်ရှားဖို့ ကြိုးစားကြတယ်။ Renegade က နောက်ဆုံးတစ်ယောက်တည်း ကျန်ရမယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူ ၄ ယောက်ဆို Sheriff ၁၊ Outlaw ၂၊ Renegade ၁။ လူ ၅ ယောက်မှာ Deputy ၁ ထပ်ထည့်၊ လူ ၆ ယောက်မှာ Outlaw ၁ ထပ်ထည့်၊ လူ ၇ ယောက်မှာ Deputy ဒုတိယတစ်ယောက် ထပ်ထည့်ပါ။ Role ဝေပြီး Sheriff တစ်ယောက်ပဲ ဖွင့်ပါ။ Character တစ်ကတ်စီ ဖွင့်ပြီး ကတ်ပေါ်က Life အတိုင်း ရယူပါ။ Sheriff က Life တစ်ခု ပိုရတယ်။ Life အရေအတွက်အတိုင်း လက်ကတ် ဝေပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Sheriff စပြီး နာရီလက်တံအတိုင်း ကစားပါ။ ပုံမှန်အားဖြင့် နှစ်ကတ်ဆွဲ၊ ကတ်တွေကစား၊ ပြီးမှ လက်ကတ်ကို လက်ရှိ Life အရေအတွက်အထိ ပယ်ပါ။ BANG! ကတ်ကို ပုံမှန် တစ်လှည့်တစ်ကတ်သာ သုံးနိုင်တယ်။ ပစ်မှတ်က လက်နက်ရဲ့ Range အတွင်းရှိရမယ်။ Distance ကို စားပွဲဝိုင်းပေါ် ဘယ်ညာနှစ်ဖက်ထဲက အတိုဆုံးနဲ့ တွက်တယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "BANG and Missed",
+      "keywords": [
+        "bang",
+        "missed",
+        "life",
+        "range"
+      ],
+      "summaryMm": "ပစ်မှတ်က Missed! ကစားရင် BANG! ကြောင့် Life မဆုံးဘူး။",
+      "category": "special",
+      "sourceRef": "The Cards",
+      "relatedCardIds": [
+        "missed",
+        "bang"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

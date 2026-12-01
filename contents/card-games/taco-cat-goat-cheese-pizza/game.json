@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "taco-cat-goat-cheese-pizza",
+  "title": "Taco Cat Goat Cheese Pizza",
+  "descriptionMm": "«Cat» လို့ပြောလိုက်တဲ့အချိန် Cat ကတ်တကယ်ထွက်လာပြီ။ အဲဒီလို တိုက်ဆိုင်မှ အလယ်ကို လက်တင်ရတယ်။ ကိုယ့်ကတ်ကုန်ပြီးနောက် စည်းမျဉ်းအတိုင်း အရင်ဆုံး လက်တင်နိုင်ရင် ပွဲနိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "duration": {
+    "min": 2,
+    "max": 6
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Dolphin Hat Games standard game (2021 rules)",
+    "url": "https://tacocatgames.com/wp-content/uploads/2022/05/taco_cat_instructions_2022.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "discs",
+      "labelMm": "ကစားရန် အဝိုင်းပြားများ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "flower",
+      "name": "Flower",
+      "categoryId": "discs",
+      "descriptionMm": "ဖွင့်မိရင် Bid ပြည့်ဖို့ တစ်ချပ်တိုး ရေတွက်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "skull",
+      "name": "Skull",
+      "categoryId": "discs",
+      "descriptionMm": "ဖွင့်မိတာနဲ့ Challenge မအောင်ဘဲ Challenger က အချပ်တစ်ချပ်ဆုံးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "flower"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}
