@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Disaster တစ်မျိုးချင်းစီ စုမိလို့ အမျိုးအစား မတူတဲ့ သုံးမျိုး ရှိပြီ။ ဘာဖြစ်မလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ဒီပွဲကနေ ထွက်ရတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "တူတာ သုံးကတ်မရှိလို့ ဆက်ကစားတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "အမျိုးတူသုံးကတ်နဲ့ သုံးမျိုးစုံ နှစ်မျိုးလုံးက ထွက်ရတဲ့ အခြေအနေပါ။",
+      "relatedCardIds": [
+        "disaster"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

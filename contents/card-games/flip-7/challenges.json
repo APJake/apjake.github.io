@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "နံပါတ်ကတ်ပေါင်း ၃၀၊ ×2 နဲ့ +6 ရှိတယ်။ Flip 7 Bonus မရှိရင် ဘယ်လောက်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "၆၆ မှတ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "၇၂ မှတ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "နံပါတ် ၃၀ ကို နှစ်ဆလုပ်ပြီးမှ +6 ကို ထည့်တယ်။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

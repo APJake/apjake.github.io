@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "−၂ မှ ၁၂ အထိ တန်ဖိုးရှိတယ်။ အချီအဆုံး Grid မှာ ကျန်တဲ့တန်ဖိုးတွေကို ပေါင်းတယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "four",
+          "name": "4"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

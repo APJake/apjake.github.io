@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ခြောက်ကတ်မြောက် ချထားတဲ့ ကိုယ့်ကတ်ကို ဒဏ်ပုံထဲ ထည့်ရမလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မထည့်ရဘူး။ တန်းသစ်မှာ ထားတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ထည့်ရတယ်။ တန်းထဲရှိ ခြောက်ကတ်လုံး ယူရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဒဏ်က တန်းမှာ အရင်ရှိနေတဲ့ ကတ်ငါးကတ်ပါ။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

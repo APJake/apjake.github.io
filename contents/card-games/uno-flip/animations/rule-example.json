@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Play a Flip card",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "flip",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ Light Side လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "Discard Pile",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Light Side မှာ မေဆီကိုက်တဲ့ Flip ကတ်ရှိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေ Flip ချပြီး လက်ကတ်နဲ့ အလယ်ပုံနှစ်ပုံကို အားလုံး လှန်လိုက်တယ်။",
+        "after": "နောက်သူက Dark Side မှာ ပေါ်လာတဲ့ ထိပ်ကတ်နဲ့ ကိုက်အောင် ဆက်ချရတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Light Side မှာ မေဆီကိုက်တဲ့ Flip ကတ်ရှိတယ်။ မေ Flip ချပြီး လက်ကတ်နဲ့ အလယ်ပုံနှစ်ပုံကို အားလုံး လှန်လိုက်တယ်။ နောက်သူက Dark Side မှာ ပေါ်လာတဲ့ ထိပ်ကတ်နဲ့ ကိုက်အောင် ဆက်ချရတယ်။",
+  "relatedCardIds": [
+    "flip"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

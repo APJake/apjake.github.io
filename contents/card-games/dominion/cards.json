@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "treasure",
+      "labelMm": "Treasure ကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "treasure",
+      "name": "Treasure",
+      "categoryId": "treasure",
+      "descriptionMm": "Buy အဆင့်မှာ ဝယ်ဖို့ Coin ပေးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "action",
+      "name": "Action",
+      "categoryId": "action",
+      "descriptionMm": "စာသားပါ သတ်မှတ်ချက်အတိုင်း ကတ်ဆွဲတာ၊ Action သို့မဟုတ် Buy ထပ်ရတာမျိုး ဖြစ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "province",
+      "name": "Province",
+      "categoryId": "deck",
+      "descriptionMm": "ပွဲအဆုံး ၆ Victory Points ရပြီး ဒီ Supply ပုံ ကုန်ရင် လက်ရှိအလှည့်အဆုံး ပွဲပြီးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

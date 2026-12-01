@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "skull-king",
+  "title": "Skull King",
+  "descriptionMm": "Trick များများယူတာတင် အမှတ်မရဘူး။ ဒီအချီမှာ ဘယ်နှ Trick ရမလဲ ကြိုပြောပြီး အတိအကျ ဖြစ်အောင် ကစားရတယ်။ ဆယ်ချီပြီး စုစုပေါင်းအမှတ် အများဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "duration": {
+    "min": 30,
+    "max": 45
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Grandpa Beck’s Games standard scoring rules",
+    "url": "https://www.grandpabecksgames.com/pages/skull-king"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

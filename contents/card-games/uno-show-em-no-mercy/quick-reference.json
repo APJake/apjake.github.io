@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "လက်ကတ်ကုန်ရင် အနိုင်ရသလို Mercy Rule နဲ့ ကျန်သူအားလုံး ထွက်သွားရင်လည်း အနိုင်ရတယ်။ Draw ကတ်တွေ အဆင့်ဆင့်ပေါင်းတင်လို့ လက်ထဲကတ် အလွန်မြန်မြန် တိုးလာနိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကတ်မွှေပြီး တစ်ယောက် ခုနစ်ကတ်ဝေပါ။ ကျန်တာ Draw Pile လုပ်ပြီး ပထမ Discard အတွက် Action မဟုတ်တဲ့ကတ် တွေ့သည်အထိ အပေါ်က လှန်ပါ။ Dealer ဘယ်ဘက်သူ စပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အရောင်၊ နံပါတ် သို့မဟုတ် သင်္ကေတကိုက်တာ ချပါ။ မချနိုင်ရင် ချလို့ရတဲ့ကတ် တွေ့တဲ့အထိ ဆွဲပြီး အဲဒီကတ် ချပါ။ Draw ဒဏ်ရရင် လက်ရှိ Draw ကတ်တန်ဖိုးနဲ့ တူတာ သို့မဟုတ် ပိုမြင့်တာ ထပ်တင်နိုင်တယ်။ မတင်နိုင်ရင် စုထားတဲ့ ဒဏ်အားလုံးဆွဲပြီး အလှည့်ဆုံးတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Stack equal or higher",
+      "keywords": [
+        "stack",
+        "draw",
+        "equal",
+        "higher"
+      ],
+      "summaryMm": "+6 ပေါ်မှာ +6 သို့မဟုတ် +10 တင်နိုင်တယ်။ +2 နဲ့ +4 မတင်နိုင်ဘူး။",
+      "category": "special",
+      "sourceRef": "Special Rules",
+      "relatedCardIds": [
+        "draw"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

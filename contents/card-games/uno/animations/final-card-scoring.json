@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "final-card-scoring",
+  "title": "နောက်ဆုံးကတ်နဲ့ Round အမှတ်",
+  "presentation": {
+    "mode": "manual",
+    "perspective": "focus",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      }
+    ],
+    "instances": [
+      {
+        "id": "finish",
+        "cardId": "number-3",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-seven",
+        "cardId": "number-7",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-skip",
+        "cardId": "skip",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild",
+        "cardId": "wild",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-eight",
+        "cardId": "number-8",
+        "variantId": "red",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "may-hand",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "ownerId": "may",
+        "cardIds": [
+          "finish"
+        ]
+      },
+      {
+        "id": "ye-hand",
+        "labelMm": "ရဲရဲ့ လက်ကတ်",
+        "ownerId": "ye",
+        "cardIds": [
+          "green-seven",
+          "blue-skip"
+        ]
+      },
+      {
+        "id": "nwe-hand",
+        "labelMm": "နွယ်ရဲ့ လက်ကတ်",
+        "ownerId": "nwe",
+        "cardIds": [
+          "wild"
+        ]
+      },
+      {
+        "id": "discard",
+        "labelMm": "Discard Pile",
+        "cardIds": [
+          "red-eight"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "last-card",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "finish",
+          "from": "may-hand",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "finish",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေ့လက်ထဲ နောက်ဆုံးတစ်ကတ်ပဲ ကျန်တယ်။ အလယ်က အနီ ၈ နဲ့ အရောင်ကိုက်တဲ့ အနီ ၃ ကို ချနိုင်တယ်။",
+        "after": "မေ့လက်ကတ်ကုန်သွားလို့ Round အဆုံးသတ်ပြီး အမှတ်တွက်ပါ။"
+      }
+    },
+    {
+      "id": "score",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "green-seven",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "blue-skip",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "wild",
+          "faceUp": true
+        },
+        {
+          "type": "setWinner",
+          "playerId": "may"
+        }
+      ],
+      "narration": {
+        "after": "ရဲနဲ့ နွယ်ရဲ့ ကျန်ကတ်အမှတ် ၇ + ၂၀ + ၅၀ = ၇၇ ကို မေ့အရင်ရမှတ် ၄၃၅ ထဲ ပေါင်းပါ။ ၅၁၂ မှတ်ဖြစ်လို့ မေ ပွဲနိုင်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက အနီ ၃ ကို နောက်ဆုံးကတ်အဖြစ် ချလိုက်တယ်။ ရဲမှာ အစိမ်း ၇ နဲ့ အပြာ Skip၊ နွယ်မှာ Wild ကျန်နေတယ်။ ၇ + ၂၀ + ၅၀ = ၇၇ မှတ်ကို မေရဲ့ ပွဲရမှတ်ထဲ ပေါင်းမယ်။ အရင်က ၄၃၅ ရှိခဲ့လို့ ၅၁၂ ရောက်ပြီး ပွဲနိုင်တယ်။",
+  "relatedCardIds": [
+    "number-3",
+    "number-7",
+    "skip",
+    "wild"
+  ],
+  "relatedRuleIds": [
+    "score"
+  ]
+}

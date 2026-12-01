@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကိုယ်က နှစ်စုံစုနေတုန်း တစ်ဖက်လူက နံပါတ်ခုနစ်လုံး ဆက်ချဖို့ ကြိုးစားနေနိုင်တယ်။ အချီတစ်ချီမှာ ကိုယ့် Phase တစ်ဆင့်ပဲ ပြီးနိုင်တယ်။ အဆင့်ဆယ် ပြီးအောင် အရင်လုပ်သူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "တစ်ယောက် ၁၀ ကတ်စီ မှောက်ဝေပါ။ ကိုယ့် Tracker ကို Phase 1 မှာ ထားပါ။ ကျန်ကတ်တွေကို Draw Pile လုပ်၊ ထိပ်ကတ်တစ်ကတ်ကို ဖွင့်ပြီး Discard စပါ။ Dealer ဘယ်ဘက်သူ စပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Deck သို့မဟုတ် Discard ကနေ တစ်ကတ်ဆွဲပါ။ ကိုယ့်လက်ရှိ Phase ပြည့်ရင် လိုအပ်တဲ့ ကတ်အားလုံးကို တစ်ကြိမ်တည်း ဖွင့်ချပါ။ ကိုယ့် Phase ချပြီးမှ ကိုယ် သို့မဟုတ် အခြားသူ ဖွင့်ချထားတဲ့ Phase နဲ့ ကိုက်တဲ့ ကတ်တွေ Hit လုပ်နိုင်တယ်။ အလှည့်အဆုံး တစ်ကတ်ပယ်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "When you can hit",
+      "keywords": [
+        "hit",
+        "phase",
+        "first"
+      ],
+      "summaryMm": "ကိုယ့် Phase ကို ဖွင့်ချပြီးမှ အခြားသူ ဖွင့်ချထားတဲ့ Phase ကို ကတ်ဆက်နိုင်တယ်။",
+      "category": "special",
+      "sourceRef": "Hitting",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

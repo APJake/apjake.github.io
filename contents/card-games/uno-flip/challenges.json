@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Flip ချပြီးရင် Draw Pile လှန်ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "လှန်ရတယ်။ လက်နဲ့ ပုံနှစ်ပုံလုံး ပြောင်းတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "မလှန်ရဘူး။ လက်ကတ်တွေကိုပဲ လှန်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ကစားရာမှာ သုံးနေတဲ့ ပုံအားလုံး မျက်နှာဘက်တူရမယ်။",
+      "relatedCardIds": [
+        "flip"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "dominion",
+  "title": "Dominion",
+  "descriptionMm": "ကစားသူတိုင်း Deck သေးသေးလေးနဲ့ စပြီး ကိုယ်ဝယ်တဲ့ကတ်တွေကြောင့် Deck တစ်ခုစီ ကွဲသွားမယ်။ ပွဲအဆုံးမှာ ငွေအများဆုံးသူအစား Victory Point အများဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "duration": {
+    "min": 30,
+    "max": 45
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Rio Grande Games Second Edition base game",
+    "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1131620/manuals/Dominion-2nd-Edition-Rules.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

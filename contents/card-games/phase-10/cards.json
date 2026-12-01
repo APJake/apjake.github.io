@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "Set မှာ နံပါတ်တူရမယ်။ Run မှာ အစဉ်ဆက်ရမယ်။ Color Phase မှာ အရောင်တူရမယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "seven",
+          "name": "7"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "wild",
+      "name": "Wild",
+      "categoryId": "special",
+      "descriptionMm": "လိုတဲ့ နံပါတ် သို့မဟုတ် အရောင်အဖြစ် အစားထိုးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "skip",
+      "name": "Skip",
+      "categoryId": "action",
+      "descriptionMm": "ရွေးထားတဲ့ ကစားသူရဲ့ နောက်အလှည့်ကို ကျော်စေတယ်။ Phase အဖြစ် မသုံးရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

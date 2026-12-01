@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "One Fail is not enough",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "fail",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "prop",
+        "cardId": "success",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Mission ကတ်များ",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ဖွင့်ထားသော ရလဒ်",
+        "cardIds": []
+      },
+      {
+        "id": "context",
+        "labelMm": "ဥပမာအတွက် ပြထားသောကတ်",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ခုနစ်ယောက်ပွဲရဲ့ စတုတ္ထ Mission ကတ်တွေကို ရောထားပြီးပြီ။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "Fail တစ်ကတ်နဲ့ ကျန်တာ Success တွေ ထွက်လာတယ်။",
+        "after": "ဒီ Mission က Fail နှစ်ကတ် လိုလို့ Resistance ဘက် အောင်မြင်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ခုနစ်ယောက်ပွဲရဲ့ စတုတ္ထ Mission ကတ်တွေကို ရောထားပြီးပြီ။ Fail တစ်ကတ်နဲ့ ကျန်တာ Success တွေ ထွက်လာတယ်။ ဒီ Mission က Fail နှစ်ကတ် လိုလို့ Resistance ဘက် အောင်မြင်တယ်။",
+  "relatedCardIds": [
+    "fail",
+    "success"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

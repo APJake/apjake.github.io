@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Buy a card",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "province",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Province Supply",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ Discard Pile",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေရဲ့ Buy အဆင့်မှာ Coin ရှစ်ပြားနဲ့ Buy တစ်ကြိမ် ရှိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "Province ပုံထဲက တစ်ကတ် ဝယ်လိုက်တယ်။",
+        "after": "ကတ်သစ်က ကိုယ့် Discard ထဲ သွားတယ်။ ဒီကတ်က ပွဲအဆုံး ၆ မှတ်တန်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေရဲ့ Buy အဆင့်မှာ Coin ရှစ်ပြားနဲ့ Buy တစ်ကြိမ် ရှိတယ်။ Province ပုံထဲက တစ်ကတ် ဝယ်လိုက်တယ်။ ကတ်သစ်က ကိုယ့် Discard ထဲ သွားတယ်။ ဒီကတ်က ပွဲအဆုံး ၆ မှတ်တန်တယ်။",
+  "relatedCardIds": [
+    "province"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

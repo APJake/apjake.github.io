@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "roles",
+      "labelMm": "လျှို့ဝှက် Role များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "vote",
+      "name": "Team Vote",
+      "categoryId": "action",
+      "descriptionMm": "လူတိုင်း Approve သို့မဟုတ် Reject ပေးတယ်။ သရေဆို အဆိုမအောင်ဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "success",
+      "name": "Mission Success",
+      "categoryId": "roles",
+      "descriptionMm": "Team ပေါ်က Resistance ကစားသူ မဖြစ်မနေ ရွေးရတဲ့ကတ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "fail",
+      "name": "Mission Fail",
+      "categoryId": "roles",
+      "descriptionMm": "Spy က ရွေးချယ်နိုင်တဲ့ Mission ကတ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "success"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

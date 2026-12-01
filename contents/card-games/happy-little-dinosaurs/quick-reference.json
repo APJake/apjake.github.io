@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "အချီတိုင်း Disaster တစ်ခု ဖွင့်လာမယ်။ Point ကတ်ကောင်းရင် Escape Route မှာ ရှေ့တိုးနိုင်ပေမယ့် အမှတ်အနည်းဆုံးဆို Disaster လက်ခံရမယ်။ ၅၀ မှတ်အရင်ရသူ သို့မဟုတ် နောက်ဆုံးကျန်သူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူတိုင်း Dinosaur Board နဲ့ ကိုက်တဲ့ Meeple ကို ယူပြီး လမ်းအစမှာထားပါ။ Disaster Deck နဲ့ Main Deck သီးခြားမွှေပြီး Main ကနေ လက်ကတ်ငါးကတ်စီ ဝေပါ။ နှစ်ယောက်ပွဲအတွက် rulebook မှာ သတ်မှတ်ထားတဲ့ Point ကတ်ဖယ်ရှားမှုကို သုံးပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Disaster တစ်ကတ်ဖွင့်ပြီး လူတိုင်း Point ကတ်တစ်ကတ် မှောက်ရွေးကာ တစ်ပြိုင်နက်ဖွင့်ပါ။ Point ကတ်မရှိသူ လက်ကတ်ပယ်ပြီး Point ကတ်ရသည်အထိ ငါးကတ်စီ ပြန်ဆွဲတယ်။ Point ကတ်၊ Dinosaur modifier နဲ့ ခွင့်ပြုထားတဲ့ Instant တွေ အရ အချီရလဒ်တွက်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Disaster elimination",
+      "keywords": [
+        "disaster",
+        "three",
+        "eliminate"
+      ],
+      "summaryMm": "တူတဲ့ အမျိုးအစား သုံးကတ် သို့မဟုတ် မတူတဲ့ သုံးမျိုး စုမိရင် ထွက်ရတယ်။",
+      "category": "special",
+      "sourceRef": "How to Play",
+      "relatedCardIds": [
+        "disaster"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

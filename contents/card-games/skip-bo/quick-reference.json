@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "လက်ကတ်တွေ ကုန်ဖို့ထက် ကိုယ့် Stock Pile ကုန်ဖို့ လိုတယ်။ အလယ်ပုံတွေကို ၁ ကနေ ၁၂ အထိ အစဉ်တက်အောင် ချပြီး Stock ပေါ်ဆုံးကတ်ကို ကစားဖို့ အခွင့်ရှာပါ။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူ ၂–၄ ယောက်မှာ Stock ကတ် ၃၀ စီ၊ ၅–၆ ယောက်မှာ ၂၀ စီ မှောက်ဝေပါ။ Stock ထိပ်ကတ် ဖွင့်ထားပါ။ အလယ်မှာ Draw Pile နဲ့ Building ပုံ လေးပုံစာ၊ လူတိုင်းရှေ့မှာ ကိုယ်ပိုင် Discard ပုံ လေးပုံစာ နေရာချန်ပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အလှည့်စရင် လက်ကတ် ငါးကတ်ပြည့်အောင် ဆွဲပါ။ လက်ကတ်၊ Stock ထိပ်ကတ် သို့မဟုတ် ကိုယ်ပိုင် Discard ထိပ်ကတ်ကနေ အလယ် Building ပုံတွေကို ဆက်ချနိုင်တယ်။ Building ပုံအသစ် စဖို့ ၁ သို့မဟုတ် Wild လိုတယ်။ လက်ကတ်ငါးကတ်လုံး ချကုန်ရင် ငါးကတ်ထပ်ဆွဲပြီး အလှည့်ဆက်နိုင်တယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Winning pile",
+      "keywords": [
+        "stock",
+        "pile",
+        "last",
+        "card"
+      ],
+      "summaryMm": "အနိုင်ရဖို့ လက်ကတ်ကုန်ရုံနဲ့ မလုံလောက်ဘူး။ ကိုယ်ပိုင် Stock Pile နောက်ဆုံးကတ် ချရတယ်။",
+      "category": "special",
+      "sourceRef": "Object",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

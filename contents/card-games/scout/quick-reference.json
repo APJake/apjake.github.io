@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "လက်ထဲမှာ ၄၊ ၅၊ ၆ ဘေးချင်းကပ်နေတာကို သတိထားပါ။ ကတ်တွေကို ပြန်စီခွင့်မရှိလို့ ဘယ်ကတ်ကို ဘယ်ကြားထည့်မလဲဆိုတာက အရေးကြီးတယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူအရေအတွက်လိုက် သတ်မှတ်ထားတဲ့ Deck ကို သုံးပါ။ ကတ်တွေ ဝေထားတဲ့အစဉ်အတိုင်း ကိုင်ပါ။ အချီအစမှာ လက်ကတ်အားလုံးကို တစ်စုလုံး ၁၈၀ ဒီဂရီ လှည့်မလှည့် ရွေးနိုင်တယ်။ Scout & Show Token တစ်ခုစီယူပါ။ နှစ်ယောက်ပွဲရဲ့ သီးခြားအဆုံးသတ်နဲ့ Token စည်းမျဉ်းကို rulebook မှာ ကြည့်ပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Show လုပ်တဲ့အခါ ဘေးချင်းကပ်နေတဲ့ တူညီနံပါတ်တွေ သို့မဟုတ် ဆက်တိုက်နံပါတ်တွေကို ချပါ။ ရှိပြီးသား Show ကို ကျော်ရင် ကတ်ပိုများတာက ပိုအားကောင်းတယ်။ အရေအတွက်တူရင် Set က Run ထက်ကြီးပြီး အမျိုးအစားတူရင် နံပါတ် ပိုမြင့်ရတယ်။ Scout လုပ်ရင် Show ရဲ့ ဘယ်အစွန်း သို့မဟုတ် ညာအစွန်းက တစ်ကတ်ယူ၊ ဘယ်မျက်နှာဘက်သုံးမလဲရွေး၊ လက်ထဲ ကြိုက်တဲ့နေရာထည့်ပါ။ Show ပိုင်ရှင်က Scout Token တစ်ခုရတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Scout from an edge",
+      "keywords": [
+        "scout",
+        "edge",
+        "show"
+      ],
+      "summaryMm": "ရှိပြီးသား Show ရဲ့ အစွန်းတစ်ဖက်က ကတ်တစ်ကတ်ပဲ Scout လုပ်နိုင်တယ်။",
+      "category": "special",
+      "sourceRef": "Scout",
+      "relatedCardIds": [
+        "dual"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

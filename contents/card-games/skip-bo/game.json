@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "skip-bo",
+  "title": "Skip-Bo",
+  "descriptionMm": "လက်ကတ်တွေ ကုန်ဖို့ထက် ကိုယ့် Stock Pile ကုန်ဖို့ လိုတယ်။ အလယ်ပုံတွေကို ၁ ကနေ ၁၂ အထိ အစဉ်တက်အောင် ချပြီး Stock ပေါ်ဆုံးကတ်ကို ကစားဖို့ အခွင့်ရှာပါ။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 20,
+    "max": 40
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Mattel 42050",
+    "url": "https://service.mattel.com/instruction_sheets/42050-Skip-Bo.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

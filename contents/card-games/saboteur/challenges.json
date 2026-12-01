@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Tool ပျက်နေရင် Path ကတ် ဆက်လို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ ကိုက်တဲ့ Tool ကို ပြင်ရမယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "လမ်းကိုက်ရင် ဆက်လို့ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Tool ပျက်ထားသူက Action လုပ်နိုင်ပေမယ့် Path မချနိုင်ဘူး။",
+      "relatedCardIds": [
+        "repair",
+        "broken-tool"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

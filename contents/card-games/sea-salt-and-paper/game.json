@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "sea-salt-and-paper",
+  "title": "Sea Salt & Paper",
+  "descriptionMm": "ကတ်အတွဲလှလှ ရလာပြီ။ အခု Stop လုပ်မလား၊ ကျန်သူတွေကို တစ်လှည့်ထပ်ပေးပြီး Last Chance နဲ့ အမှတ်ပိုယူမလား။ ကိုယ့်လက်တန်ဖိုးကို အခြားသူတွေနဲ့ ခန့်မှန်းရတဲ့ ပွဲပါ။",
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "duration": {
+    "min": 30,
+    "max": 45
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Bombyx base game",
+    "url": "https://studiobombyx.com/assets/SSAP_rulebook_EN-3.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

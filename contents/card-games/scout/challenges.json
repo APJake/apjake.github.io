@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Show အလယ်မှာ ကိုယ်လိုချင်တဲ့ကတ် ရှိတယ်။ တိုက်ရိုက် Scout လုပ်လို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ အစွန်းတစ်ဖက်ကပဲ ယူရတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ လိုချင်တာ ရွေးယူနိုင်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Scout က Show ရဲ့ ပထမ သို့မဟုတ် နောက်ဆုံးကတ်ကိုပဲ ယူခွင့်ပေးတယ်။",
+      "relatedCardIds": [
+        "dual"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

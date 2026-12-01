@@ -1,0 +1,1 @@
+Logbook က Mission ရွေးပြီး လက်ကတ်တွေဝေပါ။ Submarine ၄ ကိုင်ထားသူ Commander ဖြစ်တယ်။ Mission နှင့် လူအရေအတွက်အတွက် သတ်မှတ်ထားတဲ့ Task difficulty ကို ဖြည့်ပြီး Commander ကစ Task ရွေးပါ။ လူနှစ်ယောက်ပွဲမှာ JARVIS စည်းမျဉ်းကို သုံးပါ။

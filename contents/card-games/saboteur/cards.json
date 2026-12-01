@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "path",
+      "name": "Path",
+      "categoryId": "deck",
+      "descriptionMm": "Start မှ ဆက်နေတဲ့ လမ်းကွန်ရက်ထဲကို လမ်းအစွန်းတွေ ကိုက်အောင် ချပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "broken-tool",
+      "name": "Broken Tool",
+      "categoryId": "action",
+      "descriptionMm": "ကစားသူတစ်ယောက် Path ချလို့မရအောင် တားတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "repair",
+      "name": "Repair",
+      "categoryId": "action",
+      "descriptionMm": "ကိုက်ညီတဲ့ ပျက်နေသော Tool ကို ဖယ်ရှားတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "broken-tool"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "map",
+      "name": "Map",
+      "categoryId": "action",
+      "descriptionMm": "မှောက်ထားတဲ့ Goal တစ်ကတ်ကို ကိုယ်တိုင် ကြည့်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "rockfall",
+      "name": "Rockfall",
+      "categoryId": "action",
+      "descriptionMm": "Start နဲ့ Goal တွေမှအပ ရှိပြီးသား Path တစ်ကတ် ဖယ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

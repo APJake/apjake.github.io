@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Fix the broken tool",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "repair",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "prop",
+        "cardId": "broken-tool",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "Discard Pile",
+        "cardIds": []
+      },
+      {
+        "id": "context",
+        "labelMm": "ဥပမာအတွက် ပြထားသောကတ်",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေ့ရှေ့မှာ Broken Tool တစ်ကတ် ရှိနေတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက ကိုက်တဲ့ Repair ကတ်သုံးပြီး အဲဒီ Tool ကို ဖယ်လိုက်တယ်။",
+        "after": "ပြင်တာက ဒီအလှည့်ရဲ့ Action ပါ။ နောင်အလှည့်မှာ Path ပြန်ဆက်နိုင်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေ့ရှေ့မှာ Broken Tool တစ်ကတ် ရှိနေတယ်။ မေက ကိုက်တဲ့ Repair ကတ်သုံးပြီး အဲဒီ Tool ကို ဖယ်လိုက်တယ်။ ပြင်တာက ဒီအလှည့်ရဲ့ Action ပါ။ နောင်အလှည့်မှာ Path ပြန်ဆက်နိုင်တယ်။",
+  "relatedCardIds": [
+    "repair",
+    "broken-tool"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

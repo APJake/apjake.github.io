@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "ရှေ့မှာရှိပြီးသား နံပါတ် ထပ်ရရင် Bust ဖြစ်နိုင်တယ်။ ခုနစ်ကတ်ရေတွက်ရာမှာ နံပါတ်ကတ်တွေပဲ ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "modifier",
+      "name": "Modifier",
+      "categoryId": "special",
+      "descriptionMm": "Plus ကတ်တွေက အမှတ်တိုးပေးပြီး ×2 က Number ကတ်ပေါင်းလဒ်ကိုပဲ မြှောက်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "second-chance",
+      "name": "Second Chance",
+      "categoryId": "action",
+      "descriptionMm": "ထပ်လာတဲ့ နံပါတ်ကြောင့် Bust ဖြစ်မယ့်တစ်ကြိမ်ကို ကာကွယ်နိုင်တယ်။ အဲဒီ ထပ်ကတ်နဲ့ Second Chance ကို ပယ်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "freeze",
+      "name": "Freeze",
+      "categoryId": "action",
+      "descriptionMm": "Active Player တစ်ယောက် အချီဆက်မကစားတော့ဘဲ လက်ရှိရမှတ် သိမ်းစေတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "flip-three",
+      "name": "Flip Three",
+      "categoryId": "action",
+      "descriptionMm": "ရွေးထားတဲ့ Active Player ကို သတ်မှတ်ထားတဲ့အတိုင်း ကတ်သုံးကတ် ဆက်ယူစေတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

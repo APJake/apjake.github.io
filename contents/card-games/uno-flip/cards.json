@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "flip",
+      "name": "Flip",
+      "categoryId": "action",
+      "descriptionMm": "လက်ကတ်အားလုံးနဲ့ အလယ်က ပုံနှစ်ပုံလုံးကို ပြောင်းပြန်လှန်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "wild-color",
+      "name": "Wild Draw Color",
+      "categoryId": "action",
+      "descriptionMm": "Dark Side မှာ အရောင်ရွေးပြီး နောက်သူကို အဲဒီအရောင်အထိ ဆွဲစေတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "skip-all",
+      "name": "Skip Everyone",
+      "categoryId": "action",
+      "descriptionMm": "Dark Side မှာ တခြားသူအားလုံး အလှည့်ကျော်ပြီး ချသူထံ ပြန်ရောက်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "လက်ရှိမျက်နှာဘက်က နံပါတ်နဲ့ အရောင်အတိုင်း ကစားပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

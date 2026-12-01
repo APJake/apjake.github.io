@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "Market ထဲက စျေးကြီးပစ္စည်းကို အခုယူမလား၊ အစုလိုက်ရောင်းဖို့ ခဏစောင့်မလား။ တစ်ချီချင်း Rupee စုပြီး Seal နှစ်ခုရသူက ပွဲနိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "အလယ်မှာ Camel သုံးကတ်ထားပါ။ ကျန်ကတ်တွေမွှေပြီး တစ်ယောက် ငါးကတ်စီဝေပါ။ ကိုယ့် Camel တွေကို လက်ထဲမထားဘဲ Herd အဖြစ် ဖွင့်ထားပါ။ အလယ် Market ကို ကတ်ငါးကတ် ပြည့်အောင်ဖြည့်ပြီး ကုန်တန်ဖိုး Token တွေကို တန်ဖိုးကြီးက အပေါ်မှာ ရှိအောင် စီပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အလှည့်မှာ Market ကနေ ကတ်ယူတာ သို့မဟုတ် ကုန်တစ်မျိုး ရောင်းတာ တစ်ခုလုပ်ပါ။ ယူရင် Goods တစ်ကတ်ယူ၊ Camel အားလုံးယူ၊ သို့မဟုတ် Goods နှစ်ကတ်နှင့်အထက်ကို အရေအတွက်တူ ကတ်တွေနဲ့ လဲပါ။ ကိုယ့် Goods လက်ကတ် ခုနစ်ကတ်ထက် မပိုရဘူး။ ရောင်းတာက တစ်မျိုးတည်းရောင်းပြီး ရောင်းတဲ့အရေအတွက်အတိုင်း Token ယူတာပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Sell expensive goods",
+      "keywords": [
+        "sell",
+        "diamond",
+        "gold",
+        "silver"
+      ],
+      "summaryMm": "Diamond၊ Gold နဲ့ Silver တစ်မျိုးကို ရောင်းရင် အနည်းဆုံး အမျိုးအစားတူ နှစ်ကတ်ရောင်းပါ။",
+      "category": "special",
+      "sourceRef": "Sell Cards",
+      "relatedCardIds": [
+        "camel"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

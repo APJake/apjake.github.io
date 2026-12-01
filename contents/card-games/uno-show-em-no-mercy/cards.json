@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "draw",
+      "name": "Draw Penalty",
+      "categoryId": "action",
+      "descriptionMm": "+2၊ +4၊ +6 သို့မဟုတ် +10 ထပ်တင်လို့ရတာ လက်ရှိတန်ဖိုးနဲ့ တူ သို့မဟုတ် ပိုမြင့်မှပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "seven",
+      "name": "Seven",
+      "categoryId": "deck",
+      "descriptionMm": "ချသူက ရွေးထားတဲ့ ကစားသူနဲ့ လက်ကတ် ဖလှယ်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "categoryId": "deck",
+      "descriptionMm": "လက်ရှိ ကစားနေတဲ့ဘက်ကို လက်ကတ်လွှဲတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "discard-all",
+      "name": "Discard All",
+      "categoryId": "action",
+      "descriptionMm": "ကတ်အရောင်တူ လက်ကတ်အားလုံးကို ဒီကတ်အောက်မှာ ပယ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "roulette",
+      "name": "Wild Color Roulette",
+      "categoryId": "action",
+      "descriptionMm": "နောက်သူက အရောင်ရွေးပြီး ကိုက်ညီတဲ့ကတ်မြင်တဲ့အထိ လှန်ဆွဲတယ်။ Wild က အရောင်ကိုက်တဲ့ကတ်အဖြစ် မတွက်ဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

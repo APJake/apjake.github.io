@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "escape",
+      "name": "Escape",
+      "categoryId": "action",
+      "descriptionMm": "ပုံမှန်အားဖြင့် အားအနည်းဆုံး သီးခြားကတ်။ Escape တွေပဲရှိရင် ပထမဆုံးချသူ Trick ရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "pirate",
+      "name": "Pirate",
+      "categoryId": "action",
+      "descriptionMm": "နံပါတ်ကတ်တွေနဲ့ Mermaid ကို ကျော်နိုင်တယ်။ Skull King ကိုတော့ မကျော်နိုင်ဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "king",
+      "name": "Skull King",
+      "categoryId": "action",
+      "descriptionMm": "Pirate တွေကို ကျော်ပေမယ့် Mermaid နဲ့ တစ် Trick ထဲ ဆုံရင် Mermaid နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "categoryId": "action",
+      "descriptionMm": "ပုံမှန် Pirate ကို မကျော်နိုင်ပေမယ့် Skull King ပါရင် သူ့ကိုကျော်ပြီး Trick ရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "king"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

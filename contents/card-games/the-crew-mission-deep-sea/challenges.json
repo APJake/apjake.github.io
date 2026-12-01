@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကိုယ့်မှာ စဖွင့်တဲ့ အရောင်ရှိတယ်။ တခြားအရောင် ချလို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ စဖွင့်တဲ့ အရောင်ကို လိုက်ရတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ Submarine မဟုတ်ရင် ကြိုက်ရာချလို့ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "လက်ထဲမှာ စဖွင့်တဲ့အရောင် မရှိမှ တခြားအရောင်ကို ချနိုင်တယ်။",
+      "relatedCardIds": [
+        "suit"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ပုံမှန်အခြေအနေမှာ ဝယ်လိုက်တဲ့ကတ် ဘယ်ရောက်မလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ကိုယ့် Discard Pile ထဲ။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "လက်ထဲ ရောက်ပြီး ချက်ချင်းသုံးမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဝယ်ထားတဲ့ကတ်က နောက်တစ်ကြိမ် Deck ပြန်မွှေမှ ဆွဲနိုင်တာ ပုံမှန်ပါ။",
+      "relatedCardIds": [
+        "province"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

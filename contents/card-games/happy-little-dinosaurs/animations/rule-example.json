@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Receive a disaster",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "disaster",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "အလယ်က Disaster",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ Disaster Area",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ဒီအချီမှာ မေ့ Adjusted Score က အနိမ့်ဆုံးဖြစ်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ဖွင့်ထားတဲ့ Disaster ကို မေ့ Board နား ရွှေ့တယ်။",
+        "after": "အခု ရလာတဲ့ အမျိုးအစားနဲ့ ရှိထားသမျှကို တွဲစစ်ပြီး ထွက်ရမရ ဆုံးဖြတ်ပါ။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ဒီအချီမှာ မေ့ Adjusted Score က အနိမ့်ဆုံးဖြစ်တယ်။ ဖွင့်ထားတဲ့ Disaster ကို မေ့ Board နား ရွှေ့တယ်။ အခု ရလာတဲ့ အမျိုးအစားနဲ့ ရှိထားသမျှကို တွဲစစ်ပြီး ထွက်ရမရ ဆုံးဖြတ်ပါ။",
+  "relatedCardIds": [
+    "disaster"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A Mermaid beats the king",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "mermaid",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "prop",
+        "cardId": "king",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "လက်ရှိ Trick",
+        "cardIds": []
+      },
+      {
+        "id": "context",
+        "labelMm": "ဥပမာအတွက် ပြထားသောကတ်",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ဒီ Trick မှာ Skull King တစ်ကတ် ချပြီးသားဖြစ်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Mermaid ချလိုက်တယ်။",
+        "after": "Skull King ပါတဲ့အတွက် Mermaid က Trick ယူတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ဒီ Trick မှာ Skull King တစ်ကတ် ချပြီးသားဖြစ်တယ်။ မေက Mermaid ချလိုက်တယ်။ Skull King ပါတဲ့အတွက် Mermaid က Trick ယူတယ်။",
+  "relatedCardIds": [
+    "mermaid",
+    "king"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

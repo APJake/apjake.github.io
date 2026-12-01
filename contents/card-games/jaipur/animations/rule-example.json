@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Take the camels",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "camel",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "camel-two",
+        "cardId": "camel",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Market",
+        "cardIds": [
+          "main",
+          "camel-two"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ Herd",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Market မှာ Camel နှစ်ကတ် ရှိနေတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "camel-two",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        },
+        {
+          "type": "flipCard",
+          "cardId": "camel-two",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Take Camels ကို ရွေးပြီး နှစ်ကတ်လုံးကို Herd ထဲ ထည့်တယ်။",
+        "after": "အလွတ်နေရာတွေ ဖြည့်ပြီး မေ့ Camel တွေက လက်ကတ်ခုနစ်ကတ် ကန့်သတ်ချက်ထဲ မပါဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Market မှာ Camel နှစ်ကတ် ရှိနေတယ်။ မေက Take Camels ကို ရွေးပြီး နှစ်ကတ်လုံးကို Herd ထဲ ထည့်တယ်။ အလွတ်နေရာတွေ ဖြည့်ပြီး မေ့ Camel တွေက လက်ကတ်ခုနစ်ကတ် ကန့်သတ်ချက်ထဲ မပါဘူး။",
+  "relatedCardIds": [
+    "camel"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

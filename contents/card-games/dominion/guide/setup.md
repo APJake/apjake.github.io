@@ -1,0 +1,1 @@
+Copper ၇၊ Estate ၃ ကတ်စီနဲ့ ကိုယ်ပိုင် Deck မွှေပြီး ၅ ကတ်ဆွဲပါ။ အလယ်မှာ Treasure၊ Victory၊ Curse နဲ့ Kingdom အမျိုးအစား ၁၀ ခုကို Supply အဖြစ် ခင်းပါ။ ပထမပွဲမှာ Second Edition စာအုပ်ရဲ့ First Game စာရင်းနဲ့ လူအရေအတွက်အလိုက် Victory/Curse ပုံအရွယ်အစားကို သုံးပါ။

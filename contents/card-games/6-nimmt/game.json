@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "6-nimmt",
+  "title": "6 nimmt!",
+  "descriptionMm": "ကတ်မြင့်မြင့်ချတာက ကောင်းမယ်ထင်ပေမယ့် တန်းတစ်တန်းရဲ့ ခြောက်ကတ်မြောက် ဖြစ်သွားရင် အရင်ငါးကတ်ကို ကိုယ်ပဲ ယူရတယ်။ ရှောင်ရမှာက ကတ်အရေအတွက်ထက် Bullhead ဒဏ်မှတ်တွေပါ။",
+  "players": {
+    "min": 2,
+    "max": 10
+  },
+  "duration": {
+    "min": 30,
+    "max": 45
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "AMIGO standard game (04910)",
+    "url": "https://blog.amigo-spiele.de/content/ap/rule/04910-GB-AmigoRule.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

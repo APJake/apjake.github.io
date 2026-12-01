@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "စစ်ဆင်ရေးအဖွဲ့ထဲ သူလျှိုပါနေလား။ Leader ရွေးတဲ့ အဖွဲ့ကို လူတိုင်း မဲပေးပြီး ရွေးခံရသူတွေက Mission ရလဒ်ကို လျှို့ဝှက်ဆုံးဖြတ်တယ်။ သုံး Mission အရင်နိုင်တဲ့ဘက် ပွဲနိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူအရေအတွက်နဲ့ ကိုက်တဲ့ Role နဲ့ Mission Board ကို သုံးပါ။ Role ဝေပြီး Spy တွေ အချင်းချင်း သိနိုင်တဲ့ အစပိုင်း မျက်လုံးဖွင့်အဆင့်ကို လုပ်ပါ။ လူတိုင်း Approve နဲ့ Reject မဲကတ်ရပြီး ပထမ Leader ရွေးပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Leader က လက်ရှိ Mission မှာ လိုတဲ့လူဦးရေအတိုင်း Team ရွေးပါ။ အားလုံး တစ်ပြိုင်နက် မဲဖွင့်ပြီး အများစု Approve မှ သွားပါ။ မအောင်ရင် Leader လွှဲပြီး ပြန်ရွေးပါ။ အောင်ရင် Team အဖွဲ့ဝင်တွေက Success သို့မဟုတ် Fail တစ်ကတ်စီ မှောက်ပေးပါ။ Resistance က Success ပဲ ချနိုင်တယ်။ Mission ကတ်တွေ ရောပြီးမှ ဖွင့်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Fourth mission threshold",
+      "keywords": [
+        "fourth",
+        "two",
+        "fail"
+      ],
+      "summaryMm": "လူ ၇ ယောက်နှင့်အထက်မှာ စတုတ္ထ Mission ကျဖို့ Fail နှစ်ကတ် လိုပါတယ်။",
+      "category": "special",
+      "sourceRef": "Mission Phase",
+      "relatedCardIds": [
+        "fail",
+        "success"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

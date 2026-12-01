@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "point",
+      "name": "Point Card",
+      "categoryId": "deck",
+      "descriptionMm": "အချီမှာ ဖွင့်ပြမယ့် နံပါတ်နဲ့ ကတ် Effect ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "instant",
+      "name": "Instant",
+      "categoryId": "action",
+      "descriptionMm": "ကတ်မှာရေးထားတဲ့ အချိန်ကိုက်မှ သုံးပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "disaster",
+      "name": "Disaster Card",
+      "categoryId": "special",
+      "descriptionMm": "အချီအနိမ့်ဆုံး ရလဒ်ရသူက ကိုယ့် Disaster Area ထဲထည့်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

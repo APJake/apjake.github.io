@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "star-realms",
+  "title": "Star Realms",
+  "descriptionMm": "သင်္ဘောအသစ် ဝယ်ဖို့ Trade စုမလား၊ အခုရှိတဲ့ Combat နဲ့ တစ်ဖက်ကို ဖိမလား။ နှစ်ယောက်စလုံး Authority ၅၀ နဲ့ စပြီး ပြိုင်ဘက်ရဲ့ Authority ကို သုညအထိ အရင်ချနိုင်သူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 2
+  },
+  "duration": {
+    "min": 20,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Wise Wizard Games original Core Set",
+    "url": "https://www.starrealms.com/learn-to-play"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

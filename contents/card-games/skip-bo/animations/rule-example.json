@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Play from the Stock Pile",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "seven"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ Stock ထိပ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "အလယ် Building ပုံ",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "အလယ် Building ပုံမှာ ၆ ထိ ရောက်နေပြီး မေရဲ့ Stock ထိပ်မှာ ၇ ဖွင့်ထားတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Stock က ၇ ကို အလယ်မှာ ဆက်ချတယ်။",
+        "after": "ကျန် Stock ရှိသေးရင် ထိပ်ကတ်အသစ်ကို ဖွင့်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "အလယ် Building ပုံမှာ ၆ ထိ ရောက်နေပြီး မေရဲ့ Stock ထိပ်မှာ ၇ ဖွင့်ထားတယ်။ မေက Stock က ၇ ကို အလယ်မှာ ဆက်ချတယ်။ ကျန် Stock ရှိသေးရင် ထိပ်ကတ်အသစ်ကို ဖွင့်တယ်။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကိုယ့် Phase မချရသေးဘဲ ရဲ့ Set နဲ့ ကိုက်တဲ့ ၇ ရှိတယ်။ Hit လုပ်နိုင်လား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရသေးဘူး။ ကိုယ့် Phase အရင်ချရမယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ Set ကိုက်ရုံ လုံလောက်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Hit လုပ်ခွင့်က ကိုယ့် Phase ဖွင့်ချပြီးမှ ရတယ်။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}
