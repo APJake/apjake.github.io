@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ပထမဆုံးလေ့လာရင် rulebook ထဲက First Game ဇာတ်ကောင်နဲ့ Unique District စာရင်းကို သုံးပါ။ District Deck ကို မွှေပြီး တစ်ယောက်စီ လေးကတ်နဲ့ ရွှေနှစ်ပြား ပေးပါ။ အကြီးဆုံးသူ Crown ကိုင်ပါ။ လူလေးယောက်မှ ရှစ်ယောက်အထိအတွက် Selection Phase ရဲ့ ဖွင့်ပယ်ကတ် အရေအတွက်ကို rulebook ဇယားနဲ့ ညှိပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "Crown ကိုင်သူက ဇာတ်ကောင်တွေကို မွှေပြီး သတ်မှတ်ထားသလို ပယ်တယ်။ ကျန်တာထဲက တစ်ယောက်စီ တိတ်တိတ်လေး ရွေးပြီး လက်ဆင့်ကမ်းပါ။ ပြီးမှ rank အငယ်ကနေ အကြီးဆီ ခေါ်ပါ။ ခေါ်ခံရသူက ရွှေနှစ်ပြားယူတာ၊ District နှစ်ကတ်ဆွဲပြီး တစ်ကတ်ထားတာထဲက တစ်ခုလုပ်ပါ။ ပြီးရင် ကတ်မှာပါတဲ့ စွမ်းရည်ကို လိုသလိုသုံးပြီး ပုံမှန်အားဖြင့် District တစ်ခုအထိ ဆောက်ပါ။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Playing the Game"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Completing a city",
+      "keywords": [
+        "Completing",
+        "a",
+        "city"
+      ],
+      "summaryMm": "ပထမဆုံး မြို့ပြီးသူက bonus ရတယ်။ လက်ရှိချီ ပြီးတဲ့အခါမှ စုစုပေါင်းအမှတ်နဲ့ အနိုင်ဆုံးဖြတ်တယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "district"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Game End"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "တစ်ချီမှာ Merchant၊ နောက်တစ်ချီမှာ Architect ဖြစ်နိုင်တယ်။ ဇာတ်ကောင်က ပြောင်းသွားပေမယ့် ကိုယ်ဆောက်ထားတဲ့ District တွေက ကျန်နေမယ်။ နောက်ဆုံးမှာ မြို့တန်ဖိုး အမှတ်အများဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Game End"
+    }
+  ]
+}

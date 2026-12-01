@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "coup",
+  "title": "Coup",
+  "descriptionMm": "ကိုယ့်မှာ Duke မရှိဘဲ «Tax ယူမယ်» လို့ ပြောကြည့်ပါ။ တစ်ယောက်ယောက်က မယုံရင် ကတ်နဲ့ သက်သေပြရမယ်။ မှောက်ထားတဲ့ Influence ကတ် အနည်းဆုံးတစ်ကတ်နဲ့ နောက်ဆုံးကျန်သူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 15,
+    "max": 15
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Indie Boards & Cards base game, Ambassador edition",
+    "url": "https://www.qugs.org/rules/r131357.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Play the Countess",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "countess",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "other-card",
+        "cardId": "prince",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "sample-card",
+          "other-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "ဖွင့်ချထားသော ကတ်များ",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက Countess ကိုင်ထားပြီး Prince ကို ဆွဲမိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Countess ကို ဖွင့်ချပြီး Prince ကို ဆက်ကိုင်ထားတယ်။",
+        "after": "အခြားသူတွေ Countess ကို မြင်ရတယ်။ မေ့လက်ထဲက Prince ကို မမြင်ရဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက Countess ကိုင်ထားပြီး Prince ကို ဆွဲမိတယ်။ မေက Countess ကို ဖွင့်ချပြီး Prince ကို ဆက်ကိုင်ထားတယ်။ အခြားသူတွေ Countess ကို မြင်ရတယ်။ မေ့လက်ထဲက Prince ကို မမြင်ရဘူး။",
+  "relatedCardIds": [
+    "countess"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

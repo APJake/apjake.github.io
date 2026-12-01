@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Reference ကတ်တွေ သီးသန့်ဖယ်ပြီး ကျန် Deck မွှေပါ။ တစ်ယောက်စီ မှောက်ကတ်ငါးကတ်ပေးပြီး ကျန်ကတ်တွေကို အလယ်မှာ Draw Pile လုပ်ပါ။ ကိုယ့်ရှေ့မှာ Bank နဲ့ Property တွေအတွက် နေရာခွဲထားပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Set Up"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "အလှည့်စရင် နှစ်ကတ်ဆွဲပါ။ လက်ထဲ ဘာမှမရှိရင် ငါးကတ်ဆွဲပါ။ ကတ်သုံးကတ်အထိ ကစားနိုင်တယ်။ Bank ထဲ ငွေသွင်းတာ၊ Property ကို ချတာ၊ Action သုံးတာတွေကို ပေါင်းရေတွက်ပါ။ အလှည့်အဆုံး လက်ထဲ ခုနစ်ကတ်ထက်ပိုရင် ခုနစ်ကတ်ပဲ ကျန်အောင် ပယ်ပါ။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "On Your Turn"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Paying rent",
+      "keywords": [
+        "Paying",
+        "rent"
+      ],
+      "summaryMm": "ကြွေးတောင်းခံရသူက Bank သို့မဟုတ် Property မှ ပေးမယ့်ကတ်တွေကို ရွေးတယ်။ လက်ကတ် မပါဘူး။",
+      "category": "special",
+      "relatedCardIds": [
+        "money"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "How to Pay Other Players"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "အိမ်ခြံမြေတွေ စုနေတုန်း တစ်ဖက်လူက Rent တောင်းလာပြီ။ ဘဏ်ထဲ ပိုက်ဆံမရှိရင် ကိုယ့် Property နဲ့တောင် ပေးရနိုင်တယ်။ အရောင်မတူတဲ့ Property Set အပြည့် သုံးစု အရင်ရသူ နိုင်တယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "How to Pay Other Players"
+    }
+  ]
+}

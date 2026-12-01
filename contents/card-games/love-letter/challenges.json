@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Countess နဲ့ Prince ကိုင်ထားတဲ့ အလှည့်မှာ ဘာလုပ်ရမလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "Prince ချပြီး Countess ကို ဝှက်ထားမယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "Countess ချပြီး Prince ကို ဝှက်ထားမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဒီတွဲဖက်မှုမှာ Countess ကို မဖြစ်မနေ ချရပေမယ့် ကျန်ကတ်ကို ပြဖို့ မလိုဘူး။",
+      "relatedCardIds": [
+        "countess"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

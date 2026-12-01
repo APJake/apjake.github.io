@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Baby Unicorn နဲ့ Reference ကတ်တွေ ခွဲပါ။ အမည်းနောက်ကျောကတ်တွေ မွှေပြီး လူတိုင်းကို ငါးကတ်စီ ပေးပါ။ တစ်ယောက်စီ Baby Unicorn တစ်ကောင်ကို Stable ထဲ ထားပြီး ကျန် Baby တွေကို Nursery ထဲ စုပါ။ နှစ်ယောက်တည်းဆို သတ်မှတ်ထားတဲ့ ကတ်တွေကို ဖယ်ရတဲ့ သီးခြား setup ကို rulebook မှာ စစ်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "How To Start"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "Beginning of Turn effects တွေကို အရင်ဆောင်ရွက်၊ ပြီးမှ ကတ်တစ်ကတ်ဆွဲပါ။ Action Phase မှာ ကတ်တစ်ကတ်ကစားခြင်း သို့မဟုတ် နောက်ထပ်တစ်ကတ် ဆွဲခြင်း တစ်ခုလုပ်ပါ။ အဆုံးမှာ လက်ထဲ ခုနစ်ကတ်ထက် ပိုရင် ခုနစ်ကတ်အထိ ပယ်ပါ။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "What To Do on Your Turn"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Unicorns to win",
+      "keywords": [
+        "Unicorns",
+        "to",
+        "win"
+      ],
+      "summaryMm": "သုံးယောက်မှ ငါးယောက်အထိမှာ ခုနစ်ကောင်၊ ခြောက်ယောက်မှ ရှစ်ယောက်အထိမှာ ခြောက်ကောင် လိုတယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "baby-unicorn"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "How To Win"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "ကိုယ့် Stable ထဲ Unicorn တစ်ကောင်ပဲ လိုတော့တယ်။ ဒါပေမယ့် ကတ်ချတာကို Neigh နဲ့ တားနိုင်သလို ချပြီးသား Unicorn ကိုလည်း အခြားသူက ဖယ်နိုင်တယ်။ သုံးယောက်ကနေ ငါးယောက်ပွဲမှာ ခုနစ်ကောင်၊ ခြောက်ယောက်ကနေ ရှစ်ယောက်ပွဲမှာ ခြောက်ကောင် စုပါ။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "How To Win"
+    }
+  ]
+}

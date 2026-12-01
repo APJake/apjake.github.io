@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ညအစမှာ Villager ဖြစ်ပေမယ့် နောက်ဆုံးမှာ ကိုယ့်ရှေ့ Werewolf ကတ်ရောက်နေတယ်။ ဘယ်အဖွဲ့နဲ့ အနိုင်တွက်မလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "Werewolf အဖွဲ့။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "Village အဖွဲ့။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "နောက်ဆုံး ကိုယ့်ရှေ့ရောက်နေတဲ့ Role ကတ်အတိုင်း အနိုင်တွက်တယ်။",
+      "relatedCardIds": [
+        "werewolf"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

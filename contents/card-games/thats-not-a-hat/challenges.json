@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "လက်ဆောင်သစ်ကို လက်ခံပြီးနောက် ရှေ့မှာ ကတ်နှစ်ကတ်ရှိတယ်။ ဘယ်ကတ်ကို လွှဲမလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "အခုရထားတဲ့ အသစ်ကို လွှဲမယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "အရင်က ရှိတဲ့ အဟောင်းကို လွှဲမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "အသစ်ကို ထားပြီး အဟောင်းကို သူ့နောက်ကျောမြားအတိုင်း ပေးတယ်။",
+      "relatedCardIds": [
+        "gift"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

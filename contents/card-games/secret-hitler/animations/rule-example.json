@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Enact a policy",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "policy",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "Chancellor ရွေးထားသော Policy",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "Policy Track",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Chancellor က ရရှိထားတဲ့ Policy နှစ်ခုထဲက တစ်ခုကို ပယ်ပြီးပြီ။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ကျန်တစ်ခုကို ဖွင့်ပြီး သက်ဆိုင်ရာ Track ပေါ် တင်တယ်။",
+        "after": "Election Tracker ပြန်စတယ်။ အာဏာပါတဲ့ နေရာဆို President က ဆောင်ရွက်မယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Chancellor က ရရှိထားတဲ့ Policy နှစ်ခုထဲက တစ်ခုကို ပယ်ပြီးပြီ။ ကျန်တစ်ခုကို ဖွင့်ပြီး သက်ဆိုင်ရာ Track ပေါ် တင်တယ်။ Election Tracker ပြန်စတယ်။ အာဏာပါတဲ့ နေရာဆို President က ဆောင်ရွက်မယ်။",
+  "relatedCardIds": [
+    "policy"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Build a district",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "district",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "မေရဲ့ မြို့",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Architect အလှည့်မှာ မေက District တစ်ခု ဆောက်မယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ဆောက်ဈေးအတိုင်း ရွှေပေးပြီး District ကို မြို့ထဲ ဖွင့်ချတယ်။",
+        "after": "မြို့ပြီးသွားရင်တောင် လက်ရှိချီကို ပြီးအောင် ဆက်ကစားမယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Architect အလှည့်မှာ မေက District တစ်ခု ဆောက်မယ်။ ဆောက်ဈေးအတိုင်း ရွှေပေးပြီး District ကို မြို့ထဲ ဖွင့်ချတယ်။ မြို့ပြီးသွားရင်တောင် လက်ရှိချီကို ပြီးအောင် ဆက်ကစားမယ်။",
+  "relatedCardIds": [
+    "district"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

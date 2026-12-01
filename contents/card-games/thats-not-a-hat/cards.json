@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cards",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "gift",
+      "name": "Gift",
+      "descriptionMm": "အရှေ့ဘက်က ပစ္စည်းကို ပြပြီး နောက်ကျောက လွှဲရမယ့် ဘက်ကို ပြတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "penalty",
+      "name": "Penalty card",
+      "descriptionMm": "မှားသူ ရှေ့မှာ ဖွင့်ချထားတဲ့ Gift တစ်ကတ်က ဒဏ်တစ်မှတ် ဖြစ်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

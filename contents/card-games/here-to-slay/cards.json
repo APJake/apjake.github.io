@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "party",
+      "labelMm": "Party ကတ်"
+    },
+    {
+      "id": "effects",
+      "labelMm": "Effect ကတ်"
+    },
+    {
+      "id": "monsters",
+      "labelMm": "Monster ကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "party-leader",
+      "name": "Party Leader",
+      "descriptionMm": "ကိုယ့် Party ရဲ့ စဉ်ဆက်မပြတ် skill နဲ့ class ကို သတ်မှတ်ပေးတယ်။",
+      "categoryId": "party",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "descriptionMm": "Party ကို class တစ်မျိုးပေါင်းပေးပြီး သတ်မှတ်အမှတ်ရတဲ့ roll နဲ့ effect ဖွင့်နိုင်တယ်။",
+      "categoryId": "party",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "item",
+      "name": "Item",
+      "descriptionMm": "Hero တစ်ကတ်မှာ တွဲသုံးတဲ့ ကတ်ပါ။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "descriptionMm": "ကတ်ပေါ်က effect ကို ဖြေရှင်းပြီး Discard Pile ထဲ ထည့်ပါ။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "modifier",
+      "name": "Modifier",
+      "descriptionMm": "အန်စာတုံးပေါင်းလဒ်ကို ပြောင်းနိုင်တယ်။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "descriptionMm": "Hero၊ Item သို့မဟုတ် Magic ကတ် ချဖို့ ကြိုးစားတာကို တားတဲ့ roll တိုက်ပွဲ စတယ်။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "monster",
+      "name": "Monster",
+      "descriptionMm": "လိုအပ်တဲ့ Hero တွေရှိမှ တိုက်ပါ။ အနိုင်ယူပြီးရင် ကိုယ့် Party အတွက် skill ရတယ်။",
+      "categoryId": "monsters",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

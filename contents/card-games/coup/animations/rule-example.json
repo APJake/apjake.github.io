@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Reveal influence after a Coup",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "contessa",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ Influence",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "လှန်ထားသော Influence",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ရဲက ခုနစ်ပြားပေးပြီး မေကို Coup လုပ်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက ဆုံးမယ့် Influence ကို ရွေးပြီး လှန်တယ်။",
+        "after": "Coup ကို တားလို့ မရဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ရဲက ခုနစ်ပြားပေးပြီး မေကို Coup လုပ်တယ်။ မေက ဆုံးမယ့် Influence ကို ရွေးပြီး လှန်တယ်။ Coup ကို တားလို့ မရဘူး။",
+  "relatedCardIds": [
+    "contessa"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

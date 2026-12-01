@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cards",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "werewolf",
+      "name": "Werewolf",
+      "descriptionMm": "ညမှာ Werewolf အချင်းချင်း သိရတယ်။ တစ်ယောက်တည်း နိုးရင် အလယ်ကတ်တစ်ကတ် ကြည့်နိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "seer",
+      "name": "Seer",
+      "descriptionMm": "အခြားသူတစ်ဦးရဲ့ ကတ်တစ်ကတ် သို့မဟုတ် အလယ်ကတ်နှစ်ကတ် ကြည့်နိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "robber",
+      "name": "Robber",
+      "descriptionMm": "ကိုယ့်ကတ်နဲ့ အခြားသူတစ်ယောက်ရဲ့ ကတ် လဲပြီး ကိုယ်ရလာတဲ့ ကတ်ကို ကြည့်နိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "troublemaker",
+      "name": "Troublemaker",
+      "descriptionMm": "အခြားသူနှစ်ယောက်ရဲ့ ကတ်ကို မကြည့်ဘဲ နေရာလဲနိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "villager",
+      "name": "Villager",
+      "descriptionMm": "ညမှာ အထူးလုပ်ဆောင်ချက်မရှိဘဲ မနက် ဆွေးနွေးပြီး မဲပေးတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

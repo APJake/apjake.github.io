@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Character ၂၁ ကတ်မွှေ၊ တစ်ကတ်ကို မကြည့်ဘဲ သီးသန့်ဖယ်ပါ။ နှစ်ယောက်ပွဲဆို နောက်ထပ်သုံးကတ် ဖွင့်ဖယ်ပါ။ ကျန် Deck မှ တစ်ယောက်စီကို တစ်ကတ်စီ ပေးပြီး Reference ကတ်နဲ့ Favor Token တွေ အဆင်သင့်ထားပါ။ မကြာသေးခင်က လက်ရေးစာ ရေးခဲ့သူ စပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "တစ်ကတ်ဆွဲ၊ လက်ထဲ နှစ်ကတ်ထဲမှ တစ်ကတ် ဖွင့်ချပြီး effect လုပ်ပါ။ တစ်ကတ် ဆက်ကိုင်ထားပါ။ ချပြီးသားနဲ့ ပယ်ပြီးသား ကတ်တွေကို ဖွင့်ထားပါ။ တစ်ယောက်တည်း ကျန်ရင် အဲဒီသူ တစ်ချီနိုင်တယ်။ Deck ကုန်သွားရင် အလှည့်ပြီးမှ ကျန်သူတွေ လက်ကတ်ဖွင့်ပြီး အမြင့်ဆုံးသူတွေ Favor တစ်ပြားစီ ရတယ်။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Playing the Game"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Round ties",
+      "keywords": [
+        "Round",
+        "ties"
+      ],
+      "summaryMm": "Deck ကုန်ပြီး အမြင့်ဆုံး လက်ကတ်တန်ဖိုးချင်း တူရင် သရေကျသူတိုင်း Favor တစ်ပြားစီ ရတယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "countess"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "End of a Round"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "တစ်ကတ် ကိုင်ထားရင်း အသစ်တစ်ကတ် ဆွဲတယ်။ ထွက်လာတာက Princess ဆိုရင် အမှတ်မြင့်ပေမယ့် ပယ်လိုက်တာနဲ့ ချက်ချင်းထွက်ရမယ်။ တစ်ချီချင်း Favor Token စုပြီး နိုင်အောင် ကစားရတယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "End of a Round"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Beginning of Turn effect ရှိတယ်။ ပုံမှန် Draw Phase မတိုင်မီ ဘာလုပ်မလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "အပိုကတ်တစ်ကတ် အရင်ဆွဲမယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "အလှည့်အစ effect ကို အရင်ဖြေရှင်းမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "အလှည့်အစ effect၊ Draw၊ Action နဲ့ End အစဉ်အတိုင်း သွားတယ်။",
+      "relatedCardIds": [
+        "baby-unicorn"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

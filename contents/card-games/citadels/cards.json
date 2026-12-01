@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "characters",
+      "labelMm": "ဇာတ်ကောင်"
+    },
+    {
+      "id": "districts",
+      "labelMm": "ဆောက်လုပ်ရန်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "descriptionMm": "လူနာမည်အစား ဇာတ်ကောင်ကို ရွေးတယ်။ ရွေးခံရတဲ့ ဇာတ်ကောင်က ခေါ်သံကြားရင် မဖြေဘဲ အလှည့်ကျော်တယ်။",
+      "categoryId": "characters",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "descriptionMm": "Crown ကို လွှဲယူပြီး ကိုယ့်မြို့ရဲ့ Noble District တွေကနေ ရွှေရနိုင်တယ်။",
+      "categoryId": "characters",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "architect",
+      "name": "Architect",
+      "descriptionMm": "District နှစ်ကတ် အပိုယူပြီး တစ်လှည့်မှာ သုံးခုအထိ ဆောက်နိုင်တယ်။",
+      "categoryId": "characters",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "district",
+      "name": "District",
+      "descriptionMm": "မြို့ထဲမှာ ဆောက်ဖို့ ကတ်ပေါ်က ဆောက်ဈေးအတိုင်း ရွှေပေးရတယ်။",
+      "categoryId": "districts",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

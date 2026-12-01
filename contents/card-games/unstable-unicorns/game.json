@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "unstable-unicorns",
+  "title": "Unstable Unicorns",
+  "descriptionMm": "ကိုယ့် Stable ထဲ Unicorn တစ်ကောင်ပဲ လိုတော့တယ်။ ဒါပေမယ့် ကတ်ချတာကို Neigh နဲ့ တားနိုင်သလို ချပြီးသား Unicorn ကိုလည်း အခြားသူက ဖယ်နိုင်တယ်။ သုံးယောက်ကနေ ငါးယောက်ပွဲမှာ ခုနစ်ကောင်၊ ခြောက်ယောက်ကနေ ရှစ်ယောက်ပွဲမှာ ခြောက်ကောင် စုပါ။",
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "duration": {
+    "min": 30,
+    "max": 60
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Unstable Unicorns base game, second edition",
+    "url": "https://www.unstablegameswiki.com/index.php?title=Unstable_Unicorns_-_Second_Edition_Rules"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}
