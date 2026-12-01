@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Complete a column",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": true,
+        "visibleTo": [],
+        "variantId": "four"
+      },
+      {
+        "id": "four-1",
+        "cardId": "number",
+        "variantId": "four",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "four-2",
+        "cardId": "number",
+        "variantId": "four",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေ့ Grid မှ တတိယကတ်",
+        "cardIds": [
+          "main",
+          "four-1",
+          "four-2"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "Discard Pile",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေ့ Grid ရဲ့ တိုင်တစ်တိုင်မှာ ၄ နှစ်ကတ် ဖွင့်ထားတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        },
+        {
+          "type": "moveCard",
+          "cardId": "four-1",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "four-2",
+          "from": "source",
+          "to": "target"
+        }
+      ],
+      "narration": {
+        "before": "တတိယနေရာကို ၄ နဲ့ လဲလိုက်တော့ တိုင်ထဲမှာ ဖွင့်ထားတဲ့ ၄ သုံးကတ် တူသွားတယ်။",
+        "after": "တိုင်တစ်တိုင်လုံး ပယ်ရလို့ အဲဒီ ၄ တွေကို အချီရမှတ်ထဲ မထည့်တော့ဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေ့ Grid ရဲ့ တိုင်တစ်တိုင်မှာ ၄ နှစ်ကတ် ဖွင့်ထားတယ်။ တတိယနေရာကို ၄ နဲ့ လဲလိုက်တော့ တိုင်ထဲမှာ ဖွင့်ထားတဲ့ ၄ သုံးကတ် တူသွားတယ်။ တိုင်တစ်တိုင်လုံး ပယ်ရလို့ အဲဒီ ၄ တွေကို အချီရမှတ်ထဲ မထည့်တော့ဘူး။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

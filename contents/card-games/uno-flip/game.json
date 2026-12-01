@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "uno-flip",
+  "title": "UNO Flip!",
+  "descriptionMm": "အပြာကတ်တစ်ကတ် လက်ထဲမှာ အဆင်သင့်ကိုင်ထားတုန်း တစ်ယောက်က Flip ချလိုက်တယ်။ အားလုံး ဒုတိယမျက်နှာဘက် ပြောင်းရလို့ ကိုယ့်လက်ကတ်အစီအစဉ်လည်း ပြောင်းသွားတယ်။",
+  "players": {
+    "min": 2,
+    "max": 10
+  },
+  "duration": {
+    "min": 15,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Mattel GDR44",
+    "url": "https://service.mattel.com/instruction_sheets/GDR44-English.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

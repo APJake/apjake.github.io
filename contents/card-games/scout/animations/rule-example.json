@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Scout an edge card",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "dual",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "စားပွဲပေါ် Show အစွန်း",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ပြိုင်ဘက်ရဲ့ Show ကို မေ မကျော်နိုင်ဘူး။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        }
+      ],
+      "narration": {
+        "before": "မေက ညာအစွန်းက ကတ်တစ်ကတ်ယူပြီး မျက်နှာဘက်ရွေးတယ်။",
+        "after": "လက်ထဲက မူလကတ်တွေ မရွှေ့ဘဲ အသစ်ကို အဆင်ပြေတဲ့ကြားထဲ ထည့်နိုင်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ပြိုင်ဘက်ရဲ့ Show ကို မေ မကျော်နိုင်ဘူး။ မေက ညာအစွန်းက ကတ်တစ်ကတ်ယူပြီး မျက်နှာဘက်ရွေးတယ်။ လက်ထဲက မူလကတ်တွေ မရွှေ့ဘဲ အသစ်ကို အဆင်ပြေတဲ့ကြားထဲ ထည့်နိုင်တယ်။",
+  "relatedCardIds": [
+    "dual"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

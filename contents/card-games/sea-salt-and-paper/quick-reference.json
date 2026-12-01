@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကတ်အတွဲလှလှ ရလာပြီ။ အခု Stop လုပ်မလား၊ ကျန်သူတွေကို တစ်လှည့်ထပ်ပေးပြီး Last Chance နဲ့ အမှတ်ပိုယူမလား။ ကိုယ့်လက်တန်ဖိုးကို အခြားသူတွေနဲ့ ခန့်မှန်းရတဲ့ ပွဲပါ။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကစားကတ်တွေ မွှေပြီး အပေါ်ဆုံးနှစ်ကတ်ကို တစ်ကတ်စီ ဖွင့်ကာ Discard ပုံနှစ်ပုံ လုပ်ပါ။ အားလုံး လက်ဗလာနဲ့ စပြီး ပထမလူ ကျပန်းရွေးပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Deck မှ နှစ်ကတ်ဆွဲ တစ်ကတ်ယူ တစ်ကတ်ပယ်ပါ၊ သို့မဟုတ် Discard ပုံတစ်ပုံရဲ့ ထိပ်ကတ်ကို ယူပါ။ ရှိရင် Duo အတွဲလုပ်ပြီး Effect သုံးပါ။ လက်နဲ့ ချထားပြီးသားကတ် ပေါင်း ၇ မှတ်အထက်ရောက်မှ Stop သို့မဟုတ် Last Chance ကြေညာနိုင်တယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Stop starts at seven",
+      "keywords": [
+        "stop",
+        "last",
+        "chance",
+        "seven"
+      ],
+      "summaryMm": "လက်ထဲနဲ့ စားပွဲပေါ်က ကတ်တွေ ပေါင်းပြီး ၇ မှတ်ရှိမှ အချီရပ်နိုင်တယ်။",
+      "category": "special",
+      "sourceRef": "End of the Round",
+      "relatedCardIds": [
+        "collection"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

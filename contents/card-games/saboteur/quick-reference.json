@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ရွှေဆီ လမ်းဖောက်နေတဲ့ လူတွေကြားမှာ လမ်းပိတ်ချင်သူတွေ ပါနေတယ်။ ကတ်ချပြီး လမ်းဆက်နိုင်သလို လုပ်ဖော်ကိုင်ဖက်ကို ကူညီတာ၊ တားတာလည်း လုပ်နိုင်တယ်။ သုံးချီပြီး ရွှေအများဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Start ကတ်ချပြီး ကြားမှာ ကတ်ခုနစ်ကတ်စာ နေရာချန်ပြီး Goal သုံးကတ်ကို မှောက်ထားပါ။ တစ်ကတ်မှာပဲ ရွှေပါတယ်။ လူအရေအတွက်အလိုက် Role တွေ ရွေးမွှေပြီး တစ်ယောက်တစ်ကတ်စီ ဝေကာ ပိုတဲ့ Role ကို မှောက်ဖယ်ပါ။ လက်ကတ်ကို လူ ၃–၅ ယောက်မှာ ၆၊ ၆–၇ ယောက်မှာ ၅၊ ၈–၁၀ ယောက်မှာ ၄ ကတ်စီ ဝေပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အလှည့်မှာ Path ကတ်နဲ့ လမ်းဆက်တာ၊ Action ကတ်သုံးတာ သို့မဟုတ် လက်ကတ်တစ်ကတ် မှောက်ပယ်ပြီး Pass လုပ်တာထဲက တစ်ခုလုပ်ပါ။ Path ကတ်က Start နဲ့ အဆက်မပြတ်တဲ့ လမ်း ရှိရမယ်။ ဘေးကပ်နေတဲ့ လမ်းအစွန်းတွေ ကိုက်ရမယ်။ ပြီးရင် Deck ရှိသေးရင် တစ်ကတ်ဆွဲပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Repair a tool",
+      "keywords": [
+        "repair",
+        "tool",
+        "path"
+      ],
+      "summaryMm": "ကိုက်တဲ့ Repair ကတ်နဲ့ ပျက်နေတဲ့ Tool ကို ဖယ်နိုင်တယ်။ Path ချဖို့ တခြားပျက်နေတဲ့ Tool မကျန်ရဘူး။",
+      "category": "special",
+      "sourceRef": "Action Cards",
+      "relatedCardIds": [
+        "repair",
+        "broken-tool"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

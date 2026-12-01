@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "နံပါတ်က ချရမယ့် တန်းသတ်မှတ်ပြီး Bullhead ပုံတွေက ယူမိရင် ဒဏ်မှတ်ဖြစ်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

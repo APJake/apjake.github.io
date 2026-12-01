@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ပြိုင်ဘက်မှာ Outpost ရှိတယ်။ Authority ကို တိုက်ရိုက်ထိလို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ Outpost အရင်ဖယ်ပါ။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ Outpost က အပိုကတ်သက်သက်ပါ။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Outpost က Authority နဲ့ အခြား Base တွေကို ကာကွယ်ပေးတယ်။",
+      "relatedCardIds": [
+        "outpost",
+        "ship"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

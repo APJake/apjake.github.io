@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "နောက်ဆုံးချထားတဲ့ Draw ကတ်က +6 ပါ။ +4 နဲ့ ဆက်တင်လို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ +6 သို့မဟုတ် +10 လိုတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ မည်သည့် Draw ကတ်မဆို တင်လို့ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ထပ်ချမယ့်ကတ်ကို စုငွေနဲ့ မတိုင်းဘဲ နောက်ဆုံး Draw ကတ်တန်ဖိုးနဲ့ တိုင်းတယ်။",
+      "relatedCardIds": [
+        "draw"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

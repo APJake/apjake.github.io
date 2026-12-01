@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "Trick များများယူတာတင် အမှတ်မရဘူး။ ဒီအချီမှာ ဘယ်နှ Trick ရမလဲ ကြိုပြောပြီး အတိအကျ ဖြစ်အောင် ကစားရတယ်။ ဆယ်ချီပြီး စုစုပေါင်းအမှတ် အများဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကတ်မွှေပြီး ပထမအချီမှာ တစ်ယောက် တစ်ကတ်၊ ဒုတိယအချီမှာ နှစ်ကတ် စသဖြင့် ဆယ်ချီအထိ တိုးဝေပါ။ အားလုံး ကိုယ်ရမယ်လို့ထင်တဲ့ Trick အရေအတွက်ကို တစ်ပြိုင်နက် Bid လုပ်ပါ။ အခြေခံပွဲအတွက် အပို Pirate abilities နဲ့ ပင်လယ်သတ္တဝါ variants ကို rulebook အတိုင်း ဖယ်ထားပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "ပုံမှန် နံပါတ်ကတ်ကို အရောင်လိုက်ချပါ။ Special ကတ်တွေမှာ ခြွင်းချက်ရှိတယ်။ Special မပါရင် အမည်းရောင် အမြင့်ဆုံးက နိုင်ပြီး အမည်းမပါရင် စဖွင့်တဲ့အရောင်ရဲ့ အမြင့်ဆုံးက နိုင်တယ်။ Trick နိုင်သူက နောက် Trick စတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Exact bid",
+      "keywords": [
+        "bid",
+        "tricks",
+        "scoring",
+        "exact"
+      ],
+      "summaryMm": "Bid ၂ လုပ်ပြီး Trick ၃ ခုရရင် တစ်ခုလွဲလို့ အခြေခံအမှတ် −၁၀ ဖြစ်တယ်။",
+      "category": "special",
+      "sourceRef": "Scoring",
+      "relatedCardIds": [
+        "mermaid",
+        "king"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

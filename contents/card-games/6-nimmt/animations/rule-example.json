@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "The sixth card stays",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ ရွေးထားသောကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "တန်းသစ်",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ကိုက်တဲ့တန်းမှာ ကတ်ငါးကတ် ပြည့်နေတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေ့ကတ်က အဲဒီတန်းရဲ့ ခြောက်ကတ်မြောက် ဖြစ်မယ်။",
+        "after": "အရင်ငါးကတ်ကို ဒဏ်ပုံထဲယူပြီး မေ့ကတ်ပဲ တန်းသစ်မှာ ကျန်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ကိုက်တဲ့တန်းမှာ ကတ်ငါးကတ် ပြည့်နေတယ်။ မေ့ကတ်က အဲဒီတန်းရဲ့ ခြောက်ကတ်မြောက် ဖြစ်မယ်။ အရင်ငါးကတ်ကို ဒဏ်ပုံထဲယူပြီး မေ့ကတ်ပဲ တန်းသစ်မှာ ကျန်တယ်။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

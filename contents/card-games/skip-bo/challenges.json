@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Building ပုံအသစ်ကို ၅ နဲ့ စလို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ ၁ သို့မဟုတ် Wild နဲ့ စရတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ ပုံလွတ်နေသရွေ့ ကြိုက်ရာနဲ့ စလို့ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Building ပုံတိုင်းက ၁ ကနေ အစဉ်တက်ရတယ်။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

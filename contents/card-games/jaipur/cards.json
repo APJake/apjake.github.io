@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "goods",
+      "name": "Goods",
+      "categoryId": "deck",
+      "descriptionMm": "Market ကနေ ယူနိုင်၊ လဲနိုင်ပြီး အမျိုးအစားတူတွေကို Rupee အတွက် ရောင်းနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "camel",
+      "name": "Camel",
+      "categoryId": "deck",
+      "descriptionMm": "Herd ထဲထားပြီး Market လဲလှယ်ရာမှာ သုံးနိုင်တယ်။ Camel မရောင်းရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

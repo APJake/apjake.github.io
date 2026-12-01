@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "saboteur",
+  "title": "Saboteur",
+  "descriptionMm": "ရွှေဆီ လမ်းဖောက်နေတဲ့ လူတွေကြားမှာ လမ်းပိတ်ချင်သူတွေ ပါနေတယ်။ ကတ်ချပြီး လမ်းဆက်နိုင်သလို လုပ်ဖော်ကိုင်ဖက်ကို ကူညီတာ၊ တားတာလည်း လုပ်နိုင်တယ်။ သုံးချီပြီး ရွှေအများဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 3,
+    "max": 10
+  },
+  "duration": {
+    "min": 30,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "AMIGO original base game",
+    "url": "https://blog.amigo-spiele.de/content/ap/rule/04900-GB-AmigoRule.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

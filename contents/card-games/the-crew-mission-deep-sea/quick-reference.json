@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "Trick တစ်ခါ နိုင်တာနဲ့ အဖွဲ့နိုင်ပြီ မဟုတ်သေးဘူး။ Mission က တောင်းတဲ့ Trick ရလဒ်တွေကို လူမှန်နဲ့ ပြည့်အောင် လုပ်ရတယ်။ ကိုယ့်လက်ကတ်တွေကို အကုန်ပြောလို့ မရတာက စိန်ခေါ်မှုပါ။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Logbook က Mission ရွေးပြီး လက်ကတ်တွေဝေပါ။ Submarine ၄ ကိုင်ထားသူ Commander ဖြစ်တယ်။ Mission နှင့် လူအရေအတွက်အတွက် သတ်မှတ်ထားတဲ့ Task difficulty ကို ဖြည့်ပြီး Commander ကစ Task ရွေးပါ။ လူနှစ်ယောက်ပွဲမှာ JARVIS စည်းမျဉ်းကို သုံးပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Trick တစ်ခုကို ကတ်တစ်ကတ်နဲ့ စတယ်။ အဲဒီအရောင်ရှိသူ လိုက်ရတယ်။ မရှိမှ တခြားအရောင် သို့မဟုတ် Submarine ချနိုင်တယ်။ Submarine နဲ့ စဖွင့်ရင် Submarine ရှိသူ လိုက်ရတယ်။ အမြင့်ဆုံး Submarine က Trick နိုင်ပြီး မပါရင် စဖွင့်တဲ့အရောင်ထဲက အမြင့်ဆုံးက နိုင်တယ်။ Trick နိုင်သူက နောက် Trick စတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Follow the lead suit",
+      "keywords": [
+        "trick",
+        "follow",
+        "suit",
+        "submarine"
+      ],
+      "summaryMm": "စဖွင့်တဲ့အရောင် ကိုယ့်မှာ ရှိသေးရင် အဲဒီအရောင်ကို ချရတယ်။",
+      "category": "special",
+      "sourceRef": "Trick-Taking Game",
+      "relatedCardIds": [
+        "suit"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

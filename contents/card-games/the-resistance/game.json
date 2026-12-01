@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-resistance",
+  "title": "The Resistance",
+  "descriptionMm": "စစ်ဆင်ရေးအဖွဲ့ထဲ သူလျှိုပါနေလား။ Leader ရွေးတဲ့ အဖွဲ့ကို လူတိုင်း မဲပေးပြီး ရွေးခံရသူတွေက Mission ရလဒ်ကို လျှို့ဝှက်ဆုံးဖြတ်တယ်။ သုံး Mission အရင်နိုင်တဲ့ဘက် ပွဲနိုင်တယ်။",
+  "players": {
+    "min": 5,
+    "max": 10
+  },
+  "duration": {
+    "min": 30,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Indie Boards & Cards base game",
+    "url": "https://indieboardsandcards.com/our-games/the-resistance/"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

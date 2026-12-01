@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "လူရှစ်ယောက်ပွဲမှာ စတုတ္ထ Mission က Fail တစ်ကတ် ရတယ်။ ရလဒ် ဘာလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "Mission အောင်တယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "Mission ကျတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဒီအထူး Mission မှာ Fail နှစ်ကတ်ပြည့်မှ ကျတယ်။",
+      "relatedCardIds": [
+        "fail",
+        "success"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

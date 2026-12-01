@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "The seventh number",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Draw Pile",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ ဖွင့်ကတ်တန်း",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေ့ရှေ့မှာ မတူတဲ့ နံပါတ် ခြောက်မျိုး ရှိနေပြီ။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "နောက်ထပ် Hit လုပ်လိုက်တော့ မရှိသေးတဲ့ နံပါတ် ထွက်တယ်။",
+        "after": "ခုနစ်မျိုးပြည့်လို့ အချီရပ်ပြီး မေ ၁၅ မှတ် အပိုရတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေ့ရှေ့မှာ မတူတဲ့ နံပါတ် ခြောက်မျိုး ရှိနေပြီ။ နောက်ထပ် Hit လုပ်လိုက်တော့ မရှိသေးတဲ့ နံပါတ် ထွက်တယ်။ ခုနစ်မျိုးပြည့်လို့ အချီရပ်ပြီး မေ ၁၅ မှတ် အပိုရတယ်။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

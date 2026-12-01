@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "sets",
+      "labelMm": "အစုလိုက် အမှတ်ပေးကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "duo",
+      "name": "Duo",
+      "categoryId": "action",
+      "descriptionMm": "ကိုက်ညီတဲ့ နှစ်ကတ်ကို ဖွင့်ချပြီး သတ်မှတ်ထားတဲ့ Effect သုံးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "collection",
+      "name": "Collector",
+      "categoryId": "sets",
+      "descriptionMm": "သတ်မှတ်ထားတဲ့ အမျိုးအစားကို ပိုစုရင် ပိုမှတ်ရနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "categoryId": "special",
+      "descriptionMm": "အရောင်အလိုက် အမှတ်ရပြီး Mermaid လေးကတ်နဲ့ ချက်ချင်း အနိုင်ယူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

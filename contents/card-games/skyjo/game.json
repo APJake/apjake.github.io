@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "skyjo",
+  "title": "SKYJO",
+  "descriptionMm": "ကိုယ့်ရှေ့က မှောက်ကတ်တွေထဲ ၁၂ ပုန်းနေမလား၊ −၂ ပုန်းနေမလား။ ကတ်လဲပြီး တန်ဖိုးနည်းအောင်လုပ်ပါ။ ပွဲဆုံးမှာ အမှတ်အနည်းဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "duration": {
+    "min": 30,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Magilano original SKYJO",
+    "url": "https://www.skyjo.info/rules/pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

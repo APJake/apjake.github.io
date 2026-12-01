@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကတ်နောက်တစ်ကတ်ယူရင် အမှတ်ပိုရနိုင်တယ်။ ဒါပေမယ့် ရှိပြီးသား နံပါတ် ထပ်ထွက်ရင် ဒီအချီရမှတ်အားလုံး ဆုံးနိုင်တယ်။ မတူတဲ့ နံပါတ်ခုနစ်ကတ် ဆက်တိုက် ရရဲလား။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Deck ကို မွှေပြီး Dealer ရွေးပါ။ အလယ်မှာ ကတ်ဆွဲပုံနဲ့ ပယ်ပုံထားပြီး လူတိုင်းရှေ့မှာ ဖွင့်ကတ် စုဖို့နေရာ ချန်ပါ။ စည်းမျဉ်းအတိုင်း တစ်ယောက်တစ်ကတ်စီ ပထမ Deal လုပ်ပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အလှည့်ရောက်တဲ့ Active Player က Hit နဲ့ ကတ်တစ်ကတ် ထပ်ယူမလား၊ Stay နဲ့ အခုရမှတ်ကို သိမ်းမလား ရွေးပါ။ နံပါတ်တူ ထပ်ရရင် ပုံမှန် Bust ဖြစ်ပြီး အချီအတွက် သုညရတယ်။ Action ကတ်ထွက်ရင် ရွေးထားတဲ့ Active Player အပေါ် စည်းမျဉ်းအတိုင်း ဖြေရှင်းပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Seven distinct numbers",
+      "keywords": [
+        "flip",
+        "seven",
+        "bonus",
+        "duplicate"
+      ],
+      "summaryMm": "မတူတဲ့ နံပါတ်ကတ် ခုနစ်ကတ် ရရင် အချီပြီးပြီး ၁၅ မှတ် ထပ်ရတယ်။",
+      "category": "special",
+      "sourceRef": "Flip 7",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-crew-mission-deep-sea",
+  "title": "The Crew: Mission Deep Sea",
+  "descriptionMm": "Trick တစ်ခါ နိုင်တာနဲ့ အဖွဲ့နိုင်ပြီ မဟုတ်သေးဘူး။ Mission က တောင်းတဲ့ Trick ရလဒ်တွေကို လူမှန်နဲ့ ပြည့်အောင် လုပ်ရတယ်။ ကိုယ့်လက်ကတ်တွေကို အကုန်ပြောလို့ မရတာက စိန်ခေါ်မှုပါ။",
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "duration": {
+    "min": 20,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "KOSMOS Mission Deep Sea",
+    "url": "https://www.thamesandkosmos.co.uk/wp-content/uploads/2021/02/691869_Crew_Deep-Sea_Manual.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

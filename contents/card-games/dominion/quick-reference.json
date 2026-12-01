@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကစားသူတိုင်း Deck သေးသေးလေးနဲ့ စပြီး ကိုယ်ဝယ်တဲ့ကတ်တွေကြောင့် Deck တစ်ခုစီ ကွဲသွားမယ်။ ပွဲအဆုံးမှာ ငွေအများဆုံးသူအစား Victory Point အများဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Copper ၇၊ Estate ၃ ကတ်စီနဲ့ ကိုယ်ပိုင် Deck မွှေပြီး ၅ ကတ်ဆွဲပါ။ အလယ်မှာ Treasure၊ Victory၊ Curse နဲ့ Kingdom အမျိုးအစား ၁၀ ခုကို Supply အဖြစ် ခင်းပါ။ ပထမပွဲမှာ Second Edition စာအုပ်ရဲ့ First Game စာရင်းနဲ့ လူအရေအတွက်အလိုက် Victory/Curse ပုံအရွယ်အစားကို သုံးပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Action အဆင့်မှာ ပုံမှန် Action တစ်ကတ် ချနိုင်တယ်။ Buy အဆင့်မှာ Treasure ထုတ်ပြီး ပုံမှန် တစ်ကတ်ဝယ်ပါ။ ဝယ်ထားတဲ့ကတ်ကို ပုံမှန် Discard ထဲ ချက်ချင်းထည့်ပါ။ Cleanup မှာ ချထားတဲ့ကတ်နဲ့ လက်ကျန်ကို ပယ်ပြီး ငါးကတ်ဆွဲပါ။ ဆွဲစရာမလောက်မှ Discard ကို မွှေပြီး Deck လုပ်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Where purchases go",
+      "keywords": [
+        "buy",
+        "discard",
+        "supply"
+      ],
+      "summaryMm": "ပုံမှန် ဝယ်ပြီးသားကတ်ကို လက်ထဲမထည့်ဘဲ ကိုယ့် Discard ထဲ ထည့်ပါ။",
+      "category": "special",
+      "sourceRef": "Buy Phase",
+      "relatedCardIds": [
+        "province"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

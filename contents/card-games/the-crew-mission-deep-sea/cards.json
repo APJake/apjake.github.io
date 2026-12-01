@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "suit",
+      "name": "Suit Card",
+      "categoryId": "deck",
+      "descriptionMm": "Trick စတဲ့ အရောင်ကို ကိုယ့်လက်မှာ ရှိရင် လိုက်ရတယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "blue-eight",
+          "name": "Blue 8"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "submarine",
+      "name": "Submarine",
+      "categoryId": "deck",
+      "descriptionMm": "Trump အဖြစ် သုံးတယ်။ Submarine အများကြီးချထားရင် အမြင့်ဆုံးက နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "task",
+      "name": "Task Card",
+      "categoryId": "action",
+      "descriptionMm": "ဘယ်သူက ဘာရလဒ်ရဖို့ လိုသလဲဆိုတာ သတ်မှတ်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

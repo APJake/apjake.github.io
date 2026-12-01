@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Hit after laying your Phase",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "number",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "seven"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ရဲရဲ့ ဖွင့်ထားသော Set",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက ဒီအချီရဲ့ ကိုယ်ပိုင် Phase ကို ချပြီးပြီ။ ရဲ့ Set မှာ ၇ တွေရှိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက လက်ထဲက ၇ ကို ရဲ့ Set ပေါ် ဆက်တယ်။",
+        "after": "မေ့လက်ထဲ ကတ်တစ်ကတ်လျော့သွားတယ်။ ဒါက အဆင့်အသစ်တစ်ခု ပြီးသွားတာ မဟုတ်ဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက ဒီအချီရဲ့ ကိုယ်ပိုင် Phase ကို ချပြီးပြီ။ ရဲ့ Set မှာ ၇ တွေရှိတယ်။ မေက လက်ထဲက ၇ ကို ရဲ့ Set ပေါ် ဆက်တယ်။ မေ့လက်ထဲ ကတ်တစ်ကတ်လျော့သွားတယ်။ ဒါက အဆင့်အသစ်တစ်ခု ပြီးသွားတာ မဟုတ်ဘူး။",
+  "relatedCardIds": [
+    "number"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

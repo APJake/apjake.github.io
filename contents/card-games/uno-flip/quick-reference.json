@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "အပြာကတ်တစ်ကတ် လက်ထဲမှာ အဆင်သင့်ကိုင်ထားတုန်း တစ်ယောက်က Flip ချလိုက်တယ်။ အားလုံး ဒုတိယမျက်နှာဘက် ပြောင်းရလို့ ကိုယ့်လက်ကတ်အစီအစဉ်လည်း ပြောင်းသွားတယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကတ်မျက်နှာတွေကို တစ်ဘက်တည်းဖြစ်အောင် စုပြီး မွှေပါ။ တစ်ယောက် ခုနစ်ကတ်ဝေပါ။ ကိုင်ထားတဲ့ Light Side ကို ကိုယ်တိုင်မြင်အောင် ထားပြီး အလယ်က Draw Pile မှ ထိပ်ကတ် ဖွင့်ပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "လက်ရှိမျက်နှာဘက်ရဲ့ အရောင်၊ နံပါတ် သို့မဟုတ် သင်္ကေတကို ကိုက်အောင် တစ်ကတ်ချပါ။ မချရင် တစ်ကတ်ဆွဲပြီး ကိုက်တဲ့ ဆွဲကတ်ကို ချနိုင်တယ်။ Flip ချရင် လူတိုင်းရဲ့လက်၊ Draw Pile နဲ့ Discard Pile တစ်ပုံလုံးကို လှန်ပါ။ နောက်သူက Discard ရဲ့ အခုမြင်ရတဲ့ ထိပ်ကတ်ကို ဆက်ကစားတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Which piles flip",
+      "keywords": [
+        "flip",
+        "hand",
+        "draw",
+        "discard"
+      ],
+      "summaryMm": "Flip ချရင် လက်ကတ်တွေနဲ့ Draw/Discard ပုံနှစ်ပုံလုံး လှန်တယ်။",
+      "category": "special",
+      "sourceRef": "Flip Card",
+      "relatedCardIds": [
+        "flip"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

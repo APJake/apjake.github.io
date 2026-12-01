@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Bid ၂ လုပ်ပြီး Trick ၃ ခုရတယ်။ အခြေခံအမှတ် ဘယ်လောက်လဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "−၁၀။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "၆၀။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Trick များတာက အကျိုးမပေးဘူး။ Bid နဲ့ တစ်ခုကွာလို့ ၁၀ နုတ်တယ်။",
+      "relatedCardIds": [
+        "mermaid",
+        "king"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

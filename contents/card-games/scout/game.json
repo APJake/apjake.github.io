@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "scout",
+  "title": "SCOUT",
+  "descriptionMm": "လက်ထဲမှာ ၄၊ ၅၊ ၆ ဘေးချင်းကပ်နေတာကို သတိထားပါ။ ကတ်တွေကို ပြန်စီခွင့်မရှိလို့ ဘယ်ကတ်ကို ဘယ်ကြားထည့်မလဲဆိုတာက အရေးကြီးတယ်။",
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "duration": {
+    "min": 15,
+    "max": 20
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Oink Games standard edition",
+    "url": "https://oinkgames.com/en/games/analog/scout/"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

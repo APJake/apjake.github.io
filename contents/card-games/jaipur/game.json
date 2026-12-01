@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "jaipur",
+  "title": "Jaipur",
+  "descriptionMm": "Market ထဲက စျေးကြီးပစ္စည်းကို အခုယူမလား၊ အစုလိုက်ရောင်းဖို့ ခဏစောင့်မလား။ တစ်ချီချင်း Rupee စုပြီး Seal နှစ်ခုရသူက ပွဲနိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 2
+  },
+  "duration": {
+    "min": 30,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Space Cowboys 2019 edition",
+    "url": "https://www.spacecowboys-games.com/game/jaipur/"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "tokens",
+      "labelMm": "Token များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "dual",
+      "name": "Dual-number card",
+      "categoryId": "deck",
+      "descriptionMm": "လက်ထဲထားတဲ့ မျက်နှာဘက်က အပေါ်နံပါတ်ကိုပဲ ကစားနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "scout-token",
+      "name": "Scout & Show Token",
+      "categoryId": "tokens",
+      "descriptionMm": "တစ်လှည့်ထဲမှာ Scout ပြီး Show လုပ်ဖို့ တစ်ချီတစ်ကြိမ် သုံးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Keep one and discard one",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "collection",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Deck မှ ရွေးထားသောကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "မေရဲ့ လက်ကတ်",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက Discard ထိပ်ကတ်အစား Deck ထဲက နှစ်ကတ်ကို ရွေးဆွဲတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        }
+      ],
+      "narration": {
+        "before": "ရွေးထားတဲ့ Collector ကတ်ကို လက်ထဲ ထည့်တယ်။",
+        "after": "ဒုတိယကတ်ကို သတ်မှတ်ထားတဲ့ Discard ပုံပေါ် ဖွင့်ထားရမယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက Discard ထိပ်ကတ်အစား Deck ထဲက နှစ်ကတ်ကို ရွေးဆွဲတယ်။ ရွေးထားတဲ့ Collector ကတ်ကို လက်ထဲ ထည့်တယ်။ ဒုတိယကတ်ကို သတ်မှတ်ထားတဲ့ Discard ပုံပေါ် ဖွင့်ထားရမယ်။",
+  "relatedCardIds": [
+    "collection"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

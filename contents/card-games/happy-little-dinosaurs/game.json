@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "happy-little-dinosaurs",
+  "title": "Happy Little Dinosaurs",
+  "descriptionMm": "အချီတိုင်း Disaster တစ်ခု ဖွင့်လာမယ်။ Point ကတ်ကောင်းရင် Escape Route မှာ ရှေ့တိုးနိုင်ပေမယ့် အမှတ်အနည်းဆုံးဆို Disaster လက်ခံရမယ်။ ၅၀ မှတ်အရင်ရသူ သို့မဟုတ် နောက်ဆုံးကျန်သူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "duration": {
+    "min": 30,
+    "max": 60
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Unstable Games base game rules v5",
+    "url": "https://www.unstablegameswiki.com/images/3/31/Happy_Little_Dinosaurs-Rules_v5.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

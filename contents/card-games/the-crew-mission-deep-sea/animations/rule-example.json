@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Follow the lead color",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "suit",
+        "faceUp": false,
+        "visibleTo": [],
+        "variantId": "blue-eight"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "ရဲရဲ့ လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "လက်ရှိ Trick",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက အပြာ ၅ နဲ့ စဖွင့်တယ်။ ရဲမှာ အပြာ ၈ ရှိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ရဲက အရောင်လိုက်ပြီး အပြာ ၈ ချတယ်။",
+        "after": "နောက်ထပ် အပြာအမြင့် သို့မဟုတ် Submarine မပါရင် ရဲက ဒီ Trick ရမယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက အပြာ ၅ နဲ့ စဖွင့်တယ်။ ရဲမှာ အပြာ ၈ ရှိတယ်။ ရဲက အရောင်လိုက်ပြီး အပြာ ၈ ချတယ်။ နောက်ထပ် အပြာအမြင့် သို့မဟုတ် Submarine မပါရင် ရဲက ဒီ Trick ရမယ်။",
+  "relatedCardIds": [
+    "suit"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

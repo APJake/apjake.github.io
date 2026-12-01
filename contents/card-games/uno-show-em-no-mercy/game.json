@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "uno-show-em-no-mercy",
+  "title": "UNO Show ’Em No Mercy",
+  "descriptionMm": "လက်ကတ်ကုန်ရင် အနိုင်ရသလို Mercy Rule နဲ့ ကျန်သူအားလုံး ထွက်သွားရင်လည်း အနိုင်ရတယ်။ Draw ကတ်တွေ အဆင့်ဆင့်ပေါင်းတင်လို့ လက်ထဲကတ် အလွန်မြန်မြန် တိုးလာနိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 15,
+    "max": 45
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Mattel HVW18",
+    "url": "https://service.mattel.com/instruction_sheets/HVW18-Eng.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

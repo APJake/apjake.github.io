@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "အချီအရင်ပြီးသူက ၁၀ မှတ်ရပြီး တခြားသူလည်း ၁၀ ရတယ်။ အရင်ပြီးသူရဲ့အမှတ် ဘယ်လောက်လဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "၂၀ မှတ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "၁၀ မှတ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "သီးသန့် အနည်းဆုံးမဟုတ်လို့ အပေါင်းဖြစ်တဲ့ ၁၀ မှတ် နှစ်ဆဖြစ်တယ်။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

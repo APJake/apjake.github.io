@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "သင်္ဘောအသစ် ဝယ်ဖို့ Trade စုမလား၊ အခုရှိတဲ့ Combat နဲ့ တစ်ဖက်ကို ဖိမလား။ နှစ်ယောက်စလုံး Authority ၅၀ နဲ့ စပြီး ပြိုင်ဘက်ရဲ့ Authority ကို သုညအထိ အရင်ချနိုင်သူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "တစ်ယောက် Scout ရှစ်ကတ်၊ Viper နှစ်ကတ်နဲ့ Deck မွှေပါ။ အလယ်မှာ Explorer ပုံ၊ ကျပန်း Trade Deck နဲ့ ဖွင့်ကတ်ငါးကတ်ပါတဲ့ Trade Row ထားပါ။ ပထမလူ သုံးကတ်၊ ဒုတိယလူ ငါးကတ်ဆွဲပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "လက်ထဲက Ship နဲ့ Base ကတ်တွေကို ချပြီး Trade၊ Combat နဲ့ အခြား Effect တွေ သုံးပါ။ Trade နဲ့ Trade Row မှ ကတ်ဝယ်လိုက်ရင် ပုံမှန် ကိုယ့် Discard ထဲထည့်ပြီး Row ကို ပြန်ဖြည့်ပါ။ Combat နဲ့ ပြိုင်ဘက် Base ဖယ်တာ သို့မဟုတ် Authority လျှော့တာ လုပ်နိုင်တယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Outpost protection",
+      "keywords": [
+        "outpost",
+        "base",
+        "combat",
+        "authority"
+      ],
+      "summaryMm": "Outpost ရှိရင် Combat နဲ့ ပြိုင်ဘက် Authority သို့မဟုတ် သာမန် Base ကို မထိနိုင်သေးဘူး။",
+      "category": "special",
+      "sourceRef": "Combat and Bases",
+      "relatedCardIds": [
+        "outpost",
+        "ship"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

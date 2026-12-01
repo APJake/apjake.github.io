@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "action",
+      "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "equipment",
+      "labelMm": "ပစ္စည်းကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ship",
+      "name": "Ship",
+      "categoryId": "action",
+      "descriptionMm": "အလှည့်တစ်လှည့် အကျိုးသက်ရောက်ပြီး အဆုံးမှာ Discard ထဲပြန်ရောက်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "base",
+      "name": "Base",
+      "categoryId": "equipment",
+      "descriptionMm": "ဖျက်မခံရမချင်း စားပွဲပေါ် ဆက်ရှိနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "outpost",
+      "name": "Outpost",
+      "categoryId": "equipment",
+      "descriptionMm": "တစ်ဖက်က Authority သို့မဟုတ် အခြား Base ကို မထိခင် ဒီ Base ကို ဖယ်ရမယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "ship"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

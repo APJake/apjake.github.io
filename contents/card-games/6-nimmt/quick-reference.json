@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကတ်မြင့်မြင့်ချတာက ကောင်းမယ်ထင်ပေမယ့် တန်းတစ်တန်းရဲ့ ခြောက်ကတ်မြောက် ဖြစ်သွားရင် အရင်ငါးကတ်ကို ကိုယ်ပဲ ယူရတယ်။ ရှောင်ရမှာက ကတ်အရေအတွက်ထက် Bullhead ဒဏ်မှတ်တွေပါ။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "နံပါတ် ၁ မှ ၁၀၄ ပါတဲ့ Deck မွှေ၊ တစ်ယောက် ၁၀ ကတ်စီဝေပြီး အလယ်မှာ ဖွင့်ကတ် လေးကတ်ကို တန်းလေးတန်းအဖြစ် ချပါ။ ကျန် Deck ကို အချီအတွက် ဖယ်ထားပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အားလုံး ကတ်တစ်ကတ် မှောက်ရွေးပြီး တစ်ပြိုင်နက် လှန်ပါ။ အနည်းဆုံးနံပါတ်က စပြီး တစ်ကတ်စီ ဖြေရှင်းပါ။ ကိုယ့်နံပါတ်ထက်ငယ်ပြီး အနီးဆုံးဖြစ်တဲ့ ထိပ်နံပါတ်နဲ့ တန်းကို ဆက်ပါ။ တန်းအားလုံးထက် နိမ့်ရင် တန်းတစ်တန်းရွေးယူပြီး ကိုယ့်ကတ်နဲ့ အစားထိုးပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "The sixth card",
+      "keywords": [
+        "sixth",
+        "row",
+        "take",
+        "bullheads"
+      ],
+      "summaryMm": "ခြောက်ကတ်မြောက် ချသူက အရင်ငါးကတ်ကို ယူပြီး ကိုယ်ချတဲ့ကတ်ကို တန်းသစ်အဖြစ် ထားတယ်။",
+      "category": "special",
+      "sourceRef": "Rule 3: Full Row",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

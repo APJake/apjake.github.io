@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Market မှာ Camel နှစ်ကတ်ရှိလို့ Camel ယူမယ်။ တစ်ကတ်ပဲ ယူလို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ ရှိသမျှ Camel အားလုံးယူရတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ ကြိုက်သလောက် ယူနိုင်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Camel အားလုံးယူတဲ့ လုပ်ဆောင်ချက်ကို ရွေးထားတာပါ။",
+      "relatedCardIds": [
+        "camel"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

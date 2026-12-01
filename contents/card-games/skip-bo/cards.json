@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "deck",
+      "labelMm": "ကစားကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number",
+      "name": "Number Card",
+      "categoryId": "deck",
+      "descriptionMm": "အလယ် Building ပုံတစ်ပုံမှာ ၁ ကနေ ၁၂ အထိ အစဉ်လိုက်ချပါ။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "seven",
+          "name": "7"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "wild",
+      "name": "Skip-Bo Wild",
+      "categoryId": "special",
+      "descriptionMm": "အလယ်ပုံမှာ နောက်လိုတဲ့ မည်သည့်နံပါတ်အဖြစ်မဆို သုံးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "မေ့ရဲ့ လက်နဲ့ စားပွဲကတ်ပေါင်း ၆ မှတ်ရှိတယ်။ Stop ကြေညာလို့ရလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မရသေးဘူး။ အနည်းဆုံး ၇ မှတ်လိုတယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ ၆ မှတ်ဆို အချီရပ်နိုင်တယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Stop နဲ့ Last Chance နှစ်မျိုးလုံးအတွက် ၇ မှတ်လိုတယ်။",
+      "relatedCardIds": [
+        "collection"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}
