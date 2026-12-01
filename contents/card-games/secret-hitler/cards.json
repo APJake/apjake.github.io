@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "roles",
+      "labelMm": "လျှို့ဝှက် Role"
+    },
+    {
+      "id": "elections",
+      "labelMm": "မဲပေးရန်"
+    },
+    {
+      "id": "policies",
+      "labelMm": "Policy"
+    }
+  ],
+  "cards": [
+    {
+      "id": "secret-role",
+      "name": "Secret Role",
+      "descriptionMm": "ကစားသူရဲ့ ကိုယ်ပိုင် role ကို ပြတယ်။ စစ်ဆေးတဲ့ အာဏာက Party Membership ကိုပဲ ကြည့်ခွင့်ပေးတယ်။",
+      "categoryId": "roles",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "ballot",
+      "name": "Ballot",
+      "descriptionMm": "Ja! သို့မဟုတ် Nein ကို တစ်ပြိုင်နက် ဖွင့်ပါ။ မဲတူရင် အစိုးရဖွဲ့မရဘူး။",
+      "categoryId": "elections",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "policy",
+      "name": "Policy",
+      "descriptionMm": "အတည်ပြုတဲ့ Policy ကို သက်ဆိုင်ရာ Track ပေါ် တင်ပါ။",
+      "categoryId": "policies",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "property",
+      "labelMm": "အိမ်ခြံမြေ"
+    },
+    {
+      "id": "bank",
+      "labelMm": "ဘဏ်ငွေ"
+    },
+    {
+      "id": "actions",
+      "labelMm": "Action ကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "property",
+      "name": "Property",
+      "descriptionMm": "အရောင်တူ Set ဖွဲ့တယ်။ Set ပြည့်ဖို့ လိုတဲ့ ကတ်အရေအတွက်ကို ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "categoryId": "property",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "property-wild",
+      "name": "Property Wild",
+      "descriptionMm": "ကတ်မှာ ပြထားတဲ့ အရောင်တွေထဲမှ တစ်ရောင်အတွက်သာ တစ်ချိန်မှာ သုံးနိုင်တယ်။",
+      "categoryId": "property",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "money",
+      "name": "Money",
+      "descriptionMm": "Bank ထဲမှာ သိမ်းပြီး အခြားသူကို ပေးချေရာမှာ သုံးနိုင်တယ်။",
+      "categoryId": "bank",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "action",
+      "name": "Action",
+      "descriptionMm": "Rent တောင်းတာ၊ Property ပြောင်းတာ စတဲ့ အကျိုးသက်ရောက်မှုရှိတယ်။ Bank ထဲသွင်းရင် ငွေအဖြစ်ပဲ သုံးတယ်။",
+      "categoryId": "actions",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "deal-breaker",
+      "name": "Deal Breaker",
+      "descriptionMm": "ပြည့်ပြီးသား Property Set တစ်ခုလုံးကို ယူနိုင်တဲ့ Action ပါ။",
+      "categoryId": "actions",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

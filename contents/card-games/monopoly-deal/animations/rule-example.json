@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Pay with banked money",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "money",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ Bank",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "ရဲရဲ့ Bank",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ရဲက Rent ၂M တောင်းတယ်။ မေရဲ့ Bank မှာ ၃M ကတ်တစ်ကတ်ရှိတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက ၃M ကတ်ကို ပေးလိုက်တယ်။",
+        "after": "ရဲဆီရောက်တဲ့ ၃M ကတ်က Bank ထဲဝင်တယ်။ မေ အမ်းငွေ မရဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ရဲက Rent ၂M တောင်းတယ်။ မေရဲ့ Bank မှာ ၃M ကတ်တစ်ကတ်ရှိတယ်။ မေက ၃M ကတ်ကို ပေးလိုက်တယ်။ ရဲဆီရောက်တဲ့ ၃M ကတ်က Bank ထဲဝင်တယ်။ မေ အမ်းငွေ မရဘူး။",
+  "relatedCardIds": [
+    "money"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

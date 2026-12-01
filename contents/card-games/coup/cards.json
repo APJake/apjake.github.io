@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cards",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "duke",
+      "name": "Duke",
+      "descriptionMm": "Tax နဲ့ ငွေသုံးပြားယူနိုင်ပြီး Foreign Aid ကိုတားနိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "descriptionMm": "သုံးပြားပေးပြီး တစ်ယောက်ကို Influence တစ်ခုဆုံးစေတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "captain",
+      "name": "Captain",
+      "descriptionMm": "တစ်ယောက်ဆီမှ ငွေနှစ်ပြားအထိ ယူနိုင်ပြီး Steal ကို တားနိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "ambassador",
+      "name": "Ambassador",
+      "descriptionMm": "Court Deck မှ နှစ်ကတ်ယူ၍ မိမိမှာ ရှိသင့်တဲ့ ကတ်အရေအတွက်ကိုသာ ထားပါ။ Steal ကိုလည်း တားနိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "contessa",
+      "name": "Contessa",
+      "descriptionMm": "ကိုယ့်ကို ပစ်မှတ်ထားတဲ့ Assassination ကို တားနိုင်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

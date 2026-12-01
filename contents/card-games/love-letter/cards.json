@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "cards",
+      "labelMm": "ကစားကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "spy",
+      "name": "Spy",
+      "descriptionMm": "ချီပြီးချိန် အထိကျန်သူတွေထဲ Spy ချခဲ့သူ သို့မဟုတ် ပယ်ခဲ့သူ တစ်ဦးတည်းဖြစ်ရင် Favor တစ်ပြား အပိုရတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "guard",
+      "name": "Guard",
+      "descriptionMm": "အခြားသူရဲ့ လက်ကတ်ကို Guard မဟုတ်တဲ့ နာမည်နဲ့ ခန့်မှန်းပါ။ မှန်ရင် ထိုသူ ထွက်ရတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "descriptionMm": "ရွေးထားတဲ့ တစ်ဖက်လူရဲ့ လက်ကတ်ကို လျှို့ဝှက်ကြည့်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "baron",
+      "name": "Baron",
+      "descriptionMm": "လက်ကတ်တန်ဖိုး ချင်းယှဉ်ပါ။ နိမ့်သူ ထွက်ပြီး တူရင် နှစ်ယောက်လုံး ဆက်ကစားတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "handmaid",
+      "name": "Handmaid",
+      "descriptionMm": "ကိုယ့်နောက်အလှည့် မစခင် အခြားသူတွေရဲ့ effect တွေက ကိုယ့်ကို မရွေးနိုင်ဘူး။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "prince",
+      "name": "Prince",
+      "descriptionMm": "ကိုယ်တိုင်အပါအဝင် တစ်ယောက်ကို ရွေးပြီး သူ့လက်ကတ်ပယ်ကာ အသစ်ယူစေတယ်။ Princess ပယ်ရရင် ထွက်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "chancellor",
+      "name": "Chancellor",
+      "descriptionMm": "နှစ်ကတ်ထပ်ကြည့်၊ တစ်ကတ်ထားပြီး ကျန်နှစ်ကတ်ကို Deck အောက် မှောက်ပြန်ထည့်ပါ။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "king",
+      "name": "King",
+      "descriptionMm": "ရွေးထားသူနဲ့ လက်ကတ်ဖလှယ်တယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "countess",
+      "name": "Countess",
+      "descriptionMm": "King သို့မဟုတ် Prince နဲ့ တွဲနေချိန် ပုံမှန်အလှည့်ကတ်အဖြစ် မဖြစ်မနေ ချရတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "princess",
+      "name": "Princess",
+      "descriptionMm": "တန်ဖိုး ၉ ရှိပေမယ့် ချလိုက်ရင် သို့မဟုတ် ပယ်လိုက်ရင် တစ်ချီကနေ ချက်ချင်းထွက်ရတယ်။",
+      "categoryId": "cards",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

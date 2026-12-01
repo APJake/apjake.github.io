@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "numbers",
+      "labelMm": "နံပါတ်ကတ်"
+    },
+    {
+      "id": "actions",
+      "labelMm": "အလှည့်ပြောင်းကတ်"
+    },
+    {
+      "id": "wilds",
+      "labelMm": "အရောင်ရွေးကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "number-0",
+      "name": "0",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 0 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 0 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 0"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 0"
+        },
+        {
+          "id": "green",
+          "name": "Green 0"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 0"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-1",
+      "name": "1",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 1 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 1 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 1"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 1"
+        },
+        {
+          "id": "green",
+          "name": "Green 1"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 1"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-2",
+      "name": "2",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 2 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 2 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 2"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 2"
+        },
+        {
+          "id": "green",
+          "name": "Green 2"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 2"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-3",
+      "name": "3",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 3 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 3 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 3"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 3"
+        },
+        {
+          "id": "green",
+          "name": "Green 3"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 3"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-4",
+      "name": "4",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 4 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 4 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 4"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 4"
+        },
+        {
+          "id": "green",
+          "name": "Green 4"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 4"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-5",
+      "name": "5",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 5 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 5 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 5"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 5"
+        },
+        {
+          "id": "green",
+          "name": "Green 5"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 5"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-6",
+      "name": "6",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 6 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 6 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 6"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 6"
+        },
+        {
+          "id": "green",
+          "name": "Green 6"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 6"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-7",
+      "name": "7",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 7 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 7 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 7"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 7"
+        },
+        {
+          "id": "green",
+          "name": "Green 7"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 7"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-8",
+      "name": "8",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 8 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 8 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 8"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 8"
+        },
+        {
+          "id": "green",
+          "name": "Green 8"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 8"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "number-9",
+      "name": "9",
+      "categoryId": "numbers",
+      "descriptionMm": "အပေါ်ဆုံးကတ်၏ အရောင် သို့မဟုတ် နံပါတ် 9 နှင့် ကိုက်ညီလျှင် ချနိုင်သည်။ အမှတ်တွက်လျှင် 9 မှတ်။",
+      "tags": [
+        "number"
+      ],
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red 9"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow 9"
+        },
+        {
+          "id": "green",
+          "name": "Green 9"
+        },
+        {
+          "id": "blue",
+          "name": "Blue 9"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "draw-two",
+      "name": "Draw Two",
+      "descriptionMm": "နောက်လူ ကတ်နှစ်ကတ်ယူပြီး အလှည့်ပျက်သည်။ ကိုက်ညီသော အရောင် သို့မဟုတ် Draw Two ပေါ်တွင် ချနိုင်သည်။",
+      "categoryId": "actions",
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red Draw Two"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow Draw Two"
+        },
+        {
+          "id": "green",
+          "name": "Green Draw Two"
+        },
+        {
+          "id": "blue",
+          "name": "Blue Draw Two"
+        }
+      ],
+      "relatedCardIds": [
+        "wild-draw-four"
+      ],
+      "tags": [],
+      "exampleIds": []
+    },
+    {
+      "id": "reverse",
+      "name": "Reverse",
+      "descriptionMm": "ကစားသည့် ဦးတည်ချက် ပြောင်းသည်။ နှစ်ယောက်ပွဲတွင် Skip ကဲ့သို့ ဖြစ်သည်။",
+      "categoryId": "actions",
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red Reverse"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow Reverse"
+        },
+        {
+          "id": "green",
+          "name": "Green Reverse"
+        },
+        {
+          "id": "blue",
+          "name": "Blue Reverse"
+        }
+      ],
+      "relatedCardIds": [
+        "skip"
+      ],
+      "tags": [],
+      "exampleIds": []
+    },
+    {
+      "id": "skip",
+      "name": "Skip",
+      "descriptionMm": "နောက်လူ၏ အလှည့်ကို ကျော်သွားသည်။",
+      "categoryId": "actions",
+      "variants": [
+        {
+          "id": "red",
+          "name": "Red Skip"
+        },
+        {
+          "id": "yellow",
+          "name": "Yellow Skip"
+        },
+        {
+          "id": "green",
+          "name": "Green Skip"
+        },
+        {
+          "id": "blue",
+          "name": "Blue Skip"
+        }
+      ],
+      "relatedCardIds": [
+        "reverse"
+      ],
+      "tags": [],
+      "exampleIds": []
+    },
+    {
+      "id": "wild",
+      "name": "Wild",
+      "descriptionMm": "ကိုယ်ရွေးသော အရောင်ဖြင့် ဆက်ကစားစေသည်။ အရောင်တူကတ် ရှိနေသော်လည်း ချနိုင်သည်။",
+      "categoryId": "wilds",
+      "variants": [],
+      "relatedCardIds": [
+        "wild-draw-four"
+      ],
+      "tags": [],
+      "exampleIds": []
+    },
+    {
+      "id": "wild-draw-four",
+      "name": "Wild Draw Four",
+      "descriptionMm": "လက်ထဲတွင် လက်ရှိအရောင်နှင့်တူသော ကတ်မရှိမှ ချနိုင်သည်။ အရောင်ရွေး၍ နောက်လူကို လေးကတ်ယူစေပြီး အလှည့်ကျော်သည်။",
+      "categoryId": "wilds",
+      "variants": [],
+      "relatedCardIds": [
+        "wild",
+        "draw-two"
+      ],
+      "tags": [],
+      "exampleIds": []
+    }
+  ]
+}

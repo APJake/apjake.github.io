@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "love-letter",
+  "title": "Love Letter",
+  "descriptionMm": "တစ်ကတ် ကိုင်ထားရင်း အသစ်တစ်ကတ် ဆွဲတယ်။ ထွက်လာတာက Princess ဆိုရင် အမှတ်မြင့်ပေမယ့် ပယ်လိုက်တာနဲ့ ချက်ချင်းထွက်ရမယ်။ တစ်ချီချင်း Favor Token စုပြီး နိုင်အောင် ကစားရတယ်။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 20,
+    "max": 20
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Z-Man Games 21-card, 2–6 player edition",
+    "url": "https://cdn.svc.asmodee.net/production-zman/uploads/2024/09/LL_Rulebook_with_Bag-1.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

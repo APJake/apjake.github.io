@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "secret-hitler",
+  "title": "Secret Hitler",
+  "descriptionMm": "ရုံးတက်မယ့် လူနှစ်ယောက်ကို ရွေးဖို့ အားလုံး မဲပေးရမယ်။ Policy ချပြီးမှ သူတို့ပြောတာ ယုံရမလား ဆုံးဖြတ်ရတယ်။ ဒီဂိမ်းမှာ လျှို့ဝှက်အဖွဲ့တွေက မဲရလဒ်နဲ့ Policy Track ကို မတူတဲ့ အနိုင်ပန်းတိုင်ဆီ ဆွဲကြတယ်။",
+  "players": {
+    "min": 5,
+    "max": 10
+  },
+  "duration": {
+    "min": 30,
+    "max": 60
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Secret Hitler original 5–10 player rules",
+    "url": "https://www.secrethitler.com/assets/Secret_Hitler_Rules.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

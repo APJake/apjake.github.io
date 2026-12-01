@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကိုယ့်အလှည့်စမှာ ငွေဆယ်ပြား ရှိတယ်။ ဘာလုပ်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "Coup လုပ်ရမယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "Foreign Aid ယူရမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ဆယ်ပြားကစပြီး Coup လုပ်ဖို့ သတ်မှတ်ထားတယ်။",
+      "relatedCardIds": [
+        "contessa"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

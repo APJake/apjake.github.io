@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "အစိုးရဖွဲ့ဖို့ မဲသုံးကြိမ်ဆက် ရှုံးတယ်။ အလိုအလျောက် တင်လိုက်တဲ့ Policy မှာ Executive Power ပါလာရင် သုံးရမလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "မသုံးဘူး။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "President Candidate က သုံးရမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Tracker ကြောင့် အလိုအလျောက်တင်တဲ့ Policy က အာဏာမထုတ်ပေးဘူး။",
+      "relatedCardIds": [
+        "policy"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

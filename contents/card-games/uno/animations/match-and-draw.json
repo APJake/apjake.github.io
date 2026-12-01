@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "id": "match-and-draw",
+  "title": "အရောင်မတူပေမယ့် နံပါတ်တူရင် ချလို့ရလား",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      }
+    ],
+    "instances": [
+      {
+        "id": "red-seven",
+        "cardId": "number-7",
+        "variantId": "red",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-seven",
+        "cardId": "number-7",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "green-two",
+        "cardId": "number-2",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "yellow-five",
+        "cardId": "number-5",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": [
+          "ye"
+        ]
+      },
+      {
+        "id": "blue-three",
+        "cardId": "number-3",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-one",
+        "cardId": "number-1",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": [
+          "nwe"
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "id": "discard",
+        "labelMm": "Discard Pile",
+        "cardIds": [
+          "red-seven"
+        ]
+      },
+      {
+        "id": "draw",
+        "labelMm": "Draw Pile",
+        "cardIds": [
+          "blue-three"
+        ]
+      },
+      {
+        "id": "hand-may",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "blue-seven",
+          "green-two"
+        ],
+        "ownerId": "may"
+      },
+      {
+        "id": "hand-ye",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "yellow-five"
+        ],
+        "ownerId": "ye"
+      },
+      {
+        "id": "hand-nwe",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "red-one"
+        ],
+        "ownerId": "nwe"
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "match-number",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "blue-seven",
+          "from": "hand-may",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "blue-seven",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "ye",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "အနီ 7 ပေါ်နေတယ်။ မေ့မှာ အပြာ 7 နဲ့ အစိမ်း 2 ရှိတယ်။",
+        "during": "မေက နံပါတ်တူတဲ့ အပြာ 7 ချလိုက်တယ်။",
+        "after": "မေ့မှာ တစ်ကတ်ပဲ ကျန်လို့ UNO လို့ ပြောတယ်။ ရဲ့အလှည့်မှာ အပြာရောင် ဒါမှမဟုတ် 7 နဲ့ ကိုက်ရမယ်။"
+      },
+      "checkpoint": true
+    },
+    {
+      "id": "draw-match",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "blue-three",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "blue-three"
+          ],
+          "visibleTo": [
+            "ye"
+          ]
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-three",
+          "from": "hand-ye",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "blue-three",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "nwe",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ရဲမှာ ကိုက်တဲ့ကတ် မရှိဘူး။",
+        "during": "တစ်ကတ်ဆွဲပြီး အပြာ 3 ရလာလို့ အဲဒီကတ်ကိုပဲ ချတယ်။",
+        "after": "နွယ့်အလှည့်ရောက်ပြီ။ ဆွဲပြီးနောက် မူလလက်ထဲက ကတ်တစ်ကတ်ကို ရွေးချလို့မရဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "အရောင်၊ နံပါတ် သို့မဟုတ် Action သင်္ကေတ တူရင် ကိုက်ညီတယ်။ တစ်ကတ်ဆွဲပြီး ရလာတဲ့ကတ်ကိုက်ရင် ချနိုင်တယ်။ ဒီကတ်အနည်းငယ်ပါ ဥပမာက ပွဲတစ်ပွဲလုံး မဟုတ်ပါ။",
+  "relatedCardIds": [
+    "number-7",
+    "number-3"
+  ],
+  "relatedRuleIds": [
+    "matching",
+    "draw",
+    "call-uno"
+  ],
+  "presentation": {
+    "perspective": "focus",
+    "viewerId": "may",
+    "mode": "manual",
+    "allowSeek": true
+  }
+}

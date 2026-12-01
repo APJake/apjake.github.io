@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "draw-two-penalty",
+  "title": "Draw Two ကို ထပ်တင်လို့ရမလား",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      }
+    ],
+    "instances": [
+      {
+        "id": "red-five",
+        "cardId": "number-5",
+        "variantId": "red",
+        "faceUp": true,
+        "visibleTo": []
+      },
+      {
+        "id": "red-plus",
+        "cardId": "draw-two",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "green-eight",
+        "cardId": "number-8",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": [
+          "may"
+        ]
+      },
+      {
+        "id": "blue-plus",
+        "cardId": "draw-two",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": [
+          "ye"
+        ]
+      },
+      {
+        "id": "yellow-two",
+        "cardId": "number-2",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-four",
+        "cardId": "number-4",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-nine",
+        "cardId": "number-9",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": [
+          "nwe"
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "id": "discard",
+        "labelMm": "Discard Pile",
+        "cardIds": [
+          "red-five"
+        ]
+      },
+      {
+        "id": "draw",
+        "labelMm": "Draw Pile",
+        "cardIds": [
+          "yellow-two",
+          "green-four"
+        ]
+      },
+      {
+        "id": "hand-may",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "red-plus",
+          "green-eight"
+        ],
+        "ownerId": "may"
+      },
+      {
+        "id": "hand-ye",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "blue-plus"
+        ],
+        "ownerId": "ye"
+      },
+      {
+        "id": "hand-nwe",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [
+          "red-nine"
+        ],
+        "ownerId": "nwe"
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "play-draw-two",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "red-plus",
+          "from": "hand-may",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "red-plus",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "ye",
+          "pending": 2
+        }
+      ],
+      "narration": {
+        "before": "အနီ 5 ပေါ်နေပြီး မေ့မှာ အနီ Draw Two ရှိတယ်။",
+        "during": "အရောင်တူလို့ Draw Two ချပြီး UNO လို့ ပြောတယ်။",
+        "after": "ရဲက နှစ်ကတ်ဆွဲရမယ်။"
+      },
+      "checkpoint": true
+    },
+    {
+      "id": "resolve-penalty",
+      "actions": [
+        {
+          "type": "dealCards",
+          "cardIds": [
+            "yellow-two",
+            "green-four"
+          ],
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "yellow-two",
+            "green-four"
+          ],
+          "visibleTo": [
+            "ye"
+          ]
+        },
+        {
+          "type": "setTurn",
+          "playerId": "nwe",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ရဲရဲ့ လက်ထဲမှာ Draw Two ရှိနေလည်း အခြေခံစည်းမျဉ်းမှာ ထပ်တင်ခွင့်မရှိဘူး။",
+        "during": "ရဲက နှစ်ကတ်ယူပြီး အလှည့်ကျော်တယ်။",
+        "after": "နွယ်က အနီရောင် သို့မဟုတ် Draw Two နဲ့ ဆက်ကစားနိုင်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Classic UNO အခြေခံစည်းမျဉ်းမှာ Draw Two ခံရသူက နှစ်ကတ်ယူပြီး အလှည့်ကျော်တယ်။ ဒီသင်ခန်းစာမှာ ကတ်အနည်းငယ်ကိုသာ အသုံးပြုပြထားတယ်။",
+  "relatedCardIds": [
+    "draw-two"
+  ],
+  "relatedRuleIds": [
+    "draw-two",
+    "call-uno"
+  ],
+  "presentation": {
+    "perspective": "focus",
+    "viewerId": "may",
+    "mode": "manual",
+    "allowSeek": true
+  }
+}

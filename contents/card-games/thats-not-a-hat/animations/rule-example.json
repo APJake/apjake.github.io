@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A correct name after a refusal",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "gift",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "ငြင်းခံထားသော လက်ဆောင်",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "ရဲရဲ့ ဒဏ်မှတ်",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေပြောတဲ့ ပစ္စည်းနာမည်ကို ရဲက မယုံလို့ ငြင်းလိုက်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ကတ်ကို ဖွင့်ကြည့်တော့ မေပြောတာ မှန်နေတယ်။",
+        "after": "ငြင်းခဲ့တဲ့ ရဲက ကတ်ကို ဒဏ်တစ်မှတ်အဖြစ် ယူတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေပြောတဲ့ ပစ္စည်းနာမည်ကို ရဲက မယုံလို့ ငြင်းလိုက်တယ်။ ကတ်ကို ဖွင့်ကြည့်တော့ မေပြောတာ မှန်နေတယ်။ ငြင်းခဲ့တဲ့ ရဲက ကတ်ကို ဒဏ်တစ်မှတ်အဖြစ် ယူတယ်။",
+  "relatedCardIds": [
+    "gift"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

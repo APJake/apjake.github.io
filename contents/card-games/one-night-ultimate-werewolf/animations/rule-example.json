@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A role changes seats",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "werewolf",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "other-role",
+        "cardId": "villager",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ Role",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "ရဲရဲ့ Role",
+        "cardIds": [
+          "other-role"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ညအစမှာ မေရဲ့ကတ်က Werewolf၊ ရဲရဲ့ကတ်က Villager ပါ။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "other-role",
+          "from": "after",
+          "to": "before"
+        }
+      ],
+      "narration": {
+        "before": "Troublemaker က ကတ်နှစ်ကတ်ကို မကြည့်ဘဲ လဲလိုက်တယ်။",
+        "after": "နောက်ထပ် လဲလှယ်မှုမရှိရင် အနိုင်ဆုံးဖြတ်ချိန်မှာ ရဲက Werewolf ဖြစ်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ညအစမှာ မေရဲ့ကတ်က Werewolf၊ ရဲရဲ့ကတ်က Villager ပါ။ Troublemaker က ကတ်နှစ်ကတ်ကို မကြည့်ဘဲ လဲလိုက်တယ်။ နောက်ထပ် လဲလှယ်မှုမရှိရင် အနိုင်ဆုံးဖြတ်ချိန်မှာ ရဲက Werewolf ဖြစ်တယ်။",
+  "relatedCardIds": [
+    "werewolf"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

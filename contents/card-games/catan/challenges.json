@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Mya က Settlement တစ်လုံး၊ Lin က City တစ်လုံးကို တူညီတဲ့ ထုတ်လုပ်နေတဲ့ hex နားမှာ ထားထားတယ်။ ဘယ်သူ ဘယ်လောက်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "Mya တစ်ကတ်၊ Lin နှစ်ကတ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "အန်စာတုံးလှိမ့်သူပဲ ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ထုတ်လုပ်မှုက အလှည့်ပိုင်ရှင်ကို မကြည့်ဘဲ hex နဲ့ ဆက်နေတဲ့ အဆောက်အအုံကို ကြည့်တယ်။",
+      "relatedCardIds": [
+        "resource"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

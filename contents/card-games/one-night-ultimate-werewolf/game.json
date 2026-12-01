@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "one-night-ultimate-werewolf",
+  "title": "One Night Ultimate Werewolf",
+  "descriptionMm": "ညက ကိုယ် Villager ဆိုတာ သေချာတယ်။ မနက်ရောက်တော့ ကိုယ့်ကတ်ကို Troublemaker လဲသွားတာ ဖြစ်နိုင်တယ်။ တစ်ညနဲ့ တစ်ရက်အတွင်း ပြောသမျှကို တိုက်စစ်ပြီး နောက်ဆုံးမှာ တစ်ကြိမ် မဲပေးရတယ်။",
+  "players": {
+    "min": 3,
+    "max": 10
+  },
+  "duration": {
+    "min": 10,
+    "max": 10
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Bézier Games, One Night Ultimate Werewolf base game",
+    "url": "https://beziergames.com/collections/all-games/products/one-night-ultimate-werewolf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

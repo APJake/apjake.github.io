@@ -1,0 +1,1234 @@
+{
+  "schemaVersion": 1,
+  "id": "setup",
+  "title": "ကတ် ၁၀၈ ကတ်ကနေ လူသုံးယောက်အတွက် စားပွဲပြင်မယ်",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      },
+      {
+        "id": "nwe",
+        "name": "နွယ်"
+      }
+    ],
+    "instances": [
+      {
+        "id": "red-0-1",
+        "cardId": "number-0",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-1-1",
+        "cardId": "number-1",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-1-2",
+        "cardId": "number-1",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-2-1",
+        "cardId": "number-2",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-2-2",
+        "cardId": "number-2",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-3-1",
+        "cardId": "number-3",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-3-2",
+        "cardId": "number-3",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-4-1",
+        "cardId": "number-4",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-4-2",
+        "cardId": "number-4",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-5-1",
+        "cardId": "number-5",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-5-2",
+        "cardId": "number-5",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-6-1",
+        "cardId": "number-6",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-6-2",
+        "cardId": "number-6",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-7-1",
+        "cardId": "number-7",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-7-2",
+        "cardId": "number-7",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-8-1",
+        "cardId": "number-8",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-8-2",
+        "cardId": "number-8",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-9-1",
+        "cardId": "number-9",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-9-2",
+        "cardId": "number-9",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-draw-two-1",
+        "cardId": "draw-two",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-draw-two-2",
+        "cardId": "draw-two",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-reverse-1",
+        "cardId": "reverse",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-reverse-2",
+        "cardId": "reverse",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-skip-1",
+        "cardId": "skip",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "red-skip-2",
+        "cardId": "skip",
+        "variantId": "red",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-0-1",
+        "cardId": "number-0",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-1-1",
+        "cardId": "number-1",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-1-2",
+        "cardId": "number-1",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-2-1",
+        "cardId": "number-2",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-2-2",
+        "cardId": "number-2",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-3-1",
+        "cardId": "number-3",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-3-2",
+        "cardId": "number-3",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-4-1",
+        "cardId": "number-4",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-4-2",
+        "cardId": "number-4",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-5-1",
+        "cardId": "number-5",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-5-2",
+        "cardId": "number-5",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-6-1",
+        "cardId": "number-6",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-6-2",
+        "cardId": "number-6",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-7-1",
+        "cardId": "number-7",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-7-2",
+        "cardId": "number-7",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-8-1",
+        "cardId": "number-8",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-8-2",
+        "cardId": "number-8",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-9-1",
+        "cardId": "number-9",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-9-2",
+        "cardId": "number-9",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-draw-two-1",
+        "cardId": "draw-two",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-draw-two-2",
+        "cardId": "draw-two",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-reverse-1",
+        "cardId": "reverse",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-reverse-2",
+        "cardId": "reverse",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-skip-1",
+        "cardId": "skip",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "yellow-skip-2",
+        "cardId": "skip",
+        "variantId": "yellow",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-0-1",
+        "cardId": "number-0",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-1-1",
+        "cardId": "number-1",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-1-2",
+        "cardId": "number-1",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-2-1",
+        "cardId": "number-2",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-2-2",
+        "cardId": "number-2",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-3-1",
+        "cardId": "number-3",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-3-2",
+        "cardId": "number-3",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-4-1",
+        "cardId": "number-4",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-4-2",
+        "cardId": "number-4",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-5-1",
+        "cardId": "number-5",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-5-2",
+        "cardId": "number-5",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-6-1",
+        "cardId": "number-6",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-6-2",
+        "cardId": "number-6",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-7-1",
+        "cardId": "number-7",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-7-2",
+        "cardId": "number-7",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-8-1",
+        "cardId": "number-8",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-8-2",
+        "cardId": "number-8",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-9-1",
+        "cardId": "number-9",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-9-2",
+        "cardId": "number-9",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-draw-two-1",
+        "cardId": "draw-two",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-draw-two-2",
+        "cardId": "draw-two",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-reverse-1",
+        "cardId": "reverse",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-reverse-2",
+        "cardId": "reverse",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-skip-1",
+        "cardId": "skip",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "green-skip-2",
+        "cardId": "skip",
+        "variantId": "green",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-0-1",
+        "cardId": "number-0",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-1-1",
+        "cardId": "number-1",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-1-2",
+        "cardId": "number-1",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-2-1",
+        "cardId": "number-2",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-2-2",
+        "cardId": "number-2",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-3-1",
+        "cardId": "number-3",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-3-2",
+        "cardId": "number-3",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-4-1",
+        "cardId": "number-4",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-4-2",
+        "cardId": "number-4",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-5-1",
+        "cardId": "number-5",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-5-2",
+        "cardId": "number-5",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-6-1",
+        "cardId": "number-6",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-6-2",
+        "cardId": "number-6",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-7-1",
+        "cardId": "number-7",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-7-2",
+        "cardId": "number-7",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-8-1",
+        "cardId": "number-8",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-8-2",
+        "cardId": "number-8",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-9-1",
+        "cardId": "number-9",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-9-2",
+        "cardId": "number-9",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-draw-two-1",
+        "cardId": "draw-two",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-draw-two-2",
+        "cardId": "draw-two",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-reverse-1",
+        "cardId": "reverse",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-reverse-2",
+        "cardId": "reverse",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-skip-1",
+        "cardId": "skip",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "blue-skip-2",
+        "cardId": "skip",
+        "variantId": "blue",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-1",
+        "cardId": "wild",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-2",
+        "cardId": "wild",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-3",
+        "cardId": "wild",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-4",
+        "cardId": "wild",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-draw-four-1",
+        "cardId": "wild-draw-four",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-draw-four-2",
+        "cardId": "wild-draw-four",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-draw-four-3",
+        "cardId": "wild-draw-four",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "wild-draw-four-4",
+        "cardId": "wild-draw-four",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "draw",
+        "labelMm": "Draw Pile",
+        "cardIds": [
+          "red-0-1",
+          "red-1-1",
+          "red-1-2",
+          "red-2-1",
+          "red-2-2",
+          "red-3-1",
+          "red-3-2",
+          "red-4-1",
+          "red-4-2",
+          "red-5-1",
+          "red-5-2",
+          "red-6-1",
+          "red-6-2",
+          "red-7-1",
+          "red-7-2",
+          "red-8-1",
+          "red-8-2",
+          "red-9-1",
+          "red-9-2",
+          "red-draw-two-1",
+          "red-draw-two-2",
+          "red-reverse-1",
+          "red-reverse-2",
+          "red-skip-1",
+          "red-skip-2",
+          "yellow-0-1",
+          "yellow-1-1",
+          "yellow-1-2",
+          "yellow-2-1",
+          "yellow-2-2",
+          "yellow-3-1",
+          "yellow-3-2",
+          "yellow-4-1",
+          "yellow-4-2",
+          "yellow-5-1",
+          "yellow-5-2",
+          "yellow-6-1",
+          "yellow-6-2",
+          "yellow-7-1",
+          "yellow-7-2",
+          "yellow-8-1",
+          "yellow-8-2",
+          "yellow-9-1",
+          "yellow-9-2",
+          "yellow-draw-two-1",
+          "yellow-draw-two-2",
+          "yellow-reverse-1",
+          "yellow-reverse-2",
+          "yellow-skip-1",
+          "yellow-skip-2",
+          "green-0-1",
+          "green-1-1",
+          "green-1-2",
+          "green-2-1",
+          "green-2-2",
+          "green-3-1",
+          "green-3-2",
+          "green-4-1",
+          "green-4-2",
+          "green-5-1",
+          "green-5-2",
+          "green-6-1",
+          "green-6-2",
+          "green-7-1",
+          "green-7-2",
+          "green-8-1",
+          "green-8-2",
+          "green-9-1",
+          "green-9-2",
+          "green-draw-two-1",
+          "green-draw-two-2",
+          "green-reverse-1",
+          "green-reverse-2",
+          "green-skip-1",
+          "green-skip-2",
+          "blue-0-1",
+          "blue-1-1",
+          "blue-1-2",
+          "blue-2-1",
+          "blue-2-2",
+          "blue-3-1",
+          "blue-3-2",
+          "blue-4-1",
+          "blue-4-2",
+          "blue-5-1",
+          "blue-5-2",
+          "blue-6-1",
+          "blue-6-2",
+          "blue-7-1",
+          "blue-7-2",
+          "blue-8-1",
+          "blue-8-2",
+          "blue-9-1",
+          "blue-9-2",
+          "blue-draw-two-1",
+          "blue-draw-two-2",
+          "blue-reverse-1",
+          "blue-reverse-2",
+          "blue-skip-1",
+          "blue-skip-2",
+          "wild-1",
+          "wild-2",
+          "wild-3",
+          "wild-4",
+          "wild-draw-four-1",
+          "wild-draw-four-2",
+          "wild-draw-four-3",
+          "wild-draw-four-4"
+        ]
+      },
+      {
+        "id": "discard",
+        "labelMm": "Discard Pile",
+        "cardIds": []
+      },
+      {
+        "id": "hand-may",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [],
+        "ownerId": "may"
+      },
+      {
+        "id": "hand-ye",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [],
+        "ownerId": "ye"
+      },
+      {
+        "id": "hand-nwe",
+        "labelMm": "လက်ထဲက ကတ်",
+        "cardIds": [],
+        "ownerId": "nwe"
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "shuffle",
+      "actions": [
+        {
+          "type": "shuffleDeck",
+          "zoneId": "draw",
+          "cardIds": [
+            "red-4-1",
+            "yellow-draw-two-1",
+            "blue-3-2",
+            "red-5-2",
+            "yellow-reverse-2",
+            "blue-5-1",
+            "red-7-1",
+            "green-0-1",
+            "blue-6-2",
+            "red-8-2",
+            "green-2-1",
+            "blue-8-1",
+            "red-draw-two-1",
+            "green-3-2",
+            "blue-9-2",
+            "red-reverse-2",
+            "green-5-1",
+            "blue-reverse-1",
+            "yellow-0-1",
+            "green-6-2",
+            "blue-skip-2",
+            "yellow-2-1",
+            "green-8-1",
+            "wild-3",
+            "yellow-3-2",
+            "green-9-2",
+            "wild-draw-four-2",
+            "yellow-5-1",
+            "green-reverse-1",
+            "red-0-1",
+            "yellow-6-2",
+            "green-skip-2",
+            "red-2-1",
+            "yellow-8-1",
+            "blue-1-2",
+            "red-3-2",
+            "yellow-9-2",
+            "blue-3-1",
+            "red-5-1",
+            "yellow-reverse-1",
+            "blue-4-2",
+            "red-6-2",
+            "yellow-skip-2",
+            "blue-6-1",
+            "red-8-1",
+            "green-1-2",
+            "blue-7-2",
+            "red-9-2",
+            "green-3-1",
+            "blue-9-1",
+            "red-reverse-1",
+            "green-4-2",
+            "blue-draw-two-2",
+            "red-skip-2",
+            "green-6-1",
+            "blue-skip-1",
+            "yellow-1-2",
+            "green-7-2",
+            "wild-2",
+            "yellow-3-1",
+            "green-9-1",
+            "wild-draw-four-1",
+            "yellow-4-2",
+            "green-draw-two-2",
+            "wild-draw-four-4",
+            "yellow-6-1",
+            "green-skip-1",
+            "red-1-2",
+            "yellow-7-2",
+            "blue-1-1",
+            "red-3-1",
+            "yellow-9-1",
+            "blue-2-2",
+            "red-4-2",
+            "yellow-draw-two-2",
+            "blue-4-1",
+            "red-6-1",
+            "yellow-skip-1",
+            "blue-5-2",
+            "red-7-2",
+            "green-1-1",
+            "blue-7-1",
+            "red-9-1",
+            "green-2-2",
+            "blue-8-2",
+            "red-draw-two-2",
+            "green-4-1",
+            "blue-draw-two-1",
+            "red-skip-1",
+            "green-5-2",
+            "blue-reverse-2",
+            "yellow-1-1",
+            "green-7-1",
+            "wild-1",
+            "yellow-2-2",
+            "green-8-2",
+            "wild-4",
+            "yellow-4-1",
+            "green-draw-two-1",
+            "wild-draw-four-3",
+            "yellow-5-2",
+            "green-reverse-2",
+            "red-1-1",
+            "yellow-7-1",
+            "blue-0-1",
+            "red-2-2",
+            "yellow-8-2",
+            "blue-2-1"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "နွယ်ကို Dealer အဖြစ် ရွေးပြီးပြီ။",
+        "during": "နံပါတ်နဲ့ Action ကတ်တွေ အားလုံးကို ရောမယ်။",
+        "after": "ကတ် ၁၀၈ ကတ်လုံး Draw Pile ထဲမှာ ရှိတယ်။"
+      }
+    },
+    {
+      "id": "deal-seven",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "red-4-1",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "yellow-draw-two-1",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-3-2",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "red-5-2",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "yellow-reverse-2",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-5-1",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "red-7-1",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "green-0-1",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-6-2",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "red-8-2",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "green-2-1",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-8-1",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "red-draw-two-1",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "green-3-2",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-9-2",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "red-reverse-2",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "green-5-1",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-reverse-1",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "yellow-0-1",
+          "from": "draw",
+          "to": "hand-may"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "green-6-2",
+          "from": "draw",
+          "to": "hand-ye"
+        },
+        {
+          "type": "moveCard",
+          "cardId": "blue-skip-2",
+          "from": "draw",
+          "to": "hand-nwe"
+        },
+        {
+          "type": "revealCards",
+          "cardIds": [
+            "red-4-1",
+            "red-5-2",
+            "red-7-1",
+            "red-8-2",
+            "red-draw-two-1",
+            "red-reverse-2",
+            "yellow-0-1"
+          ],
+          "visibleTo": [
+            "may"
+          ]
+        }
+      ],
+      "narration": {
+        "before": "မေက Dealer ရဲ့ ဘယ်ဘက်မှာ ထိုင်တယ်။",
+        "during": "မေ၊ ရဲ၊ နွယ်ကို တစ်ကတ်စီ အလှည့်ကျ ဝေမယ်။",
+        "after": "တစ်ယောက် ၇ ကတ်စီ ရပြီ။ ကျန်တာ ၈၇ ကတ်။ မေရဲ့ ကတ်တွေကိုပဲ မေ မြင်ရမယ်။"
+      }
+    },
+    {
+      "id": "open-discard",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "yellow-2-1",
+          "from": "draw",
+          "to": "discard"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "yellow-2-1",
+          "faceUp": true
+        },
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "လက်ထဲက ကတ်တွေ ဝေပြီးပြီ။",
+        "during": "Draw Pile အပေါ်ဆုံးက နံပါတ်ကတ်တစ်ကတ်ကို ဖွင့်မယ်။",
+        "after": "Discard Pile စပြီ။ Draw Pile မှာ ၈၆ ကတ်ကျန်ပြီး မေက စကစားမယ်။"
+      },
+      "checkpoint": true
+    }
+  ],
+  "staticExplanationMm": "Classic 108-card UNO မှာ Dealer ရွေးပြီး ကတ်ရောပါ။ လူသုံးယောက်ဆို ခုနစ်ကတ်စီ ဝေပြီး နံပါတ်ကတ်တစ်ကတ် ဖွင့်ထားသော ဥပမာတွင် Draw Pile ၈၆ ကတ်ကျန်မယ်။ အစကတ် Action ဖြစ်လျှင် သီးသန့် စည်းမျဉ်းကို ကြည့်ပါ။",
+  "relatedCardIds": [
+    "number-0",
+    "draw-two",
+    "reverse",
+    "skip",
+    "wild",
+    "wild-draw-four"
+  ],
+  "relatedRuleIds": [
+    "setup"
+  ],
+  "presentation": {
+    "perspective": "table",
+    "viewerId": "may",
+    "mode": "manual",
+    "allowSeek": true
+  }
+}

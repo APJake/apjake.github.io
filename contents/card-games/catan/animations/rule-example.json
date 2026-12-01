@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Produce a resource",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "resource",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "ဘဏ်",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "မေရဲ့ Resource",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "အန်စာတုံးရလဒ်နဲ့ မေရဲ့ Settlement နားက hex ကိုက်တယ်။ Robber လည်း မရှိဘူး။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": false
+        }
+      ],
+      "narration": {
+        "before": "ဘဏ်က အဲဒီ hex နဲ့ ကိုက်တဲ့ Resource တစ်ကတ်ကို မေ့ဆီပေးတယ်။",
+        "after": "လှိမ့်သူက ရဲဖြစ်ပေမယ့် မေက ကပ်နေတဲ့ Settlement အတွက် ရတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "အန်စာတုံးရလဒ်နဲ့ မေရဲ့ Settlement နားက hex ကိုက်တယ်။ Robber လည်း မရှိဘူး။ ဘဏ်က အဲဒီ hex နဲ့ ကိုက်တဲ့ Resource တစ်ကတ်ကို မေ့ဆီပေးတယ်။ လှိမ့်သူက ရဲဖြစ်ပေမယ့် မေက ကပ်နေတဲ့ Settlement အတွက် ရတယ်။",
+  "relatedCardIds": [
+    "resource"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

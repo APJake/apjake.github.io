@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "လူအရေအတွက်နဲ့ ကိုက်တဲ့ Fascist Track နဲ့ အဖွဲ့ခွဲဇယား သုံးပါ။ လူတိုင်းကို Secret Role၊ Party Membership နဲ့ မဲကတ်တွေ ပေးပါ။ မှောက်ထားတဲ့ Policy Deck ကို မွှေပြီး ပထမ President Candidate ကို ကျပန်းရွေးပါ။ လူငါး၊ ခြောက်ယောက်ပွဲနဲ့ ခုနစ်ယောက်အထက်ပွဲမှာ အစပိုင်း မျက်လုံးဖွင့်ပြီး အဖွဲ့သိရပုံ ကွာတယ်။ Rulebook script အတိုင်း ဖတ်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "President Candidate က သတ်မှတ်ချက်ကိုက်တဲ့ Chancellor Candidate တစ်ယောက်ရွေးပြီး မဲပေးပါ။ မဲတစ်ဝက်ထက်ပို ထောက်ခံမှ ရွေးချယ်ခံရတယ်။ ဥပဒေပြုရာမှာ President က Policy သုံးခုဆွဲ၊ တစ်ခုပယ်ပြီး နှစ်ခုလွှဲတယ်။ Chancellor က နောက်တစ်ခုပယ်ပြီး ကျန်တစ်ခု အတည်ပြုတယ်။ ရလာတဲ့ Executive Power ရှိရင် President က ဆောင်ရွက်တယ်။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Gameplay and Elections"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Chancellor election win",
+      "keywords": [
+        "Chancellor",
+        "election",
+        "win"
+      ],
+      "summaryMm": "Fascist Policy သုံးခုတင်ပြီးသားဆို Hitler ကို Chancellor အဖြစ် မဲအောင်ချိန်မှာ Fascist အဖွဲ့ ချက်ချင်းနိုင်တယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "policy"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Election Tracker and Veto"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "ရုံးတက်မယ့် လူနှစ်ယောက်ကို ရွေးဖို့ အားလုံး မဲပေးရမယ်။ Policy ချပြီးမှ သူတို့ပြောတာ ယုံရမလား ဆုံးဖြတ်ရတယ်။ ဒီဂိမ်းမှာ လျှို့ဝှက်အဖွဲ့တွေက မဲရလဒ်နဲ့ Policy Track ကို မတူတဲ့ အနိုင်ပန်းတိုင်ဆီ ဆွဲကြတယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Election Tracker and Veto"
+    }
+  ]
+}

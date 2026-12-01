@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "slug": "uno",
+  "title": "UNO",
+  "descriptionMm": "အရောင်နဲ့ နံပါတ်ကိုက်အောင် ချရင်း ကိုယ့်လက်ထဲက ကတ်တွေကို အရင်ကုန်အောင် လုပ်ရတဲ့ ဂိမ်း။",
+  "players": {
+    "min": 2,
+    "max": 10
+  },
+  "duration": {
+    "min": 15,
+    "max": 30
+  },
+  "status": "draft",
+  "contentRevision": "classic-108-draft-2",
+  "ruleSource": {
+    "edition": "Mattel 53641 — 108-card UNO (2001)",
+    "url": "https://service.mattel.com/instruction_sheets/53641.pdf"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "setup": [
+      "animations/setup.json"
+    ],
+    "scenarios": [
+      "animations/match-and-draw.json",
+      "animations/draw-two-penalty.json"
+    ]
+  }
+}

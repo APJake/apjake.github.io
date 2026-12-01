@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "unicorns",
+      "labelMm": "Unicorn ကတ်"
+    },
+    {
+      "id": "effects",
+      "labelMm": "စားပွဲပေါ် effect"
+    },
+    {
+      "id": "actions",
+      "labelMm": "Action ကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "baby-unicorn",
+      "name": "Baby Unicorn",
+      "descriptionMm": "Nursery မှစတဲ့ Unicorn ကတ်ပါ။ Stable က ထွက်ရရင် Nursery ကို ပြန်သွားတယ်။",
+      "categoryId": "unicorns",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "basic-unicorn",
+      "name": "Basic Unicorn",
+      "descriptionMm": "အထူး effect မပါဘဲ Unicorn အရေအတွက် တိုးစေတယ်။",
+      "categoryId": "unicorns",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "magical-unicorn",
+      "name": "Magical Unicorn",
+      "descriptionMm": "Stable ထဲ ဝင်ချိန်၊ အလှည့်အစ စသဖြင့် ကတ်ပေါ်သတ်မှတ်ထားတဲ့ အချိန်မှာ effect ရတယ်။",
+      "categoryId": "unicorns",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "upgrade",
+      "name": "Upgrade",
+      "descriptionMm": "ချထားတဲ့ Stable အတွက် အကျိုးပြုတဲ့ effect ပေးတယ်။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "downgrade",
+      "name": "Downgrade",
+      "descriptionMm": "ချထားတဲ့ Stable ကို ကန့်သတ်နိုင်တဲ့ effect ပေးတယ်။",
+      "categoryId": "effects",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "descriptionMm": "ကတ်ပေါ်က effect ပြီးရင် အများအားဖြင့် Discard Pile ထဲ သွားတယ်။",
+      "categoryId": "actions",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "neigh",
+      "name": "Neigh",
+      "descriptionMm": "ကတ်တစ်ကတ် ကစားဖို့ ကြိုးစားနေချိန်မှာ တားနိုင်တဲ့ Instant ပါ။",
+      "categoryId": "actions",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "လူလေးယောက်ပွဲမှာ တစ်ယောက်က ခုနစ်ခုမြောက် District ဆောက်လိုက်တယ်။ ဘာဆက်လုပ်မလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "ဆောက်သူကို ချက်ချင်း အနိုင်ပေးမယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "လက်ရှိချီကို ပြီးအောင်ကစားမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "မြို့ပြီးတာက ပွဲအဆုံး အချက်ပြတာပါ။ နောက်ဆုံးချီပြီးမှ မြို့အမှတ်တွေ တွက်တယ်။",
+      "relatedCardIds": [
+        "district"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

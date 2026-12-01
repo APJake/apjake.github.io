@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Gift Deck မွှေပြီး တစ်ယောက်စီကို ဖွင့်ကတ်တစ်ကတ်ပေးပါ။ ကျန်ကတ်တွေကို အလယ်မှာ ဖွင့်လျက် Gift Shop အဖြစ်ထားပြီး ဘယ်သူ့ရှေ့မှာ ဘာရှိလဲ ကြည့်ထားပါ။ နောက်ဆုံးလက်ဆောင်ရဖူးသူက Shop ရဲ့ အပေါ်ဆုံးကတ်ကို ပြ၊ မှောက်ပြီး နောက်ကျောမြားပြတဲ့ ဘက်ကို ပစ္စည်းနာမည်ပြောရင်း လွှဲပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "လက်ခံရင် လက်ဆောင်သစ်ကို မှောက်ထားတဲ့အတိုင်း အဟောင်းအပေါ်ဘက်မှာ ထားပါ။ အဟောင်းကိုသာ လွှဲပါ။ ဖွင့်နေသေးရင် အရင်မှောက်၊ နောက်ကျောမြားညွှန်တဲ့ ဘေးလူဆီ ပစ္စည်းနာမည်ပြောပြီး ပေးပါ။ မှောက်ပြီးသားကတ်ကို ခိုးမကြည့်ရဘူး။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "How to Play"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Refuse a gift",
+      "keywords": [
+        "Refuse",
+        "a",
+        "gift"
+      ],
+      "summaryMm": "လက်ခံသူက ငြင်းတာ မှန်မမှန် ဆုံးဖြတ်ဖို့ပဲ ကတ်လှန်ပါ။ တကယ့်ပစ္စည်းနာမည်ကို ကြိုခန့်မှန်းဖို့ မလိုဘူး။",
+      "category": "special",
+      "relatedCardIds": [
+        "gift"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Refuse a Gift"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "«ဒါ မီးအိမ်ပါ» လို့ သူငယ်ချင်းက မှောက်ကတ်တစ်ကတ် လှမ်းပေးတယ်။ ယုံပြီး လက်ခံမလား၊ လှန်ကြည့်ဖို့ ငြင်းမလား။ မှတ်ဉာဏ်နဲ့ ဟန်ဆောင်မှု နှစ်ခုလုံးသုံးရပြီး ဒဏ်မှတ် အနည်းဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Refuse a Gift"
+    }
+  ]
+}

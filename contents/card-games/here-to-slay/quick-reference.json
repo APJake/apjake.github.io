@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "တစ်ယောက်စီ Party Leader တစ်ကတ်ရွေးပြီး ကိုယ့်ရှေ့မှာ ဖွင့်ထားပါ။ Main Deck မွှေပြီး လက်ကတ် ငါးကတ်စီပေးပါ။ Monster Deck သီးသန့်မွှေပြီး သုံးကတ်ဖွင့်ပါ။ အန်စာတုံးနှစ်လုံးနဲ့ Discard Pile နေရာကို အလယ်မှာ ထားပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "တစ်လှည့် Action Point သုံးမှတ်ရတယ်။ ကတ်ဆွဲတာ၊ Hero၊ Item၊ Magic တစ်ကတ်ချတာ သို့မဟုတ် Hero effect အတွက် roll တာ တစ်မှတ်စီ ကုန်တယ်။ Hero အသစ်ချတာနဲ့ အပိုမှတ်မကုန်ဘဲ သူ့ effect အတွက် ချက်ချင်း roll နိုင်တယ်။ Monster တိုက်ရင် နှစ်မှတ်၊ လက်ကတ်အားလုံးပယ်ပြီး ငါးကတ်ပြန်ယူရင် သုံးမှတ်ကုန်တယ်။ လက်ကျန် Action Point ကို နောက်အလှည့် မသယ်ရဘူး။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "How To Play"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Challenge tie",
+      "keywords": [
+        "Challenge",
+        "tie"
+      ],
+      "summaryMm": "Challenge ရလဒ်တူရင် တားသူဘက်က နိုင်တယ်။ တားခံရတဲ့ ကတ်အတွက် သုံးခဲ့တဲ့ Action Point ကို ပြန်မရဘူး။",
+      "category": "special",
+      "relatedCardIds": [
+        "hero"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Challenge Cards"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "Monster သုံးကောင်ကို အနိုင်ယူမလား၊ class ခြောက်မျိုးစုံတဲ့ Party ဖွဲ့မလား။ လမ်းနှစ်လမ်းလုံးမှာ ကတ်ချဖို့ Action Point နဲ့ အန်စာတုံးရလဒ်ကို တွက်ရတယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Challenge Cards"
+    }
+  ]
+}

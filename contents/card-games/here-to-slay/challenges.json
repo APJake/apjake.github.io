@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Monster တိုက်ပြီး Action Point တစ်မှတ် ကျန်တယ်။ ကတ်ဆွဲနိုင်သေးလား။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ဆွဲနိုင်တယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "Monster တိုက်တာနဲ့ အလှည့်ပြီးပြီ။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Monster တိုက်တာ နှစ်မှတ်၊ ကတ်ဆွဲတာ တစ်မှတ် ဖြစ်တယ်။",
+      "relatedCardIds": [
+        "hero"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကစားသူထက် သုံးကတ်ပိုတဲ့ Role ကတ်စု ရွေးပါ။ ပထမ ၃ ယောက်ပွဲမှာ Werewolf နှစ်ကတ်၊ Seer၊ Robber၊ Troublemaker နဲ့ Villager တစ်ကတ်စီ သုံးနိုင်တယ်။ မွှေပြီး တစ်ယောက်စီ မှောက်ကတ်ပေး၊ ကျန်သုံးကတ် အလယ်မှာထားပါ။ ကိုယ့်ကတ်ကို ကြည့်ပြီး App သို့မဟုတ် Announcer နဲ့ ညပိုင်းအစဉ်ကို ဖတ်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "ညမှာ ကိုယ့် role ခေါ်မှ မျက်လုံးဖွင့်ပြီး လုပ်ဆောင်ပါ။ မနက်မှာ အားလုံး ဆွေးနွေးပါ။ ကိုယ့်ကတ်ကို ပြန်မကြည့်ဘဲ အချိန်ပြည့်ရင် တစ်ပြိုင်နက် မဲပေးပါ။ အများဆုံးမဲရသူ ဖယ်ရှားခံရပြီး အများဆုံးမဲ သရေဆို အဲဒီသူတွေအားလုံး ဖယ်ရှားခံရတယ်။ ဘယ်သူမှ မဲနှစ်မဲမရရင် မည်သူမျှ ဖယ်ရှားမခံရဘူး။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Night and Day"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Final role",
+      "keywords": [
+        "Final",
+        "role"
+      ],
+      "summaryMm": "ညအစမှာ ဘာ Role မြင်ခဲ့သလဲဆိုတာထက် မဲပေးပြီးချိန် ကိုယ့်ရှေ့မှာ ရှိတဲ့ကတ်က အဖွဲ့ကို ဆုံးဖြတ်တယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "werewolf"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Winning"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "ညက ကိုယ် Villager ဆိုတာ သေချာတယ်။ မနက်ရောက်တော့ ကိုယ့်ကတ်ကို Troublemaker လဲသွားတာ ဖြစ်နိုင်တယ်။ တစ်ညနဲ့ တစ်ရက်အတွင်း ပြောသမျှကို တိုက်စစ်ပြီး နောက်ဆုံးမှာ တစ်ကြိမ် မဲပေးရတယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Winning"
+    }
+  ]
+}

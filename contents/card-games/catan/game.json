@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "catan",
+  "title": "CATAN",
+  "descriptionMm": "ကိုယ့် Settlement နားက နံပါတ်ထွက်ရင် တခြားသူ့အလှည့်မှာတောင် Resource ရနိုင်တယ်။ လိုတဲ့ Resource ကို လဲ၊ လမ်းဆောက်ပြီး နေရာသစ်ချဲ့ပါ။ ကိုယ့်အလှည့်မှာ Victory Point ၁၀ ပြည့်ရင် နိုင်တယ်။",
+  "players": {
+    "min": 3,
+    "max": 4
+  },
+  "duration": {
+    "min": 60,
+    "max": 90
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "CATAN – The Game, 2025 base game (CN3081)",
+    "url": "https://www.catan.com/understand-catan/game-rules"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

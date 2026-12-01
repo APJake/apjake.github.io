@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "၂M ပေးရမယ်။ စားပွဲပေါ်မှာ ၃M ငွေကတ်တစ်ကတ်ပဲရှိတယ်။ ဘာဖြစ်မလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "၃M ပေးပြီး ၁M ပြန်ရတယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "၃M ပေးပြီး အမ်းငွေ မရဘူး။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Monopoly Deal မှာ ပိုပေးမိတဲ့ တန်ဖိုးကို အမ်းမပေးဘူး။",
+      "relatedCardIds": [
+        "money"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "here-to-slay",
+  "title": "Here to Slay",
+  "descriptionMm": "Monster သုံးကောင်ကို အနိုင်ယူမလား၊ class ခြောက်မျိုးစုံတဲ့ Party ဖွဲ့မလား။ လမ်းနှစ်လမ်းလုံးမှာ ကတ်ချဖို့ Action Point နဲ့ အန်စာတုံးရလဒ်ကို တွက်ရတယ်။",
+  "players": {
+    "min": 2,
+    "max": 6
+  },
+  "duration": {
+    "min": 30,
+    "max": 60
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Here to Slay base game",
+    "url": "https://unstablegameswiki.com/images/7/73/Here-to-Slay-Rules.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

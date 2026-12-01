@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "citadels",
+  "title": "Citadels",
+  "descriptionMm": "တစ်ချီမှာ Merchant၊ နောက်တစ်ချီမှာ Architect ဖြစ်နိုင်တယ်။ ဇာတ်ကောင်က ပြောင်းသွားပေမယ့် ကိုယ်ဆောက်ထားတဲ့ District တွေက ကျန်နေမယ်။ နောက်ဆုံးမှာ မြို့တန်ဖိုး အမှတ်အများဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 8
+  },
+  "duration": {
+    "min": 30,
+    "max": 60
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Citadels 2016 edition (ZC01)",
+    "url": "https://cdn.svc.asmodee.net/production-zman/uploads/2024/10/zc01-rulebook_web.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Return a Baby Unicorn",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "baby-unicorn",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "မေရဲ့ Stable",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "Nursery",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "Effect တစ်ခုကြောင့် မေက ကိုယ့် Stable ထဲက ကတ်တစ်ကတ်ကို Sacrifice လုပ်ရမယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက Baby Unicorn ကို ရွေးလိုက်တယ်။",
+        "after": "Baby Unicorn က Discard Pile အစား Nursery ကို ပြန်ရောက်တယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "Effect တစ်ခုကြောင့် မေက ကိုယ့် Stable ထဲက ကတ်တစ်ကတ်ကို Sacrifice လုပ်ရမယ်။ မေက Baby Unicorn ကို ရွေးလိုက်တယ်။ Baby Unicorn က Discard Pile အစား Nursery ကို ပြန်ရောက်တယ်။",
+  "relatedCardIds": [
+    "baby-unicorn"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

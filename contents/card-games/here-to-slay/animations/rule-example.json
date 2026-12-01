@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A Challenge stops a hero",
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "sample-card",
+        "cardId": "hero",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "before",
+        "labelMm": "ချဖို့ကြိုးစားသော Hero",
+        "cardIds": [
+          "sample-card"
+        ]
+      },
+      {
+        "id": "after",
+        "labelMm": "Discard Pile",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "start",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက Hero ချဖို့ Action Point တစ်မှတ်သုံးတယ်။ ရဲက Challenge လုပ်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "sample-card",
+          "from": "before",
+          "to": "after"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "sample-card",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "နှစ်ယောက်လုံး အန်စာတုံးပေါင်း ၈ ရတယ်။ တူရင် စိန်ခေါ်တဲ့ ရဲနိုင်တယ်။",
+        "after": "Hero ကို Discard Pile ထဲ ထည့်တယ်။ မေ Action Point ပြန်မရဘူး။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက Hero ချဖို့ Action Point တစ်မှတ်သုံးတယ်။ ရဲက Challenge လုပ်တယ်။ နှစ်ယောက်လုံး အန်စာတုံးပေါင်း ၈ ရတယ်။ တူရင် စိန်ခေါ်တဲ့ ရဲနိုင်တယ်။ Hero ကို Discard Pile ထဲ ထည့်တယ်။ မေ Action Point ပြန်မရဘူး။",
+  "relatedCardIds": [
+    "hero"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

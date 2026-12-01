@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "resources",
+      "labelMm": "အရင်းအမြစ်"
+    },
+    {
+      "id": "development",
+      "labelMm": "Development ကတ်"
+    }
+  ],
+  "cards": [
+    {
+      "id": "resource",
+      "name": "Resource",
+      "descriptionMm": "Brick၊ Lumber၊ Wool၊ Grain၊ Ore ငါးမျိုးက ဆောက်လုပ်ရာမှာ သုံးတဲ့ ကတ်တွေပါ။",
+      "categoryId": "resources",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "knight",
+      "name": "Knight",
+      "descriptionMm": "Robber ကို ရွှေ့ပေးတယ်။ ဖွင့်သုံးပြီးသား Knight တွေကို Largest Army အတွက် ရေတွက်တယ်။",
+      "categoryId": "development",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "progress",
+      "name": "Progress",
+      "descriptionMm": "Road Building၊ Year of Plenty၊ Monopoly တို့က မတူတဲ့ လုပ်ဆောင်ချက်တွေ ပေးတယ်။",
+      "categoryId": "development",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "victory-point",
+      "name": "Victory Point",
+      "descriptionMm": "တစ်မှတ်တိုးစေတဲ့ Development Card ပါ။ အနိုင်ကြေညာချိန်အထိ ဝှက်ထားပါ။",
+      "categoryId": "development",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

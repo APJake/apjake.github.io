@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ပထမပွဲအတွက် rulebook ရဲ့ အကြံပြုကျွန်းပုံအတိုင်း hex၊ နံပါတ်နဲ့ ဆိပ်ကမ်းတွေ ခင်းပါ။ Robber ကို သဲကန္တာရမှာ ထားပါ။ အစဉ်လိုက် Settlement တစ်လုံးနဲ့ ဆက်လျက် Road တစ်ချောင်းစီ ချပါ။ ပြီးရင် နောက်ဆုံးသူကနေ ပြောင်းပြန်အစဉ်နဲ့ ထပ်ချပါ။ ဒုတိယ Settlement နားက ထုတ်လုပ်နိုင်တဲ့ hex တွေမှ အစ Resource ယူပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Setup"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "အန်စာတုံးနှစ်လုံးပေါင်းရလဒ်နဲ့ ကိုက်တဲ့ hex တွေက ထုတ်လုပ်တယ်။ ကပ်နေတဲ့ Settlement တစ်လုံးလျှင် Resource တစ်ကတ်၊ City တစ်လုံးလျှင် နှစ်ကတ် ရတယ်။ ကိုယ့်အလှည့်မှာ အခြားသူတွေနဲ့ လဲနိုင်ပြီး ဘဏ်နဲ့ ပုံမှန် ၄:၁ လဲနိုင်တယ်။ ဆိပ်ကမ်းရှိရင် သတ်မှတ်နှုန်း သုံးပါ။ Build Cost ကို ပေးပြီး Road၊ Settlement၊ City သို့မဟုတ် Development Card ဝယ်ပါ။ Settlement သစ်အတွက် ကပ်ရပ် လမ်းဆုံတွေ လွတ်ရမယ်။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Turn Overview"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Rolling seven",
+      "keywords": [
+        "Rolling",
+        "seven"
+      ],
+      "summaryMm": "Resource ခုနစ်ကတ်တိတိ ရှိသူ မပယ်ရဘူး။ ရှစ်ကတ်ရှိသူ လေးကတ်ပယ်တယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "resource"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Rolling a 7"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "ကိုယ့် Settlement နားက နံပါတ်ထွက်ရင် တခြားသူ့အလှည့်မှာတောင် Resource ရနိုင်တယ်။ လိုတဲ့ Resource ကို လဲ၊ လမ်းဆောက်ပြီး နေရာသစ်ချဲ့ပါ။ ကိုယ့်အလှည့်မှာ Victory Point ၁၀ ပြည့်ရင် နိုင်တယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Rolling a 7"
+    }
+  ]
+}

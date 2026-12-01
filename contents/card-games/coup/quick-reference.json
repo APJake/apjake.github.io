@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ပုံမှန်ပွဲအတွက် ဇာတ်ကောင်ငါးမျိုး တစ်မျိုးလျှင် သုံးကတ်ပါတဲ့ Court Deck ကို မွှေပါ။ လူတိုင်းကို မှောက်ကတ်နှစ်ကတ်နဲ့ ငွေနှစ်ပြား ပေးပါ။ ကိုယ့်ကတ်ကိုပဲ ကြည့်ပြီး ကျန်ကတ်တွေကို အလယ်မှာ မှောက်ထားပါ။ နှစ်ယောက်ပွဲအတွက် မူရင်းစာအုပ်ရဲ့ သီးခြား setup ကို ကြည့်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "General and character actions"
+    },
+    {
+      "id": "turn",
+      "title": "On your turn",
+      "keywords": [
+        "turn",
+        "action",
+        "draw"
+      ],
+      "summaryMm": "အလှည့်တစ်လှည့်မှာ လုပ်ဆောင်ချက်တစ်ခု ရွေးပါ။ Income က ငွေတစ်ပြား၊ Foreign Aid က နှစ်ပြားရတယ်။ Coup လုပ်ဖို့ ခုနစ်ပြားပေးပြီး ပစ်မှတ်က သူ့ Influence တစ်ကတ်ကို လှန်ရမယ်။ ကိုယ့်အလှည့်စမှာ ဆယ်ပြား သို့မဟုတ် ပိုရှိရင် Coup မဖြစ်မနေ လုပ်ပါ။ ဇာတ်ကောင်စွမ်းရည်ကို သုံးချင်ရင် အဲဒီဇာတ်ကောင်ရှိတယ်လို့ ကြေညာပါ။",
+      "category": "turn",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Challenges and counteractions"
+    },
+    {
+      "id": "key-ruling",
+      "title": "Coup or Challenge",
+      "keywords": [
+        "Coup",
+        "or",
+        "Challenge"
+      ],
+      "summaryMm": "Coup ကို Block သို့မဟုတ် Challenge လုပ်လို့မရဘူး။ Influence ဆုံးသူက လှန်မယ့်ကတ်ကို ကိုယ်တိုင်ရွေးတယ်။",
+      "category": "special",
+      "relatedCardIds": [
+        "contessa"
+      ],
+      "relatedRuleIds": [],
+      "sourceRef": "Losing influence"
+    },
+    {
+      "id": "objective",
+      "title": "Winning",
+      "keywords": [
+        "win",
+        "victory",
+        "points"
+      ],
+      "summaryMm": "ကိုယ့်မှာ Duke မရှိဘဲ «Tax ယူမယ်» လို့ ပြောကြည့်ပါ။ တစ်ယောက်ယောက်က မယုံရင် ကတ်နဲ့ သက်သေပြရမယ်။ မှောက်ထားတဲ့ Influence ကတ် အနည်းဆုံးတစ်ကတ်နဲ့ နောက်ဆုံးကျန်သူ နိုင်တယ်။",
+      "category": "winning",
+      "relatedCardIds": [],
+      "relatedRuleIds": [],
+      "sourceRef": "Losing influence"
+    }
+  ]
+}

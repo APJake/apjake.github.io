@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "match-number",
+      "type": "quiz",
+      "promptMm": "အပေါ်မှာ အနီ ၇ ရှိတယ်။ အပြာ ၇ ချလို့ရမလား။",
+      "feedbackMm": "အရောင် မတူပေမယ့် နံပါတ် ၇ တူလို့ ရတယ်။",
+      "options": [
+        {
+          "id": "yes",
+          "textMm": "ရတယ်"
+        },
+        {
+          "id": "no",
+          "textMm": "မရဘူး"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "yes"
+      ],
+      "relatedCardIds": [
+        "number-7"
+      ],
+      "relatedRuleIds": [
+        "matching"
+      ]
+    },
+    {
+      "id": "no-stack",
+      "type": "prediction",
+      "promptMm": "မေက +2 ချတယ်။ ရဲမှာလည်း +2 ရှိတယ်။ ပုံမှန် UNO မှာ ရဲ ဘာလုပ်ရမလဲ။",
+      "feedbackMm": "Draw Two ခံရသူက နှစ်ကတ်ယူပြီး အလှည့်ကျော်ရတယ်။ ထပ်ပေါင်းတဲ့ Progressive UNO ကို ဒီလမ်းညွှန်မှာ မသုံးဘူး။",
+      "options": [
+        {
+          "id": "stack",
+          "textMm": "နောက်လူကို +4 ပို့မယ်"
+        },
+        {
+          "id": "draw",
+          "textMm": "နှစ်ကတ်ယူပြီး ကျော်မယ်"
+        },
+        {
+          "id": "skip",
+          "textMm": "မယူဘဲ ကျော်မယ်"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "draw"
+      ],
+      "relatedCardIds": [
+        "draw-two"
+      ],
+      "relatedRuleIds": [
+        "draw-two"
+      ]
+    },
+    {
+      "id": "four-check",
+      "type": "prediction",
+      "promptMm": "အဝါ ၅ ရှိနေတဲ့အချိန် နွယ်မှာ အဝါ ၂ ရှိပေမယ့် +4 ချတယ်။ ခံရသူ Challenge အောင်ရင် ဘယ်သူ ကတ်ယူရမလဲ။",
+      "feedbackMm": "လက်ရှိအရောင် ကိုက်သော အဝါကတ်ရှိလို့ +4 ချခွင့်မရှိဘူး။ နွယ်က လေးကတ်ယူရမယ်။",
+      "options": [
+        {
+          "id": "actor",
+          "textMm": "နွယ် ၄ ကတ်"
+        },
+        {
+          "id": "target",
+          "textMm": "Challenge လုပ်သူ ၆ ကတ်"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "actor"
+      ],
+      "relatedCardIds": [
+        "wild-draw-four"
+      ],
+      "relatedRuleIds": [
+        "wild-four"
+      ]
+    },
+    {
+      "id": "round-order",
+      "type": "sequence",
+      "promptMm": "Round အဆုံးမှာ ဘာတွေ အစဉ်လိုက် လုပ်မလဲ။",
+      "feedbackMm": "နောက်ဆုံးကတ်ချပြီး လိုအပ်သော Draw penalty ကို ဖြေရှင်း၊ ကျန်လက်ကတ်များမှ အမှတ်တွက်၊ ၅၀၀ ရောက်မရောက် စစ်တယ်။",
+      "items": [
+        {
+          "id": "score",
+          "textMm": "ကျန်ကတ်များ၏ အမှတ်တွက်"
+        },
+        {
+          "id": "out",
+          "textMm": "နောက်ဆုံးကတ်ချ"
+        },
+        {
+          "id": "check",
+          "textMm": "စုစုပေါင်း ၅၀၀ ရောက်မရောက်စစ်"
+        },
+        {
+          "id": "penalty",
+          "textMm": "လိုအပ်ပါက Draw penalty ဖြေရှင်း"
+        }
+      ],
+      "acceptedSequences": [
+        [
+          "out",
+          "penalty",
+          "score",
+          "check"
+        ]
+      ],
+      "relatedCardIds": [
+        "draw-two",
+        "wild-draw-four"
+      ],
+      "relatedRuleIds": [
+        "score",
+        "final-penalty"
+      ]
+    }
+  ]
+}
