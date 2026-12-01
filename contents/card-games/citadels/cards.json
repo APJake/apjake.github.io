@@ -2,8 +2,40 @@
   "schemaVersion": 1,
   "categories": [
     {
-      "id": "characters",
-      "labelMm": "ဇာတ်ကောင်"
+      "id": "rank-1",
+      "labelMm": "အဆင့် 1"
+    },
+    {
+      "id": "rank-2",
+      "labelMm": "အဆင့် 2"
+    },
+    {
+      "id": "rank-3",
+      "labelMm": "အဆင့် 3"
+    },
+    {
+      "id": "rank-4",
+      "labelMm": "အဆင့် 4"
+    },
+    {
+      "id": "rank-5",
+      "labelMm": "အဆင့် 5"
+    },
+    {
+      "id": "rank-6",
+      "labelMm": "အဆင့် 6"
+    },
+    {
+      "id": "rank-7",
+      "labelMm": "အဆင့် 7"
+    },
+    {
+      "id": "rank-8",
+      "labelMm": "အဆင့် 8"
+    },
+    {
+      "id": "rank-9",
+      "labelMm": "အဆင့် 9"
     },
     {
       "id": "districts",
@@ -14,8 +46,88 @@
     {
       "id": "assassin",
       "name": "Assassin",
-      "descriptionMm": "လူနာမည်အစား ဇာတ်ကောင်ကို ရွေးတယ်။ ရွေးခံရတဲ့ ဇာတ်ကောင်က ခေါ်သံကြားရင် မဖြေဘဲ အလှည့်ကျော်တယ်။",
-      "categoryId": "characters",
+      "categoryId": "rank-1",
+      "descriptionMm": "ပစ်မှတ်ဇာတ်ကောင်ကို နာမည်နဲ့ ရွေးပါ။ ခေါ်တဲ့အခါ ပစ်မှတ်က ကတ်မဖွင့်၊ အလှည့်မယူဘဲ နေရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "witch",
+      "name": "Witch",
+      "categoryId": "rank-1",
+      "descriptionMm": "အရင် Resource ယူပြီး ဇာတ်ကောင်တစ်ခုကို ကျိန်စာတိုက်ပါ။ သူ Resource ယူပြီးတာနဲ့ အလှည့်ဆုံးကာ Witch က သူ့စွမ်းရည်နဲ့ ကိုယ့်အလှည့်ကို ဆက်လုပ်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "magistrate",
+      "name": "Magistrate",
+      "categoryId": "rank-1",
+      "descriptionMm": "ဇာတ်ကောင်သုံးယောက်ကို မှောက်ထားတဲ့ Warrant တစ်ခုစီ သတ်မှတ်ပါ။ လက်မှတ်ပါတဲ့ Warrant ရသူရဲ့ ပထမဆုံး ငွေပေးဆောက်တဲ့ District ကို သိမ်းနိုင်ပြီး သူပေးခဲ့တဲ့ရွှေ ပြန်ရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "thief",
+      "name": "Thief",
+      "categoryId": "rank-2",
+      "descriptionMm": "ပစ်မှတ်ဇာတ်ကောင် ဖွင့်ချိန် သူ့ရွှေအားလုံး ယူနိုင်တယ်။ Rank 1၊ Assassin ဖယ်ထားသူနဲ့ Witch ပစ်မှတ်တို့ကို မရွေးရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "spy",
+      "name": "Spy",
+      "categoryId": "rank-2",
+      "descriptionMm": "District အမျိုးအစားတစ်ခု ရွေးပြီး ပြိုင်ဘက်တစ်ယောက်ရဲ့ လက်ကို ကြည့်ပါ။ ကိုက်တဲ့ကတ်တစ်ကတ်စီအတွက် Deck မှ တစ်ကတ်ဆွဲပြီး သူ့ဆီက ရွှေတစ်ပြားအထိ ယူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "blackmailer",
+      "name": "Blackmailer",
+      "categoryId": "rank-2",
+      "descriptionMm": "မတူတဲ့ ဇာတ်ကောင်နှစ်ခုကို Threat တစ်ခုစီပေးပါ။ သူတို့ Resource ယူပြီးနောက် ရွှေတစ်ဝက် (ဒဿမပယ်) ပေးပြီး ဖယ်နိုင်တယ်။ မပေးရင် ပန်းသင်္ကေတပါတဲ့ Threat ဖွင့်မိသူရဲ့ ရွှေအားလုံး ယူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "magician",
+      "name": "Magician",
+      "categoryId": "rank-3",
+      "descriptionMm": "အခြားသူတစ်ယောက်နဲ့ လက်ကတ်အားလုံး ဖလှယ်ပါ၊ သို့မဟုတ် ကိုယ့်လက်ကတ်အချို့ကို Deck အောက်ပယ်ပြီး တူညီတဲ့အရေအတွက် ဆွဲပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "categoryId": "rank-3",
+      "descriptionMm": "အခြားသူ့လက်ကတ်တွေ ကြည့်ပြီး တစ်ကတ်ယူပါ။ လက်ထဲထားနိုင်သလို ချက်ချင်း ငွေပေးဆောက်ရင် ပုံမှန် Build limit မှာ မပါဘူး။ နာမည်တူ District လည်း ဆောက်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "seer",
+      "name": "Seer",
+      "categoryId": "rank-3",
+      "descriptionMm": "လက်ကတ်ရှိတဲ့ ပြိုင်ဘက်တစ်ယောက်စီဆီမှ ကျပန်းတစ်ကတ်ယူပြီး အဲဒီလူတိုင်းကို ကိုယ့်လက်ထဲက တစ်ကတ်စီ ပြန်ပေးပါ။ နှစ်ခုအထိ ဆောက်နိုင်တယ်။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -24,8 +136,88 @@
     {
       "id": "king",
       "name": "King",
-      "descriptionMm": "Crown ကို လွှဲယူပြီး ကိုယ့်မြို့ရဲ့ Noble District တွေကနေ ရွှေရနိုင်တယ်။",
-      "categoryId": "characters",
+      "categoryId": "rank-4",
+      "descriptionMm": "Noble District တစ်ခုစီအတွက် ရွှေတစ်ပြား ရနိုင်တယ်။ Crown ယူရမယ်။ Assassin ဖယ်ထားရင်လည်း အချီအဆုံး Crown ရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "emperor",
+      "name": "Emperor",
+      "categoryId": "rank-4",
+      "descriptionMm": "Noble တစ်ခုစီ ရွှေတစ်ပြားရနိုင်တယ်။ Crown ကို ကိုယ်မယူဘဲ လက်ရှိ Crown ကိုင်သူနဲ့ မတူတဲ့သူဆီ လွှဲပြီး သူ့ဆီက ရွှေတစ်ပြား သို့မဟုတ် ကျပန်းလက်ကတ်တစ်ကတ် ယူနိုင်တယ်။ နှစ်ယောက်ပွဲမှာ မသုံးရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "patrician",
+      "name": "Patrician",
+      "categoryId": "rank-4",
+      "descriptionMm": "Noble District တစ်ခုစီအတွက် ကတ်တစ်ကတ် ရနိုင်ပြီး Crown ယူရမယ်။ Assassin ဖယ်ထားရင် Crown ကို အချီအဆုံး ယူတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop",
+      "categoryId": "rank-5",
+      "descriptionMm": "Religious District တစ်ခုစီအတွက် ရွှေတစ်ပြား ရနိုင်တယ်။ ပုံမှန်အားဖြင့် Rank 8 ရဲ့ စွမ်းရည်တွေက ကိုယ့် District တွေကို မထိနိုင်ဘူး။ ဖယ်ရှားခံရရင် အကာအကွယ် မရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "abbot",
+      "name": "Abbot",
+      "categoryId": "rank-5",
+      "descriptionMm": "Religious District တစ်ခုစီအတွက် ရွှေတစ်ပြား သို့မဟုတ် ကတ်တစ်ကတ် ရွေးရတယ်။ ကိုယ်က ရွှေအများဆုံးသူတွေထဲ မပါရင် ရွှေအများဆုံးသူတစ်ယောက်ဆီက တစ်ပြားယူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "cardinal",
+      "name": "Cardinal",
+      "categoryId": "rank-5",
+      "descriptionMm": "Religious တစ်ခုစီအတွက် ကတ်တစ်ကတ် ရနိုင်တယ်။ ဆောက်ဖို့ ရွှေလိုရင် ပြိုင်ဘက်တစ်ယောက်ဆီက လိုသလောက်ယူပြီး ရွှေတစ်ပြားစီအတွက် ကိုယ့်လက်ကတ်တစ်ကတ်စီ ပြန်ပေးကာ District ကို ဆောက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "merchant",
+      "name": "Merchant",
+      "categoryId": "rank-6",
+      "descriptionMm": "Trade District တစ်ခုစီ ရွှေတစ်ပြားရနိုင်ပြီး ပုံမှန် Resource ရွေးချယ်မှုအပြင် အပိုရွှေတစ်ပြားလည်း ရနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "alchemist",
+      "name": "Alchemist",
+      "categoryId": "rank-6",
+      "descriptionMm": "ဒီအလှည့် ဆောက်ရာမှာ ပေးခဲ့တဲ့ ရွှေကို အလှည့်အဆုံး ပြန်ရတယ်။ မဆောက်ခင် အရင်ပေးနိုင်ရပြီး အခွန်နဲ့ အခြားစရိတ်တွေ ပြန်မရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "trader",
+      "name": "Trader",
+      "categoryId": "rank-6",
+      "descriptionMm": "Trade District တစ်ခုစီ ရွှေတစ်ပြားရနိုင်တယ်။ Trade District တွေကို ဒီအလှည့်ရဲ့ Build limit ထဲ မတွက်ဘူး။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -34,8 +226,88 @@
     {
       "id": "architect",
       "name": "Architect",
-      "descriptionMm": "District နှစ်ကတ် အပိုယူပြီး တစ်လှည့်မှာ သုံးခုအထိ ဆောက်နိုင်တယ်။",
-      "categoryId": "characters",
+      "categoryId": "rank-7",
+      "descriptionMm": "အပို District ကတ်နှစ်ကတ် ဆွဲနိုင်ပြီး တစ်လှည့်မှာ သုံးခုအထိ ဆောက်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "navigator",
+      "name": "Navigator",
+      "categoryId": "rank-7",
+      "descriptionMm": "ပုံမှန် Resource အပြင် ရွှေလေးပြား သို့မဟုတ် ကတ်လေးကတ် ရွေးယူနိုင်တယ်။ ဒီအလှည့်မှာ District မဆောက်ရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "scholar",
+      "name": "Scholar",
+      "categoryId": "rank-7",
+      "descriptionMm": "District Deck မှ ခုနစ်ကတ်ကြည့်၊ တစ်ကတ်ထားပြီး ကျန်တာ ပြန်မွှေပါ။ နှစ်ခုအထိ ဆောက်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "warlord",
+      "name": "Warlord",
+      "categoryId": "rank-8",
+      "descriptionMm": "Military District တစ်ခုစီ ရွှေတစ်ပြား ရနိုင်တယ်။ ပြီးစီးတဲ့မြို့ မဟုတ်ရင် District တစ်ခုကို ဆောက်ဈေးထက် ရွှေတစ်ပြားလျော့ ပေးပြီး ဖျက်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "diplomat",
+      "name": "Diplomat",
+      "categoryId": "rank-8",
+      "descriptionMm": "Military District တစ်ခုစီ ရွှေတစ်ပြား ရနိုင်တယ်။ ကိုယ့် District တစ်ခုနဲ့ အခြားသူ့ District တစ်ခု ဖလှယ်ပြီး ယူမယ့် District ပိုဈေးကြီးရင် ကွာဟချက်ကို ပေးပါ။ ပြီးစီးတဲ့မြို့ထဲက District ကို ယူလို့မရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "marshal",
+      "name": "Marshal",
+      "categoryId": "rank-8",
+      "descriptionMm": "Military District တစ်ခုစီ ရွှေတစ်ပြား ရနိုင်တယ်။ ပြိုင်ဘက်ရဲ့ မပြီးသေးတဲ့မြို့မှ ဆောက်ဈေး သုံးပြားအထိ District တစ်ခုကို မူလပိုင်ရှင်အား ဆောက်ဈေးအတိုင်း ပေးပြီး ယူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "queen",
+      "name": "Queen",
+      "categoryId": "rank-9",
+      "descriptionMm": "Rank 4 ဇာတ်ကောင် ရွေးထားသူက ကိုယ့်ဘေးမှာ ထိုင်ရင် ရွှေသုံးပြား ရနိုင်တယ်။ လူငါးယောက်အောက်မှာ မသုံးရဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "categoryId": "rank-9",
+      "descriptionMm": "ကိုယ့် District နှစ်ခုအထိ တစ်ခုကို ရွှေတစ်ပြားစီ တင်ပြီး အလှဆင်နိုင်တယ်။ ဆောက်ဈေးသတ်မှတ်ချက်နဲ့ ပွဲအဆုံးအမှတ် တစ်ခုစီ တက်တယ်။ တစ်ခုကို တစ်ကြိမ်ပဲ အလှဆင်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "tax-collector",
+      "name": "Tax Collector",
+      "categoryId": "rank-9",
+      "descriptionMm": "ဒီဇာတ်ကောင်ကို ပွဲအတွက်ရွေးထားရင် ကိုယ်မဟုတ်တဲ့သူတွေ District ဆောက်ပြီး ရွှေကျန်သေးတိုင်း အခွန်တစ်ပြား ပေးတယ်။ ကိုယ့်အလှည့်မှာ စုထားသမျှ ယူနိုင်ပြီး မယူဖြစ်တဲ့ရွှေ နောက်အချီအထိ ကျန်တယ်။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],

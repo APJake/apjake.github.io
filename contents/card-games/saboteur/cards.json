@@ -8,6 +8,10 @@
     {
       "id": "action",
       "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "dwarf-roles",
+      "labelMm": "လျှို့ဝှက် Dwarf Role များ"
     }
   ],
   "cards": [
@@ -60,6 +64,26 @@
       "name": "Rockfall",
       "categoryId": "action",
       "descriptionMm": "Start နဲ့ Goal တွေမှအပ ရှိပြီးသား Path တစ်ကတ် ဖယ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "gold-miner",
+      "name": "Gold Miner",
+      "categoryId": "dwarf-roles",
+      "descriptionMm": "Start ကနေ ရွှေပါတဲ့ Goal ထိ လမ်းဆက်သွားရင် Gold Miner ဘက် နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "saboteur",
+      "name": "Saboteur",
+      "categoryId": "dwarf-roles",
+      "descriptionMm": "ရွှေဆီ လမ်းဆက်မမိအောင် တားပါ။ ဆက်မကစားနိုင်တော့ဘဲ ရွှေမတွေ့ရင် Saboteur ဘက် နိုင်တယ်။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],

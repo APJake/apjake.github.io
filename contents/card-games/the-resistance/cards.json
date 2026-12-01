@@ -8,6 +8,10 @@
     {
       "id": "roles",
       "labelMm": "လျှို့ဝှက် Role များ"
+    },
+    {
+      "id": "team-membership",
+      "labelMm": "လျှို့ဝှက် အဖွဲ့ဝင်များ"
     }
   ],
   "cards": [
@@ -44,6 +48,26 @@
       "exampleIds": [
         "rule-example"
       ]
+    },
+    {
+      "id": "resistance-operative",
+      "name": "Resistance Operative",
+      "categoryId": "team-membership",
+      "descriptionMm": "Mission Team မှာ ရွေးခံရရင် Success ပဲ ပေးရတယ်။ Resistance ဘက် Mission သုံးခုအောင်ရင် နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "spy",
+      "name": "Spy",
+      "categoryId": "team-membership",
+      "descriptionMm": "Mission Team မှာ Success သို့မဟုတ် Fail ပေးနိုင်တယ်။ Spy ဘက် Mission သုံးခု ပျက်စေရင် သို့မဟုတ် Team အဆိုပြုချက် ငါးကြိမ်ဆက် မအောင်ရင် နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
     }
   ]
 }

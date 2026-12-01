@@ -58,6 +58,51 @@
       "relatedCardIds": [],
       "relatedRuleIds": [],
       "sourceRef": "Game End"
+    },
+    {
+      "id": "character-deck",
+      "title": "Build the character deck",
+      "keywords": [
+        "character",
+        "rank",
+        "roster",
+        "role"
+      ],
+      "summaryMm": "သုံးမယ့် Rank တစ်ခုစီမှ ဇာတ်ကောင်တစ်ယောက် ရွေးပါ။ လူ ၃ သို့မဟုတ် ၈ ယောက်ပွဲအတွက် Rank 9 ထည့်ပါ။",
+      "category": "setup",
+      "relatedCardIds": [
+        "assassin",
+        "witch",
+        "magistrate",
+        "thief",
+        "spy",
+        "blackmailer",
+        "magician",
+        "wizard",
+        "seer",
+        "king",
+        "emperor",
+        "patrician",
+        "bishop",
+        "abbot",
+        "cardinal",
+        "merchant",
+        "alchemist",
+        "trader",
+        "architect",
+        "navigator",
+        "scholar",
+        "warlord",
+        "diplomat",
+        "marshal",
+        "queen",
+        "artist",
+        "tax-collector"
+      ],
+      "relatedRuleIds": [
+        "setup"
+      ],
+      "sourceRef": "Customization Rules and Playing with 2–3 Players, pp. 7–8"
     }
   ]
 }

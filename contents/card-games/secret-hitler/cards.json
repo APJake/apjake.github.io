@@ -22,7 +22,11 @@
       "categoryId": "roles",
       "tags": [],
       "variants": [],
-      "relatedCardIds": [],
+      "relatedCardIds": [
+        "liberal",
+        "fascist",
+        "hitler"
+      ],
       "exampleIds": []
     },
     {
@@ -46,6 +50,36 @@
       "exampleIds": [
         "rule-example"
       ]
+    },
+    {
+      "id": "liberal",
+      "name": "Liberal",
+      "categoryId": "roles",
+      "descriptionMm": "Liberal အဖွဲ့ဝင်။ Liberal Policy ငါးခု အတည်ပြုနိုင်ရင် သို့မဟုတ် Hitler ဖယ်ရှားခံရရင် အဖွဲ့နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "fascist",
+      "name": "Fascist",
+      "categoryId": "roles",
+      "descriptionMm": "Fascist အဖွဲ့ဝင်။ Fascist Policy ခြောက်ခု အတည်ပြုနိုင်ရင် သို့မဟုတ် အနည်းဆုံး သုံးခုတင်ပြီးနောက် Hitler Chancellor ဖြစ်ရင် အဖွဲ့နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "hitler",
+      "name": "Hitler",
+      "categoryId": "roles",
+      "descriptionMm": "Fascist အဖွဲ့ရဲ့ သီးခြား Role တစ်ခု။ Party Membership စစ်ဆေးခံရရင် Fascist လို့ပဲ ဖော်ပြပြီး Hitler ဟုတ်မဟုတ် မဖော်ဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
     }
   ]
 }

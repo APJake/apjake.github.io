@@ -4,6 +4,10 @@
     {
       "id": "action",
       "labelMm": "လုပ်ဆောင်ချက်ကတ်များ"
+    },
+    {
+      "id": "pirate-characters",
+      "labelMm": "Pirate ဇာတ်ကောင်များ"
     }
   ],
   "cards": [
@@ -24,7 +28,14 @@
       "descriptionMm": "နံပါတ်ကတ်တွေနဲ့ Mermaid ကို ကျော်နိုင်တယ်။ Skull King ကိုတော့ မကျော်နိုင်ဘူး။",
       "tags": [],
       "variants": [],
-      "relatedCardIds": [],
+      "relatedCardIds": [
+        "rosie-dlaney",
+        "bendt-the-bandit",
+        "rascal-of-roatan",
+        "juanita-jade",
+        "harry-the-giant",
+        "tigress"
+      ],
       "exampleIds": []
     },
     {
@@ -50,6 +61,66 @@
       "exampleIds": [
         "rule-example"
       ]
+    },
+    {
+      "id": "rosie-dlaney",
+      "name": "Rosie D’Laney",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "Pirate Powers သုံးတဲ့ပွဲမှာ ဒီကတ်နဲ့ Trick နိုင်ရင် နောက် Trick စမယ့်သူကို ကိုယ်တိုင်အပါအဝင် ရွေးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "bendt-the-bandit",
+      "name": "Bendt the Bandit",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "Pirate Powers သုံးတဲ့ပွဲမှာ ဒီကတ်နဲ့ Trick နိုင်ရင် မဝေရသေးတဲ့ ကတ်နှစ်ကတ်ဆွဲပြီး လက်ထဲက နှစ်ကတ် ပြန်ပယ်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "rascal-of-roatan",
+      "name": "Rascal of Roatan",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "Pirate Powers သုံးတဲ့ပွဲမှာ ဒီကတ်နဲ့ Trick နိုင်ရင် ၀၊ ၁၀၊ ၂၀ မှတ်ထဲက တစ်ခု ရွေးပြီး ကိုယ့် Bid အတိအကျရမရ လောင်းနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "juanita-jade",
+      "name": "Juanita Jade",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "Pirate Powers သုံးတဲ့ပွဲမှာ ဒီကတ်နဲ့ Trick နိုင်ရင် ဒီအချီမှာ မဝေထားတဲ့ ကတ်တွေကို ကြည့်နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "harry-the-giant",
+      "name": "Harry the Giant",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "Pirate Powers သုံးတဲ့ပွဲမှာ ဒီကတ်နဲ့ Trick နိုင်ရင် ကိုယ့် Bid ကို တစ်ခုတိုး သို့မဟုတ် တစ်ခုလျှော့နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "tigress",
+      "name": "Tigress",
+      "categoryId": "pirate-characters",
+      "descriptionMm": "ဒီကတ်ချတဲ့အချိန် Pirate သို့မဟုတ် Escape အဖြစ် သုံးမယ်ဆိုတာ ရွေးပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
     }
   ]
 }
