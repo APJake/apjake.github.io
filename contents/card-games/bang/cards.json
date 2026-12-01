@@ -12,6 +12,10 @@
     {
       "id": "roles",
       "labelMm": "လျှို့ဝှက် Role များ"
+    },
+    {
+      "id": "characters",
+      "labelMm": "ဇာတ်ကောင် ၁၆ ယောက်"
     }
   ],
   "cards": [
@@ -75,6 +79,243 @@
       "categoryId": "roles",
       "descriptionMm": "Sheriff က ဖွင့်ထားတယ်။ ကျန် Role တွေကို ကစားသူ ထွက်တဲ့အခါ ဖွင့်ပြတယ်။",
       "tags": [],
+      "variants": [],
+      "relatedCardIds": [
+        "sheriff",
+        "deputy",
+        "outlaw",
+        "renegade"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "sheriff",
+      "name": "Sheriff",
+      "categoryId": "roles",
+      "descriptionMm": "Role ကို လူတိုင်းမြင်အောင် ဖွင့်ထားရတယ်။ ကိုယ့် Character ရဲ့ Life အပြင် တစ်မှတ်ပိုရပြီး Outlaw နဲ့ Renegade အားလုံး ဖယ်ရှားဖို့ ကြိုးစားရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "deputy",
+      "name": "Deputy",
+      "categoryId": "roles",
+      "descriptionMm": "Sheriff ကို ကူညီပြီး Outlaw နဲ့ Renegade အားလုံး ဖယ်ရှားရင် အတူနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "categoryId": "roles",
+      "descriptionMm": "Sheriff ကို ဖယ်ရှားဖို့ ကြိုးစားတယ်။ Renegade တစ်ယောက်တည်းပဲ ကျန်ရင် Renegade နိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "renegade",
+      "name": "Renegade",
+      "categoryId": "roles",
+      "descriptionMm": "နောက်ဆုံးကစားသူတစ်ယောက်တည်း ကျန်ဖို့ ကြိုးစားရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "bart-cassidy",
+      "name": "Bart Cassidy",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ Life တစ်မှတ် ဆုံးတိုင်း Deck မှ တစ်ကတ် ချက်ချင်းဆွဲတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "black-jack",
+      "name": "Black Jack",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ အလှည့်အစ ဆွဲတဲ့ ဒုတိယကတ်ကို ပြပါ။ Hearts သို့မဟုတ် Diamonds ဖြစ်ရင် အပိုတစ်ကတ် ထပ်ဆွဲတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "calamity-janet",
+      "name": "Calamity Janet",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ BANG! ကို Missed! အဖြစ် သုံးနိုင်သလို Missed! ကို BANG! အဖြစ် ပြောင်းသုံးနိုင်တယ်။ BANG! တစ်လှည့်သတ်မှတ်ချက် ဆက်သက်ရောက်တယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "el-gringo",
+      "name": "El Gringo",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 3 မှတ်။ တခြားသူ ကစားတဲ့ကတ်ကြောင့် Life ဆုံးရင် အဲဒီသူ့လက်ထဲက ကျပန်းကတ်တစ်ကတ်စီ ယူတယ်။",
+      "tags": [
+        "life-3"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "jesse-jones",
+      "name": "Jesse Jones",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ အလှည့်အစ ပထမကတ်ကို Deck အစား ပြိုင်ဘက်တစ်ယောက်ရဲ့ လက်ထဲက ကျပန်းယူနိုင်တယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "jourdonnais",
+      "name": "Jourdonnais",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ ကိုယ်ပိုင် Barrel ရှိသလို BANG! ကို Hearts စစ်ပြီး တားနိုင်တယ်။ Barrel ကတ်ပါ ချထားရင် နှစ်ခါ စစ်နိုင်တယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "kit-carlson",
+      "name": "Kit Carlson",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ အလှည့်အစ Deck ထိပ်သုံးကတ် ကြည့်ပြီး နှစ်ကတ်ယူပါ။ တစ်ကတ်ကို ထိပ်မှာ မှောက်ပြန်ထားပါ။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "lucky-duke",
+      "name": "Lucky Duke",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ ကတ်လှန်ပြီး suit စစ်ရချိန် ထိပ်နှစ်ကတ်လှန်၊ ကိုယ်ကြိုက်တဲ့ ရလဒ်ကို ယူပြီး နှစ်ကတ်လုံးပယ်ပါ။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "paul-regret",
+      "name": "Paul Regret",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 3 မှတ်။ တခြားကစားသူက သူ့ဆီ အကွာအဝေးကို တစ်နေရာပိုပြီး တွက်ရတယ်။",
+      "tags": [
+        "life-3"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "pedro-ramirez",
+      "name": "Pedro Ramirez",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ အလှည့်အစ ပထမကတ်ကို Deck အစား Discard ထိပ်က ယူနိုင်တယ်။ ဒုတိယကတ်က Deck မှ ဆွဲတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "rose-doolan",
+      "name": "Rose Doolan",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ အခြားကစားသူတွေကို ပုံမှန်ထက် တစ်နေရာပိုနီးတယ်လို့ ကိုယ့်ဘက်က တွက်နိုင်တယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "sid-ketchum",
+      "name": "Sid Ketchum",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ ကိုယ့်လက်ကတ်နှစ်ကတ်ပယ်ပြီး Life တစ်မှတ် ပြန်ရနိုင်တယ်။ မူလ Life အထက် မကျော်ရဘူး။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "slab-the-killer",
+      "name": "Slab the Killer",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ သူ့ BANG! ကို တားဖို့ Missed! နှစ်ခု လိုတယ်။ အောင်မြင်တဲ့ Barrel တစ်ခုက တစ်ခုပဲ အစားထိုးတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "suzy-lafayette",
+      "name": "Suzy Lafayette",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ လက်ကတ်ကုန်သွားတိုင်း Deck မှ တစ်ကတ် ဆွဲတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "vulture-sam",
+      "name": "Vulture Sam",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ တခြားကစားသူ ပွဲထွက်သွားရင် သူ့လက်ကတ်နဲ့ ရှေ့မှာ ချထားသမျှကို ကိုယ့်လက်ထဲ ယူတယ်။",
+      "tags": [
+        "life-4"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "willy-the-kid",
+      "name": "Willy the Kid",
+      "categoryId": "characters",
+      "descriptionMm": "မူလ Life 4 မှတ်။ ကိုယ့်အလှည့်မှာ BANG! တစ်ကတ် ကန့်သတ်ချက်မရှိဘူး။",
+      "tags": [
+        "life-4"
+      ],
       "variants": [],
       "relatedCardIds": [],
       "exampleIds": []

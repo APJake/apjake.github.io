@@ -12,6 +12,10 @@
     {
       "id": "monsters",
       "labelMm": "Monster ကတ်"
+    },
+    {
+      "id": "leaders",
+      "labelMm": "အခြေခံ Party Leader ခြောက်ယောက်"
     }
   ],
   "cards": [
@@ -22,7 +26,14 @@
       "categoryId": "party",
       "tags": [],
       "variants": [],
-      "relatedCardIds": [],
+      "relatedCardIds": [
+        "the-charismatic-song",
+        "the-cloaked-sage",
+        "the-divine-arrow",
+        "the-fist-of-reason",
+        "the-protecting-horn",
+        "the-shadow-claw"
+      ],
       "exampleIds": []
     },
     {
@@ -32,7 +43,14 @@
       "categoryId": "party",
       "tags": [],
       "variants": [],
-      "relatedCardIds": [],
+      "relatedCardIds": [
+        "heroes-bard",
+        "heroes-fighter",
+        "heroes-guardian",
+        "heroes-ranger",
+        "heroes-thief",
+        "heroes-wizard"
+      ],
       "exampleIds": [
         "rule-example"
       ]
@@ -83,7 +101,410 @@
       "descriptionMm": "လိုအပ်တဲ့ Hero တွေရှိမှ တိုက်ပါ။ အနိုင်ယူပြီးရင် ကိုယ့် Party အတွက် skill ရတယ်။",
       "categoryId": "monsters",
       "tags": [],
+      "variants": [
+        {
+          "id": "anuran-cauldron",
+          "name": "Anuran Cauldron"
+        },
+        {
+          "id": "artic-aries",
+          "name": "Artic Aries"
+        },
+        {
+          "id": "bloodwing",
+          "name": "Bloodwing"
+        },
+        {
+          "id": "orthus",
+          "name": "Orthus"
+        },
+        {
+          "id": "corrupted-sabretooth",
+          "name": "Corrupted Sabretooth"
+        },
+        {
+          "id": "crowned-serpent",
+          "name": "Crowned Serpent"
+        },
+        {
+          "id": "abyss-queen",
+          "name": "Abyss Queen"
+        },
+        {
+          "id": "dracos",
+          "name": "Dracos"
+        },
+        {
+          "id": "dark-dragon-king",
+          "name": "Dark Dragon King"
+        },
+        {
+          "id": "malamammoth",
+          "name": "Malamammoth"
+        },
+        {
+          "id": "rex-major",
+          "name": "Rex Major"
+        },
+        {
+          "id": "terratuga",
+          "name": "Terratuga"
+        },
+        {
+          "id": "mega-slime",
+          "name": "Mega Slime"
+        },
+        {
+          "id": "titan-wyvern",
+          "name": "Titan Wyvern"
+        },
+        {
+          "id": "warworn-owlbear",
+          "name": "Warworn Owlbear"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-charismatic-song",
+      "name": "The Charismatic Song",
+      "categoryId": "leaders",
+      "descriptionMm": "Bard။ Hero စွမ်းရည်ဖွင့်ဖို့ roll လုပ်တိုင်း +1 ရတယ်။",
+      "tags": [
+        "bard"
+      ],
       "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-cloaked-sage",
+      "name": "The Cloaked Sage",
+      "categoryId": "leaders",
+      "descriptionMm": "Wizard။ Magic ကတ်ကစားတိုင်း ကတ်တစ်ကတ် ထပ်ဆွဲတယ်။",
+      "tags": [
+        "wizard"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-divine-arrow",
+      "name": "The Divine Arrow",
+      "categoryId": "leaders",
+      "descriptionMm": "Ranger။ Monster ကို Attack လုပ်ဖို့ roll တိုင်း +1 ရတယ်။",
+      "tags": [
+        "ranger"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-fist-of-reason",
+      "name": "The Fist of Reason",
+      "categoryId": "leaders",
+      "descriptionMm": "Fighter။ ကိုယ်က Challenge စပြီး roll လုပ်တိုင်း +2 ရတယ်။",
+      "tags": [
+        "fighter"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-protecting-horn",
+      "name": "The Protecting Horn",
+      "categoryId": "leaders",
+      "descriptionMm": "Guardian။ ကိုယ် Modifier ကတ်ကစားချိန် အဲဒီ roll ကို +1 သို့မဟုတ် −1 ထပ်ပြောင်းနိုင်တယ်။",
+      "tags": [
+        "guardian"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "the-shadow-claw",
+      "name": "The Shadow Claw",
+      "categoryId": "leaders",
+      "descriptionMm": "Thief။ ကိုယ့်အလှည့် တစ်ကြိမ်မှာ Action Point တစ်မှတ်သုံးပြီး အခြားသူ့လက်ထဲမှ ကျပန်းကတ်တစ်ကတ် ယူနိုင်တယ်။",
+      "tags": [
+        "thief"
+      ],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-bard",
+      "name": "Bard Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Bard Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "bard"
+      ],
+      "variants": [
+        {
+          "id": "dodgy-dealer",
+          "name": "Dodgy Dealer"
+        },
+        {
+          "id": "fuzzy-cheeks",
+          "name": "Fuzzy Cheeks"
+        },
+        {
+          "id": "greedy-cheeks",
+          "name": "Greedy Cheeks"
+        },
+        {
+          "id": "lucky-bucky",
+          "name": "Lucky Bucky"
+        },
+        {
+          "id": "mellow-dee",
+          "name": "Mellow Dee"
+        },
+        {
+          "id": "napping-nibbles",
+          "name": "Napping Nibbles"
+        },
+        {
+          "id": "peanut",
+          "name": "Peanut"
+        },
+        {
+          "id": "tipsy-tootie",
+          "name": "Tipsy Tootie"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-fighter",
+      "name": "Fighter Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Fighter Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "fighter"
+      ],
+      "variants": [
+        {
+          "id": "bad-axe",
+          "name": "Bad Axe"
+        },
+        {
+          "id": "bear-claw",
+          "name": "Bear Claw"
+        },
+        {
+          "id": "beary-wise",
+          "name": "Beary Wise"
+        },
+        {
+          "id": "fury-knuckle",
+          "name": "Fury Knuckle"
+        },
+        {
+          "id": "heavy-bear",
+          "name": "Heavy Bear"
+        },
+        {
+          "id": "pan-chucks",
+          "name": "Pan Chucks"
+        },
+        {
+          "id": "qi-bear",
+          "name": "Qi Bear"
+        },
+        {
+          "id": "tough-teddy",
+          "name": "Tough Teddy"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-guardian",
+      "name": "Guardian Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Guardian Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "guardian"
+      ],
+      "variants": [
+        {
+          "id": "calming-voice",
+          "name": "Calming Voice"
+        },
+        {
+          "id": "guiding-light",
+          "name": "Guiding Light"
+        },
+        {
+          "id": "holy-curselifter",
+          "name": "Holy Curselifter"
+        },
+        {
+          "id": "iron-resolve",
+          "name": "Iron Resolve"
+        },
+        {
+          "id": "mighty-blade",
+          "name": "Mighty Blade"
+        },
+        {
+          "id": "radiant-horn",
+          "name": "Radiant Horn"
+        },
+        {
+          "id": "vibrant-glow",
+          "name": "Vibrant Glow"
+        },
+        {
+          "id": "wise-shield",
+          "name": "Wise Shield"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-ranger",
+      "name": "Ranger Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Ranger Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "ranger"
+      ],
+      "variants": [
+        {
+          "id": "bullseye",
+          "name": "Bullseye"
+        },
+        {
+          "id": "hook",
+          "name": "Hook"
+        },
+        {
+          "id": "lookie-rookie",
+          "name": "Lookie Rookie"
+        },
+        {
+          "id": "quick-draw",
+          "name": "Quick Draw"
+        },
+        {
+          "id": "serious-grey",
+          "name": "Serious Grey"
+        },
+        {
+          "id": "sharp-fox",
+          "name": "Sharp Fox"
+        },
+        {
+          "id": "wildshot",
+          "name": "Wildshot"
+        },
+        {
+          "id": "wily-red",
+          "name": "Wily Red"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-thief",
+      "name": "Thief Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Thief Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "thief"
+      ],
+      "variants": [
+        {
+          "id": "kit-napper",
+          "name": "Kit Napper"
+        },
+        {
+          "id": "meowzio",
+          "name": "Meowzio"
+        },
+        {
+          "id": "plundering-puma",
+          "name": "Plundering Puma"
+        },
+        {
+          "id": "shurikitty",
+          "name": "Shurikitty"
+        },
+        {
+          "id": "silent-shadow",
+          "name": "Silent Shadow"
+        },
+        {
+          "id": "slippery-paws",
+          "name": "Slippery Paws"
+        },
+        {
+          "id": "sly-pickings",
+          "name": "Sly Pickings"
+        },
+        {
+          "id": "smooth-mimimeow",
+          "name": "Smooth Mimimeow"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "heroes-wizard",
+      "name": "Wizard Heroes",
+      "categoryId": "party",
+      "descriptionMm": "အခြေခံ Deck ရဲ့ Wizard Hero ရှစ်ကတ်။ တစ်ကတ်စီ စွမ်းရည်နဲ့ roll တန်ဖိုးကို ကိုယ့်ကတ်ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [
+        "wizard"
+      ],
+      "variants": [
+        {
+          "id": "bun-bun",
+          "name": "Bun Bun"
+        },
+        {
+          "id": "buttons",
+          "name": "Buttons"
+        },
+        {
+          "id": "fluffy",
+          "name": "Fluffy"
+        },
+        {
+          "id": "hopper",
+          "name": "Hopper"
+        },
+        {
+          "id": "snowball",
+          "name": "Snowball"
+        },
+        {
+          "id": "spooky",
+          "name": "Spooky"
+        },
+        {
+          "id": "whiskers",
+          "name": "Whiskers"
+        },
+        {
+          "id": "wiggles",
+          "name": "Wiggles"
+        }
+      ],
       "relatedCardIds": [],
       "exampleIds": []
     }

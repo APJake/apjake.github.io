@@ -12,11 +12,11 @@
     "max": 40
   },
   "status": "published",
-  "contentRevision": "base-1",
+  "contentRevision": "base-2",
   "lastReviewedAt": "2026-12-01",
   "ruleSource": {
     "edition": "dV Giochi base game, English rules",
-    "url": "https://www.dvgiochi.com/giochi/bang/download/Bang_rules_ENG.pdf"
+    "url": "https://bang.dvgiochi.com/content/1/docs/01_bang_rules_EN.pdf"
   },
   "cover": {
     "path": "assets/cover.webp",

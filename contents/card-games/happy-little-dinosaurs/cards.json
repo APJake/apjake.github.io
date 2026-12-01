@@ -12,6 +12,10 @@
     {
       "id": "special",
       "labelMm": "အထူးကတ်များ"
+    },
+    {
+      "id": "dinosaur-boards",
+      "labelMm": "ဒိုင်နိုဆော Player Board များ"
     }
   ],
   "cards": [
@@ -46,6 +50,46 @@
       "exampleIds": [
         "rule-example"
       ]
+    },
+    {
+      "id": "bad-luck-bronto",
+      "name": "Bad Luck Bronto",
+      "categoryId": "dinosaur-boards",
+      "descriptionMm": "အခြေခံဘူးထဲက Player Board တစ်ခု။ ကစားချိန်မှာ Board ဘယ်ဘက်အောက်က Trait ကို ဒီအချီရဲ့ Disaster နဲ့ တိုက်စစ်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "cry-ceratops",
+      "name": "Cry Ceratops",
+      "categoryId": "dinosaur-boards",
+      "descriptionMm": "အခြေခံဘူးထဲက Player Board တစ်ခု။ အချီရမှတ်တွက်ချိန်မှာ Board ရဲ့ Trait က ပြထားတဲ့ အပေါင်းအနုတ်ကို တွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "nervous-rex",
+      "name": "Nervous Rex",
+      "categoryId": "dinosaur-boards",
+      "descriptionMm": "Predatory Disaster ကြုံရင် Point တန်ဖိုးကို ၁ တိုးပြီး Emotional Disaster ကြုံရင် ၁ လျှော့တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "stego",
+      "name": "Stego",
+      "categoryId": "dinosaur-boards",
+      "descriptionMm": "အခြေခံဘူးထဲက Player Board တစ်ခု။ ကိုယ့် Meeple နဲ့ Board တူအောင် ရွေးပြီး Trait နဲ့ Escape Route ကို Board ပေါ်မှာ ကြည့်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
     }
   ]
 }

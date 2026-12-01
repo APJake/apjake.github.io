@@ -36,6 +36,73 @@
       "descriptionMm": "လင်းနို့၊ ယင်ကောင်၊ ဖားပြုပ်၊ ကြွက်၊ ကင်းမြီးကောက်နဲ့ Stink Bug တို့ကိုလည်း သီးခြားတစ်မျိုးစီ ရေတွက်ပါ။",
       "tags": [],
       "variants": [],
+      "relatedCardIds": [
+        "bat",
+        "fly",
+        "toad",
+        "rat",
+        "scorpion",
+        "stink-bug"
+      ],
+      "exampleIds": []
+    },
+    {
+      "id": "bat",
+      "name": "Bat",
+      "categoryId": "creatures",
+      "descriptionMm": "လင်းနို့က အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "fly",
+      "name": "Fly",
+      "categoryId": "creatures",
+      "descriptionMm": "ယင်ကောင်က အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "toad",
+      "name": "Toad",
+      "categoryId": "creatures",
+      "descriptionMm": "ဖားပြုပ်က အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "rat",
+      "name": "Rat",
+      "categoryId": "creatures",
+      "descriptionMm": "ကြွက်က အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion",
+      "categoryId": "creatures",
+      "descriptionMm": "ကင်းမြီးကောက်က အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "stink-bug",
+      "name": "Stink Bug",
+      "categoryId": "creatures",
+      "descriptionMm": "Stink Bugက အခြေခံ Deck ထဲက သတ္တဝါရှစ်မျိုးထဲက တစ်မျိုးပါ။ ပွဲအဆုံးသတ် စစ်ချိန်မှာ တစ်မျိုးစီ သီးခြားရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
       "relatedCardIds": [],
       "exampleIds": []
     }

@@ -37,9 +37,26 @@
       "id": "class",
       "name": "Class",
       "categoryId": "door",
-      "descriptionMm": "ပုံမှန်တိုက်ခိုက်မှု သို့မဟုတ် ကတ်သုံးပုံကို ပြောင်းပေးတဲ့ ability ပါတယ်။",
+      "descriptionMm": "Cleric၊ Thief၊ Warrior နဲ့ Wizard တို့ ရှိတယ်။ Class ကတ်မချထားရင် Class စွမ်းရည် မရဘူး။",
       "tags": [],
-      "variants": [],
+      "variants": [
+        {
+          "id": "cleric",
+          "name": "Cleric"
+        },
+        {
+          "id": "thief",
+          "name": "Thief"
+        },
+        {
+          "id": "warrior",
+          "name": "Warrior"
+        },
+        {
+          "id": "wizard",
+          "name": "Wizard"
+        }
+      ],
       "relatedCardIds": [],
       "exampleIds": []
     },
@@ -47,9 +64,22 @@
       "id": "race",
       "name": "Race",
       "categoryId": "door",
-      "descriptionMm": "ကတ်ပေါ်က အထူး ability ရတယ်။ ကတ်မချထားရင် ပုံမှန် Human ဖြစ်တယ်။",
+      "descriptionMm": "Dwarf၊ Elf နဲ့ Halfling တို့က Race ကတ်တွေပါ။ Race ကတ်မချထားရင် Human အဖြစ် ကစားပြီး Race စွမ်းရည် မရဘူး။",
       "tags": [],
-      "variants": [],
+      "variants": [
+        {
+          "id": "dwarf",
+          "name": "Dwarf"
+        },
+        {
+          "id": "elf",
+          "name": "Elf"
+        },
+        {
+          "id": "halfling",
+          "name": "Halfling"
+        }
+      ],
       "relatedCardIds": [],
       "exampleIds": []
     },

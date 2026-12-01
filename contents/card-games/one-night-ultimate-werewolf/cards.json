@@ -2,16 +2,38 @@
   "schemaVersion": 1,
   "categories": [
     {
-      "id": "cards",
-      "labelMm": "ကစားကတ်များ"
+      "id": "village",
+      "labelMm": "Village အဖွဲ့"
+    },
+    {
+      "id": "werewolf-team",
+      "labelMm": "Werewolf အဖွဲ့"
+    },
+    {
+      "id": "variable-team",
+      "labelMm": "အဖွဲ့ ပြောင်းနိုင်သော Role"
+    },
+    {
+      "id": "solo",
+      "labelMm": "တစ်ဦးတည်း အနိုင်ရသော Role"
     }
   ],
   "cards": [
     {
+      "id": "doppelganger",
+      "name": "Doppelgänger",
+      "categoryId": "variable-team",
+      "descriptionMm": "ညအစမှာ တစ်ယောက်ရဲ့ကတ်ကို ကြည့်ပြီး သူ့ Role နဲ့ အဖွဲ့ကို ရယူတယ်။ လုပ်ဆောင်ချိန်က ကူးယူတဲ့ Role အလိုက် ကွာလို့ ညပိုင်း script ကို လိုက်ပါ။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
       "id": "werewolf",
       "name": "Werewolf",
-      "descriptionMm": "ညမှာ Werewolf အချင်းချင်း သိရတယ်။ တစ်ယောက်တည်း နိုးရင် အလယ်ကတ်တစ်ကတ် ကြည့်နိုင်တယ်။",
-      "categoryId": "cards",
+      "descriptionMm": "ညမှာ Werewolf အချင်းချင်း သိရတယ်။ Lone Wolf option သုံးထားပြီး တစ်ယောက်တည်း နိုးရင် အလယ်ကတ်တစ်ကတ် ကြည့်နိုင်တယ်။ အခြေခံဘူးထဲမှာ 2 ကတ် ပါတယ်။",
+      "categoryId": "werewolf-team",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -20,10 +42,30 @@
       ]
     },
     {
+      "id": "minion",
+      "name": "Minion",
+      "categoryId": "werewolf-team",
+      "descriptionMm": "ညမှာ Werewolf တွေကို သိရပေမယ့် သူတို့က Minion ဘယ်သူလဲ မသိဘူး။ Werewolf တစ်ဦးမျှ မသေရင် Minion သေခဲ့လည်း Werewolf ဘက်နိုင်နိုင်တယ်။ Werewolf ကစားသူ မရှိရင် Minion မဟုတ်သူ တစ်ဦးသေရင် Minion နိုင်တယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "mason",
+      "name": "Mason",
+      "categoryId": "village",
+      "descriptionMm": "Mason သုံးမယ်ဆို နှစ်ကတ်လုံး ထည့်ပါ။ ညမှာ အခြား Mason ရှိမရှိ ကြည့်တယ်။ မတွေ့ရင် အခြား Mason ကတ်က အလယ်မှာ ရှိနေတယ်။ အခြေခံဘူးထဲမှာ 2 ကတ် ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
       "id": "seer",
       "name": "Seer",
-      "descriptionMm": "အခြားသူတစ်ဦးရဲ့ ကတ်တစ်ကတ် သို့မဟုတ် အလယ်ကတ်နှစ်ကတ် ကြည့်နိုင်တယ်။",
-      "categoryId": "cards",
+      "descriptionMm": "အခြားသူတစ်ဦးရဲ့ ကတ်တစ်ကတ် သို့မဟုတ် အလယ်ကတ်နှစ်ကတ် ကြည့်နိုင်တယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "categoryId": "village",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -32,8 +74,8 @@
     {
       "id": "robber",
       "name": "Robber",
-      "descriptionMm": "ကိုယ့်ကတ်နဲ့ အခြားသူတစ်ယောက်ရဲ့ ကတ် လဲပြီး ကိုယ်ရလာတဲ့ ကတ်ကို ကြည့်နိုင်တယ်။",
-      "categoryId": "cards",
+      "descriptionMm": "ကိုယ့်ကတ်နဲ့ အခြားသူတစ်ယောက်ရဲ့ ကတ် လဲပြီး ကိုယ်ရလာတဲ့ ကတ်ကို ကြည့်နိုင်တယ်။ အသစ်ရလာတဲ့ Role ရဲ့ ညလုပ်ဆောင်ချက်ကို ထပ်မလုပ်ရဘူး။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "categoryId": "village",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -42,8 +84,28 @@
     {
       "id": "troublemaker",
       "name": "Troublemaker",
-      "descriptionMm": "အခြားသူနှစ်ယောက်ရဲ့ ကတ်ကို မကြည့်ဘဲ နေရာလဲနိုင်တယ်။",
-      "categoryId": "cards",
+      "descriptionMm": "အခြားသူနှစ်ယောက်ရဲ့ ကတ်ကို မကြည့်ဘဲ နေရာလဲနိုင်တယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "categoryId": "village",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "drunk",
+      "name": "Drunk",
+      "categoryId": "village",
+      "descriptionMm": "ကိုယ့်ကတ်နဲ့ အလယ်မှောက်ကတ်သုံးကတ်ထဲက တစ်ကတ်ကို လဲရတယ်။ အသစ်ရတဲ့ကတ်ကို မကြည့်ရဘူး။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "insomniac",
+      "name": "Insomniac",
+      "categoryId": "village",
+      "descriptionMm": "ညနောက်ပိုင်းမှာ ကိုယ့်ရှေ့က ကတ်ကို ကြည့်ပြီး Role ပြောင်းသွားသလား စစ်တယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
@@ -52,8 +114,28 @@
     {
       "id": "villager",
       "name": "Villager",
-      "descriptionMm": "ညမှာ အထူးလုပ်ဆောင်ချက်မရှိဘဲ မနက် ဆွေးနွေးပြီး မဲပေးတယ်။",
-      "categoryId": "cards",
+      "descriptionMm": "ညမှာ အထူးလုပ်ဆောင်ချက်မရှိဘဲ မနက် ဆွေးနွေးပြီး မဲပေးတယ်။ အခြေခံဘူးထဲမှာ 3 ကတ် ပါတယ်။",
+      "categoryId": "village",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "tanner",
+      "name": "Tanner",
+      "categoryId": "solo",
+      "descriptionMm": "ကိုယ်တိုင် မဲနဲ့ ဖယ်ရှားခံရရင် နိုင်တယ်။ Tanner တစ်ယောက်တည်း သေရင် Village မနိုင်ဘူး။ Tanner နဲ့ Werewolf အတူသေရင် Village လည်း နိုင်တယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "categoryId": "village",
+      "descriptionMm": "Hunter မဲနဲ့ ဖယ်ရှားခံရရင် Hunter မဲပေးထားသူလည်း မဲအရေအတွက် ဘယ်လောက်ပဲရှိရှိ အတူ ဖယ်ရှားခံရတယ်။ အခြေခံဘူးထဲမှာ 1 ကတ် ပါတယ်။",
       "tags": [],
       "variants": [],
       "relatedCardIds": [],
