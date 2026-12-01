@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Call a bluff",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "spider",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "ရဲက ကမ်းပေးသော မှောက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ရဲရှေ့က ပင့်ကူအစု",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ရဲက မှောက်ကတ်ကို မေဆီပေးပြီး «ပိုးဟပ်» လို့ ပြောတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက «မဟုတ်ဘူး» လို့ ဖြေတော့ ဖွင့်ကြည့်တဲ့အခါ ပင့်ကူဖြစ်နေတယ်။",
+        "after": "မေ ခန့်မှန်းတာမှန်လို့ ရဲက ပင့်ကူကို ယူပြီး နောက်အချီ စတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ရဲက မှောက်ကတ်ကို မေဆီပေးပြီး «ပိုးဟပ်» လို့ ပြောတယ်။ မေက «မဟုတ်ဘူး» လို့ ဖြေတော့ ဖွင့်ကြည့်တဲ့အခါ ပင့်ကူဖြစ်နေတယ်။ မေ ခန့်မှန်းတာမှန်လို့ ရဲက ပင့်ကူကို ယူပြီး နောက်အချီ စတယ်။",
+  "relatedCardIds": [
+    "spider"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

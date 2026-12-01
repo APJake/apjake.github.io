@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကိုယ့် Draw Pile ကတ်ကုန်သွားပြီ။ ဘာဆက်လုပ်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ကိုယ့်အလှည့်မှာ စကားဆက်ပြောပြီး Match သို့မဟုတ် Special Card မှာ မှန်မှန်ကန်ကန် အရင်လက်တင်မယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "ကတ်ကုန်တာနဲ့ ချက်ချင်းအနိုင်ကြေညာမယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "ကတ်မရှိတဲ့သူက အရင်ဆုံး မှန်ကန်စွာ လက်တင်မှ နိုင်တယ်။",
+      "relatedCardIds": [
+        "word"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

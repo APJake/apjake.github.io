@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Kick Open the Door",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "monster",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "Door Deck",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ဖြေရှင်းနေသော Combat",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက အလှည့်အစမှာ Door Deck ရဲ့ အပေါ်ဆုံးကတ်ကို ဖွင့်တယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "Monster ကတ် ထွက်လာတဲ့အတွက် ဒီ Combat ကို ချက်ချင်း ဖြေရှင်းရမယ်။",
+        "after": "မေက အခြား Door ကတ်တစ်ကတ် လျှို့ဝှက်ဆွဲဖို့ မရွေးနိုင်ဘူး။ Monster နဲ့ Strength နှိုင်းပြီး ဆက်ဖြေရှင်းမယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက အလှည့်အစမှာ Door Deck ရဲ့ အပေါ်ဆုံးကတ်ကို ဖွင့်တယ်။ Monster ကတ် ထွက်လာတဲ့အတွက် ဒီ Combat ကို ချက်ချင်း ဖြေရှင်းရမယ်။ မေက အခြား Door ကတ်တစ်ကတ် လျှို့ဝှက်ဆွဲဖို့ မရွေးနိုင်ဘူး။ Monster နဲ့ Strength နှိုင်းပြီး ဆက်ဖြေရှင်းမယ်။",
+  "relatedCardIds": [
+    "monster"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

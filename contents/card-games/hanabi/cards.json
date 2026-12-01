@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "fireworks",
+      "labelMm": "မီးရှူးကတ်များ"
+    },
+    {
+      "id": "tokens",
+      "labelMm": "Token များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "firework",
+      "name": "Firework Card",
+      "categoryId": "fireworks",
+      "descriptionMm": "အရောင်ငါးမျိုးရှိတယ်။ တစ်ရောင်မှာ ၁ သုံးကတ်၊ ၂–၄ တစ်မျိုးစီနှစ်ကတ်၊ ၅ တစ်ကတ် ရှိတယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "red-three",
+          "name": "Red 3"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "clue",
+      "name": "Clue Token",
+      "categoryId": "tokens",
+      "descriptionMm": "Clue ပေးရင် တစ်ခုသုံးပါ။ ကတ်ပယ်တာ သို့မဟုတ် မီးရှူးစုံအောင်တင်တာက သုံးပြီးသား Token ပြန်ရစေနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "fuse",
+      "name": "Fuse Token",
+      "categoryId": "tokens",
+      "descriptionMm": "မှားတင်တာ တစ်ကြိမ်တိုင်း Fuse တစ်ခု လောင်တယ်။ သုံးခုမြောက်မှာ အဖွဲ့ရှုံးတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "creatures",
+      "labelMm": "သတ္တဝါများ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "cockroach",
+      "name": "Cockroach",
+      "categoryId": "creatures",
+      "descriptionMm": "ကိုယ့်ရှေ့ ရောက်လာတဲ့ ပိုးဟပ်ကတ်တွေကို တစ်စုအဖြစ် ရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "spider",
+      "name": "Spider",
+      "categoryId": "creatures",
+      "descriptionMm": "ပင့်ကူလို့ ကြေညာနိုင်သလို တခြားသတ္တဝါနာမည်နဲ့လည်း လိမ်ကြေညာလို့ရတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "other",
+      "name": "Other Creatures",
+      "categoryId": "creatures",
+      "descriptionMm": "လင်းနို့၊ ယင်ကောင်၊ ဖားပြုပ်၊ ကြွက်၊ ကင်းမြီးကောက်နဲ့ Stink Bug တို့ကိုလည်း သီးခြားတစ်မျိုးစီ ရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

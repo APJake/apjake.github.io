@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "အကြိုက်ဆုံး ဆူရှီကတ်ကို အခုယူမလား၊ နောက်ကစားသူဆီ လွှဲသွားမယ့် ကတ်ထဲမှာ ပိုတန်တာပါမလား။ တစ်ကြိမ်မှာ ကတ်တစ်ကတ်ရွေးပြီး ကျန်လက်ကတ်ကို လက်ဆင့်ကမ်းပါ။ သုံးချီပြီးရင် စုစုပေါင်းအမှတ် အများဆုံးသူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "ကတ် ၁၀၈ ကတ်ကို မွှေပါ။ လူ ၂၊ ၃၊ ၄၊ ၅ ယောက်အတွက် တစ်ယောက်ကို ၁၀၊ ၉၊ ၈၊ ၇ ကတ်စီ အသီးသီး ဝေပါ။ ကျန်တာကို မှောက်ထားပြီး စာရွက်နဲ့ ခဲတံပြင်ထားပါ။ နောက်ချီတွေမှာလည်း ကျန် Deck ကနေ ဒီအရေအတွက်အတိုင်း ဝေပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "အားလုံး ကိုယ်ယူမယ့်ကတ်ကို မှောက်ချပြီး တစ်ပြိုင်နက် ဖွင့်ပါ။ ကျန်လက်ကတ်ကို ဘယ်ဘက်လူဆီ ပေးပြီး နောက်တစ်ကတ်ရွေးပါ။ လက်ကတ်ကုန်ရင် အချီအမှတ်တွက်၊ Pudding တွေကို ကိုယ့်ရှေ့မှာ ဆက်ထားပြီး ကျန်ကတ်တွေကို ပယ်ပါ။ Wasabi အလွတ်ရှိရင် နောက်ဖွင့်မယ့် Nigiri ကို တင်ရတယ်။ အရင်ချထားတဲ့ Nigiri ကို နောက်မှ Wasabi ပေါ် ပြောင်းမတင်ရဘူး။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Wasabi and Nigiri",
+      "keywords": [
+        "wasabi",
+        "nigiri",
+        "score"
+      ],
+      "summaryMm": "Wasabi ချပြီးမှ ဖွင့်တဲ့ Nigiri ကို ပေါင်းပါ။ Salmon Nigiri တစ်ကတ်ဆို ၆ မှတ်ရတယ်။",
+      "category": "special",
+      "sourceRef": "Scoring",
+      "relatedCardIds": [
+        "nigiri",
+        "wasabi"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

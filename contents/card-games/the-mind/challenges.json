@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "၄၂ ချပြီးချိန် တစ်ယောက်မှာ ၂၇ ကျန်နေတယ်။ ဘာလုပ်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "Life တစ်ခုဆုံးပြီး ၄၂ အောက်ကျန်ကတ်တွေကို ပယ်မယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "Life မဆုံးဘဲ ၂၇ ကို ၄၂ အောက် ပြန်ထည့်မယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "အစဉ်မှားတဲ့အခါ Life တစ်ခုနုတ်ပြီး ပိုငယ်တဲ့ လက်ကတ်တွေကို ဖွင့်ပယ်တယ်။",
+      "relatedCardIds": [
+        "number"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

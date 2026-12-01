@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "Advance a firework",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "firework",
+        "faceUp": false,
+        "visibleTo": [
+          "ye"
+        ],
+        "variantId": "red-three"
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ အပြင်ဘက်လှည့်ထားသော လက်ကတ်",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "အနီရောင် မီးရှူး",
+        "cardIds": []
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "အနီရောင် မီးရှူးမှာ ၁ နဲ့ ၂ ရှိပြီးသား။ ရဲက မေ့ကို ဒီနံပါတ် ၃ ကတ်ကို အရင်က Clue ပေးထားတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "မေက ကတ်တင်လိုက်တော့ အနီရောင် ၃ ဖြစ်နေတယ်။",
+        "after": "အနီရောင် အစဉ်အတိုင်းတက်လို့ ကတ်ကို လက်ခံပြီး Deck ရှိသေးရင် မေ့လက် အစားထိုးကတ် ဆွဲမယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "အနီရောင် မီးရှူးမှာ ၁ နဲ့ ၂ ရှိပြီးသား။ ရဲက မေ့ကို ဒီနံပါတ် ၃ ကတ်ကို အရင်က Clue ပေးထားတယ်။ မေက ကတ်တင်လိုက်တော့ အနီရောင် ၃ ဖြစ်နေတယ်။ အနီရောင် အစဉ်အတိုင်းတက်လို့ ကတ်ကို လက်ခံပြီး Deck ရှိသေးရင် မေ့လက် အစားထိုးကတ် ဆွဲမယ်။",
+  "relatedCardIds": [
+    "firework"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

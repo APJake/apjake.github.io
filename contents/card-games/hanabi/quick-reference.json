@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "တခြားသူတွေရဲ့ မီးရှူးကတ်တွေကို မြင်ရပေမယ့် ကိုယ့်ကတ်ကို ကိုယ်မမြင်ရဘူး။ အဖွဲ့လိုက် အရောင်ငါးမျိုးအတွက် ၁ ကနေ ၅ အထိ ဆက်တင်ပါ။ မီးရှူးငါးစုံပြည့်ရင် ၂၅ မှတ်ရတယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "အခြေခံပွဲမှာ အရောင်ငါးမျိုးပါတဲ့ ကတ် ၅၀ ကို မွှေပြီး Multicolor ကတ်တွေကို ဖယ်ထားပါ။ လူ ၂–၃ ယောက်ဆို ငါးကတ်စီ၊ ၄–၅ ယောက်ဆို လေးကတ်စီ ဝေပါ။ ကတ်မျက်နှာကို အပြင်ဘက်လှည့်ထားပါ။ Clue Token ရှစ်ခုနဲ့ Fuse Token တွေကို အလယ်မှာ ထားပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "တစ်လှည့်မှာ Clue ပေး၊ ကတ်ပယ်၊ ဒါမှမဟုတ် ကတ်တင်တာ တစ်ခု ရွေးပါ။ Clue တစ်ခုက Token တစ်ခုကုန်ပြီး လူတစ်ယောက်ရဲ့ အရောင်တစ်မျိုး သို့မဟုတ် နံပါတ်တစ်ခု ကိုက်တဲ့ကတ် အားလုံးကို ထောက်ပြရတယ်။ ကတ်ပယ်ရင် Token တစ်ခု ပြန်ရပြီး အသစ်ဆွဲပါ။ Token ရှစ်ခုလုံး အသင့်ရှိနေချိန်မှာ Discard လုပ်ခွင့်မရှိဘူး။ ကတ်တင်ရင် အရောင်တူ ၁ နဲ့စ၊ ကျန်နံပါတ်တွေ အစဉ်လိုက် တက်ရတယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "All matching cards",
+      "keywords": [
+        "clue",
+        "color",
+        "number",
+        "all"
+      ],
+      "summaryMm": "Clue တစ်ခုပေးရင် ရွေးထားတဲ့ အရောင် သို့မဟုတ် နံပါတ်ကိုက်တဲ့ ကတ်အားလုံး ပြရတယ်။",
+      "category": "special",
+      "sourceRef": "Giving a Piece of Information",
+      "relatedCardIds": [
+        "firework"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

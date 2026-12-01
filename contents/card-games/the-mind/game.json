@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "the-mind",
+  "title": "The Mind",
+  "descriptionMm": "ကိုယ့်လက်ထဲမှာ ၃၁ ရှိတယ်။ တစ်ဖက်လူမှာ ၃၀ ထက်နည်းတဲ့ကတ် ရှိမရှိ မမေးရဘူး။ စကားမပြောဘဲ တစ်ဖွဲ့လုံးရဲ့ ကတ်တွေကို အငယ်ကနေ အကြီးဆီ အစဉ်လိုက် ချရတယ်။",
+  "players": {
+    "min": 2,
+    "max": 4
+  },
+  "duration": {
+    "min": 15,
+    "max": 20
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Pandasaurus Games / NSV standard edition",
+    "url": "https://pandasaurusgames.com/products/the-mind"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

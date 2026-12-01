@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "hanabi",
+  "title": "Hanabi",
+  "descriptionMm": "တခြားသူတွေရဲ့ မီးရှူးကတ်တွေကို မြင်ရပေမယ့် ကိုယ့်ကတ်ကို ကိုယ်မမြင်ရဘူး။ အဖွဲ့လိုက် အရောင်ငါးမျိုးအတွက် ၁ ကနေ ၅ အထိ ဆက်တင်ပါ။ မီးရှူးငါးစုံပြည့်ရင် ၂၅ မှတ်ရတယ်။",
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "duration": {
+    "min": 25,
+    "max": 30
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "R&R Games 2013 five-color base rules",
+    "url": "https://rnrgames.com/Content/RRGames/images/ProductRules/hanabiRules.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

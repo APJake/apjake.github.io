@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "စွပ်စွဲခံရသူ မပါဘဲ မဲပေးသူ တစ်ယောက်က ကန့်ကွက်တယ်။ ဘာဖြစ်မလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "ကတ်မဖွင့်ဘဲ အချီ ဆက်ကစားမယ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "အများစုထောက်ခံရင် ကတ်ဖွင့်မယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Spyfall မှာ မဲအများစုနဲ့ မလုံလောက်ဘူး။",
+      "relatedCardIds": [
+        "spy",
+        "location"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

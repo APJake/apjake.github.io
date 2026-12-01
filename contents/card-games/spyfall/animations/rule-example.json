@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "The Spy reveals",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "spy",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "prop",
+        "cardId": "location",
+        "faceUp": false,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "မေရဲ့ လျှို့ဝှက် Role",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "target",
+        "labelMm": "ဖွင့်ပြထားသော Role",
+        "cardIds": []
+      },
+      {
+        "id": "context",
+        "labelMm": "ဥပမာအတွက် ပြထားသောကတ်",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "ကစားသူတွေ ပြောတဲ့ သဲလွန်စတွေကို မေ နားထောင်ထားတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "moveCard",
+          "cardId": "main",
+          "from": "source",
+          "to": "target"
+        },
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "အချိန်မကုန်ခင် မေက Spy ကတ်ကိုဖွင့်ပြီး နေရာနာမည်တစ်ခု ခန့်မှန်းတယ်။",
+        "after": "ခန့်မှန်းချက် မှန်ခဲ့လို့ မေ ၄ မှတ်ရပြီး အချီပြီးတယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "ကစားသူတွေ ပြောတဲ့ သဲလွန်စတွေကို မေ နားထောင်ထားတယ်။ အချိန်မကုန်ခင် မေက Spy ကတ်ကိုဖွင့်ပြီး နေရာနာမည်တစ်ခု ခန့်မှန်းတယ်။ ခန့်မှန်းချက် မှန်ခဲ့လို့ မေ ၄ မှတ်ရပြီး အချီပြီးတယ်။",
+  "relatedCardIds": [
+    "spy",
+    "location"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

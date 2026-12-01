@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "«ပိုးဟပ်ပါ» လို့ပြောပြီး မှောက်ကတ်တစ်ကတ် လှမ်းပေးလာတယ်။ ဟုတ်မဟုတ် ဆုံးဖြတ်မလား၊ ကြည့်ပြီး တခြားလူဆီ ဆက်ပေးမလား။ သတ္တဝါတစ်မျိုးတည်း လေးကတ် အရင်စုမိသူ ရှုံးတယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "သတ္တဝါ ရှစ်မျိုး၊ တစ်မျိုး ရှစ်ကတ်စီပါတဲ့ ကတ် ၆၄ ကတ်ကို မွှေပြီး မှောက်ဝေပါ။ နှစ်ယောက်ပွဲမှာ ပထမ ၁၀ ကတ်ကို မကြည့်ဘဲ ဖယ်ပြီးမှ ကျန်တာကို ဝေပါ။ နှစ်ယောက်မှာ ကတ်ဆက်လွှဲလို့မရဘဲ တစ်မျိုးတည်း ငါးကတ်ရောက်ရင် ရှုံးတယ်။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "စသူက လက်ကတ်တစ်ကတ်ကို မှောက်ကမ်းပေးပြီး သတ္တဝါနာမည် တစ်ခုကြေညာပါ။ လက်ခံသူက ဟုတ်တယ် သို့မဟုတ် မဟုတ်ဘူးလို့ ဆုံးဖြတ်ပြီး ကတ်ကို ဖွင့်စစ်နိုင်တယ်။ မဆုံးဖြတ်ချင်ရင် ကိုယ်တိုင်ကြည့်ပြီး ဒီအချီမှာ ကတ်မမြင်ရသေးသူကို မှောက်လျက် ဆက်ကမ်းပါ။ အရင်ကြေညာချက်ကို ဆက်သုံးလို့ရသလို နာမည်သစ် ပြောလို့လည်းရတယ်။ မမြင်ရသေးသူ မရှိတော့ရင် မဖြစ်မနေ ဆုံးဖြတ်ရမယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Who takes the card",
+      "keywords": [
+        "claim",
+        "correct",
+        "wrong",
+        "giver"
+      ],
+      "summaryMm": "ခန့်မှန်းတာ မှန်ရင် နောက်ဆုံးကမ်းပေးခဲ့သူ ယူရတယ်။ မှားရင် ခန့်မှန်းသူ ယူရတယ်။",
+      "category": "special",
+      "sourceRef": "Game Play",
+      "relatedCardIds": [
+        "spider"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

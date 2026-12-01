@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "sushi-go",
+  "title": "Sushi Go!",
+  "descriptionMm": "အကြိုက်ဆုံး ဆူရှီကတ်ကို အခုယူမလား၊ နောက်ကစားသူဆီ လွှဲသွားမယ့် ကတ်ထဲမှာ ပိုတန်တာပါမလား။ တစ်ကြိမ်မှာ ကတ်တစ်ကတ်ရွေးပြီး ကျန်လက်ကတ်ကို လက်ဆင့်ကမ်းပါ။ သုံးချီပြီးရင် စုစုပေါင်းအမှတ် အများဆုံးသူ နိုင်တယ်။",
+  "players": {
+    "min": 2,
+    "max": 5
+  },
+  "duration": {
+    "min": 15,
+    "max": 15
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "Gamewright base game (#249)",
+    "url": "https://gamewright.com/pdfs/Rules/SushiGoTM-RULES.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

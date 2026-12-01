@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "regular",
+      "labelMm": "ပုံမှန်ကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "word",
+      "name": "Word Card",
+      "categoryId": "regular",
+      "descriptionMm": "ပြောလိုက်တဲ့ Taco၊ Cat၊ Goat၊ Cheese၊ Pizza တစ်ခုနဲ့ ကတ်ပေါ်က စကားတူရင် Match ဖြစ်တယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "taco",
+          "name": "Taco"
+        },
+        {
+          "id": "cat",
+          "name": "Cat"
+        },
+        {
+          "id": "goat",
+          "name": "Goat"
+        },
+        {
+          "id": "cheese",
+          "name": "Cheese"
+        },
+        {
+          "id": "pizza",
+          "name": "Pizza"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "gorilla",
+      "name": "Gorilla",
+      "categoryId": "special",
+      "descriptionMm": "အလယ်ကို လက်မတင်ခင် နှစ်ဖက်လက်နဲ့ ရင်ဘတ်ပုတ်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "groundhog",
+      "name": "Groundhog",
+      "categoryId": "special",
+      "descriptionMm": "အလယ်ကို လက်မတင်ခင် နှစ်ဖက်လက်နဲ့ စားပွဲကို ပုတ်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "narwhal",
+      "name": "Narwhal",
+      "categoryId": "special",
+      "descriptionMm": "ခေါင်းအပေါ်မှာ လက်နှစ်ဖက်ဆက်ပြီး ဦးချိုပုံလုပ်မှ လက်တင်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "main",
+      "labelMm": "အဓိကကတ်များ"
+    },
+    {
+      "id": "special",
+      "labelMm": "အထူးကတ်များ"
+    },
+    {
+      "id": "sets",
+      "labelMm": "အစုလိုက် အမှတ်ပေးကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "nigiri",
+      "name": "Nigiri",
+      "categoryId": "main",
+      "descriptionMm": "ကြက်ဥ ၁၊ ဆော်လမွန် ၂၊ ပြည်ကြီးငါး ၃ မှတ်။ Wasabi ပေါ်မှာ ရှိရင် သုံးဆ။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "egg",
+          "name": "Egg Nigiri"
+        },
+        {
+          "id": "salmon",
+          "name": "Salmon Nigiri"
+        },
+        {
+          "id": "squid",
+          "name": "Squid Nigiri"
+        }
+      ],
+      "relatedCardIds": [
+        "wasabi"
+      ],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "wasabi",
+      "name": "Wasabi",
+      "categoryId": "special",
+      "descriptionMm": "နောက်ဖွင့်တဲ့ Nigiri တစ်ကတ်ကို သုံးဆဖြစ်စေတယ်။ အလွတ်ဆို သုညမှတ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "tempura",
+      "name": "Tempura",
+      "categoryId": "sets",
+      "descriptionMm": "နှစ်ကတ်ပြည့်တိုင်း ၅ မှတ်။ အတွဲမပြည့်တဲ့ကတ်က သုည။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "sashimi",
+      "name": "Sashimi",
+      "categoryId": "sets",
+      "descriptionMm": "သုံးကတ်ပြည့်တိုင်း ၁၀ မှတ်။ နှစ်ကတ်ပဲရှိရင် သုည။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "dumpling",
+      "name": "Dumpling",
+      "categoryId": "sets",
+      "descriptionMm": "တစ်ချီထဲမှာ ပိုစုနိုင်လေ အမှတ်ပိုတက်လေ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "maki",
+      "name": "Maki Rolls",
+      "categoryId": "main",
+      "descriptionMm": "ကတ်အရေအတွက်အစား ကတ်ပေါ်က Maki သင်္ကေတ အရေအတွက် ရေတွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "pudding",
+      "name": "Pudding",
+      "categoryId": "special",
+      "descriptionMm": "ချီတိုင်းကြားမှာ သိမ်းထားပြီး ပွဲအဆုံးမှ အမှတ်တွက်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "chopsticks",
+      "name": "Chopsticks",
+      "categoryId": "special",
+      "descriptionMm": "အရင်က ဖွင့်ထားပြီးသားဆို နောက်တစ်လှည့်မှာ ကတ်ဒုတိယတစ်ကတ် ရွေးနိုင်တယ်။ လက်ဆင့်မကမ်းခင် Chopsticks ကို လက်ကတ်ထဲ ပြန်ထည့်ပါ။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

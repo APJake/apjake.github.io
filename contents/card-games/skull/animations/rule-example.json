@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "id": "rule-example",
+  "title": "A bid meets a Skull",
+  "presentation": {
+    "perspective": "focus",
+    "mode": "manual",
+    "allowSeek": true
+  },
+  "initialState": {
+    "players": [
+      {
+        "id": "may",
+        "name": "မေ"
+      },
+      {
+        "id": "ye",
+        "name": "ရဲ"
+      }
+    ],
+    "instances": [
+      {
+        "id": "main",
+        "cardId": "skull",
+        "faceUp": false,
+        "visibleTo": []
+      },
+      {
+        "id": "prop",
+        "cardId": "flower",
+        "faceUp": true,
+        "visibleTo": []
+      }
+    ],
+    "zones": [
+      {
+        "id": "source",
+        "labelMm": "ရဲရဲ့ Mat",
+        "cardIds": [
+          "main"
+        ]
+      },
+      {
+        "id": "context",
+        "labelMm": "မေ အရင်ဖွင့်ထားသောအချပ်",
+        "cardIds": [
+          "prop"
+        ]
+      }
+    ],
+    "turnPlayerId": "may",
+    "pending": 0
+  },
+  "steps": [
+    {
+      "id": "context",
+      "actions": [
+        {
+          "type": "setTurn",
+          "playerId": "may",
+          "pending": 0
+        }
+      ],
+      "narration": {
+        "before": "မေက နှစ်ချပ် Bid နိုင်ပြီး ကိုယ့် Flower တစ်ချပ်ကို အရင်ဖွင့်ထားတယ်။"
+      }
+    },
+    {
+      "id": "resolve",
+      "actions": [
+        {
+          "type": "flipCard",
+          "cardId": "main",
+          "faceUp": true
+        }
+      ],
+      "narration": {
+        "before": "ဒုတိယအချပ်အတွက် ရဲရဲ့ အပေါ်ဆုံးအချပ်ကို ဖွင့်တော့ Skull တွေ့တယ်။",
+        "after": "မေရဲ့ Challenge ရှုံးပြီး ရဲက မေ့အချပ်တွေထဲက တစ်ချပ်ကို မကြည့်ဘဲ ဖယ်မယ်။"
+      }
+    }
+  ],
+  "staticExplanationMm": "မေက နှစ်ချပ် Bid နိုင်ပြီး ကိုယ့် Flower တစ်ချပ်ကို အရင်ဖွင့်ထားတယ်။ ဒုတိယအချပ်အတွက် ရဲရဲ့ အပေါ်ဆုံးအချပ်ကို ဖွင့်တော့ Skull တွေ့တယ်။ မေရဲ့ Challenge ရှုံးပြီး ရဲက မေ့အချပ်တွေထဲက တစ်ချပ်ကို မကြည့်ဘဲ ဖယ်မယ်။",
+  "relatedCardIds": [
+    "skull",
+    "flower"
+  ],
+  "relatedRuleIds": [
+    "key-ruling"
+  ]
+}

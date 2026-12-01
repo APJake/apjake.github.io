@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "BANG! ခံရတဲ့ မေက Missed! သုံးတယ်။ Life ဘယ်လောက်ဆုံးမလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "Life တစ်မှတ်ဆုံးတယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "Life မဆုံးဘူး။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Missed! က ဒီ BANG! ရဲ့ အကျိုးသက်ရောက်မှုကို တားတယ်။",
+      "relatedCardIds": [
+        "missed",
+        "bang"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

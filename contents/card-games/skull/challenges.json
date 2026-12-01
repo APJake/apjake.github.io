@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ကိုယ့် Mat ပေါ်မှာ မှောက်ထားတဲ့အချပ် ကျန်သေးတယ်။ တခြားသူရဲ့ အပေါ်ဆုံး အချပ်ကို အရင်ဖွင့်လို့ ရလား။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "ရတယ်။ ကြိုက်တဲ့ Mat ကို အရင်ရွေးနိုင်တယ်။"
+        },
+        {
+          "id": "correct",
+          "textMm": "မရဘူး။ ကိုယ့်အချပ်တွေ အရင်ဖွင့်ရတယ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "တခြား Mat ကိုပြောင်းလို့ရတာ ကိုယ့် Mat ရှင်းပြီးမှပါ။",
+      "relatedCardIds": [
+        "skull",
+        "flower"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

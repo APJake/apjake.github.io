@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "slug": "bang",
+  "title": "BANG!",
+  "descriptionMm": "Sheriff တစ်ယောက်ကို အားလုံးသိတယ်။ ကျန်သူတွေက ကိုယ့် Role ကို ဝှက်ထားကြလို့ မိတ်ဖက်ဘယ်သူလဲ ချက်ချင်းမသိနိုင်ဘူး။ Sheriff နဲ့ Deputy တွေက Outlaw နဲ့ Renegade ကို ဖယ်ရှားဖို့၊ Outlaw တွေက Sheriff ကို ဖယ်ရှားဖို့ ကြိုးစားကြတယ်။ Renegade က နောက်ဆုံးတစ်ယောက်တည်း ကျန်ရမယ်။",
+  "players": {
+    "min": 4,
+    "max": 7
+  },
+  "duration": {
+    "min": 20,
+    "max": 40
+  },
+  "status": "published",
+  "contentRevision": "base-1",
+  "lastReviewedAt": "2026-12-01",
+  "ruleSource": {
+    "edition": "dV Giochi base game, English rules",
+    "url": "https://www.dvgiochi.com/giochi/bang/download/Bang_rules_ENG.pdf"
+  },
+  "cover": {
+    "path": "assets/cover.webp",
+    "rights": "original"
+  },
+  "features": {
+    "guide": [
+      "guide/overview.md",
+      "guide/setup.md",
+      "guide/how-to-play.md",
+      "guide/special-rules.md"
+    ],
+    "cards": [
+      "cards.json"
+    ],
+    "theme": [
+      "theme.json"
+    ],
+    "scenarios": [
+      "animations/rule-example.json"
+    ],
+    "quickReference": [
+      "quick-reference.json"
+    ],
+    "challenges": [
+      "challenges.json"
+    ]
+  }
+}

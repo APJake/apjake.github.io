@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "symbols",
+      "labelMm": "သင်္ကေတကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "symbol-card",
+      "name": "Symbol Card",
+      "categoryId": "symbols",
+      "descriptionMm": "ကတ်နှစ်ကတ်တိုင်းမှာ တူတဲ့သင်္ကေတ တစ်ခုပဲရှိတယ်။ သင်္ကေတအရွယ်ကွာလည်း ကိုက်တယ်။",
+      "tags": [],
+      "variants": [
+        {
+          "id": "example-a",
+          "name": "Example A · ★ ● ▲"
+        },
+        {
+          "id": "example-b",
+          "name": "Example B · ★ ■ ◆"
+        }
+      ],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    }
+  ]
+}

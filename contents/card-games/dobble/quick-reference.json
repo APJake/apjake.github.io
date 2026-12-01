@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "ကတ်နှစ်ကတ်ကို ဘေးချင်းယှဉ်ကြည့်ပါ။ တစ်ပုံတည်းက နှစ်ကတ်စလုံးမှာ ရှိတယ်။ အရွယ်ကြီးသေး မတူနိုင်ဘူး။ အဲဒီပုံကို အရင်တွေ့ပြီး နာမည်ခေါ်နိုင်ဖို့က မီနီဂိမ်းတိုင်းရဲ့ အခြေခံပါ။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Classic Deck မှာ ကတ် ၅၅ ကတ်ရှိပြီး တစ်ကတ်မှာ သင်္ကေတရှစ်ခုရှိတယ်။ ကတ်နှစ်ကတ်လှန်ပြီး တူတဲ့ပုံတစ်ပုံ ရှာကြည့်ပါ။ The Tower ကစားမယ်ဆို လူတိုင်းကို မှောက်ကတ်တစ်ကတ် ဝေပြီး ကျန်တာကို အလယ်မှာ ဖွင့်ပုံလုပ်ပါ။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "The Tower မှာ လူတိုင်း ကိုယ့်ကတ်ကို တစ်ပြိုင်နက်လှန်ပါ။ ကိုယ့်ပုံပေါ်ဆုံးကတ်နဲ့ အလယ်ပုံပေါ်ဆုံးကတ်ကို ယှဉ်ပါ။ တူတဲ့ပုံကို အရင်ခေါ်နိုင်သူက အလယ်ကတ်ကိုယူပြီး ကိုယ့်ပုံအပေါ်တင်ပါ။ အခုအသစ်ပေါ်လာတဲ့ ကတ်နှစ်ခုကို သုံးပြီး ထပ်ရှာပါ။ အလယ်ပုံကုန်ရင် စုထားတဲ့ကတ် အများဆုံးသူ နိုင်တယ်။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "The Tower",
+      "keywords": [
+        "tower",
+        "take",
+        "matching",
+        "center"
+      ],
+      "summaryMm": "ကိုယ့်ထိပ်ကတ်နဲ့ အလယ်ထိပ်ကတ်မှာ တူတဲ့သင်္ကေတကို အရင်ခေါ်ပြီး အလယ်ကတ်ကို ယူပါ။",
+      "category": "special",
+      "sourceRef": "Game 1: The Tower",
+      "relatedCardIds": [
+        "symbol-card"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

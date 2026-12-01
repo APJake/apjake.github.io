@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "keywords": [
+        "win",
+        "score",
+        "goal"
+      ],
+      "summaryMm": "တံခါးဖွင့်လိုက်တော့ Monster တွေ့တယ်။ ကိုယ်တစ်ယောက်တည်း မနိုင်ရင် Treasure မျှပေးပြီး မိတ်ဖက်ခေါ်လို့ရတယ်။ Level ၁ ကနေ စပြီး စည်းမျဉ်းအတိုင်း Level ၁၀ အရင်ရောက်သူ နိုင်တယ်။",
+      "category": "winning",
+      "sourceRef": "Object of the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "setup",
+      "title": "Setup",
+      "keywords": [
+        "setup",
+        "deal",
+        "start"
+      ],
+      "summaryMm": "Door နဲ့ Treasure ကတ်တွေ သီးခြားခွဲပြီး မွှေပါ။ တစ်ယောက်ကို အမျိုးအစားတစ်ခုစီ လေးကတ်၊ စုစုပေါင်း ရှစ်ကတ်ဝေပါ။ လူတိုင်း Level ၁ က စပြီး အဆင်သင့်သုံးလို့ရတဲ့ Class၊ Race သို့မဟုတ် Item တွေကို စည်းမျဉ်းအတိုင်း ချထားနိုင်တယ်။",
+      "category": "setup",
+      "sourceRef": "Setup",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "turn",
+      "title": "Playing the Game",
+      "keywords": [
+        "turn",
+        "play",
+        "round"
+      ],
+      "summaryMm": "Kick Open the Door မှာ Door ထိပ်ကတ်ကို ဖွင့်ပါ။ Monster တွေ့ရင် ချက်ချင်း တိုက်ရမယ်။ Curse ဆို ကိုယ့်အပေါ် သက်ရောက်တယ်။ Monster မတွေ့ခဲ့ရင် လက်ထဲက Monster တစ်ကတ်ကို တိုက်ခြင်း သို့မဟုတ် Door မှောက်ကတ်တစ်ကတ် ဆွဲခြင်းကို ရွေးပါ။ အဆုံးမှာ လက်ထဲ ငါးကတ်ထက်ပိုရင် သုံးလို့ရတာ သုံးပြီး၊ ကျန်ပိုကတ်တွေကို Level အနိမ့်ဆုံး ကစားသူကို Charity ပေးပါ။ အနိမ့်ဆုံးသူ အများကြီးရှိရင် အတတ်နိုင်ဆုံး ညီအောင် ခွဲပေးပါ။ ကိုယ်က အနိမ့်ဆုံး သို့မဟုတ် အနိမ့်ဆုံးချင်းတူရင် ပယ်ပါ။",
+      "category": "turn",
+      "sourceRef": "Playing the Game",
+      "relatedCardIds": [],
+      "relatedRuleIds": []
+    },
+    {
+      "id": "key-ruling",
+      "title": "Combat strength ties",
+      "keywords": [
+        "combat",
+        "strength",
+        "tie",
+        "warrior"
+      ],
+      "summaryMm": "ပုံမှန်အားဖြင့် တူရုံနဲ့ Monster မနိုင်ဘူး။ Warrior လို စည်းမျဉ်းပြောင်းတဲ့ ကတ်ရှိမရှိ ကြည့်ပါ။",
+      "category": "special",
+      "sourceRef": "Combat",
+      "relatedCardIds": [
+        "monster"
+      ],
+      "relatedRuleIds": []
+    }
+  ]
+}

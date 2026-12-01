@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "door",
+      "labelMm": "Door ကတ်များ"
+    },
+    {
+      "id": "treasure",
+      "labelMm": "Treasure ကတ်များ"
+    }
+  ],
+  "cards": [
+    {
+      "id": "monster",
+      "name": "Monster",
+      "categoryId": "door",
+      "descriptionMm": "တိုက်ခိုက်ရမယ့် Strength၊ ရနိုင်တဲ့ Level နဲ့ Treasure၊ မလွတ်ရင် Bad Stuff ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": [
+        "rule-example"
+      ]
+    },
+    {
+      "id": "curse",
+      "name": "Curse",
+      "categoryId": "door",
+      "descriptionMm": "Door ဖွင့်ချိန် Curse ထွက်ရင် ဖွင့်သူကို သက်ရောက်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "class",
+      "name": "Class",
+      "categoryId": "door",
+      "descriptionMm": "ပုံမှန်တိုက်ခိုက်မှု သို့မဟုတ် ကတ်သုံးပုံကို ပြောင်းပေးတဲ့ ability ပါတယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "race",
+      "name": "Race",
+      "categoryId": "door",
+      "descriptionMm": "ကတ်ပေါ်က အထူး ability ရတယ်။ ကတ်မချထားရင် ပုံမှန် Human ဖြစ်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "item",
+      "name": "Item",
+      "categoryId": "treasure",
+      "descriptionMm": "စည်းမျဉ်းကိုက်အောင် တပ်ထားတဲ့ Item က Bonus ပေးနိုင်တယ်။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    },
+    {
+      "id": "level",
+      "name": "Go Up a Level",
+      "categoryId": "treasure",
+      "descriptionMm": "Level တိုးပေးတယ်။ ပုံမှန် Level ၁၀ နိုင်ပွဲအဆင့်ကို ဒီကတ်နဲ့ မယူနိုင်ဘူး။",
+      "tags": [],
+      "variants": [],
+      "relatedCardIds": [],
+      "exampleIds": []
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "Salmon Nigiri ၂ မှတ်ကို Wasabi ပေါ်တင်ရင် ဘယ်နှမှတ်ရမလဲ။",
+      "options": [
+        {
+          "id": "correct",
+          "textMm": "၆ မှတ်။"
+        },
+        {
+          "id": "incorrect",
+          "textMm": "၃ မှတ်။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "Wasabi က Nigiri တန်ဖိုးကို သုံးဆလုပ်ပေးတယ်။",
+      "relatedCardIds": [
+        "nigiri",
+        "wasabi"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}

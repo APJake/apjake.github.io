@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "rule-check",
+      "type": "quiz",
+      "promptMm": "ရဲမှာ အပြာကတ် သုံးကတ်ရှိတယ်။ အပြာရောင်ကို Clue ပေးရင် ဘယ်နှကတ် ပြရမလဲ။",
+      "options": [
+        {
+          "id": "incorrect",
+          "textMm": "ကိုယ်ပြချင်တဲ့ အပြာတစ်ကတ်ပဲ။"
+        },
+        {
+          "id": "correct",
+          "textMm": "အပြာ သုံးကတ်လုံး။"
+        }
+      ],
+      "acceptedAnswerIds": [
+        "correct"
+      ],
+      "feedbackMm": "အရောင် သို့မဟုတ် နံပါတ် Clue တစ်ခုက ကိုက်တဲ့ကတ် အားလုံးကို အကျုံးဝင်တယ်။",
+      "relatedCardIds": [
+        "firework"
+      ],
+      "relatedRuleIds": [
+        "key-ruling"
+      ]
+    }
+  ]
+}
