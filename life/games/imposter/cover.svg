@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#080809"/>
+  <g fill="none" stroke="#f2efe9" stroke-opacity="0.22" stroke-width="2">
+    <circle cx="275" cy="375" r="95"/>
+    <circle cx="490" cy="375" r="95"/>
+    <circle cx="920" cy="375" r="95"/>
+  </g>
+  <circle cx="705" cy="375" r="110" fill="#ffb020"/>
+  <g font-family="Helvetica Neue, Arial, sans-serif" font-weight="800" text-anchor="middle">
+    <g font-size="36" letter-spacing="-1" fill="#a8a29a">
+      <text x="275" y="388">MOON</text>
+      <text x="490" y="388">MOON</text>
+      <text x="920" y="388">MOON</text>
+    </g>
+    <text x="705" y="410" font-size="104" fill="#0b0b0c">?</text>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="26" letter-spacing="3">
+    <text x="72" y="96" fill="#ffb020">1 IMPOSTER</text>
+    <text x="72" y="140" fill="#a8a29a">3 KNOW THE WORD</text>
+    <text x="1128" y="690" text-anchor="end" fill="#8b867d">IMPOSTER</text>
+  </g>
+</svg>

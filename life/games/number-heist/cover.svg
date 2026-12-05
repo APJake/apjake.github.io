@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#080809"/>
+  <g fill="none" stroke="#f2efe9" stroke-opacity="0.3" stroke-width="2">
+    <rect x="240" y="250" width="150" height="190"/>
+    <rect x="420" y="250" width="150" height="190"/>
+    <rect x="600" y="250" width="150" height="190"/>
+  </g>
+  <rect x="780" y="250" width="150" height="190" fill="#ffb020" fill-opacity="0.12" stroke="#ffb020" stroke-width="3" stroke-dasharray="12 8"/>
+  <g font-family="ui-monospace, monospace" font-weight="700" font-size="120" text-anchor="middle" fill="#f2efe9">
+    <text x="315" y="388">4</text>
+    <text x="495" y="388">7</text>
+    <text x="675" y="388">1</text>
+    <text x="855" y="388" fill="#ffb020">?</text>
+  </g>
+  <g>
+    <circle cx="480" cy="520" r="16" fill="#46a758"/>
+    <circle cx="530" cy="520" r="16" fill="#46a758"/>
+    <circle cx="580" cy="520" r="14" fill="none" stroke="#ffb020" stroke-width="4"/>
+    <circle cx="630" cy="520" r="14" fill="none" stroke="#ffb020" stroke-width="4"/>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="26" letter-spacing="3">
+    <text x="72" y="96" fill="#ffb020">4 DIGITS</text>
+    <text x="72" y="140" fill="#a8a29a">8 GUESSES</text>
+    <text x="1128" y="690" text-anchor="end" fill="#8b867d">NUMBER HEIST</text>
+  </g>
+</svg>
