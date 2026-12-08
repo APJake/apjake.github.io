@@ -9,6 +9,7 @@ The site's source code is private. This repo holds:
 | --- | --- |
 | `contents/blogs/` | Blog posts, one `blog-N-LL.md` per language. `README.md` there is the index. |
 | `public/blogs/` | Blog cover images, served at `/blogs/<id>/cover.jpg` |
+| `contents/learn/` | The `/learn/` reading library: markdown, PDFs and posters. `README.md` there explains the folder rules. |
 | `policies/` | App privacy policies, served at `/policies/…` |
 | `index.html`, `page.html`, `test.html`, `css/`, `js/`, `img/` | The old hand-written site, kept for reference |
 
