@@ -15,6 +15,8 @@ ssh ubuntu@203.0.113.10
 
 `ubuntu` ကို provider ပေးတဲ့ non-root username နဲ့ အစားထိုးပါ။ ပထမဆုံး login မှာ ပြတဲ့ host fingerprint ကို provider console သို့မဟုတ် ယုံကြည်ရတဲ့လမ်းကြောင်းကနေ တိုက်စစ်ပါ။ လက်ရှိ SSH session ကို ဖွင့်ထားပြီး လိုအပ်ရင် ဒုတိယ session နဲ့ login စမ်းပါ။
 
+**ကိုယ့်စက်လား၊ VPS လား။** `ssh` မခေါ်ခင် terminal ထဲ ရိုက်တာတွေက ကိုယ့် laptop မှာ run တယ်။ SSH အောင်ပြီး prompt ပြောင်းသွားရင် နောက် command တွေက VPS ပေါ်မှာ run တယ်။ `whoami` နဲ့ username၊ `hostname` နဲ့ စက်နာမည်ကို ကြည့်ပြီး ခွဲနိုင်ပါတယ်။ `exit` ရိုက်ရင် ကိုယ့် laptop terminal ပြန်ရောက်ပါတယ်။
+
 ## Update နဲ့ inbound ports
 
 ```bash
@@ -25,6 +27,8 @@ sudo apt install ufw curl dnsutils
 ```
 
 **Firewall** က စက်ထဲဝင်မယ့် network traffic ကို စည်းမျဉ်းနဲ့ စစ်ပေးတယ်။ Provider firewall နဲ့ VPS ပေါ်က `ufw` နှစ်ခုလုံး သုံးရင် traffic ကို နှစ်ခုလုံးက ခွင့်ပြုဖို့ လိုပါတယ်။
+
+![Internet ကလာတဲ့ request ဟာ provider firewall နဲ့ Ubuntu UFW နှစ်ခုလုံးကို ဖြတ်ပြီးမှ SSH သို့မဟုတ် Caddy ဆီ ရောက်တယ်။](firewall-layers.png)
 
 | TCP port | ဘာအတွက်လဲ | ဘယ်သူ ဝင်ရမလဲ |
 | --- | --- | --- |
@@ -45,5 +49,9 @@ sudo ufw status verbose
 ```
 
 Provider firewall မှာလည်း port ဇယားအတိုင်း သတ်မှတ်ပါ။ `ufw` enable လုပ်ပြီးရင် ရှိပြီးသား session ကို မပိတ်ခင် terminal အသစ်ကနေ SSH ပြန်ဝင်စမ်းပါ။ Admin IP ပြောင်းသွားရင် provider console ကနေ rule ကို ပြင်နိုင်ပါတယ်။
+
+**`ADMIN_IP` မှာ ဘာထည့်ရမလဲ။** ကိုယ် SSH ဝင်မယ့် laptop ရဲ့ internet-facing public IP ကို ထည့်ပါ။ ဥပမာ ISP ပေးတဲ့ IP ကို သုံးပါ။ Laptop မှာ ပြတဲ့ `192.168.x.x` လို Wi-Fi အတွင်းသုံး private IP ကို သုံးရင် VPS က အဲဒီ IP နဲ့ request မမြင်ပါဘူး။ VPN သုံးထားရင် VPS က မြင်မယ့် VPN ရဲ့ public IP ကို စစ်ပါ။
+
+**Firewall ဖွင့်ပြီး website ဘာလို့ မပေါ်သေးလဲ။** Rule က connection ကို ဝင်ခွင့်ပေးတာပါ။ Port ပေါ်မှာ request လက်ခံစောင့်နေတဲ့ process လိုသေးတယ်။ ဒါကို **listen** လုပ်နေတယ်လို့ ခေါ်တယ်။ `sudo ss -ltnp` နဲ့ လက်ရှိ listen လုပ်နေတဲ့ TCP ports ကို ကြည့်နိုင်တယ်။ Caddy မတင်ရသေးရင် `:80` နဲ့ `:443` မပေါ်သေးတာ ပုံမှန်ပါ။
 
 [Ubuntu OpenSSH](https://ubuntu.com/server/docs/service-openssh/) · [Ubuntu Firewall](https://ubuntu.com/server/docs/firewalls/) · [Ubuntu Software Updates](https://ubuntu.com/server/docs/tutorial/managing-software/)
