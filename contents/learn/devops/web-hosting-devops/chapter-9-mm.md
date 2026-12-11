@@ -4,6 +4,8 @@ title: "Security၊ Backup နဲ့ Monitoring"
 
 Delivery API ကို တင်ပြီး နောက်နေ့မှာ service down တယ်ဆိုပါစို့။ သိနိုင်ဖို့ alert၊ ရှာနိုင်ဖို့ logs၊ data ပျက်ရင် ပြန်ယူဖို့ backup လိုပါတယ်။ VPS သုံးတဲ့အခါ ဒီအပိုင်းတွေကို ကိုယ်စီမံရပါတယ်။
 
+![VPS ထဲက database နဲ့ uploads ကို VPS အပြင်မှာ backup သိမ်းပြီး test environment ထဲ restore လုပ်ကာ data ပြန်ဖတ်နိုင်လား စစ်တယ်။](backup-restore.png)
+
 ## Security နဲ့ Secrets
 
 - **Least privilege** ဆိုတာ အလုပ်လုပ်ဖို့ လိုသလောက်ပဲ access ပေးတာပါ။ App ကို root နဲ့ run တာရှောင်ပြီး admin access နဲ့ app access ကို ခွဲပါ။ DB ကို private network သို့မဟုတ် loopback မှာ ထားပါ။
@@ -19,7 +21,9 @@ Delivery API ကို တင်ပြီး နောက်နေ့မှာ s
 | User uploads | သီးခြား storage ထဲ copy ထားပြီး sample files ပြန်ယူနိုင်ကြောင်း စစ်ပါ |
 | Config / deployment | Caddyfile၊ service unit၊ release version နဲ့ secret ဘယ်မှာယူရမလဲဆိုတာ မှတ်ထားပါ |
 
-Backup ကို VPS ပြင်ပမှာ encrypt လုပ်ပြီး ထားပါ။ **Snapshot** က disk သို့မဟုတ် VM ရဲ့ တစ်ချိန်တည်းအခြေအနေကို သိမ်းတာပါ။ Database ပြန်တက်နိုင်ဖို့ လက်တွေ့ restore စမ်းပါ။ **RPO** က data ဘယ်အချိန်အထိ နောက်ပြန်ဆုံးရှုံးခံနိုင်လဲဆိုတဲ့ target ဖြစ်တယ်။ **RTO** က service ပြန်တက်ဖို့ ဘယ်လောက်ကြာခံနိုင်လဲဆိုတဲ့ target ဖြစ်တယ်။ ဥပမာ RPO တစ်နာရီဆို နေ့စဉ် backup တစ်ခုနဲ့ မလုံလောက်ပါ။
+Backup ကို VPS ပြင်ပမှာ encrypt လုပ်ပြီး ထားပါ။ **Snapshot** က disk သို့မဟုတ် VM ရဲ့ တစ်ချိန်တည်းအခြေအနေကို သိမ်းတာပါ။ Restore စမ်းတဲ့အခါ test database သီးသန့်ထဲ ပြန်ထည့်ပြီး sample order နဲ့ upload file တွေ ဖတ်လို့ရလား စစ်ပါ။
+
+**RPO (Recovery Point Objective)** က နောက်ဆုံး ဘယ်လောက်ကြာအတွင်းက data ဆုံးရှုံးမှုကို လက်ခံနိုင်လဲ ဆိုတဲ့ target ပါ။ ဥပမာ `09:00` က backup ကို `09:40` မှာ ဖြစ်တဲ့ incident အတွက် ပြန်သုံးရင် မိနစ် ၄၀ အတွင်း ဝင်လာတဲ့ order တွေ ဆုံးရှုံးနိုင်တယ်။ **RTO (Recovery Time Objective)** က service ကို ဘယ်လောက်မြန်မြန် ပြန်ပေးနိုင်ရမလဲ ဆိုတဲ့ target ပါ။ `09:40` မှာ service ပျက်ပြီး `10:10` မှာ ပြန်တက်ရင် recovery ကြာချိန် မိနစ် ၃၀ ပါ။
 
 ## Monitoring လုပ်မယ်
 
@@ -31,5 +35,7 @@ sudo journalctl -u delivery-api -n 50 --no-pager
 df -h
 free -h
 ```
+
+**Alert ဝင်တာနဲ့ ဘာကို အရင်ကြည့်မလဲ။** ဥပမာ uptime monitor က `502` တွေ့ရင် Caddy logs မှာ `connection refused` လို upstream error ရှိလား ကြည့်ပါ။ ပြီးမှ အချိန်တူ `delivery-api` logs ထဲ API process ဘာကြောင့် ရပ်သွားလဲ ရှာပါ။ `df -h` က disk ပြည့်နေလား၊ `free -h` က memory အခြေအနေကို ကြည့်ဖို့ပါ။
 
 [Ubuntu OpenSSH](https://ubuntu.com/server/docs/service-openssh/) · [PostgreSQL Backup and Restore](https://www.postgresql.org/docs/current/backup.html) · [Caddy Logging](https://caddyserver.com/docs/logging)

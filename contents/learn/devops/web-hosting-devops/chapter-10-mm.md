@@ -4,6 +4,8 @@ title: "Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist"
 
 Mobile app မှာ `https://api.example.com/health` ရုတ်တရက် အလုပ်မလုပ်တော့ရင် DNS → port → TLS → proxy → API အစဉ်နဲ့ စစ်ပါ။ အစောဆုံး မအောင်မြင်တဲ့ အဆင့်က ဘယ် settings နဲ့ logs ကြည့်ရမလဲ ပြောပေးတယ်။
 
+![DNS၊ connection၊ TLS နဲ့ HTTP response ကို အစဉ်လိုက် စစ်တယ်။ အဆင့်တစ်ခုခုမှာ fail ရင် သက်ဆိုင်တဲ့ DNS records၊ firewall၊ certificate သို့မဟုတ် API logs ကို ကြည့်တယ်။](troubleshooting-path.png)
+
 | တွေ့ရတာ | အရင်စစ်ရမယ့်နေရာ |
 | --- | --- |
 | `NXDOMAIN` | Hostname နဲ့ record ရှိလား၊ registrar မှာ nameservers မှန်လား |
@@ -28,6 +30,12 @@ sudo journalctl -u caddy -u delivery-api --since '15 min ago' --no-pager
 ```
 
 `dig` အဖြေ မှားနေတယ်ထင်ရင် `curl --resolve api.example.com:443:203.0.113.10 https://api.example.com/health` နဲ့ ကိုယ့် VPS ရဲ့ IP ကို တိုက်ရိုက်သတ်မှတ်ပြီး စမ်းပါ။ ဒီ request တစ်ခုအတွက် DNS lookup ကို ကျော်ပြီး hostname နဲ့ TLS verification ကို ထိန်းထားလို့ DNS နဲ့ server error ခွဲလို့ရတယ်။
+
+## ဥပမာ `502` တစ်ခုကို အစကနေ ရှာမယ်
+
+1. Laptop က `curl -v https://api.example.com/health` မှာ TLS ချိတ်ပြီး `502` ရတယ်။ Public hostname အတွက် HTTP response ပြန်ရပြီဆိုတော့ proxy နောက်က API ကို ဆက်စစ်ပါ။
+2. VPS ထဲ SSH ဝင်ပြီး `curl -fsS http://127.0.0.1:8000/health` ရိုက်ပါ။ `Connection refused` ဆို အဲဒီ address နဲ့ port မှာ API process အလုပ်မလုပ်နေတာ ဖြစ်နိုင်တယ်။ `sudo ss -ltnp` နဲ့ `8000` မှာ listener ရှိလား စစ်ပါ။
+3. `sudo systemctl status delivery-api --no-pager` နဲ့ service state၊ `sudo journalctl -u delivery-api -n 50 --no-pager` နဲ့ နောက်ဆုံး error ကို ကြည့်ပါ။ ဥပမာ `SyntaxError` တွေ့ရင် နောက်ဆုံးပြင်ထားတဲ့ Python file ကို စစ်ပါ။ ပြင်ပြီး restart လုပ်ကာ VPS ထဲက `/health` နဲ့ public `/health` နှစ်ခုလုံး `200` ပြန်မပြန် စမ်းပါ။
 
 ## Mobile developer အတွက် သီးသန့် စစ်ရန်
 
