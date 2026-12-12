@@ -1,0 +1,246 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","mobile","flutter-basics","chapter-5",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","mobile/flutter-basics/chapter-5","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+24:T2f2b,<p>အရင်အခန်းတွေမှာ order စာရင်းကို Dart file ထဲက ယူခဲ့ပါတယ်။ တကယ့် app မှာ order အသစ် ရှိမရှိ သိဖို့ server ကို request ပို့ပြီး စောင့်ရပါတယ်။ ဒီ lab မှာ <code>http</code> package ရဲ့ <strong>MockClient</strong> ကို သုံးပြီး HTTP response ကို project ထဲကနေ ထိန်းပါမယ်။ Server account တစ်ခု မလိုဘဲ အောင်မြင်တဲ့ response၊ နှေးတဲ့ response နဲ့ error ကို ကိုယ်တိုင် စမ်းနိုင်ပါတယ်။</p>
+<figure><img src="/learn-assets/mobile/flutter-basics/http-states.png" alt="App က GET orders request ပို့ပြီး loading ပြတယ်။ JSON ရရင် list ပေါ်တယ်။ Error ရရင် Retry က request အသစ် ပြန်ပို့တယ်။" loading="lazy" decoding="async"><figcaption>App က GET orders request ပို့ပြီး loading ပြတယ်။ JSON ရရင် list ပေါ်တယ်။ Error ရရင် Retry က request အသစ် ပြန်ပို့တယ်။</figcaption></figure>
+<h2 id="http-request-နဲ့-json-ကို-အရင်ချိတ်မယ်">HTTP request နဲ့ JSON ကို အရင်ချိတ်မယ်</h2>
+<p>Project root မှာ <code>flutter pub add http</code> run ပါ။ <code>pubspec.yaml</code> ထဲ <code>http</code> dependency ဝင်လာပြီး <code>pubspec.lock</code> ထဲမှာ ရွေးထားတဲ့ version ကို မှတ်ပေးတယ်။ <strong>Dependency</strong> က project က ခေါ်သုံးတဲ့ package ပါ။ <code>lib/order_api.dart</code> ကို အောက်ပါအတိုင်း ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'dart:convert';
+
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+
+import 'order.dart';
+
+typedef OrderLoader = Future&#x3C;List&#x3C;Order>> Function();
+
+Future&#x3C;List&#x3C;Order>> fetchOrders(http.Client client) async {
+  final response = await client.get(Uri.https('orders.example.com', '/orders'));
+  if (response.statusCode != 200) {
+    throw StateError('GET /orders returned ${response.statusCode}');
+  }
+
+  final data = jsonDecode(response.body);
+  if (data is! List) throw const FormatException('Expected an order list');
+  return [for (final item in data) _readOrder(item)];
+}
+
+Order _readOrder(Object? item) {
+  if (item is! Map&#x3C;String, dynamic>) {
+    throw const FormatException('Expected an order object');
+  }
+  final id = item['id'];
+  final title = item['title'];
+  final status = item['status'];
+  if (id is! String || title is! String || status is! String) {
+    throw const FormatException('Order fields must be strings');
+  }
+  return Order(id: id, title: title, status: status);
+}
+
+OrderLoader demoOrderLoader({bool failFirstRequest = false}) {
+  var attempts = 0;
+  return () async {
+    final client = MockClient((request) async {
+      await Future&#x3C;void>.delayed(const Duration(milliseconds: 350));
+      if (request.method != 'GET' || request.url.path != '/orders') {
+        return http.Response('Not found', 404);
+      }
+      attempts++;
+      if (failFirstRequest &#x26;&#x26; attempts == 1) {
+        return http.Response('Service unavailable', 503);
+      }
+      final rows = [
+        for (final order in sampleOrders)
+          {'id': order.id, 'title': order.title, 'status': order.status},
+      ];
+      return http.Response(jsonEncode(rows), 200);
+    });
+
+    try {
+      return await fetchOrders(client);
+    } finally {
+      client.close();
+    }
+  };
+}
+</code></pre></div>
+<p><code>GET</code> က order data တောင်းတဲ့ HTTP method ပါ။ <code>200</code> က request အောင်တယ်ဆိုတဲ့ status code၊ <code>503</code> က service ခဏ မဖြေနိုင်ဘူးဆိုတဲ့ signal ပါ။ <strong>JSON</strong> က API data လဲလှယ်တဲ့ text format ပါ။ <code>jsonDecode</code> နဲ့ decode ပြီး <code>_readOrder()</code> မှာ field အမျိုးအစား စစ်ကာ Dart <code>Order</code> object ပြောင်းပါတယ်။ URL မှာ <code>example.com</code> ပါပေမယ့် demo က <code>MockClient</code> ပေးထားလို့ request က internet ကို ထွက်မသွားပါဘူး။ <code>finally</code> က request အောင်သည်ဖြစ်စေ၊ fail သည်ဖြစ်စေ client ကို ပိတ်ပေးပါတယ်။</p>
+<h2 id="loading-success-နဲ့-error-ကို-screen-ပေါ်-ဖော်ပြမယ်">Loading၊ success နဲ့ error ကို screen ပေါ် ဖော်ပြမယ်</h2>
+<p><code>lib/main.dart</code> ကို အစားထိုးပါ။ Root widget က <code>loadOrders</code> function ကို list screen ဆီ ပို့ပါတယ်။ ဒီလို function ကို အပြင်ကပေးထားလို့ နောက်အခန်းမှာ test ကလည်း လိုချင်တဲ့ response ရအောင် ထိန်းနိုင်တယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+
+import 'order_api.dart';
+import 'order_list_screen.dart';
+
+void main() => runApp(OrderTrackerApp(loadOrders: demoOrderLoader()));
+
+class OrderTrackerApp extends StatelessWidget {
+  const OrderTrackerApp({super.key, required this.loadOrders});
+
+  final OrderLoader loadOrders;
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Order Tracker',
+      theme: ThemeData(colorSchemeSeed: Colors.teal),
+      home: OrderListScreen(loadOrders: loadOrders),
+    );
+  }
+}
+</code></pre></div>
+<p><code>lib/order_list_screen.dart</code> ကို အောက်က final version နဲ့ အစားထိုးပါ။ Order model၊ row widget၊ Details နဲ့ Form files ကို အရင်အခန်းတွေကအတိုင်း သုံးပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+
+import 'order.dart';
+import 'order_api.dart';
+import 'order_details_screen.dart';
+import 'order_form_screen.dart';
+import 'order_rows.dart';
+
+class OrderListScreen extends StatefulWidget {
+  const OrderListScreen({super.key, required this.loadOrders});
+
+  final OrderLoader loadOrders;
+
+  @override
+  State&#x3C;OrderListScreen> createState() => _OrderListScreenState();
+}
+
+class _OrderListScreenState extends State&#x3C;OrderListScreen> {
+  late Future&#x3C;List&#x3C;Order>> _pending;
+  final List&#x3C;Order> _drafts = [];
+  bool _showDeliveredOnly = false;
+  int _nextDraftId = 1;
+
+  @override
+  void initState() {
+    super.initState();
+    _pending = widget.loadOrders();
+  }
+
+  void _retry() {
+    setState(() => _pending = widget.loadOrders());
+  }
+
+  void _openOrder(Order order) {
+    Navigator.of(context).push&#x3C;void>(
+      MaterialPageRoute&#x3C;void>(builder: (_) => OrderDetailsScreen(order: order)),
+    );
+  }
+
+  Future&#x3C;void> _addDraft() async {
+    final name = await Navigator.of(context).push&#x3C;String>(
+      MaterialPageRoute&#x3C;String>(builder: (_) => const OrderFormScreen()),
+    );
+    if (!mounted || name == null) return;
+
+    setState(() {
+      _drafts.insert(
+        0,
+        Order(id: 'DRAFT-${_nextDraftId++}', title: name, status: 'Draft'),
+      );
+      _showDeliveredOnly = false;
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder&#x3C;List&#x3C;Order>>(
+      future: _pending,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const Scaffold(
+            body: Center(child: CircularProgressIndicator()),
+          );
+        }
+        if (snapshot.hasError) {
+          return Scaffold(
+            appBar: AppBar(title: const Text('Orders')),
+            body: Center(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Text('Could not load orders'),
+                  FilledButton(onPressed: _retry, child: const Text('Retry')),
+                ],
+              ),
+            ),
+          );
+        }
+
+        final allOrders = [..._drafts, ...?snapshot.data];
+        final visibleOrders = _showDeliveredOnly
+            ? allOrders.where((order) => order.status == 'Delivered').toList()
+            : allOrders;
+        return Scaffold(
+          appBar: AppBar(title: const Text('Orders')),
+          floatingActionButton: FloatingActionButton.extended(
+            onPressed: _addDraft,
+            label: const Text('Add draft'),
+            icon: const Icon(Icons.add),
+          ),
+          body: Column(
+            children: [
+              FilterChip(
+                label: const Text('Delivered only'),
+                selected: _showDeliveredOnly,
+                onSelected: (value) => setState(() => _showDeliveredOnly = value),
+              ),
+              Expanded(
+                child: OrderRows(orders: visibleOrders, onOpen: _openOrder),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+}
+</code></pre></div>
+<p><strong><code>Future</code></strong> က နောက်မှ data ရမယ် သို့မဟုတ် error ရမယ်ဆိုတဲ့ object ပါ။ <code>initState()</code> မှာ တစ်ခါ စတင်ပြီး <code>_pending</code> ထဲသိမ်းတယ်။ <code>FutureBuilder</code> က pending state နဲ့ result ကို <code>snapshot</code> ထဲ ဖော်ပြပါတယ်။ Retry က Future အသစ်ကို သတ်မှတ်ပေးပါတယ်။ <code>build()</code> ထဲမှာ <code>widget.loadOrders()</code> ကို တန်းခေါ်ရင် filter နှိပ်ပြီး rebuild ဖြစ်တိုင်း request အသစ် ထပ်ထွက်နိုင်ပါတယ်။</p>
+<p>Run လုပ်ရင် loading ပြီး <code>Coffee beans</code> နဲ့ <code>Paper filters</code> မြင်ရမယ်။ Error စမ်းဖို့ <code>main.dart</code> မှာ <code>demoOrderLoader(failFirstRequest: true)</code> လို့ ပြောင်းပြီး hot restart လုပ်ပါ။ <code>Could not load orders</code> ပေါ်ရမယ်။ <code>Retry</code> နှိပ်ရင် loading ပြန်ပေါ်ပြီး list ရောက်မယ်။ စမ်းပြီးရင် <code>demoOrderLoader()</code> လို့ ပြန်ထားပါ။</p>
+<p><strong>စမ်းကြည့်ပါ။</strong> Filter တစ်ချက်နှိပ်ရင် network request ထပ်ထွက်သင့်လား။ ဒီ app မှာ request မလိုပါဘူး။ သိမ်းထားပြီးသား result နဲ့ drafts တွေကို <code>build()</code> မှာ စစ်ထုတ်ပြပါတယ်။</p>
+<p><a href="https://docs.flutter.dev/cookbook/networking/fetch-data" target="_blank" rel="noopener noreferrer">Fetching data</a> · <a href="https://pub.dev/documentation/http/latest/testing/MockClient-class.html" target="_blank" rel="noopener noreferrer">MockClient</a></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","href":"/learn/mobile/flutter-basics/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-basics/","backLabel":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","lesson":{"label":"Chapter 5","title":"HTTP API၊ Loading၊ Error နဲ့ Retry","minutes":2,"lang":"mm","html":"$24","headings":[{"id":"http-request-နဲ့-json-ကို-အရင်ချိတ်မယ်","text":"HTTP request နဲ့ JSON ကို အရင်ချိတ်မယ်","depth":2},{"id":"loading-success-နဲ့-error-ကို-screen-ပေါ်-ဖော်ပြမယ်","text":"Loading၊ success နဲ့ error ကို screen ပေါ် ဖော်ပြမယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-basics/chapter-5/"}],"lessons":[{"title":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App","label":"Chapter 1","href":"/learn/mobile/flutter-basics/chapter-1/","kind":"md","current":false},{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false},{"title":"State၊ Filter နဲ့ Screen Navigation","label":"Chapter 3","href":"/learn/mobile/flutter-basics/chapter-3/","kind":"md","current":false},{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":false},{"title":"HTTP API၊ Loading၊ Error နဲ့ Retry","label":"Chapter 5","href":"/learn/mobile/flutter-basics/chapter-5/","kind":"md","current":true},{"title":"Widget Tests နဲ့ Order Tracker ကို အစအဆုံး စစ်မယ်","label":"Chapter 6","href":"/learn/mobile/flutter-basics/chapter-6/","kind":"md","current":false}],"prev":{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":false},"next":{"title":"Widget Tests နဲ့ Order Tracker ကို အစအဆုံး စစ်မယ်","label":"Chapter 6","href":"/learn/mobile/flutter-basics/chapter-6/","kind":"md","current":false}}]}]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"HTTP API၊ Loading၊ Error နဲ့ Retry · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","1",{"name":"description","content":"အရင်အခန်းတွေမှာ order စာရင်းကို Dart file ထဲက ယူခဲ့ပါတယ်။ တကယ့် app မှာ order အသစ် ရှိမရှိ သိဖို့ server ကို request ပို့ပြီး စောင့်ရပါတယ်။ ဒီ lab မှာ http package ရဲ့ MockClien…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"HTTP API၊ Loading၊ Error နဲ့ Retry · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","4",{"property":"og:description","content":"အရင်အခန်းတွေမှာ order စာရင်းကို Dart file ထဲက ယူခဲ့ပါတယ်။ တကယ့် app မှာ order အသစ် ရှိမရှိ သိဖို့ server ကို request ပို့ပြီး စောင့်ရပါတယ်။ ဒီ lab မှာ http package ရဲ့ MockClien…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"HTTP API၊ Loading၊ Error နဲ့ Retry · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","14",{"name":"twitter:description","content":"အရင်အခန်းတွေမှာ order စာရင်းကို Dart file ထဲက ယူခဲ့ပါတယ်။ တကယ့် app မှာ order အသစ် ရှိမရှိ သိဖို့ server ကို request ပို့ပြီး စောင့်ရပါတယ်။ ဒီ lab မှာ http package ရဲ့ MockClien…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

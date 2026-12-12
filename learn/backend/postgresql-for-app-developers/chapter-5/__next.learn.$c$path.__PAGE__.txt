@@ -1,0 +1,90 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T391e,<p>Order ကို mobile app ကနေ တင်လား၊ web ကနေ တင်လား backend မှာ မှတ်ထားချင်တယ်ဆိုပါစို့။ App Store ပေါ်က app အဟောင်းတွေ ချက်ချင်း မပျောက်သလို deploy လုပ်နေတုန်း server version အဟောင်းနဲ့ အသစ် ခဏတွဲနေနိုင်ပါတယ်။ အဟောင်းက order ထည့်လို့ရနေချိန် အသစ်က <code>source</code> field သုံးနိုင်အောင် database ကို အဆင့်လိုက် ပြောင်းပါမယ်။</p>
+<p><strong>Migration</strong> က schema သို့မဟုတ် data format ကို version တစ်ခုကနေ နောက်တစ်ခု ပြောင်းတဲ့ သိမ်းထားနိုင်သော script ပါ။ အောက်က lab မှာ SQL scripts သုံးဖိုင်ကို ကိုယ့် scratch folder မှာ သိမ်းပြီး terminal ကနေ run ပါမယ်။ Existing app database အစား အခန်း ၁–၄ ရဲ့ <code>order_tracker_lab</code> ကိုပဲ သုံးပါ။</p>
+<h2 id="001expandsql-column-ထည့်ပြီး-writers-အဟောင်းကို-ထောက်ပံ့မယ်">001_expand.sql — column ထည့်ပြီး writers အဟောင်းကို ထောက်ပံ့မယ်</h2>
+<p><code>001_expand.sql</code> ဖိုင်ထဲ အောက်က statement တွေ ထည့်ပါ။ Existing row ကို <code>NULL</code> ထားနိုင်သေးလို့ column ထည့်ပြီးမှ default သတ်မှတ်ထားတယ်။ နောက်က insert တစ်ခုမှာ <code>source</code> မပေးရင် <code>legacy</code> ဝင်မယ်။ <code>CHECK</code> က <code>mobile</code>၊ <code>web</code>၊ <code>legacy</code> values ကို သတ်မှတ်တယ်။ <code>NULL</code> အတွက် နောက်အဆင့်မှာ သီးသန့် constraint ထည့်ပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">SET</span> <span class="hljs-keyword">LOCAL</span> lock_timeout <span class="hljs-operator">=</span> <span class="hljs-string">'3s'</span>;
+
+<span class="hljs-keyword">ALTER TABLE</span> orders <span class="hljs-keyword">ADD</span> <span class="hljs-keyword">COLUMN</span> source text;
+<span class="hljs-keyword">ALTER TABLE</span> orders <span class="hljs-keyword">ALTER</span> <span class="hljs-keyword">COLUMN</span> source <span class="hljs-keyword">SET</span> <span class="hljs-keyword">DEFAULT</span> <span class="hljs-string">'legacy'</span>;
+<span class="hljs-keyword">ALTER TABLE</span> orders <span class="hljs-keyword">ADD CONSTRAINT</span> orders_source_values
+  <span class="hljs-keyword">CHECK</span> (source <span class="hljs-keyword">IN</span> (<span class="hljs-string">'legacy'</span>, <span class="hljs-string">'mobile'</span>, <span class="hljs-string">'web'</span>)) <span class="hljs-keyword">NOT</span> VALID;
+</code></pre></div>
+<p>Terminal မှာ script သိမ်းထားတဲ့ folder ကနေ run ပါ။ <code>-1</code> က file တစ်ခုလုံး transaction တစ်ခုထဲ run စေတယ်။ <code>ON_ERROR_STOP</code> သုံးထားလို့ statement ပျက်ရင် တစ်ဖိုင်လုံး rollback လုပ်နိုင်ပါတယ်။ <code>SET LOCAL</code> က အဲဒီ transaction အတွင်းမှာပဲ lock စောင့်ချိန်ကို ကန့်သတ်ပေးတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">psql -X -v ON_ERROR_STOP=1 -1 -d order_tracker_lab -f 001_expand.sql
+</code></pre></div>
+<p><code>NOT VALID</code> က constraint ထည့်ချိန်မှာ ရှိပြီးသား rows တွေကို စစ်ဖို့ ခဏရွှေ့ထားတာပါ။ New inserts နဲ့ updates မှာတော့ rule သက်ရောက်ပါတယ်။ Existing order <code>A-101</code> ကို <code>SELECT source FROM orders WHERE public_id = 'A-101';</code> နဲ့ ဖတ်ရင် ဒီအဆင့်မှာ <code>NULL</code> ပါ။ <code>SELECT</code> မှာ column နာမည်ကို တိတိကျကျ သုံးထားတဲ့ app အဟောင်းရဲ့ JSON shape က ဒီ field ထည့်ရုံနဲ့ မပြောင်းပါဘူး။</p>
+<h2 id="002backfillsql-သိထားတဲ့-value-နဲ့-records-အဟောင်း-ဖြည့်မယ်">002_backfill.sql — သိထားတဲ့ value နဲ့ records အဟောင်း ဖြည့်မယ်</h2>
+<p><strong>Backfill</strong> က ရှိပြီးသား records ထဲ field အသစ်အတွက် သတ်မှတ်ထားတဲ့ value ပြန်ဖြည့်တာပါ။ အရင်က order ကို ဘယ် channel ကလာလဲ မမှတ်ထားလို့ <code>legacy</code> ဆိုတဲ့ value သုံးပါတယ်။ Test database သေးလို့ အောက်က update တစ်ကြိမ်နဲ့ ပြီးမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> orders <span class="hljs-keyword">SET</span> source <span class="hljs-operator">=</span> <span class="hljs-string">'legacy'</span> <span class="hljs-keyword">WHERE</span> source <span class="hljs-keyword">IS</span> <span class="hljs-keyword">NULL</span>;
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">psql -X -v ON_ERROR_STOP=1 -1 -d order_tracker_lab -f 002_backfill.sql
+</code></pre></div>
+<p><code>SELECT count(*) FROM orders WHERE source IS NULL;</code> က <code>0</code> ရရမယ်။ Data အများကြီးရှိတဲ့ database မှာ primary key အလိုက် batch ခွဲပြီး transactions တိုတိုနဲ့ run ပါ။ လက်ရှိ app က ရေးထားပြီးသား <code>mobile</code> သို့မဟုတ် <code>web</code> ကို မဖုံးမိအောင် batch update မှာ <code>source IS NULL</code> condition ထည့်ထားနိုင်ပါတယ်။ တစ်ကြိမ်ပြီးတိုင်း rows ကျန်သေးလား စစ်ပြီး ဆက်လုပ်ပါ။</p>
+<h2 id="003enforcesql-records-အားလုံးကို-စစ်ပြီး-rule-အပြည့်-သတ်မှတ်မယ်">003_enforce.sql — records အားလုံးကို စစ်ပြီး rule အပြည့် သတ်မှတ်မယ်</h2>
+<p>Backfill အပြီး <code>orders_source_values</code> ကို existing data အတွက် validate လုပ်ပါ။ <code>NOT NULL</code> ထည့်ပြီးရင် <code>source = NULL</code> လို့ သီးသန့် ထည့်လို့မရတော့ပါဘူး။ App အဟောင်းက column ကို ဘာမှ မထည့်ဘဲ insert လုပ်ရင် default <code>legacy</code> ဆက်ရမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">SET</span> <span class="hljs-keyword">LOCAL</span> lock_timeout <span class="hljs-operator">=</span> <span class="hljs-string">'3s'</span>;
+
+<span class="hljs-keyword">ALTER TABLE</span> orders VALIDATE <span class="hljs-keyword">CONSTRAINT</span> orders_source_values;
+<span class="hljs-keyword">ALTER TABLE</span> orders <span class="hljs-keyword">ALTER</span> <span class="hljs-keyword">COLUMN</span> source <span class="hljs-keyword">SET</span> <span class="hljs-keyword">NOT NULL</span>;
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">psql -X -v ON_ERROR_STOP=1 -1 -d order_tracker_lab -f 003_enforce.sql
+</code></pre></div>
+<p>Rollback plan မှာ app အဟောင်း ပြန်သုံးနိုင်သေးကြောင်း စစ်ပါ။ အန္တရာယ်မရှိတဲ့ additive column ကို ခဏထားရင် app deploy ပြန်လှည့်တဲ့အခါ data အသစ် မပျောက်ဘူး။ Column ဖယ်ဖို့ လိုလာရင် field ကို သုံးနေတဲ့ readers/writers ရှိမရှိ အရင်စစ်ပြီး နောက် migration သီးသန့် လုပ်ပါ။ Validation နဲ့ <code>ALTER TABLE</code> က production workload ကို သက်ရောက်နိုင်တယ်။ Staging မှာ lock waiting၊ long transactions၊ table size နဲ့ rollback plan ကို စစ်ပါ။</p>
+<h2 id="နောက်ဆုံး-လက်တွေ့စမ်းသပ်မှု">နောက်ဆုံး လက်တွေ့စမ်းသပ်မှု</h2>
+<p>Local lab database မှာ old writer နဲ့ new writer ကို SQL နဲ့ သရုပ်ပြပါ။ အောက်က block က test rows နှစ်ခု ထည့်ပြီး result မြင်ရတယ်။ <code>ROLLBACK</code> ပြီးရင် ထည့်ထားတဲ့ rows ပြန်ပျောက်ပါမယ်။ Identity sequence က တန်ဖိုးတချို့ကို သုံးပြီးသားအဖြစ် မှတ်ထားနိုင်လို့ IDs တွေကြား နံပါတ်ကျော်သွားတာ ပုံမှန်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">BEGIN</span>;
+
+<span class="hljs-keyword">INSERT INTO</span> orders (public_id, customer_id, title, status)
+<span class="hljs-keyword">SELECT</span> <span class="hljs-string">'CHECK-OLD'</span>, id, <span class="hljs-string">'From old writer'</span>, <span class="hljs-string">'Pending'</span>
+<span class="hljs-keyword">FROM</span> customers <span class="hljs-keyword">WHERE</span> email <span class="hljs-operator">=</span> <span class="hljs-string">'mina@example.test'</span>;
+
+<span class="hljs-keyword">INSERT INTO</span> orders (public_id, customer_id, title, status, source)
+<span class="hljs-keyword">SELECT</span> <span class="hljs-string">'CHECK-NEW'</span>, id, <span class="hljs-string">'From new writer'</span>, <span class="hljs-string">'Pending'</span>, <span class="hljs-string">'mobile'</span>
+<span class="hljs-keyword">FROM</span> customers <span class="hljs-keyword">WHERE</span> email <span class="hljs-operator">=</span> <span class="hljs-string">'mina@example.test'</span>;
+
+<span class="hljs-keyword">SELECT</span> public_id, source <span class="hljs-keyword">FROM</span> orders
+<span class="hljs-keyword">WHERE</span> public_id <span class="hljs-keyword">IN</span> (<span class="hljs-string">'CHECK-OLD'</span>, <span class="hljs-string">'CHECK-NEW'</span>)
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> public_id;
+
+<span class="hljs-keyword">ROLLBACK</span>;
+</code></pre></div>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> <code>CHECK-OLD</code> က <code>legacy</code>၊ <code>CHECK-NEW</code> က <code>mobile</code> ဖြစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>SELECT count(*) FROM orders WHERE source IS NULL;</code> က <code>0</code> ဖြစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Chapter 2 ရဲ့ <code>order_feed</code> JSON shape က <code>id</code>၊ <code>title</code>၊ <code>status</code> နဲ့ ဆက်ဖတ်လို့ရတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Chapter 3 ရဲ့ index အစမ်းကို ပြန်လုပ်တဲ့အခါ plan က <code>LIMIT 20</code> အတွက် ဘာကွာလဲ ရှင်းပြနိုင်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Chapter 4 မှာ stock နောက်ဆုံးတစ်ခုကို session နှစ်ခု ခွဲလျှော့ရင် transaction တစ်ခုတည်း အောင်နိုင်ကြောင်း ရှင်းပြနိုင်တယ်။</li>
+</ul>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Old writer ကို ဆက်ထောက်ပံ့ချင်ရင် <code>source</code> default ကို ဘယ်အချိန်မှ ဖယ်သင့်လဲ။ <strong>အဖြေ။</strong> Writers အားလုံးက <code>source</code> ကို သေချာပေးနေပြီး app ကို version အဟောင်းဆီ ချက်ချင်းပြန်လှည့်ဖို့ မလိုတော့ကြောင်း စစ်ပြီးမှ migration သီးသန့်နဲ့ ဖယ်နိုင်ပါတယ်။</p>
+<p><a href="https://www.postgresql.org/docs/18/ddl-alter.html" target="_blank" rel="noopener noreferrer">Modifying tables</a> · <a href="https://www.postgresql.org/docs/18/sql-altertable.html" target="_blank" rel="noopener noreferrer">ALTER TABLE and validation</a> · <a href="https://www.postgresql.org/docs/18/app-psql.html" target="_blank" rel="noopener noreferrer">psql transaction options</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"PostgreSQL for App Developers","href":"/learn/backend/postgresql-for-app-developers/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/postgresql-for-app-developers/","backLabel":"PostgreSQL for App Developers","lesson":{"label":"Chapter 5","title":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ်","minutes":4,"lang":"mm","html":"$3","headings":[{"id":"001expandsql-column-ထည့်ပြီး-writers-အဟောင်းကို-ထောက်ပံ့မယ်","text":"001_expand.sql — column ထည့်ပြီး writers အဟောင်းကို ထောက်ပံ့မယ်","depth":2},{"id":"002backfillsql-သိထားတဲ့-value-နဲ့-records-အဟောင်း-ဖြည့်မယ်","text":"002_backfill.sql — သိထားတဲ့ value နဲ့ records အဟောင်း ဖြည့်မယ်","depth":2},{"id":"003enforcesql-records-အားလုံးကို-စစ်ပြီး-rule-အပြည့်-သတ်မှတ်မယ်","text":"003_enforce.sql — records အားလုံးကို စစ်ပြီး rule အပြည့် သတ်မှတ်မယ်","depth":2},{"id":"နောက်ဆုံး-လက်တွေ့စမ်းသပ်မှု","text":"နောက်ဆုံး လက်တွေ့စမ်းသပ်မှု","depth":2}]},"langs":[{"lang":"mm","href":"/learn/backend/postgresql-for-app-developers/chapter-5/"}],"lessons":[{"title":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ်","label":"Chapter 1","href":"/learn/backend/postgresql-for-app-developers/chapter-1/","kind":"md","current":false},{"title":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ်","label":"Chapter 2","href":"/learn/backend/postgresql-for-app-developers/chapter-2/","kind":"md","current":false},{"title":"၃။ Index နဲ့ EXPLAIN သုံးပြီး Order Feed ကို စစ်မယ်","label":"Chapter 3","href":"/learn/backend/postgresql-for-app-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Stock နဲ့ Order ကို Transaction တစ်ခုထဲမှာ ပြောင်းမယ်","label":"Chapter 4","href":"/learn/backend/postgresql-for-app-developers/chapter-4/","kind":"md","current":false},{"title":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ်","label":"Chapter 5","href":"/learn/backend/postgresql-for-app-developers/chapter-5/","kind":"md","current":true}],"prev":{"title":"၄။ Stock နဲ့ Order ကို Transaction တစ်ခုထဲမှာ ပြောင်းမယ်","label":"Chapter 4","href":"/learn/backend/postgresql-for-app-developers/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ် · PostgreSQL for App Developers · Learn"}],["$","meta","1",{"name":"description","content":"Order ကို mobile app ကနေ တင်လား၊ web ကနေ တင်လား backend မှာ မှတ်ထားချင်တယ်ဆိုပါစို့။ App Store ပေါ်က app အဟောင်းတွေ ချက်ချင်း မပျောက်သလို deploy လုပ်နေတုန်း server version အဟောင…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ် · PostgreSQL for App Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"Order ကို mobile app ကနေ တင်လား၊ web ကနေ တင်လား backend မှာ မှတ်ထားချင်တယ်ဆိုပါစို့။ App Store ပေါ်က app အဟောင်းတွေ ချက်ချင်း မပျောက်သလို deploy လုပ်နေတုန်း server version အဟောင…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ် · PostgreSQL for App Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order ကို mobile app ကနေ တင်လား၊ web ကနေ တင်လား backend မှာ မှတ်ထားချင်တယ်ဆိုပါစို့။ App Store ပေါ်က app အဟောင်းတွေ ချက်ချင်း မပျောက်သလို deploy လုပ်နေတုန်း server version အဟောင…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

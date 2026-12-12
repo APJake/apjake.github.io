@@ -1,0 +1,361 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-8",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-8","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"Website တစ်ခုကို Google မှာ ပေါ်အောင် အဆင့်လိုက် setup လုပ်ပါမယ်။ ဥပမာအဖြစ် example.com ဆိုတဲ့ static site တစ်ခုကို သုံးပါမယ်။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-8/"}],["$","meta","3",{"property":"og:title","content":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"Website တစ်ခုကို Google မှာ ပေါ်အောင် အဆင့်လိုက် setup လုပ်ပါမယ်။ ဥပမာအဖြစ် example.com ဆိုတဲ့ static site တစ်ခုကို သုံးပါမယ်။"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-8/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Website တစ်ခုကို Google မှာ ပေါ်အောင် အဆင့်လိုက် setup လုပ်ပါမယ်။ ဥပမာအဖြစ် example.com ဆိုတဲ့ static site တစ်ခုကို သုံးပါမယ်။"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:T6121,<h2 id="ဒီအခန်းမှာ">ဒီအခန်းမှာ</h2>
+<p>Website တစ်ခုကို Google မှာ ပေါ်အောင် <strong>အဆင့်လိုက် setup</strong> လုပ်ပါမယ်။ ဥပမာအဖြစ် <code>example.com</code> ဆိုတဲ့ static site တစ်ခုကို သုံးပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">အဆင့် ၀: မစခင် စစ်ဆေးရန်
+အဆင့် ၁: Google Search Console မှာ site ထည့်ခြင်း
+အဆင့် ၂: Sitemap submit လုပ်ခြင်း
+အဆင့် ၃: URL Inspection နဲ့ index တောင်းဆိုခြင်း
+အဆင့် ၄: Bing Webmaster Tools
+အဆင့် ၅: Analytics
+အဆင့် ၆: Report များ ဖတ်ခြင်း
+အဆင့် ၇: အချိန်ဇယားနဲ့ မျှော်လင့်ချက်
+</code></pre></div>
+<h2 id="အဆင့်-၀-မစခင်-စစ်ဆေးရန်">အဆင့် ၀: မစခင် စစ်ဆေးရန်</h2>
+<p>Site ကို Google ဆီ မပို့ခင် ဒါတွေ ပြီးပြီလား စစ်ပါ။</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Site က <strong>HTTPS</strong> နဲ့ ဖွင့်လို့ရတယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>https://example.com/robots.txt</code> ရှိတယ်၊ အရေးကြီးတဲ့ page တွေကို <code>Disallow</code> မလုပ်ထားဘူး</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>https://example.com/sitemap.xml</code> ရှိတယ်၊ URL တွေ မှန်တယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Page တိုင်းမှာ title, description, canonical ရှိတယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Development တုန်းက ထည့်ထားတဲ့ <code>noindex</code> ကို ဖြုတ်ပြီးပြီ (ဒါ အဖြစ်များဆုံး အမှားပါ!)</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>www</code> နဲ့ <code>www</code> မပါတာ၊ <code>http</code> နဲ့ <code>https</code> ကို တစ်ခုတည်းဆီ redirect လုပ်ထားတယ်</li>
+</ul>
+<div class="callout callout-caution" role="note"><p class="callout-title">caution</p>
+<p>Site အသစ် launch လုပ်ပြီး လပေါင်းများစွာ Google မှာ မပေါ်တဲ့ အကြောင်းရင်း အဖြစ်များဆုံးက <strong>staging/test တုန်းက ထည့်ထားခဲ့တဲ့ <code>noindex</code> ဒါမှမဟုတ် <code>Disallow: /</code> ကို production မှာ မေ့ကျန်ခဲ့တာ</strong> ပါ။ WordPress မှာ <strong>Settings → Reading → "Discourage search engines from indexing this site"</strong> ကို အမှန်ခြစ် ဖြုတ်ထားလား စစ်ပါ။</p>
+</div>
+<h2 id="အဆင့်-၁-google-search-console">အဆင့် ၁: Google Search Console</h2>
+<p><strong>Google Search Console</strong> က Google က site owner တွေကို အခမဲ့ ပေးတဲ့ tool ပါ။ Google က site ကို ဘယ်လို မြင်လဲ ပြပါတယ်။</p>
+<ol>
+<li><a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">search.google.com/search-console</a> ကို Google account နဲ့ ဖွင့်ပါ။</li>
+<li><strong>Add property</strong> နှိပ်ပါ။ Property type နှစ်မျိုး ရှိပါတယ်။</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>ပါဝင်တာ</th>
+<th>Verify နည်း</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Domain</strong> (<code>example.com</code>)</td>
+<td><code>http</code>, <code>https</code>, <code>www</code>, subdomain အားလုံး</td>
+<td>DNS TXT record ပဲ ရတယ်</td>
+</tr>
+<tr>
+<td><strong>URL prefix</strong> (<code>https://example.com/</code>)</td>
+<td>အဲဒီ prefix နဲ့ စတဲ့ URL တွေပဲ</td>
+<td>HTML file, HTML tag, Google Analytics, Tag Manager, DNS</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Domain property ကို အကြံပြုပါတယ်။</strong> Site တစ်ခုလုံးကို တစ်နေရာတည်းမှာ မြင်ရလို့ပါ။</p>
+<h3 id="dns-နဲ့-verify-လုပ်နည်း">DNS နဲ့ verify လုပ်နည်း</h3>
+<ol>
+<li>Search Console က TXT record တစ်ခု ပေးပါမယ်: <code>google-site-verification=abc123...</code></li>
+<li>Domain ဝယ်ခဲ့တဲ့ နေရာ (Namecheap, GoDaddy, Cloudflare စသည်) ရဲ့ <strong>DNS settings</strong> ကို ဖွင့်ပါ။</li>
+<li><strong>TXT record</strong> အသစ် ထည့်ပါ။ Host/Name: <code>@</code>၊ Value: Google ပေးတဲ့ စာ။</li>
+<li>Search Console မှာ <strong>Verify</strong> နှိပ်ပါ။ DNS ပြောင်းတာ ချက်ချင်း မသက်ရောက်ရင် မိနစ်ပိုင်း ဒါမှမဟုတ် နာရီပိုင်း စောင့်ပြီး ပြန်နှိပ်ပါ။</li>
+</ol>
+<h3 id="html-tag-နဲ့-verify-လုပ်နည်း-url-prefix">HTML tag နဲ့ verify လုပ်နည်း (URL prefix)</h3>
+<p>DNS ကို မထိန်းနိုင်ရင် homepage ရဲ့ <code>&#x3C;head></code> ထဲမှာ:</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"google-site-verification"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"abc123..."</span>></span>
+</code></pre></div>
+<p>ဒီ tag ကို <strong>ဖျက်မပစ်ပါနဲ့</strong>။ ဖျက်လိုက်ရင် verify ပြန်ပျက်သွားပါတယ်။</p>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Verify မလုပ်ခင် data မရှိပါဘူး။ Verify လုပ်ပြီးမှ data စုဆောင်းတာ စပါတယ်။ Report တွေ ပြည့်ပြည့်စုံစုံ ပေါ်ဖို့ ရက်အနည်းငယ် ကြာပါတယ်။ ဒါကြောင့် site launch မလုပ်ခင်ကတည်းက (ဒါမှမဟုတ် အမြန်ဆုံး) verify လုပ်ထားပါ။</p>
+</div>
+<h2 id="အဆင့်-၂-sitemap-submit-လုပ်ခြင်း">အဆင့် ၂: Sitemap submit လုပ်ခြင်း</h2>
+<ol>
+<li>Search Console ဘယ်ဘက် menu → <strong>Indexing → Sitemaps</strong></li>
+<li>"Add a new sitemap" မှာ <code>sitemap.xml</code> ရိုက်ပြီး <strong>Submit</strong></li>
+<li>Status က <strong>Success</strong> ဖြစ်ရမယ်။ "Discovered URLs" မှာ URL အရေအတွက် ပေါ်လာပါမယ်။</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>အဓိပ္ပာယ်</th>
+<th>လုပ်ရမှာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Success</td>
+<td>ဖတ်ပြီးပြီ</td>
+<td>ဘာမှ မလုပ်ရ</td>
+</tr>
+<tr>
+<td>Couldn't fetch</td>
+<td>ဖတ်လို့ မရဘူး</td>
+<td>URL မှန်လား၊ robots.txt က ပိတ်ထားလား၊ ခဏစောင့်ပြီး ပြန်စစ်</td>
+</tr>
+<tr>
+<td>Has errors</td>
+<td>XML format မှားနေတယ်</td>
+<td>Error ကို နှိပ်ကြည့်ပြီး ပြင်</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>တစ်ခါပဲ submit လုပ်ဖို့ လိုပါတယ်။</strong> Sitemap URL မပြောင်းသရွေ့ Google က ပုံမှန် ပြန်ဖတ်ပါတယ်။ Page အသစ် ထည့်တိုင်း ပြန် submit လုပ်ဖို့ မလိုပါဘူး။ Sitemap URL ပြောင်းသွားရင် (ဥပမာ domain ပြောင်းရင်) အသစ်ကို submit လုပ်ပါ။</p>
+<h2 id="အဆင့်-၃-url-inspection">အဆင့် ၃: URL Inspection</h2>
+<p><strong>URL Inspection</strong> tool က URL တစ်ခုချင်းကို Google က ဘယ်လို မြင်လဲ ပြပါတယ်။</p>
+<ol>
+<li>Search Console အပေါ်ဆုံး search bar မှာ URL အပြည့် ထည့်ပါ: <code>https://example.com/recipes/mohinga/</code></li>
+<li>ရလဒ်:
+<ul>
+<li><strong>"URL is on Google"</strong> ✅ — index ထဲ ရှိပြီ</li>
+<li><strong>"URL is not on Google"</strong> — index မဝင်သေး၊ အကြောင်းရင်း ပြပါမယ်</li>
+</ul>
+</li>
+<li><strong>Test live URL</strong> — လက်ရှိ page ကို Google ချက်ချင်း ဖတ်ကြည့်ပြီး render ဖြစ်တဲ့ screenshot နဲ့ HTML ကို ပြပါတယ်။ JavaScript site တွေအတွက် content မြင်ရလား စစ်ဖို့ အသုံးဝင်ပါတယ်။</li>
+<li><strong>Request indexing</strong> — Google ကို "ဒီ page ကို မြန်မြန် ဖတ်ပေးပါ" လို့ တောင်းဆိုတာပါ။</li>
+</ol>
+<div class="callout callout-note" role="note"><p class="callout-title">note</p>
+<p><strong>Request indexing</strong> က တစ်ရက်ကို အကြိမ်ရေ ကန့်သတ်ချက် ရှိပါတယ်။ Page အသစ် အရေးကြီးတဲ့ တစ်ခု နှစ်ခု ဒါမှမဟုတ် ပြင်ပြီးသား page အတွက်ပဲ သုံးပါ။ ခဏခဏ နှိပ်လည်း ပိုမြန်မလာပါဘူး။ Index ဝင်မှာလည်း အာမခံချက် မရှိပါဘူး။ Page ထောင်ချီအတွက်ဆိုရင် sitemap ကို အားကိုးပါ။</p>
+</div>
+<h2 id="အဆင့်-၄-bing-webmaster-tools">အဆင့် ၄: Bing Webmaster Tools</h2>
+<p>Bing ရလဒ်တွေကို Microsoft Edge, Windows search နဲ့ DuckDuckGo လို Bing ရဲ့ index ကို အစိတ်အပိုင်းအားဖြင့် သုံးတဲ့ service တွေမှာလည်း မြင်ရပါတယ်။ Setup က ၅ မိနစ်ပဲ ကြာပါတယ်။</p>
+<ol>
+<li><a href="https://www.bing.com/webmasters" target="_blank" rel="noopener noreferrer">bing.com/webmasters</a> ကို ဖွင့်ပါ။</li>
+<li><strong>"Import from Google Search Console"</strong> ကို ရွေးပါ။ Google account နဲ့ ချိတ်ရင် site နဲ့ sitemap ကို အလိုလို ကူးယူပါတယ်။ Verify ပြန်လုပ်ဖို့ မလိုပါဘူး။</li>
+</ol>
+<h3 id="indexnow">IndexNow</h3>
+<p><strong>IndexNow</strong> ဆိုတာ Bing, Yandex စတဲ့ search engine တွေက support လုပ်တဲ့ protocol ပါ။ Page အသစ်/ပြင်ပြီး page ကို ချက်ချင်း အကြောင်းကြားနိုင်ပါတယ်။ Google က IndexNow ကို <strong>မသုံးပါဘူး</strong>။ Cloudflare, WordPress plugin တချို့မှာ built-in ပါလို့ ဖွင့်ထားရုံပါပဲ။</p>
+<h2 id="အဆင့်-၅-analytics">အဆင့် ၅: Analytics</h2>
+<p>Search Console က <strong>Google ရလဒ်ထဲက</strong> အချက်အလက် (ဘယ်နှခါ ပေါ်လဲ၊ ဘယ်နှခါ နှိပ်လဲ) ကို ပြပါတယ်။ <strong>Site ထဲမှာ user တွေ ဘာလုပ်လဲ</strong> ဆိုတာကိုတော့ analytics tool က ပြပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>ဈေး</th>
+<th>မှတ်ချက်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Google Analytics 4 (GA4)</strong></td>
+<td>အခမဲ့</td>
+<td>အသုံးများဆုံး၊ Search Console နဲ့ ချိတ်လို့ရ</td>
+</tr>
+<tr>
+<td><strong>Plausible, Fathom</strong></td>
+<td>လစဉ်ကြေး</td>
+<td>Cookie မလို၊ privacy-friendly</td>
+</tr>
+<tr>
+<td><strong>Umami, Matomo</strong></td>
+<td>Self-host ဆို အခမဲ့</td>
+<td>Open source</td>
+</tr>
+<tr>
+<td><strong>Cloudflare Web Analytics</strong></td>
+<td>အခမဲ့</td>
+<td>Cloudflare သုံးရင် အလွယ်ဆုံး</td>
+</tr>
+</tbody>
+</table></div>
+<p>GA4 သုံးရင် <strong>Admin → Product links → Search Console links</strong> မှာ ချိတ်ပါ။ GA4 ထဲမှာ Search Console data ကိုပါ မြင်ရပါမယ်။</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p>Analytics tool တွေက cookie နဲ့ ကိုယ်ရေးအချက်အလက် စုဆောင်းတတ်ပါတယ်။ ဥရောပ (GDPR) လို ဒေသက user တွေ ရှိရင် cookie consent banner နဲ့ privacy policy လိုအပ်ပါတယ်။</p>
+</div>
+<h2 id="အဆင့်-၆-report-များ-ဖတ်ခြင်း">အဆင့် ၆: Report များ ဖတ်ခြင်း</h2>
+<h3 id="performance-report">Performance report</h3>
+<p>Search Console → <strong>Performance → Search results</strong>။ အရေးကြီးဆုံး report ပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>အဓိပ္ပာယ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Impressions</strong></td>
+<td>ရလဒ်ထဲမှာ ကိုယ့် page ပေါ်ခဲ့တဲ့ အကြိမ်ရေ</td>
+</tr>
+<tr>
+<td><strong>Clicks</strong></td>
+<td>နှိပ်ခဲ့တဲ့ အကြိမ်ရေ</td>
+</tr>
+<tr>
+<td><strong>CTR</strong> (Click-through rate)</td>
+<td>Clicks ÷ Impressions</td>
+</tr>
+<tr>
+<td><strong>Average position</strong></td>
+<td>ရလဒ်ထဲမှာ ပျမ်းမျှ အဆင့် (1 = ထိပ်ဆုံး)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tab တွေ:</strong> Queries (ဘာစကားလုံးနဲ့ ရှာလဲ)၊ Pages၊ Countries၊ Devices၊ Search appearance၊ Dates။</p>
+<p><strong>အသုံးဝင်တဲ့ ပုံစံတွေ:</strong></p>
+<ul>
+<li><strong>Impression များပြီး CTR နည်းတဲ့ page</strong> → Title နဲ့ description ကို ပြင်ပါ။ ရလဒ်မှာ ပေါ်နေပေမဲ့ နှိပ်ချင်စရာ မကောင်းလို့ပါ။</li>
+<li><strong>Position 8–20 မှာ ရှိတဲ့ query</strong> → နည်းနည်း ပြင်ရင် ပထမ စာမျက်နှာ ရောက်နိုင်တယ်။ Content ကို ပိုပြည့်စုံအောင် လုပ်ပါ။</li>
+<li><strong>မမျှော်လင့်တဲ့ query</strong> → လူတွေ ဒီလို ရှာနေတာ မသိခဲ့ဘူး။ အဲဒီအတွက် content အသစ် ရေးပါ။</li>
+</ul>
+<h3 id="page-indexing-report">Page indexing report</h3>
+<p>Search Console → <strong>Indexing → Pages</strong>။ Index ဝင်/မဝင် URL တွေနဲ့ အကြောင်းရင်းကို ပြပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အကြောင်းရင်း</th>
+<th>အဓိပ္ပာယ်</th>
+<th>စိုးရိမ်ရလား</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Excluded by 'noindex' tag</td>
+<td>ကိုယ်တိုင် noindex ထည့်ထား</td>
+<td>ရည်ရွယ်ချက်ရှိရှိဆို ❌ မစိုးရိမ်ရ</td>
+</tr>
+<tr>
+<td>Page with redirect</td>
+<td>Redirect ဖြစ်တဲ့ URL</td>
+<td>❌ ပုံမှန်</td>
+</tr>
+<tr>
+<td>Alternate page with proper canonical tag</td>
+<td>Canonical က တခြား URL ကို ညွှန်းထား</td>
+<td>❌ ပုံမှန်</td>
+</tr>
+<tr>
+<td>Not found (404)</td>
+<td>Page မရှိ</td>
+<td>ဖျက်ထားတာဆို ❌။ ရှိသင့်တာဆို ✅ ပြင်</td>
+</tr>
+<tr>
+<td>Duplicate, Google chose different canonical than user</td>
+<td>Google က ကိုယ့် canonical နဲ့ မတူတာ ရွေးတယ်</td>
+<td>⚠️ Signal တွေ တစ်ညီတည်း ဖြစ်အောင် စစ်</td>
+</tr>
+<tr>
+<td>Crawled – currently not indexed</td>
+<td>ဖတ်ပြီး index မလုပ်သေး</td>
+<td>⚠️ Content ကို ပိုကောင်းအောင်/ပိုထူးခြားအောင် လုပ်</td>
+</tr>
+<tr>
+<td>Discovered – currently not indexed</td>
+<td>ရှိမှန်းသိ၊ မဖတ်ရသေး</td>
+<td>⚠️ Internal link ထပ်ထည့်၊ စောင့်</td>
+</tr>
+<tr>
+<td>Server error (5xx)</td>
+<td>Server ပြဿနာ</td>
+<td>✅ ချက်ချင်း ပြင်</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Page အားလုံး index ဝင်ဖို့ မလိုပါဘူး။ "Not indexed" ဆိုတာ အမြဲ ပြဿနာ မဟုတ်ပါဘူး။ <strong>Index ဝင်သင့်တဲ့ page</strong> တွေ ဝင်မဝင်ကိုပဲ စစ်ပါ။</p>
+</div>
+<h3 id="တခြား-report-များ">တခြား report များ</h3>
+<ul>
+<li><strong>Core Web Vitals</strong> — phone နဲ့ desktop မှာ မြန်နှုန်း (အခန်း ၄)</li>
+<li><strong>HTTPS</strong> — HTTPS မဟုတ်တဲ့ URL တွေ</li>
+<li><strong>Enhancements</strong> — structured data error (အခန်း ၅)</li>
+<li><strong>Manual actions</strong> — ပြစ်ဒဏ် (အခန်း ၆)</li>
+<li><strong>Links</strong> — ဘယ် site တွေက ချိတ်ထားလဲ၊ internal link ဘယ်လောက်ရှိလဲ (အခန်း ၇)</li>
+</ul>
+<h2 id="အဆင့်-၇-အချိန်ဇယားနဲ့-မျှော်လင့်ချက်">အဆင့် ၇: အချိန်ဇယားနဲ့ မျှော်လင့်ချက်</h2>
+<p>SEO က <strong>စိတ်ရှည်ရတဲ့ အလုပ်</strong> ပါ။ ပုံမှန် site အသစ် တစ်ခုအတွက် ခန့်မှန်း အချိန်ဇယား:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အချိန်</th>
+<th>ဖြစ်တတ်တာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ရက်အနည်းငယ် – ၂ ပတ်</td>
+<td>Homepage နဲ့ အရေးကြီး page တချို့ index ဝင်</td>
+</tr>
+<tr>
+<td>၁ – ၃ လ</td>
+<td>Brand နာမည်နဲ့ ရှာရင် ပေါ်လာ၊ long-tail query တချို့မှာ ပေါ်စ</td>
+</tr>
+<tr>
+<td>၃ – ၆ လ</td>
+<td>Content များလာရင် traffic စ တက်</td>
+</tr>
+<tr>
+<td>၆ – ၁၂ လ+</td>
+<td>ပြိုင်ဆိုင်မှု များတဲ့ keyword တွေမှာ အဆင့် တက်နိုင်</td>
+</tr>
+</tbody>
+</table></div>
+<p>ဒါက ခန့်မှန်းချက်ပါ။ Topic, ပြိုင်ဘက်, content အရည်အသွေးနဲ့ link ပေါ်မူတည်ပြီး အများကြီး ကွာနိုင်ပါတယ်။</p>
+<h3 id="ပြောင်းလဲမှု-လုပ်ပြီးရင်">ပြောင်းလဲမှု လုပ်ပြီးရင်</h3>
+<ul>
+<li>Title/description ပြောင်းရင် Google က page ကို ပြန်ဖတ်မှ ရလဒ်မှာ ပြောင်းပါမယ်။ <strong>ရက်အနည်းငယ်ကနေ ပတ်အနည်းငယ်</strong> ကြာနိုင်ပါတယ်။ အရေးကြီးတဲ့ page ဆို URL Inspection → Request indexing နဲ့ မြန်အောင် လုပ်နိုင်ပါတယ်။</li>
+<li>ပြောင်းလဲမှု တစ်ခုရဲ့ ရလဒ်ကို တိုင်းတာဖို့ <strong>အနည်းဆုံး ၄ ပတ်</strong> စောင့်ပြီး Performance report မှာ "Compare" နဲ့ မတိုင်ခင်/ပြီးနောက် နှိုင်းယှဉ်ပါ။</li>
+<li>တစ်ခါမှာ ပြောင်းလဲမှု အများကြီး မလုပ်ပါနဲ့။ ဘာကြောင့် ကောင်းလာ/ဆိုးလာလဲ မသိရတော့လို့ပါ။</li>
+</ul>
+<h2 id="အနှစ်ချုပ်-checklist">အနှစ်ချုပ် checklist</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Launch မလုပ်ခင် <code>noindex</code> / <code>Disallow: /</code> မကျန်ခဲ့ဘူးလား စစ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Search Console မှာ <strong>Domain property</strong> ထည့်ပြီး DNS နဲ့ verify</li>
+<li class="task-list-item"><input type="checkbox" disabled> Sitemap ကို <strong>တစ်ခါ</strong> submit</li>
+<li class="task-list-item"><input type="checkbox" disabled> Homepage နဲ့ အရေးကြီး page တွေကို URL Inspection → Request indexing</li>
+<li class="task-list-item"><input type="checkbox" disabled> Bing Webmaster Tools ကို Search Console ကနေ import</li>
+<li class="task-list-item"><input type="checkbox" disabled> Analytics ထည့် (Search Console နဲ့ ချိတ်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> <strong>လစဉ်</strong> Performance နဲ့ Page indexing report ကို ကြည့်</li>
+</ul>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/34592" target="_blank" rel="noopener noreferrer">Search Console Help: Add a website property</a> — Google</li>
+<li><a href="https://support.google.com/webmasters/answer/9008080" target="_blank" rel="noopener noreferrer">Verify your site ownership</a> — Google</li>
+<li><a href="https://support.google.com/webmasters/answer/7451001" target="_blank" rel="noopener noreferrer">Manage your sitemaps using the Sitemaps report</a> — Google</li>
+<li><a href="https://support.google.com/webmasters/answer/9012289" target="_blank" rel="noopener noreferrer">URL Inspection tool</a> — Google</li>
+<li><a href="https://support.google.com/webmasters/answer/7440203" target="_blank" rel="noopener noreferrer">Page indexing report</a> — Google</li>
+<li><a href="https://support.google.com/webmasters/answer/7576553" target="_blank" rel="noopener noreferrer">Performance report (Search results)</a> — Google</li>
+<li><a href="https://www.bing.com/webmasters/about" target="_blank" rel="noopener noreferrer">Bing Webmaster Tools</a> — Microsoft</li>
+<li><a href="https://www.indexnow.org/" target="_blank" rel="noopener noreferrer">IndexNow</a></li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 8","title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","minutes":8,"lang":"mm","html":"$25","headings":[{"id":"ဒီအခန်းမှာ","text":"ဒီအခန်းမှာ","depth":2},{"id":"အဆင့်-၀-မစခင်-စစ်ဆေးရန်","text":"အဆင့် ၀: မစခင် စစ်ဆေးရန်","depth":2},{"id":"အဆင့်-၁-google-search-console","text":"အဆင့် ၁: Google Search Console","depth":2},{"id":"dns-နဲ့-verify-လုပ်နည်း","text":"DNS နဲ့ verify လုပ်နည်း","depth":3},{"id":"html-tag-နဲ့-verify-လုပ်နည်း-url-prefix","text":"HTML tag နဲ့ verify လုပ်နည်း (URL prefix)","depth":3},{"id":"အဆင့်-၂-sitemap-submit-လုပ်ခြင်း","text":"အဆင့် ၂: Sitemap submit လုပ်ခြင်း","depth":2},{"id":"အဆင့်-၃-url-inspection","text":"အဆင့် ၃: URL Inspection","depth":2},{"id":"အဆင့်-၄-bing-webmaster-tools","text":"အဆင့် ၄: Bing Webmaster Tools","depth":2},{"id":"indexnow","text":"IndexNow","depth":3},{"id":"အဆင့်-၅-analytics","text":"အဆင့် ၅: Analytics","depth":2},{"id":"အဆင့်-၆-report-များ-ဖတ်ခြင်း","text":"အဆင့် ၆: Report များ ဖတ်ခြင်း","depth":2},{"id":"performance-report","text":"Performance report","depth":3},{"id":"page-indexing-report","text":"Page indexing report","depth":3},{"id":"တခြား-report-များ","text":"တခြား report များ","depth":3},{"id":"အဆင့်-၇-အချိန်ဇယားနဲ့-မျှော်လင့်ချက်","text":"အဆင့် ၇: အချိန်ဇယားနဲ့ မျှော်လင့်ချက်","depth":2},{"id":"ပြောင်းလဲမှု-လုပ်ပြီးရင်","text":"ပြောင်းလဲမှု လုပ်ပြီးရင်","depth":3},{"id":"အနှစ်ချုပ်-checklist","text":"အနှစ်ချုပ် checklist","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-8/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":true},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},"next":{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}}]}]

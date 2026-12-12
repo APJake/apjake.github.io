@@ -1,0 +1,1652 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","backend","backend-engineer-shortcut","day-3",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","backend/backend-engineer-shortcut/day-3","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"Go Backend Architecture & Project Structure · Backend Engineer Shortcut · Learn"}],["$","meta","1",{"name":"description","content":"How a senior separates HTTP, business rules and storage so the API you designed yesterday stays clean as it grows."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-3/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-3/"}],["$","link","4",{"rel":"alternate","hrefLang":"my","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-3/mm/"}],["$","meta","5",{"property":"og:title","content":"Go Backend Architecture & Project Structure · Backend Engineer Shortcut · Learn"}],["$","meta","6",{"property":"og:description","content":"How a senior separates HTTP, business rules and storage so the API you designed yesterday stays clean as it grows."}],["$","meta","7",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-3/"}],["$","meta","8",{"property":"og:site_name","content":"Learn"}],["$","meta","9",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Go Backend Architecture & Project Structure · Backend Engineer Shortcut · Learn"}],["$","meta","16",{"name":"twitter:description","content":"How a senior separates HTTP, business rules and storage so the API you designed yesterday stays clean as it grows."}],["$","meta","17",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","18",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","22",{}]]
+25:T10d45,<p>How a senior separates HTTP, business rules and storage so the API you designed yesterday stays clean as it grows.</p>
+<h4 id="todays-goal">TODAY’S GOAL</h4>
+<p>Open an AI-generated backend and know where every piece of code belongs, what depends on what, and what you would reject in review.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Time</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read</td>
+<td>60 min</td>
+<td>8 parts. Read the code.</td>
+</tr>
+<tr>
+<td>Break</td>
+<td>10 min</td>
+<td>Walk away from the screen.</td>
+</tr>
+<tr>
+<td>Quiz</td>
+<td>30 min</td>
+<td>30 questions + answer key.</td>
+</tr>
+<tr>
+<td>Optional practice</td>
+<td>45 min</td>
+<td>Refactor your Notes API without changing its contract.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="before-you-start">Before you start</h2>
+<p>3 minutes · from Go syntax to API ownership to architecture</p>
+<p>Day 1 taught you to read Go, catch errors, and spot unsafe shared state. Day 2 taught you to design the HTTP contract before code. Today you learn how to organize the implementation behind that contract.</p>
+<h4 id="the-problem-we-are-solving">THE PROBLEM WE ARE SOLVING</h4>
+<p>Your app calls <code>POST /v1/notes</code>. It works today. Six months later there is a web client, a background job, and a second database query. If the entire feature lives in one handler, each change risks breaking everything.</p>
+<h3 id="contents">Contents</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>PART</th>
+<th>TOPIC</th>
+<th>MIN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Think in responsibilities, not folders</td>
+<td>7</td>
+</tr>
+<tr>
+<td>2</td>
+<td>The HTTP handler: translate, don’t decide</td>
+<td>8</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The service and domain: own the business rules</td>
+<td>8</td>
+</tr>
+<tr>
+<td>4</td>
+<td>The repository: hide storage, preserve guarantees</td>
+<td>8</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Dependency injection and project structure</td>
+<td>8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Follow a request from start to finish</td>
+<td>7</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Transactions, boundaries and production mistakes</td>
+<td>7</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Testing and reviewing architecture</td>
+<td>7</td>
+</tr>
+<tr>
+<td></td>
+<td>Architecture checklist + optional practice</td>
+<td>45</td>
+</tr>
+<tr>
+<td>?</td>
+<td>30-question quiz + answer key</td>
+<td>30</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="your-role-with-ai">YOUR ROLE WITH AI</h4>
+<p>AI can implement your design. You decide the boundaries: what each layer owns, which dependencies it may use, and which invariants must always hold. Ask AI to explain each boundary before generating code.</p>
+<p>Examples use Go 1.23+ and the Notes API from Days 1–2. Code blocks are illustrative extracts; some omit imports, middleware or shared HTTP helpers. The optional exercise turns them into a running project.</p>
+<h2 id="think-in-responsibilities">Think in responsibilities</h2>
+<p>Architecture is about the cost of change, not the number of folders.</p>
+<p>Imagine a mobile screen that creates a note. You already understand UI, state management, repositories and API clients. The backend has a similar separation, but its business rules must be trusted: a modified mobile app can bypass any client-side validation.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">Handler (HTTP in/out) -> Service (Use case + rules)
+    -> Repository (Read / write) -> Database (Durable data)
+</code></pre></div>
+<p>The arrows show runtime calls. The handler receives a request, the service decides what should happen, and the repository performs storage operations. Results and errors travel back. A database is infrastructure, not the place that decides every use case.</p>
+<h3 id="what-each-layer-owns">What each layer owns</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>LAYER</th>
+<th>SHOULD CONTAIN</th>
+<th>SHOULD NOT CONTAIN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Handler</td>
+<td>Routing, JSON DTOs, status codes, authentication context, mapping errors</td>
+<td>SQL, pricing rules, transaction orchestration</td>
+</tr>
+<tr>
+<td>Service / domain</td>
+<td>Use cases, business decisions, invariants, resource access policy</td>
+<td>HTTP response writers, JSON decoding, SQL details</td>
+</tr>
+<tr>
+<td>Repository</td>
+<td>Queries, persistence mapping, storage errors, atomic writes</td>
+<td>HTTP status codes, UI responses, product policy</td>
+</tr>
+<tr>
+<td>Composition root</td>
+<td>Config, constructors, connection pools, routes, server startup</td>
+<td>Per-request business rules</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="mobile-analogy">MOBILE ANALOGY</h4>
+<p>A handler is like an adapter between the outside world and your use case. A service is closer to a domain use case, not a Flutter data-source class. A repository implementation is like your data adapter, except it writes to server storage.</p>
+<h2 id="responsibilities-before-folders">Responsibilities before folders</h2>
+<p>One package can have multiple responsibilities. Separate the behavior before you separate the files.</p>
+<h3 id="bad-a-handler-that-does-everything">Bad: a handler that does everything</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> createNote(w http.ResponseWriter, r *http.Request) {
+    <span class="hljs-comment">// decode JSON, check title, check subscription, generate ID</span>
+    <span class="hljs-comment">// INSERT INTO notes ...; calculate remaining note quota</span>
+    <span class="hljs-comment">// send notification; format HTTP response</span>
+}
+</code></pre></div>
+<p>This handler mixes five reasons to change. A new policy affects HTTP code. A new transport (a worker or CLI) must copy the rule. Changing storage requires editing your public API adapter.</p>
+<h3 id="better-a-use-case-you-can-call-anywhere">Better: a use case you can call anywhere</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// HTTP adapter</span>
+n, err := h.service.Create(r.Context(), actorID, req.Title)
+<span class="hljs-comment">// A scheduled import could call the same use case:</span>
+n, err := service.Create(ctx, actorID, importedTitle)
+</code></pre></div>
+<p>Both callers use the same rules. They may use different inputs and outputs, but no caller is allowed to silently skip the business policy. The service is not a folder that simply forwards every method: it exists when there is useful orchestration or policy to own.</p>
+<h3 id="architecture-levels-pick-the-simplest-useful-one">Architecture levels: pick the simplest useful one</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>STYLE</th>
+<th>WHEN TO USE IT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Small feature package</td>
+<td>One feature, few files, clear responsibilities. Start here.</td>
+</tr>
+<tr>
+<td>Layered architecture</td>
+<td>Handler / service / repository separation for growing services.</td>
+</tr>
+<tr>
+<td>Clean / hexagonal principles</td>
+<td>Separate core policy from external adapters where independent testing or multiple adapters pays off.</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="review-rules">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Can you describe each component’s job in one sentence?</p>
+</li>
+<li>
+<p>A business rule should not need an HTTP request to be tested.</p>
+</li>
+<li>
+<p>Do not add empty layers merely to match a diagram.</p>
+</li>
+</ul>
+<h2 id="the-http-handler">The HTTP handler</h2>
+<p>The handler is the transport adapter: it speaks HTTP, not business policy.</p>
+<p>Yesterday you designed <code>POST /v1/notes</code>. Today its handler should translate the contract into a service call and translate the result back. The service must not know about HTTP.</p>
+<h3 id="what-a-handler-actually-does">What a handler actually does</h3>
+<p>Read the trusted identity established by authentication middleware.</p>
+<p>Decode the request safely and check the transport shape (JSON types, size, required format).</p>
+<p>Call a use case using <code>r.Context()</code> and ordinary Go values.</p>
+<p>Map known errors to Day 2 status codes and the shared problem response.</p>
+<p>Map the result to a response DTO, set headers, and encode JSON.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> createNoteRequest <span class="hljs-keyword">struct</span> {
+    Title <span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+}
+<span class="hljs-keyword">type</span> noteResponse <span class="hljs-keyword">struct</span> {
+    ID        <span class="hljs-type">string</span>    <span class="hljs-string">`json:"id"`</span>
+    Title     <span class="hljs-type">string</span>    <span class="hljs-string">`json:"title"`</span>
+    Done      <span class="hljs-type">bool</span>      <span class="hljs-string">`json:"done"`</span>
+    CreatedAt time.Time <span class="hljs-string">`json:"created_at"`</span>
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">toResponse</span><span class="hljs-params">(n note.Note)</span></span> noteResponse {
+    <span class="hljs-keyword">return</span> noteResponse{
+        ID: n.ID, Title: n.Title, Done: n.Done,
+        CreatedAt: n.CreatedAt.UTC(),
+    }
+}
+</code></pre></div>
+<h4 id="trap-mass-assignment">TRAP: MASS ASSIGNMENT</h4>
+<p>Do not decode into <code>note.Note</code> or a database row. A caller could submit an owner ID or other internal field. A request DTO only exposes fields the client may send; a response DTO only exposes fields the client may receive.</p>
+<h2 id="a-thin-create-handler">A thin create handler</h2>
+<p>Example in package notehttp; shared HTTP helpers are omitted for readability.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> Create(w http.ResponseWriter, r *http.Request) {
+    actorID, ok := actorFromContext(r.Context())
+    <span class="hljs-keyword">if</span> !ok {
+        writeError(w, r, <span class="hljs-number">401</span>, <span class="hljs-string">"unauthenticated"</span>, <span class="hljs-string">"Log in"</span>)
+        <span class="hljs-keyword">return</span>
+    }
+    <span class="hljs-keyword">var</span> req createNoteRequest
+    <span class="hljs-keyword">if</span> err := decodeJSON(w, r, &#x26;req); err != <span class="hljs-literal">nil</span> {
+        writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"invalid_json"</span>, <span class="hljs-string">"Invalid request"</span>)
+        <span class="hljs-keyword">return</span>
+    }
+    n, err := h.service.Create(r.Context(), actorID, req.Title)
+    <span class="hljs-keyword">switch</span> {
+    <span class="hljs-keyword">case</span> errors.Is(err, note.ErrInvalidTitle):
+        writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"invalid_title"</span>, <span class="hljs-string">"Invalid title"</span>)
+        <span class="hljs-keyword">return</span>
+    <span class="hljs-keyword">case</span> err != <span class="hljs-literal">nil</span>:
+        h.log.Error(<span class="hljs-string">"create note"</span>, <span class="hljs-string">"err"</span>, err)
+        writeError(w, r, <span class="hljs-number">500</span>, <span class="hljs-string">"internal"</span>, <span class="hljs-string">"Something went wrong"</span>)
+        <span class="hljs-keyword">return</span>
+    }
+    w.Header().Set(<span class="hljs-string">"Location"</span>, <span class="hljs-string">"/v1/notes/"</span>+n.ID)
+    writeJSON(w, <span class="hljs-number">201</span>, toResponse(n))
+}
+</code></pre></div>
+<p><code>actorFromContext</code> reads a verified identity, never a client-supplied user ID. <code>decodeJSON</code> limits the body and rejects invalid or trailing JSON. <code>writeJSON</code> sets the content type and handles encoding failures.</p>
+<h3 id="two-kinds-of-validation">Two kinds of validation</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>QUESTION</th>
+<th>OWNER</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Is the body valid JSON? Is title a string?</td>
+<td>Handler (transport)</td>
+</tr>
+<tr>
+<td>Is the title acceptable under the product rules?</td>
+<td>Service / domain (semantic)</td>
+</tr>
+<tr>
+<td>Will a UNIQUE constraint be violated?</td>
+<td>Repository / database (atomic enforcement)</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="review-rules-1">REVIEW RULES</h4>
+<ul>
+<li>
+<p>No SQL or DB access from the HTTP handler in this design.</p>
+</li>
+<li>
+<p>Return after writing an error; preserve the Day 2 API contract.</p>
+</li>
+<li>
+<p>Do not allow client-supplied identity to decide ownership.</p>
+</li>
+</ul>
+<h2 id="the-service-and-domain">The service and domain</h2>
+<p>The service coordinates a use case. The domain owns business meaning.</p>
+<p>A business rule describes what is allowed to happen, regardless of how a request arrives. For example, a note title must be non-blank, or a shipped order cannot be cancelled. These rules must not disappear when an HTTP endpoint becomes a background job.</p>
+<h3 id="domain-vs-application-service">Domain vs application service</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>CORE CONCEPT</th>
+<th>EXAMPLE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Domain model / rule</td>
+<td>A note has a title and an owner. A valid title is 1–200 characters after trimming.</td>
+</tr>
+<tr>
+<td>Application service</td>
+<td>Create a note: validate title, request storage for the authenticated owner, return the result.</td>
+</tr>
+<tr>
+<td>Infrastructure</td>
+<td>PostgreSQL generates the ID and timestamp, and saves the record.</td>
+</tr>
+<tr>
+<td>Transport</td>
+<td>The API exposes the saved note as JSON with status 201.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// internal/note/note.go (package note)</span>
+<span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {
+    ID        <span class="hljs-type">string</span>
+    OwnerID   <span class="hljs-type">string</span>
+    Title     <span class="hljs-type">string</span>
+    Done      <span class="hljs-type">bool</span>
+    CreatedAt time.Time
+}
+<span class="hljs-keyword">var</span> ErrInvalidTitle = errors.New(<span class="hljs-string">"invalid note title"</span>)
+<span class="hljs-keyword">var</span> ErrNotFound = errors.New(<span class="hljs-string">"note not found"</span>)
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">NormalizeTitle</span><span class="hljs-params">(raw <span class="hljs-type">string</span>)</span></span> (<span class="hljs-type">string</span>, <span class="hljs-type">error</span>) {
+    title := strings.TrimSpace(raw)
+    <span class="hljs-keyword">if</span> title == <span class="hljs-string">""</span> || utf8.RuneCountInString(title) > <span class="hljs-number">200</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-string">""</span>, ErrInvalidTitle
+    }
+    <span class="hljs-keyword">return</span> title, <span class="hljs-literal">nil</span>
+}
+</code></pre></div>
+<p>The core model does not need JSON tags or database tags for this design. Count Unicode code points here because that is the chosen title rule; if product requirements define user-perceived characters or bytes, implement that rule instead.</p>
+<h4 id="remember">REMEMBER</h4>
+<p>Small projects can keep <code>note.go</code> and <code>service.go</code> in one package. A separate domain package is optional, not a requirement.</p>
+<h2 id="a-service-with-a-real-purpose">A service with a real purpose</h2>
+<p>Define the repository contract where it is used: inside package note.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// internal/note/service.go (package note)</span>
+<span class="hljs-keyword">type</span> Repository <span class="hljs-keyword">interface</span> {
+    Insert(ctx context.Context, ownerID, title <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>)
+    GetForOwner(ctx context.Context, ownerID, id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>)
+}
+<span class="hljs-keyword">type</span> Service <span class="hljs-keyword">struct</span> {
+    repo Repository
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">NewService</span><span class="hljs-params">(repo Repository)</span></span> *Service {
+    <span class="hljs-keyword">return</span> &#x26;Service{repo: repo}
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Service)</span></span> Create(ctx context.Context,
+    actorID, rawTitle <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    title, err := NormalizeTitle(rawTitle)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> Note{}, err
+    }
+    n, err := s.repo.Insert(ctx, actorID, title)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> Note{}, fmt.Errorf(<span class="hljs-string">"insert note: %w"</span>, err)
+    }
+    <span class="hljs-keyword">return</span> n, <span class="hljs-literal">nil</span>
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Service)</span></span> Get(ctx context.Context,
+    actorID, id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    <span class="hljs-keyword">return</span> s.repo.GetForOwner(ctx, actorID, id)
+}
+</code></pre></div>
+<p><code>actorID</code> is a trusted identity supplied by an authenticated caller. A production service may take a typed actor and explicitly enforce additional permissions. The repository query is scoped to the actor; no unscoped note lookup followed by a forgotten access check.</p>
+<h4 id="review-rules-2">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Put durable product rules in the core, not just in the handler or client.</p>
+</li>
+<li>
+<p>A service returns values and Go errors; no <code>http.ResponseWriter</code>, HTTP status or JSON DTOs.</p>
+</li>
+<li>
+<p>A service should depend on the storage behavior it needs, not on a concrete SQL database.</p>
+</li>
+</ul>
+<h2 id="the-repository">The repository</h2>
+<p>A repository is an adapter that makes storage operations available to the core.</p>
+<p>From Day 1, you know interfaces let you replace an in-memory store with a database implementation. Today the interface has a stronger purpose: the service describes the behavior it needs, not how the database works.</p>
+<h3 id="avoid-generic-crud-interfaces">Avoid generic CRUD interfaces</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// WEAK: storage API tells the caller nothing about access policy.</span>
+<span class="hljs-keyword">type</span> Store <span class="hljs-keyword">interface</span> {
+    Get(id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>)
+    Save(n Note) <span class="hljs-type">error</span>
+}
+<span class="hljs-comment">// BETTER for this use case: make the scope explicit.</span>
+GetForOwner(ctx context.Context, ownerID, id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>)
+</code></pre></div>
+<p>A repository can use SQL, an in-memory map, or another storage service. It must still preserve the contract. A memory implementation that ignores ownership is not a useful fake for this feature.</p>
+<h3 id="repository-responsibilities">Repository responsibilities</h3>
+<p>Translate inputs into parameterized database operations and map returned data to <code>note.Note</code>.</p>
+<p>Use request context in <code>QueryRowContext</code>, <code>QueryContext</code> and <code>ExecContext</code>. Close rows and check iteration errors when needed.</p>
+<p>Convert known storage outcomes into meaningful core errors, e.g. <code>sql.ErrNoRows</code> to <code>note.ErrNotFound</code>.</p>
+<p>Use constraints, conditional updates, and transactions for guarantees that must survive concurrent requests.</p>
+<h4 id="trap-pretending-data-is-business-logic">TRAP: PRETENDING DATA IS BUSINESS LOGIC</h4>
+<p>The service decides that only the owner may access a note. The repository enforces the scope in the SQL query. The database can enforce foreign keys, uniqueness and other invariants atomically. Separation does not mean security or correctness depends on only one layer.</p>
+<h2 id="a-postgresql-adapter">A PostgreSQL adapter</h2>
+<p>Example in internal/postgres; assumes a configured database and notes table.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> NoteRepo <span class="hljs-keyword">struct</span> {
+    db *sql.DB
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">NewNoteRepo</span><span class="hljs-params">(db *sql.DB)</span></span> *NoteRepo {
+    <span class="hljs-keyword">return</span> &#x26;NoteRepo{db: db}
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(r *NoteRepo)</span></span> GetForOwner(ctx context.Context,
+    ownerID, id <span class="hljs-type">string</span>) (note.Note, <span class="hljs-type">error</span>) {
+    <span class="hljs-keyword">var</span> n note.Note
+    err := r.db.QueryRowContext(ctx, <span class="hljs-string">`
+        SELECT id, owner_id, title, done, created_at
+        FROM notes WHERE id = $1 AND owner_id = $2`</span>,
+        id, ownerID,
+    ).Scan(&#x26;n.ID, &#x26;n.OwnerID, &#x26;n.Title, &#x26;n.Done, &#x26;n.CreatedAt)
+    <span class="hljs-keyword">if</span> errors.Is(err, sql.ErrNoRows) {
+        <span class="hljs-keyword">return</span> note.Note{}, note.ErrNotFound
+    }
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> note.Note{}, fmt.Errorf(<span class="hljs-string">"query note: %w"</span>, err)
+    }
+    <span class="hljs-keyword">return</span> n, <span class="hljs-literal">nil</span>
+}
+<span class="hljs-keyword">var</span> _ note.Repository = (*NoteRepo)(<span class="hljs-literal">nil</span>) <span class="hljs-comment">// once Insert exists</span>
+</code></pre></div>
+<p>The assertion checks at compile time that <code>*NoteRepo</code> satisfies the core interface. It requires <code>Insert</code> as well (not shown). Insert can use <code>INSERT ... RETURNING</code> to obtain database-generated ID and time. No <code>net/http</code> import is needed in this package.</p>
+<h3 id="what-should-return-from-storage">What should return from storage?</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Storage result</th>
+<th>Core / handler meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>sql.ErrNoRows</code></td>
+<td><code>note.ErrNotFound</code> → HTTP 404, including wrong owner</td>
+</tr>
+<tr>
+<td>Known unique-constraint violation</td>
+<td>Feature-specific conflict error → 409, where appropriate</td>
+</tr>
+<tr>
+<td>Unknown database failure</td>
+<td>Wrapped internal error → generic 500; log once</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="review-rules-3">REVIEW RULES</h4>
+<ul>
+<li>
+<p>No SQL string concatenation with user input.</p>
+</li>
+<li>
+<p>Keep database details out of HTTP responses.</p>
+</li>
+<li>
+<p>Verify owner scoping, context, and error conversion in each query.</p>
+</li>
+</ul>
+<h2 id="project-structure-that-grows">Project structure that grows</h2>
+<p>Go has no required folder architecture. Use package names that express responsibilities.</p>
+<h3 id="start-small-a-feature-package">Start small: a feature package</h3>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">notes-api/
+  go.mod
+  cmd/api/main.go         # startup and wiring
+  internal/note/
+    note.go               # model + rules
+    service.go            # use cases + storage interface
+    store.go              # small in-memory implementation
+    handler.go            # HTTP adapter (for now)
+    service_test.go
+    handler_test.go
+</code></pre></div>
+<p>One package is enough for a tiny service. Go files in a folder share package scope; naming them <code>service.go</code> and <code>handler.go</code> does not enforce boundaries. Read imports and function signatures to see the real design.</p>
+<h3 id="grow-into-adapters-when-it-pays-off">Grow into adapters when it pays off</h3>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">notes-api/
+  go.mod
+  cmd/api/main.go
+  internal/
+    note/                 # core: Note, rules, Service, Repository
+      note.go
+      service.go
+      service_test.go
+    notehttp/             # HTTP handler, DTOs, error mapping
+      handler.go
+      dto.go
+      handler_test.go
+    postgres/             # database adapter
+      notes.go
+      notes_test.go
+    memory/               # optional in-memory adapter
+      notes.go
+  migrations/             # schema changes
+  api/openapi.yaml        # Day 2 contract
+</code></pre></div>
+<h4 id="go-convention">GO CONVENTION</h4>
+<p>A self-contained server often keeps application packages in <code>internal/</code> and executable entry points in <code>cmd/</code>. These are conventions (except Go’s special import restriction for <code>internal</code>), not a mandatory Clean Architecture template.</p>
+<h2 id="dependency-injection">Dependency injection</h2>
+<p>Wire dependencies once at startup. The service should not construct its own database.</p>
+<h3 id="runtime-calls-vs-source-code-imports">Runtime calls vs source-code imports</h3>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">HTTP adapter --(calls service)--> Core service --(calls interface)--> Storage adapter --(executes storage)
+</code></pre></div>
+<p>Runtime flow goes left to right. Imports are different: both adapters import the core package, and the core does not import either adapter. The core owns the <code>Repository</code> interface; Go’s implicit satisfaction connects it to <code>NoteRepo</code>. The composition root imports all three.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// cmd/api/main.go (startup extract)</span>
+<span class="hljs-comment">// db is an opened, configured *sql.DB, shared for the process.</span>
+repo := postgres.NewNoteRepo(db)
+svc := note.NewService(repo)
+h := notehttp.NewHandler(svc, logger)
+mux := http.NewServeMux()
+mux.HandleFunc(<span class="hljs-string">"POST /v1/notes"</span>, h.Create)
+mux.HandleFunc(<span class="hljs-string">"GET /v1/notes/{id}"</span>, h.Get)
+<span class="hljs-comment">// Wrap routes with verified authentication middleware.</span>
+server := &#x26;http.Server{
+    Addr:              <span class="hljs-string">":8080"</span>,
+    Handler:           authenticate(mux),
+    ReadHeaderTimeout: <span class="hljs-number">5</span> * time.Second,
+}
+</code></pre></div>
+<p>Startup owns configuration, DB connectivity, logging, shutdown and HTTP server timeouts. <code>Create</code> and <code>Get</code> are the exported route methods. Authentication and server lifecycle code are intentionally omitted.</p>
+<h3 id="bad-hidden-construction-inside-the-use-case">Bad: hidden construction inside the use case</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Service)</span></span> Create(ctx context.Context, title <span class="hljs-type">string</span>) {
+    db := openDatabase() <span class="hljs-comment">// BAD: hidden config, pool per call</span>
+    <span class="hljs-comment">// ...</span>
+}
+</code></pre></div>
+<h4 id="review-rules-4">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Dependencies are explicit constructor arguments, not hidden globals.</p>
+</li>
+<li>
+<p>No import cycle, no core dependency on the HTTP or SQL adapter.</p>
+</li>
+<li>
+<p>Start with concrete types; add a small interface when a consumer needs it.</p>
+</li>
+</ul>
+<h2 id="follow-one-request">Follow one request</h2>
+<p>Trace a real call before reviewing folders or naming conventions.</p>
+<h3 id="post-v1notes-success-path">POST /v1/notes — success path</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>STEP</th>
+<th>LAYER</th>
+<th>WHAT HAPPENS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>Router + authentication</td>
+<td>Match method/path; verify credentials; establish actor ID.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>HTTP handler</td>
+<td>Decode <code>{"title":" Buy milk "}</code>; obtain <code>r.Context()</code>.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>Service / domain</td>
+<td>Normalize title to "Buy milk"; reject if blank or too long.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>Repository / database</td>
+<td>Insert with trusted owner ID; return generated ID/time.</td>
+</tr>
+<tr>
+<td>05</td>
+<td>HTTP handler</td>
+<td>Map the Note to a response DTO; send 201 and Location.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="example-response">Example response</h3>
+<div class="code-block"><div class="code-bar"><span>http</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-http">HTTP/1.1 201 Created
+Location: /v1/notes/n_91
+Content-Type: application/json
+{"id":"n_91","title":"Buy milk","done":false,
+ "created_at":"2026-12-05T08:00:00Z"}
+</code></pre></div>
+<p>The public JSON response does not need to change when the DB adapter changes. The service does not produce HTTP 201. Only the handler knows how to serialize the result for this transport.</p>
+<h4 id="mobile-perspective">MOBILE PERSPECTIVE</h4>
+<p>A service is reusable by a CLI or a job because it accepts ordinary Go inputs and returns ordinary Go results. Those callers may choose different output formats.</p>
+<h2 id="follow-the-failures-too">Follow the failures too</h2>
+<p>A useful architecture defines error flow, cancellation, and identity boundaries.</p>
+<h3 id="where-a-failure-becomes-an-http-response">Where a failure becomes an HTTP response</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>FAILURE</th>
+<th>WHERE DETECTED</th>
+<th>PUBLIC RESULT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Malformed JSON</td>
+<td>Handler</td>
+<td>400 / invalid_json</td>
+</tr>
+<tr>
+<td>Blank title</td>
+<td>Domain / service</td>
+<td>400 / invalid_title</td>
+</tr>
+<tr>
+<td>Missing credentials</td>
+<td>Authentication middleware / handler</td>
+<td>401 / unauthenticated</td>
+</tr>
+<tr>
+<td>Other user’s note</td>
+<td>Owner-scoped repository query</td>
+<td>404 / note_not_found</td>
+</tr>
+<tr>
+<td>Database outage</td>
+<td>Repository returns error; handler logs</td>
+<td>500 / internal</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="context-must-follow-the-request">Context must follow the request</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// GOOD: same cancellation and deadline through the chain.</span>
+ctx := r.Context()
+n, err := h.service.Get(ctx, actorID, id)
+<span class="hljs-comment">// service -> repo.GetForOwner(ctx, actorID, id)</span>
+<span class="hljs-comment">// repo    -> db.QueryRowContext(ctx, query, id, actorID)</span>
+<span class="hljs-comment">// BAD: discards the incoming cancellation signal.</span>
+n, err := h.service.Get(context.Background(), actorID, id)
+</code></pre></div>
+<p>If the client disconnects or a deadline expires, the context may be cancelled. A database call should be able to stop accordingly. Do not store request-specific context or actor data on a long-lived handler or service struct; pass them per call.</p>
+<h4 id="trap-double-logging">TRAP: DOUBLE LOGGING</h4>
+<p>A repo wraps the unexpected error; the service adds context if useful; the boundary logs the failure once and returns a stable public error. Avoid logging the same error in all three layers, and avoid exposing raw SQL or sensitive data.</p>
+<h4 id="review-rules-5">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Trace one successful and one failing request through every layer.</p>
+</li>
+<li>
+<p>Pass context down, preserve errors using <code>%w</code>, use <code>errors.Is</code> at the boundary.</p>
+</li>
+<li>
+<p>A use case must not infer identity from an untrusted body.</p>
+</li>
+</ul>
+<h2 id="transactions-and-invariants">Transactions and invariants</h2>
+<p>The service decides what must happen together. The storage adapter makes it atomic.</p>
+<p>A user places an order. You must reserve stock and insert the order. If the second step fails after the first succeeds, stock disappears without an order. If two requests read the same last unit before writing, both could buy it.</p>
+<h3 id="bad-two-unrelated-storage-operations">Bad: two unrelated storage operations</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// BAD: neither call knows about the other's success.</span>
+<span class="hljs-keyword">if</span> err := s.stock.Decrease(ctx, sku, qty); err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err
+}
+<span class="hljs-keyword">return</span> s.orders.Insert(ctx, order) <span class="hljs-comment">// if this fails, stock is lost</span>
+</code></pre></div>
+<h3 id="better-ask-storage-for-an-atomic-operation">Better: ask storage for an atomic operation</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Core contract: one atomic use-case-specific operation.</span>
+<span class="hljs-keyword">type</span> OrderRepository <span class="hljs-keyword">interface</span> {
+    ReserveAndCreate(ctx context.Context, order Order) <span class="hljs-type">error</span>
+}
+<span class="hljs-comment">// Service validates quantity, actor, order state, etc.</span>
+<span class="hljs-comment">// Storage performs reserve + insert in one transaction.</span>
+<span class="hljs-keyword">return</span> s.orders.ReserveAndCreate(ctx, order)
+</code></pre></div>
+<p>For a single repository operation, hide the transaction inside the adapter. When one use case truly spans multiple repositories, define a transaction abstraction or a unit of work that supplies transaction-bound repositories. Do not pass <code>*sql.Tx</code> into HTTP handlers or make the service import SQL just to manage storage mechanics.</p>
+<h4 id="trap-check-then-insert">TRAP: CHECK THEN INSERT</h4>
+<p>A service pre-check alone does not guarantee uniqueness or stock availability. Another request may change the data between check and write. Enforce the invariant with a DB constraint, conditional update, suitable locking or isolation.</p>
+<h2 id="atomic-writes-in-practice">Atomic writes in practice</h2>
+<p>Transaction example using database/sql and PostgreSQL syntax. Database details continue on Day 4.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// In the order repository; order quantity was validated > 0.</span>
+tx, err := r.db.BeginTx(ctx, <span class="hljs-literal">nil</span>)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"begin order: %w"</span>, err) }
+<span class="hljs-keyword">defer</span> tx.Rollback() <span class="hljs-comment">// no-op after successful commit</span>
+res, err := tx.ExecContext(ctx, <span class="hljs-string">`UPDATE products
+    SET stock = stock - $1 WHERE sku = $2 AND stock >= $1`</span>,
+    order.Qty, order.SKU)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"reserve stock: %w"</span>, err) }
+count, err := res.RowsAffected()
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"count stock rows: %w"</span>, err) }
+<span class="hljs-keyword">if</span> count != <span class="hljs-number">1</span> { <span class="hljs-keyword">return</span> orderdomain.ErrOutOfStock }
+_, err = tx.ExecContext(ctx, <span class="hljs-string">`INSERT INTO orders
+    (id, sku, qty) VALUES ($1, $2, $3)`</span>,
+    order.ID, order.SKU, order.Qty)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> { <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"insert order: %w"</span>, err) }
+<span class="hljs-keyword">if</span> err := tx.Commit(); err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"commit order: %w"</span>, err)
+}
+<span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+</code></pre></div>
+<p>Assume SKU is unique, and order IDs and constraints are defined by the schema. Use <code>tx</code> for every transactional query, not <code>r.db</code>. Commit failure must not be treated as success. A remote payment or notification cannot be rolled back with this database transaction.</p>
+<h4 id="day-2-connection-retries">DAY 2 CONNECTION: RETRIES</h4>
+<p>For retried writes, protect idempotency with an atomic claim and stored result scoped to the caller and key. A unique index written only after charging does not stop two concurrent charges. External payments also need provider idempotency and recovery; queues/outbox patterns are later topics.</p>
+<h4 id="review-rules-6">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Atomic changes have one clear transaction boundary; check commit errors.</p>
+</li>
+<li>
+<p>No network side effects inside a long-lived DB transaction without a strong reason.</p>
+</li>
+<li>
+<p>Check races: two simultaneous requests must not violate the business rule.</p>
+</li>
+</ul>
+<h2 id="test-each-responsibility">Test each responsibility</h2>
+<p>Architecture is only useful if it makes correct behavior easier to prove.</p>
+<h3 id="three-complementary-tests">Three complementary tests</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>TEST</th>
+<th>WHAT IT PROVES</th>
+<th>DO NOT NEED</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Service unit test</td>
+<td>Title rules, ownership arguments, use case decisions, error propagation</td>
+<td>HTTP server or real DB</td>
+</tr>
+<tr>
+<td>Handler test (httptest)</td>
+<td>Status, DTO, error shape, body limit, authenticated identity</td>
+<td>A live listening server</td>
+</tr>
+<tr>
+<td>Repository integration test</td>
+<td>Real SQL, ownership filtering, constraints, transaction behavior</td>
+<td>Mobile app</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="service-test-reject-invalid-title-before-writing">Service test: reject invalid title before writing</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// package note; tiny fake implements the Repository contract.</span>
+<span class="hljs-keyword">type</span> fakeRepo <span class="hljs-keyword">struct</span> { inserts <span class="hljs-type">int</span> }
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(f *fakeRepo)</span></span> Insert(ctx context.Context,
+    ownerID, title <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    f.inserts++
+    <span class="hljs-keyword">return</span> Note{ID: <span class="hljs-string">"n_1"</span>, OwnerID: ownerID, Title: title}, <span class="hljs-literal">nil</span>
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(f *fakeRepo)</span></span> GetForOwner(ctx context.Context,
+    ownerID, id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    <span class="hljs-keyword">return</span> Note{}, ErrNotFound
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">TestCreateRejectsBlankTitle</span><span class="hljs-params">(t *testing.T)</span></span> {
+    repo := &#x26;fakeRepo{}
+    svc := NewService(repo)
+    _, err := svc.Create(context.Background(), <span class="hljs-string">"u_1"</span>, <span class="hljs-string">"  "</span>)
+    <span class="hljs-keyword">if</span> !errors.Is(err, ErrInvalidTitle) || repo.inserts != <span class="hljs-number">0</span> {
+        t.Fatalf(<span class="hljs-string">"err=%v inserts=%d"</span>, err, repo.inserts)
+    }
+}
+</code></pre></div>
+<p>The test proves the policy without launching a server. Test valid titles too, and verify the owner passed to the repository. A fake cannot prove that a PostgreSQL query or constraint works. Use real DB integration tests for that.</p>
+<h2 id="review-ai-generated-architecture">Review AI-generated architecture</h2>
+<p>Read the behavior before admiring the folder tree.</p>
+<h3 id="handler-tests-what-the-client-sees">Handler tests: what the client sees</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Illustrative: newTestHandler installs verified test identity</span>
+<span class="hljs-comment">// and a real service backed by a test repository.</span>
+h := newTestHandler(t, <span class="hljs-string">"u_1"</span>)
+req := httptest.NewRequest(<span class="hljs-string">"POST"</span>, <span class="hljs-string">"/v1/notes"</span>,
+    strings.NewReader(<span class="hljs-string">`{"title":"  "}`</span>))
+w := httptest.NewRecorder()
+h.ServeHTTP(w, req)
+<span class="hljs-keyword">if</span> w.Code != http.StatusBadRequest {
+    t.Fatalf(<span class="hljs-string">"want 400, got %d"</span>, w.Code)
+}
+</code></pre></div>
+<p>Also assert the stable error code, content type, 201 response and Location, and that a different user cannot read a note. Keep the test setup explicit; do not bypass authentication in the production router.</p>
+<h3 id="run-the-machine-checks-first">Run the machine checks first</h3>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">gofmt -l .
+go vet ./...
+staticcheck ./...
+go <span class="hljs-built_in">test</span> ./...
+go <span class="hljs-built_in">test</span> -race ./...
+</code></pre></div>
+<h4 id="prompt-pattern-that-works">PROMPT PATTERN THAT WORKS</h4>
+<p>"Use the attached OpenAPI contract unchanged. Keep HTTP DTOs and error mapping in notehttp, business rules in note, persistence in postgres or memory. Define a small consumer-owned repository interface and wire dependencies in cmd/api. Add service, handler and storage tests. Show the dependency direction before coding. Do not introduce extra frameworks without a reason."</p>
+<h4 id="review-rules-7">REVIEW RULES</h4>
+<ul>
+<li>
+<p>Demand tests for business rules, API contracts, and persistence invariants.</p>
+</li>
+<li>
+<p>A fake storage test is not proof of real SQL behavior or atomicity.</p>
+</li>
+<li>
+<p>Review imports and call chains, not just folder names.</p>
+</li>
+</ul>
+<h2 id="architecture-review-checklist">Architecture review checklist</h2>
+<p>Print this page. Use it on your own code and AI-generated pull requests.</p>
+<h3 id="boundaries-and-dependency-direction">Boundaries and dependency direction</h3>
+<ul class="contains-task-list">
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Handlers own HTTP decoding, DTO mapping, status codes and error responses.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Services / domain own use-case behavior and reusable business rules.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Repositories own storage details, mapping and atomic guarantees.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Core imports no transport adapter or concrete database adapter.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> No unnecessary interface, pass-through layer or vague <code>utils</code> package.</p>
+</li>
+</ul>
+<h3 id="identity-input-and-errors">Identity, input and errors</h3>
+<ul class="contains-task-list">
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Authenticated identity comes from verified context; resource queries are scoped.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Transport validation and business validation are both covered.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Go errors preserve meaning using <code>%w</code> and <code>errors.Is</code>; no internal leaks.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Unexpected errors are logged once at the appropriate boundary.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Request context is propagated through the service and repository.</p>
+</li>
+</ul>
+<h3 id="wiring-and-concurrency">Wiring and concurrency</h3>
+<ul class="contains-task-list">
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Dependencies are passed in constructors; no hidden request-level globals.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Long-lived handlers and services hold no mutable request-specific data.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Transactions cover atomic operations; all queries use the transaction handle.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Constraints or conditional writes protect concurrent requests.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Idempotency is designed atomically where retries can cause duplicate effects.</p>
+</li>
+</ul>
+<h3 id="proof-and-api-compatibility">Proof and API compatibility</h3>
+<ul class="contains-task-list">
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Service tests cover rules; handler tests cover the API contract.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Repository integration tests cover real SQL and failure paths where applicable.</p>
+</li>
+<li class="task-list-item">
+<p><input type="checkbox" disabled> Day 1 tools pass; Day 2 endpoint shapes and error codes are unchanged.</p>
+</li>
+</ul>
+<h4 id="final-question">FINAL QUESTION</h4>
+<p>If we replaced HTTP with a worker tomorrow, which code would we reuse? If we changed PostgreSQL to another storage implementation, which code would we have to change? A good architecture makes both answers obvious.</p>
+<h2 id="refactor-the-notes-api">Refactor the Notes API</h2>
+<p>Use the API you built on Day 1 and the contract you designed on Day 2.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>MIN</th>
+<th>TASK</th>
+<th>OUTPUT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>Inspect the current project; mark HTTP, rules, persistence.</td>
+<td>REVIEW.md findings</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Extract Note, service and a small repository interface.</td>
+<td>Core with no HTTP / SQL dependency</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Move transport and storage behavior behind adapters. Wire in main.</td>
+<td>Same running API</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Add focused tests; run machine checks.</td>
+<td>Passing service, handler and store tests</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Review the diff using the architecture checklist.</td>
+<td>5 lessons / review comments</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="acceptance-criteria">Acceptance criteria</h3>
+<p>Keep your documented URLs, status codes, response fields and error codes.</p>
+<p>A blank or oversized title is rejected even when calling the service directly.</p>
+<p>A missing note or another user’s note produces the agreed 404 behavior.</p>
+<p>The in-memory repository is race-safe; no request-specific global data.</p>
+<p>Run <code>go vet ./...</code> and <code>go test -race ./...</code>. Add integration tests when using real SQL.</p>
+<h4 id="ai-prompt">AI PROMPT</h4>
+<p>"Refactor the existing Notes API without changing its public contract. Explain your proposed package dependency graph first. Keep transport mapping, business policy and persistence separate. Preserve context and errors. Make minimal changes and add tests proving ownership and invalid-title handling. Do not invent endpoints."</p>
+<h3 id="five-things-to-say-out-loud">Five things to say out loud</h3>
+<p>Where does business logic live? Why does the service not import <code>net/http</code>? Why is an interface defined by its consumer? Who makes a multi-write operation atomic? How do you prove the old mobile app still works?</p>
+<h2 id="quiz-responsibilities">Quiz: Responsibilities</h2>
+<p>Questions 1–5 of 30 - Pick one best answer. Do not look back.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text"> 1 __   2 __   3 __   4 __   5 __   6 __   7 __   8 __   9 __  10 __
+11 __  12 __  13 __  14 __  15 __  16 __  17 __  18 __  19 __  20 __
+21 __  22 __  23 __  24 __  25 __  26 __  27 __  28 __  29 __  30 __
+</code></pre></div>
+<h3 id="1-the-app-sends-malformed-json-which-layer-should-detect-it-first">1. The app sends malformed JSON. Which layer should detect it first?</h3>
+<ul>
+<li>
+<p>A. Domain entity</p>
+</li>
+<li>
+<p>B. HTTP handler</p>
+</li>
+<li>
+<p>C. Repository</p>
+</li>
+<li>
+<p>D. Database migration</p>
+</li>
+</ul>
+<h3 id="2-a-shipped-order-must-never-be-cancelled-where-should-that-rule-live">2. A shipped order must never be cancelled. Where should that rule live?</h3>
+<ul>
+<li>
+<p>A. HTTP route registration</p>
+</li>
+<li>
+<p>B. JSON response DTO</p>
+</li>
+<li>
+<p>C. Business core (service or domain)</p>
+</li>
+<li>
+<p>D. Database connection setup</p>
+</li>
+</ul>
+<h3 id="3-a-repository-returns-sqlerrnorows-what-should-happen">3. A repository returns sql.ErrNoRows. What should happen?</h3>
+<ul>
+<li>
+<p>A. Translate to a meaningful core not-found error</p>
+</li>
+<li>
+<p>B. Return an HTTP response from the repository</p>
+</li>
+<li>
+<p>C. Return a zero-value Note and nil</p>
+</li>
+<li>
+<p>D. Panic so the handler stops</p>
+</li>
+</ul>
+<h3 id="4-what-is-the-best-use-of-cmdapimaingo">4. What is the best use of cmd/api/main.go?</h3>
+<ul>
+<li>
+<p>A. Hold every SQL query</p>
+</li>
+<li>
+<p>B. Store all request bodies</p>
+</li>
+<li>
+<p>C. Define the product title rules</p>
+</li>
+<li>
+<p>D. Construct dependencies, configure routes and start the server</p>
+</li>
+</ul>
+<h3 id="5-why-not-simply-create-a-folder-called-service-for-every-feature">5. Why not simply create a folder called service for every feature?</h3>
+<ul>
+<li>
+<p>A. Go does not support service packages</p>
+</li>
+<li>
+<p>B. An empty forwarding layer may add complexity without a useful boundary</p>
+</li>
+<li>
+<p>C. A service can never call a repository</p>
+</li>
+<li>
+<p>D. All business logic must be SQL</p>
+</li>
+</ul>
+<h2 id="quiz-http-and-domain-boundaries">Quiz: HTTP and domain boundaries</h2>
+<p>Questions 6–10 of 30 - Pick one best answer. Do not look back.</p>
+<h3 id="6-a-client-sends-titlexowneridu9-which-identity-should-be-used">6. A client sends {"title":"x","owner_id":"u_9"}. Which identity should be used?</h3>
+<ul>
+<li>
+<p>A. The verified actor from authentication</p>
+</li>
+<li>
+<p>B. The owner_id field because it is in the JSON</p>
+</li>
+<li>
+<p>C. A global currentUser variable</p>
+</li>
+<li>
+<p>D. The first user in the database</p>
+</li>
+</ul>
+<h3 id="7-which-belongs-in-the-handler-rather-than-the-service">7. Which belongs in the handler, rather than the service?</h3>
+<ul>
+<li>
+<p>A. The maximum number of notes per plan</p>
+</li>
+<li>
+<p>B. The rule that an order cannot be cancelled after shipping</p>
+</li>
+<li>
+<p>C. The SQL INSERT statement</p>
+</li>
+<li>
+<p>D. Mapping ErrInvalidTitle to status 400 and an error code</p>
+</li>
+</ul>
+<h3 id="8-why-keep-separate-request-and-response-dtos">8. Why keep separate request and response DTOs?</h3>
+<ul>
+<li>
+<p>A. Go forbids encoding domain structs</p>
+</li>
+<li>
+<p>B. They make queries faster</p>
+</li>
+<li>
+<p>C. They define fields allowed into and out of the API</p>
+</li>
+<li>
+<p>D. Every DTO must match every DB column</p>
+</li>
+</ul>
+<h3 id="9-a-request-has-the-right-json-shape-but-the-title-is-only-spaces-what-should-happen">9. A request has the right JSON shape but the title is only spaces. What should happen?</h3>
+<ul>
+<li>
+<p>A. The use case rejects it even when called without HTTP</p>
+</li>
+<li>
+<p>B. The DB should always save it</p>
+</li>
+<li>
+<p>C. Only the mobile app should reject it</p>
+</li>
+<li>
+<p>D. The handler should call panic</p>
+</li>
+</ul>
+<h3 id="10-after-writing-a-400-response-the-handler-still-calls-create-what-is-the-fix">10. After writing a 400 response, the handler still calls Create. What is the fix?</h3>
+<ul>
+<li>
+<p>A. Log it and continue</p>
+</li>
+<li>
+<p>B. Return immediately after writing the error</p>
+</li>
+<li>
+<p>C. Change 400 to 201</p>
+</li>
+<li>
+<p>D. Move the handler into the DB adapter</p>
+</li>
+</ul>
+<h2 id="quiz-interfaces-and-dependency-direction">Quiz: Interfaces and dependency direction</h2>
+<p>Questions 11–15 of 30 - Pick one best answer. Do not look back.</p>
+<h3 id="11-who-should-normally-define-the-repository-interface-used-by-note-service">11. Who should normally define the Repository interface used by Note Service?</h3>
+<ul>
+<li>
+<p>A. The HTTP client on the phone</p>
+</li>
+<li>
+<p>B. An interfaces package containing every interface</p>
+</li>
+<li>
+<p>C. The concrete database driver</p>
+</li>
+<li>
+<p>D. The consuming note package</p>
+</li>
+</ul>
+<h3 id="12-what-is-the-best-repository-method-for-accessing-a-user-owned-note">12. What is the best repository method for accessing a user-owned note?</h3>
+<ul>
+<li>
+<p>A. GetAll(ctx)</p>
+</li>
+<li>
+<p>B. GetForOwner(ctx, ownerID, id)</p>
+</li>
+<li>
+<p>C. GetByIDWithoutCheck(ctx, id)</p>
+</li>
+<li>
+<p>D. GetHTTPResponse(w, r)</p>
+</li>
+</ul>
+<h3 id="13-which-method-signature-leaks-transport-concerns-into-core-business-logic">13. Which method signature leaks transport concerns into core business logic?</h3>
+<ul>
+<li>
+<p>A. Create(ctx, actorID, title) (Note, error)</p>
+</li>
+<li>
+<p>B. Get(ctx, actorID, id) (Note, error)</p>
+</li>
+<li>
+<p>C. Create(w http.ResponseWriter, r *http.Request)</p>
+</li>
+<li>
+<p>D. NormalizeTitle(raw string) (string, error)</p>
+</li>
+</ul>
+<h3 id="14-which-import-direction-matches-the-expanded-project-layout">14. Which import direction matches the expanded project layout?</h3>
+<ul>
+<li>
+<p>A. notehttp and postgres import note; note imports neither adapter</p>
+</li>
+<li>
+<p>B. note imports notehttp and postgres</p>
+</li>
+<li>
+<p>C. postgres imports notehttp to set 404</p>
+</li>
+<li>
+<p>D. Every package imports main</p>
+</li>
+</ul>
+<h3 id="15-how-should-the-service-obtain-its-repository">15. How should the service obtain its repository?</h3>
+<ul>
+<li>
+<p>A. Create a new connection inside each method</p>
+</li>
+<li>
+<p>B. Read a global store variable</p>
+</li>
+<li>
+<p>C. Let the mobile app provide a SQL connection</p>
+</li>
+<li>
+<p>D. Accept the required repository in its constructor</p>
+</li>
+</ul>
+<h2 id="quiz-errors-context-and-transactions">Quiz: Errors, context and transactions</h2>
+<p>Questions 16–20 of 30 - Pick one best answer. Do not look back.</p>
+<h3 id="16-what-should-a-repository-do-when-it-receives-an-unexpected-sql-error">16. What should a repository do when it receives an unexpected SQL error?</h3>
+<ul>
+<li>
+<p>A. Send raw error text as the JSON response</p>
+</li>
+<li>
+<p>B. Wrap/return the error so the outer boundary can handle it</p>
+</li>
+<li>
+<p>C. Return success to prevent a crash</p>
+</li>
+<li>
+<p>D. Convert every error to not found</p>
+</li>
+</ul>
+<h3 id="17-where-should-the-note-response-json-tags-live-in-this-design">17. Where should the note response JSON tags live in this design?</h3>
+<ul>
+<li>
+<p>A. HTTP response DTO</p>
+</li>
+<li>
+<p>B. Every database column name</p>
+</li>
+<li>
+<p>C. The transaction object</p>
+</li>
+<li>
+<p>D. The service constructor</p>
+</li>
+</ul>
+<h3 id="18-which-context-should-reach-a-database-query-during-an-http-request">18. Which context should reach a database query during an HTTP request?</h3>
+<ul>
+<li>
+<p>A. context.Background() created inside the repository</p>
+</li>
+<li>
+<p>B. A context stored globally at startup</p>
+</li>
+<li>
+<p>C. The incoming request context, possibly with a child deadline</p>
+</li>
+<li>
+<p>D. A nil context</p>
+</li>
+</ul>
+<h3 id="19-an-order-requires-two-db-writes-to-succeed-together-what-is-the-safest-design">19. An order requires two DB writes to succeed together. What is the safest design?</h3>
+<ul>
+<li>
+<p>A. Do both writes in the handler without a transaction</p>
+</li>
+<li>
+<p>B. Write the second change with a goroutine</p>
+</li>
+<li>
+<p>C. Ignore the second failure</p>
+</li>
+<li>
+<p>D. Use an atomic repository operation or transaction-bound unit of work</p>
+</li>
+</ul>
+<h3 id="20-inside-a-transaction-code-calls-dbexeccontext-instead-of-txexeccontext-what-is-wrong">20. Inside a transaction, code calls db.ExecContext instead of tx.ExecContext. What is wrong?</h3>
+<ul>
+<li>
+<p>A. The DB handle call runs outside that transaction</p>
+</li>
+<li>
+<p>B. It simply runs faster</p>
+</li>
+<li>
+<p>C. It automatically commits the transaction</p>
+</li>
+<li>
+<p>D. It cannot compile</p>
+</li>
+</ul>
+<h2 id="quiz-atomicity-and-testing">Quiz: Atomicity and testing</h2>
+<p>Questions 21–25 of 30 - Pick one best answer. Do not look back.</p>
+<h3 id="21-two-requests-both-see-stock-1-then-both-buy-it-what-is-the-key-fix">21. Two requests both see stock = 1, then both buy it. What is the key fix?</h3>
+<ul>
+<li>
+<p>A. Check stock once in each mobile client</p>
+</li>
+<li>
+<p>B. Use conditional DB writes or suitable locking/isolation in the transaction</p>
+</li>
+<li>
+<p>C. Add a longer HTTP timeout</p>
+</li>
+<li>
+<p>D. Rename the repository</p>
+</li>
+</ul>
+<h3 id="22-an-idempotency-result-is-saved-only-after-charging-what-is-the-risk">22. An idempotency result is saved only after charging. What is the risk?</h3>
+<ul>
+<li>
+<p>A. HTTP will automatically reject retries</p>
+</li>
+<li>
+<p>B. The key stops all duplicates regardless of timing</p>
+</li>
+<li>
+<p>C. Two simultaneous attempts may both charge before a result is recorded</p>
+</li>
+<li>
+<p>D. The request must always become a GET</p>
+</li>
+</ul>
+<h3 id="23-a-db-transaction-also-sends-an-email-the-transaction-rolls-back-what-about-the-email">23. A DB transaction also sends an email. The transaction rolls back. What about the email?</h3>
+<ul>
+<li>
+<p>A. It is automatically deleted from the recipient inbox</p>
+</li>
+<li>
+<p>B. SQL converts it into a DB row</p>
+</li>
+<li>
+<p>C. The handler automatically retries it safely</p>
+</li>
+<li>
+<p>D. The email is an external effect that cannot be rolled back by SQL</p>
+</li>
+</ul>
+<h3 id="24-which-test-best-proves-title-validation-works-without-a-server">24. Which test best proves title validation works without a server?</h3>
+<ul>
+<li>
+<p>A. A service unit test with a fake repository</p>
+</li>
+<li>
+<p>B. A screenshot of the mobile form</p>
+</li>
+<li>
+<p>C. A database migration test only</p>
+</li>
+<li>
+<p>D. A load balancer health check</p>
+</li>
+</ul>
+<h3 id="25-which-test-best-proves-the-real-owner-scoped-sql-query-works">25. Which test best proves the real owner-scoped SQL query works?</h3>
+<ul>
+<li>
+<p>A. A mocked success response in the mobile UI</p>
+</li>
+<li>
+<p>B. An integration test with the actual database</p>
+</li>
+<li>
+<p>C. Only a fake repository unit test</p>
+</li>
+<li>
+<p>D. A test of JSON serialization</p>
+</li>
+</ul>
+<h2 id="quiz-senior-review-decisions">Quiz: Senior review decisions</h2>
+<p>Questions 26–30 of 30 - Pick one best answer. Do not look back.</p>
+<h3 id="26-a-handler-test-should-mainly-assert-which-behavior">26. A handler test should mainly assert which behavior?</h3>
+<ul>
+<li>
+<p>A. The private variable name in the service</p>
+</li>
+<li>
+<p>B. The exact index layout of the DB</p>
+</li>
+<li>
+<p>C. HTTP status, headers, JSON contract and relevant error codes</p>
+</li>
+<li>
+<p>D. The color of the client’s submit button</p>
+</li>
+</ul>
+<h3 id="27-the-service-holds-a-field-currentactorid-updated-for-each-request-what-is-wrong">27. The service holds a field currentActorID, updated for each request. What is wrong?</h3>
+<ul>
+<li>
+<p>A. A service must never have fields</p>
+</li>
+<li>
+<p>B. Go cannot store strings</p>
+</li>
+<li>
+<p>C. It makes every response 404</p>
+</li>
+<li>
+<p>D. Concurrent requests can overwrite each other’s identity; pass actor per call</p>
+</li>
+</ul>
+<h3 id="28-which-is-a-good-sign-that-a-service-extraction-worked">28. Which is a good sign that a service extraction worked?</h3>
+<ul>
+<li>
+<p>A. The same business rule can be tested without net/http</p>
+</li>
+<li>
+<p>B. There are now exactly 14 folders</p>
+</li>
+<li>
+<p>C. All HTTP errors are sent as 500</p>
+</li>
+<li>
+<p>D. The database connection is opened for every request</p>
+</li>
+</ul>
+<h3 id="29-you-refactor-the-notes-api-what-is-a-requirement-from-day-2">29. You refactor the Notes API. What is a requirement from Day 2?</h3>
+<ul>
+<li>
+<p>A. Rename all JSON fields to match Go structs</p>
+</li>
+<li>
+<p>B. Keep existing public endpoints, shapes and stable error codes compatible</p>
+</li>
+<li>
+<p>C. Drop pagination to simplify storage</p>
+</li>
+<li>
+<p>D. Use a new framework for every feature</p>
+</li>
+</ul>
+<h3 id="30-what-should-you-ask-ai-to-do-first-for-a-growing-feature">30. What should you ask AI to do first for a growing feature?</h3>
+<ul>
+<li>
+<p>A. Generate every possible interface</p>
+</li>
+<li>
+<p>B. Copy the DB schema straight into JSON</p>
+</li>
+<li>
+<p>C. Explain boundaries and dependencies, preserve the contract, then implement tests</p>
+</li>
+<li>
+<p>D. Implement a service locator and global mutable state</p>
+</li>
+</ul>
+<h2 id="answer-key">Answer key</h2>
+<p>Questions 1–15 - Read only after you finish all 30.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>ANS</th>
+<th>WHY</th>
+<th>PART</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>B</td>
+<td>JSON parsing is transport-specific.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>C</td>
+<td>The rule must apply to every caller, not only HTTP.</td>
+<td>1, 3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>A</td>
+<td>The adapter maps storage outcomes into core errors.</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>D</td>
+<td>Startup is the composition root, not a feature implementation.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>B</td>
+<td>Separate responsibilities when they earn their cost.</td>
+<td>1</td>
+</tr>
+<tr>
+<td>6</td>
+<td>A</td>
+<td>Client data is not proof of identity.</td>
+<td>2, 6</td>
+</tr>
+<tr>
+<td>7</td>
+<td>D</td>
+<td>HTTP status and public error shape belong to the transport.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>8</td>
+<td>C</td>
+<td>The API contract should not expose the database shape.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>9</td>
+<td>A</td>
+<td>Semantic validation belongs in reusable core logic.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>10</td>
+<td>B</td>
+<td>Early return prevents unintended writes and double responses.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>11</td>
+<td>D</td>
+<td>Consumer-owned interfaces describe the exact behavior needed.</td>
+<td>3, 5</td>
+</tr>
+<tr>
+<td>12</td>
+<td>B</td>
+<td>Explicit scope helps prevent forgotten ownership checks.</td>
+<td>4</td>
+</tr>
+<tr>
+<td>13</td>
+<td>C</td>
+<td>The service should use plain inputs and errors, not HTTP objects.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>14</td>
+<td>A</td>
+<td>The adapters depend on the core contract.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>15</td>
+<td>D</td>
+<td>Explicit wiring makes dependencies visible and testable.</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="score-yourself-after-all-30">SCORE YOURSELF AFTER ALL 30</h4>
+<p>Use the Part column to revisit any concept you missed. If you can explain why the other answers are wrong, you are learning to review architecture, not memorizing names.</p>
+<h2 id="answer-key-1">Answer key</h2>
+<p>Questions 16–30 - Read only after you finish all 30.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>ANS</th>
+<th>WHY</th>
+<th>PART</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16</td>
+<td>B</td>
+<td>Preserve cause; only the boundary chooses public response/logging.</td>
+<td>4, 6</td>
+</tr>
+<tr>
+<td>17</td>
+<td>A</td>
+<td>The adapter owns the public JSON shape.</td>
+<td>2, 3</td>
+</tr>
+<tr>
+<td>18</td>
+<td>C</td>
+<td>Cancellation and deadlines must propagate through the call chain.</td>
+<td>6</td>
+</tr>
+<tr>
+<td>19</td>
+<td>D</td>
+<td>Both writes must commit or roll back together.</td>
+<td>7</td>
+</tr>
+<tr>
+<td>20</td>
+<td>A</td>
+<td>Use the transaction handle for every participating query.</td>
+<td>7</td>
+</tr>
+<tr>
+<td>21</td>
+<td>B</td>
+<td>Atomic enforcement is necessary under concurrent requests.</td>
+<td>7</td>
+</tr>
+<tr>
+<td>22</td>
+<td>C</td>
+<td>Claim the key atomically and use provider idempotency for external effects.</td>
+<td>7</td>
+</tr>
+<tr>
+<td>23</td>
+<td>D</td>
+<td>External effects require separate reliability design.</td>
+<td>7</td>
+</tr>
+<tr>
+<td>24</td>
+<td>A</td>
+<td>Core behavior can be tested directly.</td>
+<td>8</td>
+</tr>
+<tr>
+<td>25</td>
+<td>B</td>
+<td>A fake does not exercise real SQL or constraints.</td>
+<td>8</td>
+</tr>
+<tr>
+<td>26</td>
+<td>C</td>
+<td>Handler tests verify the transport contract.</td>
+<td>8</td>
+</tr>
+<tr>
+<td>27</td>
+<td>D</td>
+<td>Request-specific mutable state must not be shared.</td>
+<td>6</td>
+</tr>
+<tr>
+<td>28</td>
+<td>A</td>
+<td>Behavioral independence matters more than layout.</td>
+<td>1, 8</td>
+</tr>
+<tr>
+<td>29</td>
+<td>B</td>
+<td>Internal refactoring must preserve the existing API contract.</td>
+<td>8</td>
+</tr>
+<tr>
+<td>30</td>
+<td>C</td>
+<td>Design the boundary and proof before generating code.</td>
+<td>8</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="how-did-you-do">HOW DID YOU DO?</h4>
+<ul>
+<li>
+<p>27–30: You can reason about boundaries; move on.</p>
+</li>
+<li>
+<p>21–26: Re-read the parts you missed, then continue.</p>
+</li>
+<li>
+<p>Below 21: Re-read Parts 2–5 and 7; retake the quiz.</p>
+</li>
+</ul>
+<h4 id="next-day-4">NEXT: DAY 4</h4>
+<p>Databases: the earlier lessons point to indexes and database behavior. Suggested focus: SQL, schemas, constraints, query performance, and transactions in depth.</p>
+<p>References for Go conventions and APIs: go.dev/doc/modules/layout · go.dev/wiki/CodeReviewComments · go.dev/doc/database/execute-transactions. Lesson sequence based on Day 1 and Day 2 supplied PDFs.</p>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"Backend Engineer Shortcut","href":"/learn/backend/backend-engineer-shortcut/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/backend-engineer-shortcut/","backLabel":"Backend Engineer Shortcut","lesson":{"label":"Day 3","title":"Go Backend Architecture & Project Structure","minutes":23,"lang":"en","html":"$25","headings":[{"id":"before-you-start","text":"Before you start","depth":2},{"id":"contents","text":"Contents","depth":3},{"id":"think-in-responsibilities","text":"Think in responsibilities","depth":2},{"id":"what-each-layer-owns","text":"What each layer owns","depth":3},{"id":"responsibilities-before-folders","text":"Responsibilities before folders","depth":2},{"id":"bad-a-handler-that-does-everything","text":"Bad: a handler that does everything","depth":3},{"id":"better-a-use-case-you-can-call-anywhere","text":"Better: a use case you can call anywhere","depth":3},{"id":"architecture-levels-pick-the-simplest-useful-one","text":"Architecture levels: pick the simplest useful one","depth":3},{"id":"the-http-handler","text":"The HTTP handler","depth":2},{"id":"what-a-handler-actually-does","text":"What a handler actually does","depth":3},{"id":"a-thin-create-handler","text":"A thin create handler","depth":2},{"id":"two-kinds-of-validation","text":"Two kinds of validation","depth":3},{"id":"the-service-and-domain","text":"The service and domain","depth":2},{"id":"domain-vs-application-service","text":"Domain vs application service","depth":3},{"id":"a-service-with-a-real-purpose","text":"A service with a real purpose","depth":2},{"id":"the-repository","text":"The repository","depth":2},{"id":"avoid-generic-crud-interfaces","text":"Avoid generic CRUD interfaces","depth":3},{"id":"repository-responsibilities","text":"Repository responsibilities","depth":3},{"id":"a-postgresql-adapter","text":"A PostgreSQL adapter","depth":2},{"id":"what-should-return-from-storage","text":"What should return from storage?","depth":3},{"id":"project-structure-that-grows","text":"Project structure that grows","depth":2},{"id":"start-small-a-feature-package","text":"Start small: a feature package","depth":3},{"id":"grow-into-adapters-when-it-pays-off","text":"Grow into adapters when it pays off","depth":3},{"id":"dependency-injection","text":"Dependency injection","depth":2},{"id":"runtime-calls-vs-source-code-imports","text":"Runtime calls vs source-code imports","depth":3},{"id":"bad-hidden-construction-inside-the-use-case","text":"Bad: hidden construction inside the use case","depth":3},{"id":"follow-one-request","text":"Follow one request","depth":2},{"id":"post-v1notes-success-path","text":"POST /v1/notes — success path","depth":3},{"id":"example-response","text":"Example response","depth":3},{"id":"follow-the-failures-too","text":"Follow the failures too","depth":2},{"id":"where-a-failure-becomes-an-http-response","text":"Where a failure becomes an HTTP response","depth":3},{"id":"context-must-follow-the-request","text":"Context must follow the request","depth":3},{"id":"transactions-and-invariants","text":"Transactions and invariants","depth":2},{"id":"bad-two-unrelated-storage-operations","text":"Bad: two unrelated storage operations","depth":3},{"id":"better-ask-storage-for-an-atomic-operation","text":"Better: ask storage for an atomic operation","depth":3},{"id":"atomic-writes-in-practice","text":"Atomic writes in practice","depth":2},{"id":"test-each-responsibility","text":"Test each responsibility","depth":2},{"id":"three-complementary-tests","text":"Three complementary tests","depth":3},{"id":"service-test-reject-invalid-title-before-writing","text":"Service test: reject invalid title before writing","depth":3},{"id":"review-ai-generated-architecture","text":"Review AI-generated architecture","depth":2},{"id":"handler-tests-what-the-client-sees","text":"Handler tests: what the client sees","depth":3},{"id":"run-the-machine-checks-first","text":"Run the machine checks first","depth":3},{"id":"architecture-review-checklist","text":"Architecture review checklist","depth":2},{"id":"boundaries-and-dependency-direction","text":"Boundaries and dependency direction","depth":3},{"id":"identity-input-and-errors","text":"Identity, input and errors","depth":3},{"id":"wiring-and-concurrency","text":"Wiring and concurrency","depth":3},{"id":"proof-and-api-compatibility","text":"Proof and API compatibility","depth":3},{"id":"refactor-the-notes-api","text":"Refactor the Notes API","depth":2},{"id":"acceptance-criteria","text":"Acceptance criteria","depth":3},{"id":"five-things-to-say-out-loud","text":"Five things to say out loud","depth":3},{"id":"quiz-responsibilities","text":"Quiz: Responsibilities","depth":2},{"id":"1-the-app-sends-malformed-json-which-layer-should-detect-it-first","text":"1. The app sends malformed JSON. Which layer should detect it first?","depth":3},{"id":"2-a-shipped-order-must-never-be-cancelled-where-should-that-rule-live","text":"2. A shipped order must never be cancelled. Where should that rule live?","depth":3},{"id":"3-a-repository-returns-sqlerrnorows-what-should-happen","text":"3. A repository returns sql.ErrNoRows. What should happen?","depth":3},{"id":"4-what-is-the-best-use-of-cmdapimaingo","text":"4. What is the best use of cmd/api/main.go?","depth":3},{"id":"5-why-not-simply-create-a-folder-called-service-for-every-feature","text":"5. Why not simply create a folder called service for every feature?","depth":3},{"id":"quiz-http-and-domain-boundaries","text":"Quiz: HTTP and domain boundaries","depth":2},{"id":"6-a-client-sends-titlexowneridu9-which-identity-should-be-used","text":"6. A client sends {\"title\":\"x\",\"owner_id\":\"u_9\"}. Which identity should be used?","depth":3},{"id":"7-which-belongs-in-the-handler-rather-than-the-service","text":"7. Which belongs in the handler, rather than the service?","depth":3},{"id":"8-why-keep-separate-request-and-response-dtos","text":"8. Why keep separate request and response DTOs?","depth":3},{"id":"9-a-request-has-the-right-json-shape-but-the-title-is-only-spaces-what-should-happen","text":"9. A request has the right JSON shape but the title is only spaces. What should happen?","depth":3},{"id":"10-after-writing-a-400-response-the-handler-still-calls-create-what-is-the-fix","text":"10. After writing a 400 response, the handler still calls Create. What is the fix?","depth":3},{"id":"quiz-interfaces-and-dependency-direction","text":"Quiz: Interfaces and dependency direction","depth":2},{"id":"11-who-should-normally-define-the-repository-interface-used-by-note-service","text":"11. Who should normally define the Repository interface used by Note Service?","depth":3},{"id":"12-what-is-the-best-repository-method-for-accessing-a-user-owned-note","text":"12. What is the best repository method for accessing a user-owned note?","depth":3},{"id":"13-which-method-signature-leaks-transport-concerns-into-core-business-logic","text":"13. Which method signature leaks transport concerns into core business logic?","depth":3},{"id":"14-which-import-direction-matches-the-expanded-project-layout","text":"14. Which import direction matches the expanded project layout?","depth":3},{"id":"15-how-should-the-service-obtain-its-repository","text":"15. How should the service obtain its repository?","depth":3},{"id":"quiz-errors-context-and-transactions","text":"Quiz: Errors, context and transactions","depth":2},{"id":"16-what-should-a-repository-do-when-it-receives-an-unexpected-sql-error","text":"16. What should a repository do when it receives an unexpected SQL error?","depth":3},{"id":"17-where-should-the-note-response-json-tags-live-in-this-design","text":"17. Where should the note response JSON tags live in this design?","depth":3},{"id":"18-which-context-should-reach-a-database-query-during-an-http-request","text":"18. Which context should reach a database query during an HTTP request?","depth":3},{"id":"19-an-order-requires-two-db-writes-to-succeed-together-what-is-the-safest-design","text":"19. An order requires two DB writes to succeed together. What is the safest design?","depth":3},{"id":"20-inside-a-transaction-code-calls-dbexeccontext-instead-of-txexeccontext-what-is-wrong","text":"20. Inside a transaction, code calls db.ExecContext instead of tx.ExecContext. What is wrong?","depth":3},{"id":"quiz-atomicity-and-testing","text":"Quiz: Atomicity and testing","depth":2},{"id":"21-two-requests-both-see-stock-1-then-both-buy-it-what-is-the-key-fix","text":"21. Two requests both see stock = 1, then both buy it. What is the key fix?","depth":3},{"id":"22-an-idempotency-result-is-saved-only-after-charging-what-is-the-risk","text":"22. An idempotency result is saved only after charging. What is the risk?","depth":3},{"id":"23-a-db-transaction-also-sends-an-email-the-transaction-rolls-back-what-about-the-email","text":"23. A DB transaction also sends an email. The transaction rolls back. What about the email?","depth":3},{"id":"24-which-test-best-proves-title-validation-works-without-a-server","text":"24. Which test best proves title validation works without a server?","depth":3},{"id":"25-which-test-best-proves-the-real-owner-scoped-sql-query-works","text":"25. Which test best proves the real owner-scoped SQL query works?","depth":3},{"id":"quiz-senior-review-decisions","text":"Quiz: Senior review decisions","depth":2},{"id":"26-a-handler-test-should-mainly-assert-which-behavior","text":"26. A handler test should mainly assert which behavior?","depth":3},{"id":"27-the-service-holds-a-field-currentactorid-updated-for-each-request-what-is-wrong","text":"27. The service holds a field currentActorID, updated for each request. What is wrong?","depth":3},{"id":"28-which-is-a-good-sign-that-a-service-extraction-worked","text":"28. Which is a good sign that a service extraction worked?","depth":3},{"id":"29-you-refactor-the-notes-api-what-is-a-requirement-from-day-2","text":"29. You refactor the Notes API. What is a requirement from Day 2?","depth":3},{"id":"30-what-should-you-ask-ai-to-do-first-for-a-growing-feature","text":"30. What should you ask AI to do first for a growing feature?","depth":3},{"id":"answer-key","text":"Answer key","depth":2},{"id":"answer-key-1","text":"Answer key","depth":2}]},"langs":[{"lang":"en","href":"/learn/backend/backend-engineer-shortcut/day-3/"},{"lang":"mm","href":"/learn/backend/backend-engineer-shortcut/day-3/mm/"}],"lessons":[{"title":"Go Essentials for Reading and Reviewing Code","label":"Day 1","href":"/learn/backend/backend-engineer-shortcut/day-1/","kind":"md","current":false},{"title":"API Design That Mobile Apps Love to Use","label":"Day 2","href":"/learn/backend/backend-engineer-shortcut/day-2/","kind":"md","current":false},{"title":"Go Backend Architecture & Project Structure","label":"Day 3","href":"/learn/backend/backend-engineer-shortcut/day-3/","kind":"md","current":true}],"prev":{"title":"API Design That Mobile Apps Love to Use","label":"Day 2","href":"/learn/backend/backend-engineer-shortcut/day-2/","kind":"md","current":false},"next":"$undefined"}]}]

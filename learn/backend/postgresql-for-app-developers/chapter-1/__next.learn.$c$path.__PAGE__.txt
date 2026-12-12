@@ -1,0 +1,135 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T406f,<p>Order Tracker မှာ <code>A-101 · Coffee beans · Shipped</code> လို့ မြင်ရပါတယ်။ အဲဒီ order ကို နှိပ်ရင် customer၊ item နှစ်အိတ်နဲ့ မှာခဲ့တဲ့အချိန်က ဈေးကို ပြရမယ်။ မနက်ဖြန် product ဈေးတက်သွားရင် မနေ့က order ရဲ့ ငွေပမာဏက အရင်အတိုင်း ရှိနေသင့်ပါတယ်။ ဒီလို အချက်တွေကို database ထဲ ဘယ်လို ခွဲသိမ်းမလဲ ဆိုတာက ဒီသင်ခန်းစာရဲ့ အစပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>လုပ်နိုင်မယ့်အရာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>local database ထဲ schema နဲ့ fixture data ထည့်မယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>order list နဲ့ detail ကို joins နဲ့ဖတ်ပြီး JSON ထုတ်မယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>order feed ကို index တပ်ပြီး <code>EXPLAIN</code> နဲ့ စစ်မယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>stock လျှော့တာနဲ့ order တင်တာကို transaction တစ်ခုထဲ လုပ်မယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>app အဟောင်း ဆက်သုံးနိုင်အောင် schema တိုးပြီး migration စမ်းမယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="local-lab-ကို-စမယ်">Local lab ကို စမယ်</h2>
+<p>PostgreSQL 16 သို့မဟုတ် နောက်ပိုင်း version၊ <code>psql</code> client နဲ့ database ဖန်တီးခွင့်ရှိတဲ့ local role တစ်ခု လိုပါတယ်။ Installation နည်းလမ်းက OS အလိုက် ကွာတာကြောင့် installer ရဲ့ လမ်းညွှန်အတိုင်း server စပြီး terminal မှာ <code>psql --version</code> စစ်ပါ။ <code>psql</code> က SQL ပို့ပြီး result ဖတ်ဖို့ terminal program ပါ။ Version စာသားပေါ်တာက client ရှိကြောင်း ပြတာပါ။ Server ချိတ်မိမှ SQL run နိုင်ပါတယ်။ <a href="https://www.postgresql.org/download/" target="_blank" rel="noopener noreferrer">PostgreSQL Downloads</a></p>
+<p>အောက်က commands တွေကို <strong>terminal</strong> မှာ run ပါ။ Existing database နဲ့ မရောစေဖို့ နာမည်သီးသန့် ထားပါတယ်။ <code>createdb</code> နဲ့ <code>psql</code> က သင့် local setup ရဲ့ default connection settings ကို သုံးပါတယ်။ Connector က username သို့ port သီးသန့်လိုရင် နှစ်ခုလုံးမှာ <code>-U YOUR_ROLE</code>၊ <code>-p YOUR_PORT</code> စတဲ့ options ကို တူတူပေးပါ။ Role က database ဖန်တီးခွင့် မရှိရင် installer က ပေးထားတဲ့ local admin role ကို သုံးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">psql --version
+createdb order_tracker_lab
+psql -X -v ON_ERROR_STOP=1 -d order_tracker_lab
+</code></pre></div>
+<p><code>order_tracker_lab=#</code> သို့မဟုတ် <code>order_tracker_lab=></code> prompt ပေါ်လာရင် <strong>အောက်က SQL ကို <code>psql</code> ထဲမှာ</strong> ဆက်ရေးပါ။ <code>-X</code> က personal startup config မဖတ်စေဘဲ lab ကို တစ်သမတ်တည်း run စေပါတယ်။ <code>ON_ERROR_STOP</code> က script အဖြစ် run ရင် အမှားတစ်ခုမှာ ရပ်စေပါတယ်။ <code>connection refused</code> ဆို server နဲ့ port ကို စစ်ပါ။ <code>role ... does not exist</code> ဆို connection role ကို စစ်ပါ။ <code>database ... already exists</code> ဆို အရင် lab ရှိနေသလား စစ်ပြီး fresh database နာမည် ရွေးနိုင်ပါတယ်။</p>
+<h2 id="ဘာကို-ဘယ်-table-မှာ-ထားမလဲ">ဘာကို ဘယ် table မှာ ထားမလဲ</h2>
+<figure><img src="/learn-assets/backend/postgresql-for-app-developers/order-schema.png" alt="Customer တစ်ယောက်က order အများကြီး ရှိနိုင်တယ်။ Order တစ်ခုမှာ line items အများကြီး ရှိနိုင်ပြီး line item တစ်ခုက product တစ်မျိုးကို ညွှန်းတယ်။" loading="lazy" decoding="async"><figcaption>Customer တစ်ယောက်က order အများကြီး ရှိနိုင်တယ်။ Order တစ်ခုမှာ line items အများကြီး ရှိနိုင်ပြီး line item တစ်ခုက product တစ်မျိုးကို ညွှန်းတယ်။</figcaption></figure>
+<p><strong>Schema</strong> ဆိုတာ tables၊ columns နဲ့ data မှန်ဖို့ စစ်မယ့် rules တွေ စုထားတဲ့ ဖွဲ့စည်းပုံပါ။ ဒီ lab မှာ default <code>public</code> schema ထဲ tables လေးခု ထည့်မယ်။ <code>orders.id</code> က database က အလိုအလျောက် ထုတ်တဲ့ အတွင်းသုံး ID ပါ။ <code>orders.public_id</code> က app မှာ ပြမယ့် <code>A-101</code> လို code ပါ။ <code>order_items</code> ထဲက quantity နဲ့ ဈေးကို ကြည့်ရင် order မှာတုန်းက တန်ဖိုး ပြန်တွက်လို့ရပါတယ်။ <code>price_minor = 450</code> ဆို ဒီ USD lab မှာ 450 cents၊ ပြတဲ့အခါ <code>$4.50</code> ဖြစ်ပါတယ်။</p>
+<p><strong>Primary key</strong> က row တစ်ခုကို တိတိကျကျ ရွေးနိုင်စေတယ်။ <strong>Foreign key</strong> က ညွှန်းထားတဲ့ parent row တကယ်ရှိကြောင်း စစ်တယ်။ <code>CHECK</code> က quantity သုညထက်ကြီးရမယ်လို rule ထည့်ဖို့ အသုံးပြုပါတယ်။ <code>NOT NULL</code> က value မပါဘဲ မသိမ်းနိုင်အောင် ကန့်သတ်တယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> customers (
+  id <span class="hljs-type">bigint</span> GENERATED ALWAYS <span class="hljs-keyword">AS</span> <span class="hljs-keyword">IDENTITY</span> <span class="hljs-keyword">PRIMARY KEY</span>,
+  email text <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">UNIQUE</span>
+);
+
+<span class="hljs-keyword">CREATE TABLE</span> products (
+  sku text <span class="hljs-keyword">PRIMARY KEY</span>,
+  title text <span class="hljs-keyword">NOT NULL</span>,
+  price_minor <span class="hljs-type">integer</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">CHECK</span> (price_minor <span class="hljs-operator">>=</span> <span class="hljs-number">0</span>),
+  stock <span class="hljs-type">integer</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">CHECK</span> (stock <span class="hljs-operator">>=</span> <span class="hljs-number">0</span>)
+);
+
+<span class="hljs-keyword">CREATE TABLE</span> orders (
+  id <span class="hljs-type">bigint</span> GENERATED ALWAYS <span class="hljs-keyword">AS</span> <span class="hljs-keyword">IDENTITY</span> <span class="hljs-keyword">PRIMARY KEY</span>,
+  public_id text <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">UNIQUE</span>,
+  customer_id <span class="hljs-type">bigint</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">REFERENCES</span> customers(id),
+  title text <span class="hljs-keyword">NOT NULL</span>,
+  status text <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">CHECK</span> (status <span class="hljs-keyword">IN</span> (<span class="hljs-string">'Pending'</span>, <span class="hljs-string">'Shipped'</span>, <span class="hljs-string">'Delivered'</span>, <span class="hljs-string">'Cancelled'</span>)),
+  created_at timestamptz <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">DEFAULT</span> now()
+);
+
+<span class="hljs-keyword">CREATE TABLE</span> order_items (
+  order_id <span class="hljs-type">bigint</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">REFERENCES</span> orders(id),
+  sku text <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">REFERENCES</span> products(sku),
+  quantity <span class="hljs-type">integer</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">CHECK</span> (quantity <span class="hljs-operator">></span> <span class="hljs-number">0</span>),
+  unit_price_minor <span class="hljs-type">integer</span> <span class="hljs-keyword">NOT NULL</span> <span class="hljs-keyword">CHECK</span> (unit_price_minor <span class="hljs-operator">>=</span> <span class="hljs-number">0</span>),
+  <span class="hljs-keyword">PRIMARY KEY</span> (order_id, sku)
+);
+</code></pre></div>
+<p><code>order_items</code> မှာ <code>(order_id, sku)</code> နှစ်ခုပေါင်းမှ unique ဖြစ်ရမယ်။ ဒါကြောင့် <code>COFFEE</code> တစ်မျိုးကို အခြား orders တွေမှာ သုံးနိုင်ပြီး order တစ်ခုတည်းမှာ quantity နဲ့ စုပြနိုင်ပါတယ်။ <code>created_at</code> က <code>timestamptz</code> ဖြစ်လို့ အချိန်တစ်မှတ်ကို သိမ်းတယ်။ ပြန်ပြတဲ့ timezone က session setting အလိုက် ကွာနိုင်ပါတယ်။ Lab output တူအောင် အောက်မှာ UTC သတ်မှတ်ပါမယ်။</p>
+<h2 id="fixture-data-ထည့်မယ်">Fixture data ထည့်မယ်</h2>
+<p><strong>Fixture</strong> က စမ်းသပ်မှုတိုင်း တူညီတဲ့ result ရအောင် ရည်ရွယ်ပြီး ကြိုသတ်မှတ်ထားတဲ့ data ပါ။ <code>A-103</code> နဲ့ customer <code>Nadi</code> ကို row မပြည့်တဲ့အခါ joins ဘယ်လို ပြုမူလဲ စမ်းနိုင်ဖို့ ထားပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">SET</span> <span class="hljs-type">TIME</span> ZONE <span class="hljs-string">'UTC'</span>;
+
+<span class="hljs-keyword">INSERT INTO</span> customers (email) <span class="hljs-keyword">VALUES</span>
+  (<span class="hljs-string">'mina@example.test'</span>), (<span class="hljs-string">'kai@example.test'</span>), (<span class="hljs-string">'nadi@example.test'</span>);
+
+<span class="hljs-keyword">INSERT INTO</span> products (sku, title, price_minor, stock) <span class="hljs-keyword">VALUES</span>
+  (<span class="hljs-string">'COFFEE'</span>, <span class="hljs-string">'Coffee beans'</span>, <span class="hljs-number">450</span>, <span class="hljs-number">5</span>),
+  (<span class="hljs-string">'FILTER'</span>, <span class="hljs-string">'Paper filters'</span>, <span class="hljs-number">250</span>, <span class="hljs-number">20</span>);
+
+<span class="hljs-keyword">INSERT INTO</span> orders (public_id, customer_id, title, status, created_at)
+<span class="hljs-keyword">SELECT</span> v.public_id, c.id, v.title, v.status, v.created_at::timestamptz
+<span class="hljs-keyword">FROM</span> (<span class="hljs-keyword">VALUES</span>
+  (<span class="hljs-string">'A-101'</span>, <span class="hljs-string">'mina@example.test'</span>, <span class="hljs-string">'Coffee beans'</span>, <span class="hljs-string">'Shipped'</span>, <span class="hljs-string">'2025-01-01 09:00:00+00'</span>),
+  (<span class="hljs-string">'A-102'</span>, <span class="hljs-string">'mina@example.test'</span>, <span class="hljs-string">'Paper filters'</span>, <span class="hljs-string">'Delivered'</span>, <span class="hljs-string">'2025-01-02 09:00:00+00'</span>),
+  (<span class="hljs-string">'A-103'</span>, <span class="hljs-string">'kai@example.test'</span>, <span class="hljs-string">'Starter order'</span>, <span class="hljs-string">'Pending'</span>, <span class="hljs-string">'2025-01-03 09:00:00+00'</span>)
+) <span class="hljs-keyword">AS</span> v(public_id, email, title, status, created_at)
+<span class="hljs-keyword">JOIN</span> customers <span class="hljs-keyword">AS</span> c <span class="hljs-keyword">ON</span> c.email <span class="hljs-operator">=</span> v.email;
+
+<span class="hljs-keyword">INSERT INTO</span> order_items (order_id, sku, quantity, unit_price_minor)
+<span class="hljs-keyword">SELECT</span> o.id, v.sku, v.quantity, v.price_minor
+<span class="hljs-keyword">FROM</span> (<span class="hljs-keyword">VALUES</span> (<span class="hljs-string">'A-101'</span>, <span class="hljs-string">'COFFEE'</span>, <span class="hljs-number">2</span>, <span class="hljs-number">450</span>), (<span class="hljs-string">'A-102'</span>, <span class="hljs-string">'FILTER'</span>, <span class="hljs-number">1</span>, <span class="hljs-number">250</span>))
+  <span class="hljs-keyword">AS</span> v(public_id, sku, quantity, price_minor)
+<span class="hljs-keyword">JOIN</span> orders <span class="hljs-keyword">AS</span> o <span class="hljs-keyword">ON</span> o.public_id <span class="hljs-operator">=</span> v.public_id;
+
+<span class="hljs-keyword">SELECT</span> public_id, title, status <span class="hljs-keyword">FROM</span> orders <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> public_id;
+</code></pre></div>
+<p>Output မှာ <code>A-101 Shipped</code>၊ <code>A-102 Delivered</code> နဲ့ <code>A-103 Pending</code> ဆိုပြီး rows သုံးခု ရသင့်တယ်။ <code>\dt</code> နဲ့ table စာရင်း၊ <code>\d orders</code> နဲ့ columns၊ constraints တွေကို ကြည့်နိုင်ပါတယ်။ <code>duplicate key</code> တွေ့ရင် fixture ကို အရင်ထည့်ထားပြီးသား ဖြစ်နိုင်ပါတယ်။ နောက်အခန်းတွေအတွက် ဒီ database ကို ဆက်သုံးပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Product ရဲ့ လက်ရှိဈေး <code>450</code> ကနေ <code>550</code> ဖြစ်သွားရင် <code>A-101</code> ရဲ့ total ကို ဘယ် column နဲ့ တွက်မလဲ။ <strong>အဖြေ။</strong> <code>order_items.unit_price_minor × quantity</code> ကို သုံးလို့ <code>450 × 2 = 900</code> cents ပဲ ဖြစ်မယ်။ Product ရဲ့ လက်ရှိဈေးကိုတော့ order အသစ်တင်ချိန်မှာ သုံးပါမယ်။</p>
+<p><a href="https://www.postgresql.org/docs/18/ddl-constraints.html" target="_blank" rel="noopener noreferrer">PostgreSQL 18 constraints</a> · <a href="https://www.postgresql.org/docs/18/ddl-identity-columns.html" target="_blank" rel="noopener noreferrer">Identity columns</a> · <a href="https://www.postgresql.org/docs/18/app-psql.html" target="_blank" rel="noopener noreferrer">psql reference</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"PostgreSQL for App Developers","href":"/learn/backend/postgresql-for-app-developers/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/postgresql-for-app-developers/","backLabel":"PostgreSQL for App Developers","lesson":{"label":"Chapter 1","title":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ်","minutes":4,"lang":"mm","html":"$3","headings":[{"id":"local-lab-ကို-စမယ်","text":"Local lab ကို စမယ်","depth":2},{"id":"ဘာကို-ဘယ်-table-မှာ-ထားမလဲ","text":"ဘာကို ဘယ် table မှာ ထားမလဲ","depth":2},{"id":"fixture-data-ထည့်မယ်","text":"Fixture data ထည့်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/backend/postgresql-for-app-developers/chapter-1/"}],"lessons":[{"title":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ်","label":"Chapter 1","href":"/learn/backend/postgresql-for-app-developers/chapter-1/","kind":"md","current":true},{"title":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ်","label":"Chapter 2","href":"/learn/backend/postgresql-for-app-developers/chapter-2/","kind":"md","current":false},{"title":"၃။ Index နဲ့ EXPLAIN သုံးပြီး Order Feed ကို စစ်မယ်","label":"Chapter 3","href":"/learn/backend/postgresql-for-app-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Stock နဲ့ Order ကို Transaction တစ်ခုထဲမှာ ပြောင်းမယ်","label":"Chapter 4","href":"/learn/backend/postgresql-for-app-developers/chapter-4/","kind":"md","current":false},{"title":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ်","label":"Chapter 5","href":"/learn/backend/postgresql-for-app-developers/chapter-5/","kind":"md","current":false}],"next":{"title":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ်","label":"Chapter 2","href":"/learn/backend/postgresql-for-app-developers/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","1",{"name":"description","content":"Order Tracker မှာ A-101 · Coffee beans · Shipped လို့ မြင်ရပါတယ်။ အဲဒီ order ကို နှိပ်ရင် customer၊ item နှစ်အိတ်နဲ့ မှာခဲ့တဲ့အချိန်က ဈေးကို ပြရမယ်။ မနက်ဖြန် product ဈေးတက်သွားရ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"Order Tracker မှာ A-101 · Coffee beans · Shipped လို့ မြင်ရပါတယ်။ အဲဒီ order ကို နှိပ်ရင် customer၊ item နှစ်အိတ်နဲ့ မှာခဲ့တဲ့အချိန်က ဈေးကို ပြရမယ်။ မနက်ဖြန် product ဈေးတက်သွားရ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order Tracker မှာ A-101 · Coffee beans · Shipped လို့ မြင်ရပါတယ်။ အဲဒီ order ကို နှိပ်ရင် customer၊ item နှစ်အိတ်နဲ့ မှာခဲ့တဲ့အချိန်က ဈေးကို ပြရမယ်။ မနက်ဖြန် product ဈေးတက်သွားရ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

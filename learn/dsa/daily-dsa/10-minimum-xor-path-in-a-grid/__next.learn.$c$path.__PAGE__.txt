@@ -1,0 +1,92 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T14b2,<p>LeetCode daily, 28 Oct 2026. Medium. Problem: <a href="https://leetcode.com/problems/minimum-xor-path-in-a-grid/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="the-trap">The trap</h2>
+<p>Normal "min path sum" DP keeps <strong>one best number</strong> per cell. That fails here.</p>
+<p>Why: XOR is not like <code>+</code>. A big value now can become small later.
+Example: path A has XOR <code>1</code>, path B has XOR <code>6</code>. Next cell is <code>6</code>.</p>
+<ul>
+<li>A: <code>1 ^ 6 = 7</code></li>
+<li>B: <code>6 ^ 6 = 0</code> ← the "worse" path wins!</li>
+</ul>
+<p>So you can't throw away the "worse" value early.</p>
+<h2 id="hints">Hints</h2>
+<ol>
+<li>Look at the limits: every value is <code>&#x3C;= 1023</code>. So any XOR is also in <code>0..1023</code>. Only <strong>1024</strong> possible results.</li>
+<li>The grid is small: <code>m * n &#x3C;= 1000</code>.</li>
+<li>Instead of one best number, keep <strong>every XOR value you can reach</strong> at each cell.</li>
+</ol>
+<h2 id="first-try-plain-dfs-tle">First try: plain DFS → TLE</h2>
+<p>DFS over every path is correct, but the number of paths explodes.
+A 30×33 grid has about <strong>10^17</strong> paths.</p>
+<h2 id="the-fix-remember-row-col-xor">The fix: remember (row, col, xor)</h2>
+<p>Two different paths can reach the <strong>same cell with the same XOR</strong>. From there, the future is identical. So explore it only once.</p>
+<p><code>seen[r][c][x] = true</code> the first time. Skip it after that.</p>
+<p>States: <code>m * n * 1024 &#x3C;= ~1 million</code>. Fast.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>If a DFS gets TLE, ask: <strong>what fully describes my state?</strong> Here it is <code>(r, c, xor)</code>. Memo on that.</li>
+<li>Small value range (<code>&#x3C;= 1023</code>) is a hint: the value itself can be part of the state.</li>
+<li>Greedy "keep one best per cell" fails for XOR, because XOR can cancel bits later.</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 3882: Minimum XOR Path in a Grid</span>
+<span class="hljs-comment">// DFS + a "seen" table, so each (row, col, xor) state is visited once.</span>
+<span class="hljs-comment">// States: m * n * 1024 &#x3C;= ~1M. Time O(m * n * 1024).</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">var</span> rows = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">var</span> cols = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">var</span> best = <span class="hljs-built_in">Int</span>.MAX_VALUE
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> seen: Array&#x3C;Array&#x3C;BooleanArray>>
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">dfs</span><span class="hljs-params">(grid: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>, r: <span class="hljs-type">Int</span>, c: <span class="hljs-type">Int</span>, result: <span class="hljs-type">Int</span>)</span></span> {
+        <span class="hljs-keyword">if</span> (r >= rows || c >= cols) <span class="hljs-keyword">return</span>
+        <span class="hljs-keyword">if</span> (seen[r][c][result]) <span class="hljs-keyword">return</span>   <span class="hljs-comment">// same cell, same XOR: already done</span>
+        seen[r][c][result] = <span class="hljs-literal">true</span>
+
+        <span class="hljs-keyword">if</span> (r == rows - <span class="hljs-number">1</span> &#x26;&#x26; c == cols - <span class="hljs-number">1</span>) {
+            best = minOf(best, result)
+            <span class="hljs-keyword">return</span>
+        }
+        <span class="hljs-keyword">if</span> (r + <span class="hljs-number">1</span> &#x3C; rows) dfs(grid, r + <span class="hljs-number">1</span>, c, result xor grid[r + <span class="hljs-number">1</span>][c])
+        <span class="hljs-keyword">if</span> (c + <span class="hljs-number">1</span> &#x3C; cols) dfs(grid, r, c + <span class="hljs-number">1</span>, result xor grid[r][c + <span class="hljs-number">1</span>])
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">minCost</span><span class="hljs-params">(grid: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>)</span></span>: <span class="hljs-built_in">Int</span> {
+        rows = grid.size
+        cols = grid[<span class="hljs-number">0</span>].size
+        seen = Array(rows) { Array(cols) { BooleanArray(<span class="hljs-number">1024</span>) } }
+        dfs(grid, <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, grid[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>])
+        <span class="hljs-keyword">return</span> best
+    }
+}
+</code></pre></div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 10","title":"LC 3882: Minimum XOR Path in a Grid","minutes":1,"lang":"en","html":"$3","headings":[{"id":"the-trap","text":"The trap","depth":2},{"id":"hints","text":"Hints","depth":2},{"id":"first-try-plain-dfs-tle","text":"First try: plain DFS → TLE","depth":2},{"id":"the-fix-remember-row-col-xor","text":"The fix: remember (row, col, xor)","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":true},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},"next":{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LC 3882: Minimum XOR Path in a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 28 Oct 2026. Medium. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/"}],["$","meta","3",{"property":"og:title","content":"LC 3882: Minimum XOR Path in a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 28 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 3882: Minimum XOR Path in a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 28 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

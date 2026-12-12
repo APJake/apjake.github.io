@@ -1,0 +1,226 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","dsa","daily-dsa","09-dfs-bfs-grid",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/daily-dsa/09-dfs-bfs-grid","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"DFS and BFS on a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"The practice problem is Count Islands With Total Value Divisible by K (LC 3619). It uses DFS (Depth-First Search). BFS (Breadth-First Search) works too. Both are ways to visit e…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/09-dfs-bfs-grid/"}],["$","meta","3",{"property":"og:title","content":"DFS and BFS on a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"The practice problem is Count Islands With Total Value Divisible by K (LC 3619). It uses DFS (Depth-First Search). BFS (Breadth-First Search) works too. Both are ways to visit e…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/09-dfs-bfs-grid/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"DFS and BFS on a Grid · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"The practice problem is Count Islands With Total Value Divisible by K (LC 3619). It uses DFS (Depth-First Search). BFS (Breadth-First Search) works too. Both are ways to visit e…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:T2b66,<p>The practice problem is <strong>Count Islands With Total Value Divisible by K</strong> (LC 3619). It uses <strong>DFS</strong> (Depth-First Search). BFS (Breadth-First Search) works too. Both are ways to visit every cell that is connected to a start cell. Learn DFS first.</p>
+<h2 id="1-what-is-an-island">1. What is an island?</h2>
+<p>Read the grid like a map. A number <code>> 0</code> is <strong>land</strong>. <code>0</code> is <strong>water</strong>.</p>
+<p>An island is land cells that touch <strong>up, down, left, or right</strong>. Diagonal does not count.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code> ✗  ↑  ✗
+ ← you →
+ ✗  ↓  ✗
+</code></pre></div>
+<p>Here is Example 1 from the problem, with <code>k = 5</code>:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>0 2 1 0 0
+0 5 0 0 5
+0 0 1 0 0
+0 1 4 7 0
+0 2 0 0 8
+</code></pre></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Island</th>
+<th>Sum</th>
+<th>Divisible by 5?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Top left: 2, 1, 5</td>
+<td>8</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Top right: 5</td>
+<td>5</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Middle: 1, 1, 4, 7, 2</td>
+<td>15</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Bottom right: 8</td>
+<td>8</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Answer = 2.</strong></p>
+<h2 id="2-the-idea-flood-fill">2. The idea: flood fill</h2>
+<p>Think of pouring paint on one land cell. The paint spreads to every land cell it touches, then to their neighbors, and so on. It stops at water.</p>
+<ol>
+<li>Scan every cell, row by row.</li>
+<li>Find land you have <strong>not</strong> visited? That's a <strong>new island</strong>.</li>
+<li>Spread from it. Visit every connected land cell. Mark each one visited.</li>
+<li>When spreading stops, the island is done. Keep scanning.</li>
+</ol>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Each cell is visited once.</strong> So the whole thing is O(m × n). That's as fast as it gets, because you must at least look at every cell.</p>
+</div>
+<p>DFS and BFS are just two ways to do step 3. DFS runs down one path first. BFS goes out in rings, closest cells first.</p>
+<h2 id="3-dfs-vs-bfs">3. DFS vs BFS</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>DFS</th>
+<th>BFS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Idea</td>
+<td>Go deep, then come back</td>
+<td>Go out ring by ring</td>
+</tr>
+<tr>
+<td>Tool</td>
+<td>Stack (or recursion)</td>
+<td>Queue</td>
+</tr>
+<tr>
+<td>Take next from</td>
+<td>The newest item</td>
+<td>The oldest item</td>
+</tr>
+<tr>
+<td>Use for</td>
+<td>Visit, count, sum</td>
+<td><strong>Shortest steps</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Here we only need the sum. The order doesn't matter, so either one works.</p>
+<h2 id="4-the-grid-template">4. The grid template</h2>
+<p>Memorize this. You will use it in almost every grid problem.</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">val</span> dirs = arrayOf(intArrayOf(<span class="hljs-number">1</span>,<span class="hljs-number">0</span>), intArrayOf(-<span class="hljs-number">1</span>,<span class="hljs-number">0</span>), intArrayOf(<span class="hljs-number">0</span>,<span class="hljs-number">1</span>), intArrayOf(<span class="hljs-number">0</span>,-<span class="hljs-number">1</span>))
+
+<span class="hljs-keyword">for</span> (d <span class="hljs-keyword">in</span> dirs) {
+    <span class="hljs-keyword">val</span> nr = r + d[<span class="hljs-number">0</span>]; <span class="hljs-keyword">val</span> nc = c + d[<span class="hljs-number">1</span>]
+    <span class="hljs-keyword">if</span> (nr !<span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until m || nc !<span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) <span class="hljs-keyword">continue</span>  <span class="hljs-comment">// outside the grid</span>
+    <span class="hljs-keyword">if</span> (grid[nr][nc] == <span class="hljs-number">0</span>) <span class="hljs-keyword">continue</span>                     <span class="hljs-comment">// water, or already visited</span>
+    <span class="hljs-comment">// visit (nr, nc)</span>
+}
+</code></pre></div>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Set <code>grid[r][c] = 0</code> when you visit. Now it looks like water, so you never visit it again. No extra <code>visited</code> array needed.</p>
+</div>
+<h2 id="5-full-solution-in-kotlin">5. Full solution in Kotlin</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">countIslands</span><span class="hljs-params">(grid: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>, k: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">val</span> m = grid.size; <span class="hljs-keyword">val</span> n = grid[<span class="hljs-number">0</span>].size
+        <span class="hljs-keyword">val</span> dirs = arrayOf(intArrayOf(<span class="hljs-number">1</span>,<span class="hljs-number">0</span>), intArrayOf(-<span class="hljs-number">1</span>,<span class="hljs-number">0</span>), intArrayOf(<span class="hljs-number">0</span>,<span class="hljs-number">1</span>), intArrayOf(<span class="hljs-number">0</span>,-<span class="hljs-number">1</span>))
+        <span class="hljs-keyword">var</span> count = <span class="hljs-number">0</span>
+        <span class="hljs-keyword">val</span> stack = ArrayDeque&#x3C;<span class="hljs-built_in">Int</span>>()
+
+        <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until m) <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) {
+            <span class="hljs-keyword">if</span> (grid[i][j] == <span class="hljs-number">0</span>) <span class="hljs-keyword">continue</span>
+            <span class="hljs-keyword">var</span> sum = <span class="hljs-number">0L</span>                                <span class="hljs-comment">// new island</span>
+            sum += grid[i][j]; grid[i][j] = <span class="hljs-number">0</span>           <span class="hljs-comment">// visit start</span>
+            stack.addLast(i * n + j)                    <span class="hljs-comment">// (r, c) packed as one Int</span>
+            <span class="hljs-keyword">while</span> (stack.isNotEmpty()) {
+                <span class="hljs-keyword">val</span> cur = stack.removeLast()            <span class="hljs-comment">// removeFirst() = BFS</span>
+                <span class="hljs-keyword">val</span> r = cur / n; <span class="hljs-keyword">val</span> c = cur % n
+                <span class="hljs-keyword">for</span> (d <span class="hljs-keyword">in</span> dirs) {
+                    <span class="hljs-keyword">val</span> nr = r + d[<span class="hljs-number">0</span>]; <span class="hljs-keyword">val</span> nc = c + d[<span class="hljs-number">1</span>]
+                    <span class="hljs-keyword">if</span> (nr !<span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until m || nc !<span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n || grid[nr][nc] == <span class="hljs-number">0</span>) <span class="hljs-keyword">continue</span>
+                    sum += grid[nr][nc]; grid[nr][nc] = <span class="hljs-number">0</span>
+                    stack.addLast(nr * n + nc)
+                }
+            }
+            <span class="hljs-keyword">if</span> (sum % k == <span class="hljs-number">0L</span>) count++
+        }
+        <span class="hljs-keyword">return</span> count
+    }
+}
+</code></pre></div>
+<p>Change <code>removeLast()</code> to <code>removeFirst()</code> and it's BFS. Same answer.</p>
+<h2 id="6-three-traps">6. Three traps</h2>
+<div class="callout callout-warning" role="note"><p class="callout-title">warning</p>
+<p><strong>1. Int overflow.</strong> Up to 100,000 cells × 1,000,000 = 10¹¹. That's too big for <code>Int</code>. Use <code>Long</code>.</p>
+<p><strong>2. Stack overflow.</strong> Recursive DFS on a long snake-shaped island of 100,000 cells can crash the JVM. Your own stack (like above) is safe.</p>
+<p><strong>3. Mark when you push, not when you pop.</strong> If you wait, the same cell can be pushed twice by two neighbors. Then it's added to the sum twice.</p>
+</div>
+<h2 id="7-dry-run-example-2-k-3">7. Dry run (Example 2, k = 3)</h2>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>3 0 3 0
+0 3 0 3
+3 0 3 0
+</code></pre></div>
+<p>No two 3s touch up/down/left/right (only diagonal). So there are 6 islands, each sum = 3. All divisible by 3. Answer = <strong>6</strong>.</p>
+<h2 id="8-practice-problem">8. Practice problem</h2>
+<p><strong><a href="https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/" target="_blank" rel="noopener noreferrer">Count Islands With Total Value Divisible by K</a></strong> (LC 3619, Medium).</p>
+<p><strong>Your challenge:</strong> close this page and write it from memory. Start with the template from part 4.</p>
+<p><strong>Hint:</strong> outer loop: scan cells. Inner loop: spread with a stack, adding to <code>sum</code>. After the inner loop ends, check <code>sum % k</code>.</p>
+<h2 id="9-same-template-more-practice">9. Same template, more practice</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-islands/">Number of Islands</a> (LC 200)</td>
+<td>Just count islands. Do this first.</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/max-area-of-island/">Max Area of Island</a> (LC 695)</td>
+<td>Count cells, keep the biggest.</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/number-of-closed-islands/">Number of Closed Islands</a> (LC 1254)</td>
+<td>An island fails if it touches the border.</td>
+</tr>
+<tr>
+<td><a href="https://leetcode.com/problems/rotting-oranges/">Rotting Oranges</a> (LC 994)</td>
+<td>Needs <strong>BFS</strong>: each ring = one minute.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Remember: connected cells in a grid means flood fill. Scan, find new land, spread, mark visited when you push. Stack = DFS, queue = BFS.</p>
+</div>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 9","title":"DFS and BFS on a Grid","minutes":3,"lang":"en","html":"$25","headings":[{"id":"1-what-is-an-island","text":"1. What is an island?","depth":2},{"id":"2-the-idea-flood-fill","text":"2. The idea: flood fill","depth":2},{"id":"3-dfs-vs-bfs","text":"3. DFS vs BFS","depth":2},{"id":"4-the-grid-template","text":"4. The grid template","depth":2},{"id":"5-full-solution-in-kotlin","text":"5. Full solution in Kotlin","depth":2},{"id":"6-three-traps","text":"6. Three traps","depth":2},{"id":"7-dry-run-example-2-k-3","text":"7. Dry run (Example 2, k = 3)","depth":2},{"id":"8-practice-problem","text":"8. Practice problem","depth":2},{"id":"9-same-template-more-practice","text":"9. Same template, more practice","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":true},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},"next":{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false}}]}]

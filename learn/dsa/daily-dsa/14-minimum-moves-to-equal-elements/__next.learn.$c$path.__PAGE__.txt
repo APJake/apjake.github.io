@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:Te45,<p>LeetCode daily, 1 Nov 2026. Medium. Problem: <a href="https://leetcode.com/problems/minimum-moves-to-equal-array-elements/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="hints-try-before-reading-on">Hints (try before reading on)</h2>
+<ol>
+<li>Adding 1 to <code>n - 1</code> elements feels hard to track. Look at it another way.</li>
+<li>Only the <strong>gaps</strong> between numbers matter. What does one move do to the gaps?</li>
+<li>Adding 1 to everyone except one is the same as <strong>taking 1 away from that one</strong>.</li>
+</ol>
+<h2 id="1-the-key-idea-flip-the-move">1. The key idea: flip the move</h2>
+<p>"Add 1 to all but one" changes the differences exactly like "subtract 1 from one element".
+So the question becomes: <strong>how many single -1 steps make all numbers equal?</strong></p>
+<p>Lowering is the only step, so everyone must go down to the <strong>minimum</strong>.
+Each element needs <code>nums[i] - min</code> steps.</p>
+<p><strong>Answer = sum(nums) - min × n</strong></p>
+<h2 id="2-example">2. Example</h2>
+<p><code>nums = [1, 2, 3]</code>, min = 1.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Steps down to 1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>3</strong> ✅</td>
+</tr>
+</tbody>
+</table></div>
+<p>Check: sum = 6, min × n = 3, 6 - 3 = 3.</p>
+<h2 id="3-cost">3. Cost</h2>
+<p>One pass. Time O(n), space O(1).
+Use <code>Long</code> for the sum: values up to 1e9 and n up to 1e5 overflow <code>Int</code>.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li><strong>When a move touches "everything but one", flip it to "only that one, the other way".</strong> Relative gaps are what matter.</li>
+<li>Follow-up: LC 462 (Moves to Equal Array Elements II) allows +1 or -1 on one element. There the target is the <strong>median</strong>, not the min.</li>
+<li>Don't simulate. Look for a math formula when the answer only depends on gaps.</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 453. Minimum Moves to Equal Array Elements (Medium)</span>
+<span class="hljs-comment">// Idea:</span>
+<span class="hljs-comment">//   - "Add 1 to n-1 elements" = "subtract 1 from one element" (same gaps).</span>
+<span class="hljs-comment">//   - So bring every element down to the min.</span>
+<span class="hljs-comment">//   - Answer = sum(nums) - min * n.</span>
+<span class="hljs-comment">//</span>
+<span class="hljs-comment">// Time: O(n). Space: O(1).</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">minMoves</span><span class="hljs-params">(nums: <span class="hljs-type">IntArray</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">var</span> sum = <span class="hljs-number">0L</span>
+        <span class="hljs-keyword">var</span> min = <span class="hljs-built_in">Int</span>.MAX_VALUE
+        <span class="hljs-keyword">for</span> (x <span class="hljs-keyword">in</span> nums) {
+            sum += x
+            <span class="hljs-keyword">if</span> (x &#x3C; min) min = x
+        }
+        <span class="hljs-keyword">return</span> (sum - min.toLong() * nums.size).toInt()
+    }
+}
+</code></pre></div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 14","title":"LC 453: Minimum Moves to Equal Array Elements","minutes":1,"lang":"en","html":"$3","headings":[{"id":"hints-try-before-reading-on","text":"Hints (try before reading on)","depth":2},{"id":"1-the-key-idea-flip-the-move","text":"1. The key idea: flip the move","depth":2},{"id":"2-example","text":"2. Example","depth":2},{"id":"3-cost","text":"3. Cost","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":true},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},"next":{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LC 453: Minimum Moves to Equal Array Elements · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 1 Nov 2026. Medium. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/"}],["$","meta","3",{"property":"og:title","content":"LC 453: Minimum Moves to Equal Array Elements · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 1 Nov 2026. Medium. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 453: Minimum Moves to Equal Array Elements · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 1 Nov 2026. Medium. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

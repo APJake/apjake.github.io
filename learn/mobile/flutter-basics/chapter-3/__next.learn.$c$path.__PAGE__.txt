@@ -1,0 +1,138 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T237a,<p>User က <code>Delivered only</code> ကို နှိပ်ရင် <code>Coffee beans</code> ပျောက်ပြီး <code>Paper filters</code> ပဲ ကျန်ရမယ်။ Filter ကို ပြန်ပိတ်ရင် order နှစ်ခုလုံး ပြန်ပေါ်မယ်။ ဘယ် filter ရွေးထားလဲဆိုတဲ့ လက်ရှိအခြေအနေကို <strong>state</strong> လို့ ခေါ်ပါတယ်။ ဒီဥပမာမှာ <code>_showDeliveredOnly</code> ဆိုတဲ့ <code>bool</code> တစ်ခုပဲ လိုပါတယ်။ Order list က filter ပေါ်မူတည်ပြီး ကြည့်ချိန်မှာ တွက်ယူတဲ့ <strong>derived data</strong> ပါ။</p>
+<figure><img src="/learn-assets/mobile/flutter-basics/state-and-filter.png" alt="User က filter နှိပ်ရင် setState က bool ကို ပြောင်းတယ်။ နောက် build မှာ filtered list ကို တွက်ပြီး row တွေကို ပြတယ်။" loading="lazy" decoding="async"><figcaption>User က filter နှိပ်ရင် setState က bool ကို ပြောင်းတယ်။ နောက် build မှာ filtered list ကို တွက်ပြီး row တွေကို ပြတယ်။</figcaption></figure>
+<h2 id="ပြောင်းလဲမယ့်-screen-state-ကို-တစ်နေရာတည်းမှာ-ထားမယ်">ပြောင်းလဲမယ့် screen state ကို တစ်နေရာတည်းမှာ ထားမယ်</h2>
+<p><code>StatelessWidget</code> က parent ပေးတဲ့ data နဲ့ widget context အပေါ်မူတည်ပြီး UI ဖော်ပြတယ်။ ကိုယ်ပိုင် data ပြောင်းလဲမှုကို မှတ်ထားရမယ့် screen အတွက် <code>StatefulWidget</code> နဲ့ <code>State</code> သုံးနိုင်တယ်။ Widget object က screen configuration ဖြစ်ပြီး <code>_OrderListScreenState</code> က screen ဖွင့်ထားသရွေ့ <code>_showDeliveredOnly</code> ကို မှတ်ထားပါတယ်။ <code>setState()</code> ထဲမှာ value ပြောင်းလိုက်ရင် Flutter က ဒီ State ရဲ့ <code>build()</code> ကို ပြန်ခေါ်ဖို့ စီစဉ်ပေးတယ်။</p>
+<p>ပထမ <code>lib/order_rows.dart</code> ကို ဖန်တီးပါ။ ဒီ widget က ရလာတဲ့ <code>orders</code> တွေကို ပြပေးပြီး ဘယ် order နှိပ်လဲဆိုတာ parent ကို ပြန်ပြောပါမယ်။ <strong>Callback</strong> ဆိုတာ အဖြစ်အပျက်တစ်ခု ဖြစ်တဲ့အခါ ခေါ်ဖို့ ပေးထားတဲ့ function ပါ။ ဒီမှာ <code>onOpen(order)</code> က အဲဒီ callback ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+import 'order.dart';
+
+class OrderRows extends StatelessWidget {
+  const OrderRows({super.key, required this.orders, required this.onOpen});
+
+  final List&#x3C;Order> orders;
+  final ValueChanged&#x3C;Order> onOpen;
+
+  @override
+  Widget build(BuildContext context) {
+    if (orders.isEmpty) {
+      return const Center(child: Text('No orders to show.'));
+    }
+    return ListView.builder(
+      itemCount: orders.length,
+      itemBuilder: (context, index) {
+        final order = orders[index];
+        return ListTile(
+          title: Text(order.title),
+          subtitle: Text('${order.id} · ${order.status}'),
+          onTap: () => onOpen(order),
+        );
+      },
+    );
+  }
+}
+</code></pre></div>
+<h2 id="ရွေးလိုက်တဲ့-order-ကို-details-မှာ-ပြမယ်">ရွေးလိုက်တဲ့ order ကို Details မှာ ပြမယ်</h2>
+<p><code>lib/order_details_screen.dart</code> ကို ဖန်တီးပါ။ Constructor က <code>Order</code> ကို လက်ခံထားလို့ user နှိပ်တဲ့ item ကို ဒီ screen မှာ တန်းပြနိုင်တယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+import 'order.dart';
+
+class OrderDetailsScreen extends StatelessWidget {
+  const OrderDetailsScreen({super.key, required this.order});
+
+  final Order order;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: Text('Order ${order.id}')),
+      body: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [Text(order.title), Text('Status: ${order.status}')],
+        ),
+      ),
+    );
+  }
+}
+</code></pre></div>
+<p>ပြီးရင် <code>lib/order_list_screen.dart</code> ကို အစားထိုးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+import 'order.dart';
+import 'order_details_screen.dart';
+import 'order_rows.dart';
+
+class OrderListScreen extends StatefulWidget {
+  const OrderListScreen({super.key});
+
+  @override
+  State&#x3C;OrderListScreen> createState() => _OrderListScreenState();
+}
+
+class _OrderListScreenState extends State&#x3C;OrderListScreen> {
+  bool _showDeliveredOnly = false;
+  final List&#x3C;Order> _orders = [...sampleOrders];
+
+  void _openOrder(Order order) {
+    Navigator.of(context).push&#x3C;void>(
+      MaterialPageRoute&#x3C;void>(builder: (_) => OrderDetailsScreen(order: order)),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final visibleOrders = _showDeliveredOnly
+        ? _orders.where((order) => order.status == 'Delivered').toList()
+        : _orders;
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Orders')),
+      body: Column(
+        children: [
+          FilterChip(
+            label: const Text('Delivered only'),
+            selected: _showDeliveredOnly,
+            onSelected: (value) => setState(() => _showDeliveredOnly = value),
+          ),
+          Expanded(child: OrderRows(orders: visibleOrders, onOpen: _openOrder)),
+        ],
+      ),
+    );
+  }
+}
+</code></pre></div>
+<p><strong><code>Navigator.push()</code></strong> က screen အသစ်ကို route stack ထိပ်မှာ တင်ပါတယ်။ Stack ဆိုတာ နောက်ဆုံးတင်ထားတဲ့ screen ကို အရင်ပြန်ဖယ်တဲ့ အစီအစဉ်ပါ။ Back နှိပ်ရင် Details ပိတ်ပြီး အရင် screen ကို ပြန်မြင်ရပါတယ်။ Order List ရဲ့ State မပျက်သေးတဲ့အတွက် filter က ရွေးထားသလိုပဲ ရှိနေမယ်။ အောက်က <code>Expanded</code> က <code>Column</code> ထဲမှာ filter နေရာပေးပြီး ကျန်တဲ့အမြင့်ကို scrollable list ဆီ ပေးပါတယ်။ <code>Vertical viewport was given unbounded height</code> ဆို ဒီအပိုင်းကို စစ်ပါ။</p>
+<p><strong>မျှော်လင့်ရမယ့် ရလဒ်။</strong> <code>Delivered only</code> နှိပ်ပြီး <code>Paper filters</code> ဖွင့်ပါ။ Details မှာ <code>Order A-102</code> နဲ့ <code>Status: Delivered</code> မြင်ရမယ်။ Back ပြန်လာရင် filter ဆက်ရွေးထားရမယ်။</p>
+<p><strong>စမ်းကြည့်ပါ။</strong> <code>_orders</code> ကို filter လုပ်တဲ့အခါ <code>.where(...)</code> က မူလ list ထဲက item ကို ဖျက်သလား။ အဖြေက condition ကိုက်တဲ့ items တွေကို ရွေးပေးတာပါ။ <code>.toList()</code> က ရွေးထားတာတွေကို list အသစ်အဖြစ် ထုတ်ပေးလို့ filter ပိတ်တဲ့အခါ မူလစာရင်းကို ပြန်သုံးနိုင်ပါတယ်။</p>
+<p><a href="https://docs.flutter.dev/ui/interactivity" target="_blank" rel="noopener noreferrer">Flutter stateful widgets</a> · <a href="https://docs.flutter.dev/cookbook/navigation/navigation-basics" target="_blank" rel="noopener noreferrer">Navigation basics</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","href":"/learn/mobile/flutter-basics/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-basics/","backLabel":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","lesson":{"label":"Chapter 3","title":"State၊ Filter နဲ့ Screen Navigation","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"ပြောင်းလဲမယ့်-screen-state-ကို-တစ်နေရာတည်းမှာ-ထားမယ်","text":"ပြောင်းလဲမယ့် screen state ကို တစ်နေရာတည်းမှာ ထားမယ်","depth":2},{"id":"ရွေးလိုက်တဲ့-order-ကို-details-မှာ-ပြမယ်","text":"ရွေးလိုက်တဲ့ order ကို Details မှာ ပြမယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-basics/chapter-3/"}],"lessons":[{"title":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App","label":"Chapter 1","href":"/learn/mobile/flutter-basics/chapter-1/","kind":"md","current":false},{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false},{"title":"State၊ Filter နဲ့ Screen Navigation","label":"Chapter 3","href":"/learn/mobile/flutter-basics/chapter-3/","kind":"md","current":true},{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":false},{"title":"HTTP API၊ Loading၊ Error နဲ့ Retry","label":"Chapter 5","href":"/learn/mobile/flutter-basics/chapter-5/","kind":"md","current":false},{"title":"Widget Tests နဲ့ Order Tracker ကို အစအဆုံး စစ်မယ်","label":"Chapter 6","href":"/learn/mobile/flutter-basics/chapter-6/","kind":"md","current":false}],"prev":{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false},"next":{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"State၊ Filter နဲ့ Screen Navigation · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","1",{"name":"description","content":"User က Delivered only ကို နှိပ်ရင် Coffee beans ပျောက်ပြီး Paper filters ပဲ ကျန်ရမယ်။ Filter ကို ပြန်ပိတ်ရင် order နှစ်ခုလုံး ပြန်ပေါ်မယ်။ ဘယ် filter ရွေးထားလဲဆိုတဲ့ လက်ရှိအခြေအ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-3/"}],["$","meta","3",{"property":"og:title","content":"State၊ Filter နဲ့ Screen Navigation · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","4",{"property":"og:description","content":"User က Delivered only ကို နှိပ်ရင် Coffee beans ပျောက်ပြီး Paper filters ပဲ ကျန်ရမယ်။ Filter ကို ပြန်ပိတ်ရင် order နှစ်ခုလုံး ပြန်ပေါ်မယ်။ ဘယ် filter ရွေးထားလဲဆိုတဲ့ လက်ရှိအခြေအ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-3/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"State၊ Filter နဲ့ Screen Navigation · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","14",{"name":"twitter:description","content":"User က Delivered only ကို နှိပ်ရင် Coffee beans ပျောက်ပြီး Paper filters ပဲ ကျန်ရမယ်။ Filter ကို ပြန်ပိတ်ရင် order နှစ်ခုလုံး ပြန်ပေါ်မယ်။ ဘယ် filter ရွေးထားလဲဆိုတဲ့ လက်ရှိအခြေအ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

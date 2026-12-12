@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","devops","docker-and-docker-compose","chapter-2",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","devops/docker-and-docker-compose/chapter-2","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T2ef0,<p>အရင် PostgreSQL guide မှာ <code>public_id</code> ကို JSON <code>id</code> အဖြစ် ပြောင်းခဲ့တယ်။ ဒီအခန်းမှာ <code>/orders</code> endpoint ထည့်ပြီး <code>A-101</code> နဲ့ <code>A-102</code> ကို Flutter model ရဲ့ <code>id</code>၊ <code>title</code>၊ <code>status</code> shape အတိုင်း HTTP ကနေ ပြန်ပေးပါမယ်။ <code>GET /health</code> က DB နဲ့ <code>orders</code> table ကို ဖတ်လို့ရမရ စစ်ပေးမယ်။ အောက်က file တွေကို အခန်း ၁ က <code>order-tracker-compose/</code> project root မှာ နာမည်တိတိကျကျနဲ့ သိမ်းပါ။</p>
+<h2 id="requirementstxt-နဲ့-apppy"><code>requirements.txt</code> နဲ့ <code>app.py</code></h2>
+<p><code>requirements.txt</code> မှာ Python dependency ထည့်ပါ။ <strong>Driver</strong> ဆိုတာ API code ကို PostgreSQL protocol နဲ့ ဆက်ပေးတဲ့ library ပါ။ <code>psycopg[binary]</code> သုံးရင် lab image ထဲမှာ library compile မလုပ်ဘဲ ထည့်နိုင်တဲ့ package variant ရွေးခိုင်းတာပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">psycopg[binary]==3.3.10
+</code></pre></div>
+<p><code>app.py</code> ကို အောက်ပါအတိုင်း သိမ်းပါ။ <code>DB_HOST</code> စတဲ့ runtime settings တွေကို နောက်အခန်းက Compose က ထည့်ပေးမယ်။ Demo fixture တစ်ယောက်ပဲ ဖတ်အောင် email ကို code ထဲ သတ်မှတ်ထားပြီး SQL driver မှာ bind parameter ဖြင့် ပေးထားပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>python</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-python"><span class="hljs-keyword">import</span> json
+<span class="hljs-keyword">import</span> os
+<span class="hljs-keyword">from</span> http.server <span class="hljs-keyword">import</span> BaseHTTPRequestHandler, ThreadingHTTPServer
+<span class="hljs-keyword">from</span> urllib.parse <span class="hljs-keyword">import</span> urlsplit
+
+<span class="hljs-keyword">import</span> psycopg
+<span class="hljs-keyword">from</span> psycopg.rows <span class="hljs-keyword">import</span> dict_row
+
+ORDER_FEED = <span class="hljs-string">"""
+    SELECT o.public_id AS id, o.title, o.status
+    FROM orders AS o JOIN customers AS c ON c.id = o.customer_id
+    WHERE c.email = %s
+    ORDER BY o.created_at DESC, o.id DESC
+"""</span>
+
+
+<span class="hljs-keyword">def</span> <span class="hljs-title function_">database</span>():
+    <span class="hljs-keyword">return</span> psycopg.connect(
+        host=os.environ[<span class="hljs-string">"DB_HOST"</span>],
+        port=os.environ[<span class="hljs-string">"DB_PORT"</span>],
+        dbname=os.environ[<span class="hljs-string">"DB_NAME"</span>],
+        user=os.environ[<span class="hljs-string">"DB_USER"</span>],
+        password=os.environ[<span class="hljs-string">"DB_PASSWORD"</span>],
+        connect_timeout=<span class="hljs-number">3</span>,
+        row_factory=dict_row,
+    )
+
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Handler</span>(<span class="hljs-title class_ inherited__">BaseHTTPRequestHandler</span>):
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">reply</span>(<span class="hljs-params">self, status, payload</span>):
+        body = json.dumps(payload).encode(<span class="hljs-string">"utf-8"</span>)
+        <span class="hljs-variable language_">self</span>.send_response(status)
+        <span class="hljs-variable language_">self</span>.send_header(<span class="hljs-string">"Content-Type"</span>, <span class="hljs-string">"application/json; charset=utf-8"</span>)
+        <span class="hljs-variable language_">self</span>.send_header(<span class="hljs-string">"Content-Length"</span>, <span class="hljs-built_in">str</span>(<span class="hljs-built_in">len</span>(body)))
+        <span class="hljs-variable language_">self</span>.end_headers()
+        <span class="hljs-variable language_">self</span>.wfile.write(body)
+
+    <span class="hljs-keyword">def</span> <span class="hljs-title function_">do_GET</span>(<span class="hljs-params">self</span>):
+        path = urlsplit(<span class="hljs-variable language_">self</span>.path).path
+        <span class="hljs-keyword">if</span> path <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> {<span class="hljs-string">"/health"</span>, <span class="hljs-string">"/orders"</span>}:
+            <span class="hljs-variable language_">self</span>.reply(<span class="hljs-number">404</span>, {<span class="hljs-string">"error"</span>: <span class="hljs-string">"not found"</span>})
+            <span class="hljs-keyword">return</span>
+
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">with</span> database() <span class="hljs-keyword">as</span> conn:
+                <span class="hljs-keyword">if</span> path == <span class="hljs-string">"/health"</span>:
+                    conn.execute(<span class="hljs-string">"SELECT 1 FROM orders LIMIT 0"</span>)
+                    payload = {<span class="hljs-string">"ok"</span>: <span class="hljs-literal">True</span>}
+                <span class="hljs-keyword">else</span>:
+                    payload = conn.execute(
+                        ORDER_FEED, (<span class="hljs-string">"mina@example.test"</span>,)
+                    ).fetchall()
+        <span class="hljs-keyword">except</span> psycopg.Error <span class="hljs-keyword">as</span> error:
+            <span class="hljs-variable language_">self</span>.log_error(<span class="hljs-string">"database request failed (%s)"</span>, <span class="hljs-built_in">type</span>(error).__name__)
+            <span class="hljs-variable language_">self</span>.reply(<span class="hljs-number">503</span>, {<span class="hljs-string">"error"</span>: <span class="hljs-string">"database unavailable"</span>})
+            <span class="hljs-keyword">return</span>
+
+        <span class="hljs-variable language_">self</span>.reply(<span class="hljs-number">200</span>, payload)
+
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">"__main__"</span>:
+    <span class="hljs-keyword">with</span> ThreadingHTTPServer((<span class="hljs-string">"0.0.0.0"</span>, <span class="hljs-number">8080</span>), Handler) <span class="hljs-keyword">as</span> server:
+        server.serve_forever()
+</code></pre></div>
+<p><code>dict_row</code> ကြောင့် SQL result က column နာမည်ပါ dictionary list ဖြစ်ပြီး JSON array ပြန်ပေးလို့ရပါတယ်။ <code>connect_timeout=3</code> က database ကို ချိတ်ဖို့ စောင့်ချိန် သတ်မှတ်တာပါ။ SQL statement run ချိန်အတွက် production မှာ သီးသန့် deadline စဉ်းစားရမယ်။ <code>with</code> block က request ပြီးချိန် connection ကို ပိတ်ပေးတယ်။ <code>Content-Length</code> ကို encoded bytes နဲ့တွက်ပါတယ်။ ဒီ API က fixture read အတွက် lab server ဖြစ်ပြီး internet ပေါ် တိုက်ရိုက် deploy မလုပ်ဘဲ local Compose stack မှာ သုံးပါ။</p>
+<h2 id="dockerfile-နဲ့-dockerignore"><code>Dockerfile</code> နဲ့ <code>.dockerignore</code></h2>
+<p>အောက်က <code>Dockerfile</code> က API process အတွက် image ဆောက်ပုံကို သတ်မှတ်ပါတယ်။ <code>COPY</code> ကို dependency နဲ့ application code ခွဲထားလို့ <code>app.py</code> ပဲ ပြောင်းရင် Python packages ထည့်ထားတဲ့ build layer ကို ပြန်သုံးနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dockerfile</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dockerfile">FROM python:3.13-slim
+WORKDIR /app
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+COPY requirements.txt ./
+RUN python -m pip install --no-cache-dir -r requirements.txt
+COPY app.py ./
+USER 10001
+EXPOSE 8080
+CMD ["python", "app.py"]
+</code></pre></div>
+<p><code>.dockerignore</code> ထဲမှာ build အတွက် မလိုတဲ့ data တွေ စာရင်းပြုစုပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">.env
+.git
+__pycache__
+db/
+</code></pre></div>
+<p><strong>Build context</strong> က Docker build အတွက် read လုပ်နိုင်တဲ့ project files ပါ။ <code>.dockerignore</code> က <code>.env</code> နဲ့ DB init file ကို အဲဒီ context ထဲ မပါစေပါဘူး။ <code>USER 10001</code> က container ထဲမှာ API ကို root မဟုတ်တဲ့ numeric user အနေနဲ့ run ပါမယ်။ <code>EXPOSE</code> က container port ကို မှတ်သားပေးပါတယ်။ Host မှာ ခေါ်လို့ရအောင် Compose <code>ports</code> နဲ့ သီးသန့် publish လုပ်မယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">docker build -t order-tracker-api:lab .
+docker image <span class="hljs-built_in">ls</span> order-tracker-api
+</code></pre></div>
+<p>Build အောင်ရင် <code>order-tracker-api</code> နဲ့ tag <code>lab</code> ကို တွေ့မယ်။ <code>requirements.txt not found</code> ဆို project root နဲ့ နာမည်၊ <code>.dockerignore</code> ကို စစ်ပါ။ Base image pull မရရင် registry connectivity ကို စစ်ပါ။ ဒီအဆင့်မှာ API ကို image အဖြစ် ဆောက်ပြီးပါပြီ။ PostgreSQL ချိတ်ဆက်မှုကို အခန်း ၃ မှာ အတူ run ပြီး စစ်ပါမယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>.env</code> က DB password ပြောင်းပြီး API image ကို build ပြန်လုပ်ဖို့ လိုသလား။ <strong>အဖြေ။</strong> Password ကို runtime environment နဲ့ ပေးထားလို့ image ထပ်ဆောက်စရာ မလိုပါဘူး။ API container ကို updated environment နဲ့ recreate လုပ်ရမယ်။ PostgreSQL volume အဟောင်းက role password ကတော့ database ထဲ သီးသန့် ပြောင်းရမယ်။</p>
+<p><a href="https://docs.docker.com/reference/dockerfile/" target="_blank" rel="noopener noreferrer">Dockerfile reference</a> · <a href="https://docs.docker.com/build/concepts/context/" target="_blank" rel="noopener noreferrer">Build context</a> · <a href="https://www.psycopg.org/psycopg3/docs/basic/params.html" target="_blank" rel="noopener noreferrer">Psycopg parameter binding</a> · <a href="https://pypi.org/project/psycopg/3.3.10/" target="_blank" rel="noopener noreferrer">Psycopg 3.3.10</a></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Docker & Docker Compose","href":"/learn/devops/docker-and-docker-compose/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/docker-and-docker-compose/","backLabel":"Docker & Docker Compose","lesson":{"label":"Chapter 2","title":"၂။ Order Tracker API ကို Dockerfile နဲ့ Build မယ်","minutes":3,"lang":"mm","html":"$24","headings":[{"id":"requirementstxt-နဲ့-apppy","text":"requirements.txt နဲ့ app.py","depth":2},{"id":"dockerfile-နဲ့-dockerignore","text":"Dockerfile နဲ့ .dockerignore","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/docker-and-docker-compose/chapter-2/"}],"lessons":[{"title":"၁။ Image၊ Container နဲ့ Local Lab ပြင်ဆင်မယ်","label":"Chapter 1","href":"/learn/devops/docker-and-docker-compose/chapter-1/","kind":"md","current":false},{"title":"၂။ Order Tracker API ကို Dockerfile နဲ့ Build မယ်","label":"Chapter 2","href":"/learn/devops/docker-and-docker-compose/chapter-2/","kind":"md","current":true},{"title":"၃။ Compose နဲ့ API၊ PostgreSQL ကို တွဲဖွင့်မယ်","label":"Chapter 3","href":"/learn/devops/docker-and-docker-compose/chapter-3/","kind":"md","current":false},{"title":"၄။ Named Volume၊ Restart နဲ့ Database Failure ကို စမ်းမယ်","label":"Chapter 4","href":"/learn/devops/docker-and-docker-compose/chapter-4/","kind":"md","current":false},{"title":"၅။ Stack ကို စစ်ပြီး API Port ပြောင်းတဲ့ လက်တွေ့ Project","label":"Chapter 5","href":"/learn/devops/docker-and-docker-compose/chapter-5/","kind":"md","current":false}],"prev":{"title":"၁။ Image၊ Container နဲ့ Local Lab ပြင်ဆင်မယ်","label":"Chapter 1","href":"/learn/devops/docker-and-docker-compose/chapter-1/","kind":"md","current":false},"next":{"title":"၃။ Compose နဲ့ API၊ PostgreSQL ကို တွဲဖွင့်မယ်","label":"Chapter 3","href":"/learn/devops/docker-and-docker-compose/chapter-3/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"၂။ Order Tracker API ကို Dockerfile နဲ့ Build မယ် · Docker & Docker Compose · Learn"}],["$","meta","1",{"name":"description","content":"အရင် PostgreSQL guide မှာ publicid ကို JSON id အဖြစ် ပြောင်းခဲ့တယ်။ ဒီအခန်းမှာ /orders endpoint ထည့်ပြီး A-101 နဲ့ A-102 ကို Flutter model ရဲ့ id၊ title၊ status shape အတိုင်း HT…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/docker-and-docker-compose/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"၂။ Order Tracker API ကို Dockerfile နဲ့ Build မယ် · Docker & Docker Compose · Learn"}],["$","meta","4",{"property":"og:description","content":"အရင် PostgreSQL guide မှာ publicid ကို JSON id အဖြစ် ပြောင်းခဲ့တယ်။ ဒီအခန်းမှာ /orders endpoint ထည့်ပြီး A-101 နဲ့ A-102 ကို Flutter model ရဲ့ id၊ title၊ status shape အတိုင်း HT…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/docker-and-docker-compose/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၂။ Order Tracker API ကို Dockerfile နဲ့ Build မယ် · Docker & Docker Compose · Learn"}],["$","meta","14",{"name":"twitter:description","content":"အရင် PostgreSQL guide မှာ publicid ကို JSON id အဖြစ် ပြောင်းခဲ့တယ်။ ဒီအခန်းမှာ /orders endpoint ထည့်ပြီး A-101 နဲ့ A-102 ကို Flutter model ရဲ့ id၊ title၊ status shape အတိုင်း HT…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

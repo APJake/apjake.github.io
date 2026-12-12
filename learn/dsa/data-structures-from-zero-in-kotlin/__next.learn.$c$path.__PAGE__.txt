@@ -1,0 +1,47 @@
+1:"$Sreact.fragment"
+2:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:I[11275,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+4:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+5:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+b:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+a:X
+22:X
+22:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[[["$","$L2",null,{"brand":{"label":"LEARN","href":"/learn/","ariaLabel":"Learn — library"},"links":[{"href":"/learn/","label":"Library"}]}],["$","main",null,{"id":"main","children":[["$","$L3",null,{"item":{"slug":"data-structures-from-zero-in-kotlin","shelfSlug":"dsa","shelfTitle":"Data Structures & Algorithms","kind":"series","title":"Data Structures from Zero in Kotlin","description":"Delivery Board ဥပမာနဲ့ Big-O၊ arrays၊ hash maps၊ stacks၊ queues နဲ့ trees ကို Kotlin/JVM lab တွေ ဖြင့် လေ့လာမယ်။","posters":[],"href":"/learn/dsa/data-structures-from-zero-in-kotlin/","lessons":[{"slug":"chapter-1","label":"Chapter 1","kind":"md","title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","defaultLang":"mm","langs":["mm"],"hrefs":{"mm":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/"},"href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","minutes":3},{"slug":"chapter-2","label":"Chapter 2","kind":"md","title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","defaultLang":"mm","langs":["mm"],"hrefs":{"mm":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/"},"href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","minutes":2},{"slug":"chapter-3","label":"Chapter 3","kind":"md","title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","defaultLang":"mm","langs":["mm"],"hrefs":{"mm":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/"},"href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","minutes":2},{"slug":"chapter-4","label":"Chapter 4","kind":"md","title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","defaultLang":"mm","langs":["mm"],"hrefs":{"mm":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/"},"href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","minutes":2},{"slug":"chapter-5","label":"Chapter 5","kind":"md","title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","defaultLang":"mm","langs":["mm"],"hrefs":{"mm":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/"},"href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","minutes":4}],"days":false,"langs":["mm"],"minutes":13,"countLabel":"5 chapters"}}],["$","footer",null,{"className":"LifeFooter-module__iD9CtW__section","data-track-section":"learn_footer","children":["$","div",null,{"className":"shell","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"LEARN"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Made after hours by"," ",["$","$L4",null,{"className":"LifeFooter-module__iD9CtW__signature","href":"/","data-track":"nav_click","data-track-label":"Profile","children":"Jake"}]]}],["$","$L5",null,{}]]}]]}]}]]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Delivery Board ဥပမာနဲ့ Big-O၊ arrays၊ hash maps၊ stacks၊ queues နဲ့ trees ကို Kotlin/JVM lab တွေ ဖြင့် လေ့လာမယ်။ Data Structures from Zero in Kotlin မြန်မာလို သင်ခန်းစာများ။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/"}],["$","meta","3",{"property":"og:title","content":"Data Structures from Zero in Kotlin · Learn"}],"$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d"]}]}]}],"$L1e"]}],"isPartial":"$@1f","staleTime":"$a","varyParams":null},{"rsc":"$L20","isPartial":"$@21","staleTime":"$a","varyParams":"$22"},{"rsc":"$L23","isPartial":"$@24","staleTime":"$a","varyParams":"$22"}],"isUpgradeableISRFallback":false,"a":"$@25","rootVaryParams":null,"needsRuntimeRequest":"$@26"}
+27:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+28:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+29:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+8:null
+d:["$","meta","4",{"property":"og:description","content":"Delivery Board ဥပမာနဲ့ Big-O၊ arrays၊ hash maps၊ stacks၊ queues နဲ့ trees ကို Kotlin/JVM lab တွေ ဖြင့် လေ့လာမယ်။ Data Structures from Zero in Kotlin မြန်မာလို သင်ခန်းစာများ။"}]
+e:["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/"}]
+f:["$","meta","6",{"property":"og:site_name","content":"Learn"}]
+10:["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}]
+11:["$","meta","8",{"property":"og:image:width","content":"1200"}]
+12:["$","meta","9",{"property":"og:image:height","content":"630"}]
+13:["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}]
+14:["$","meta","11",{"property":"og:type","content":"website"}]
+15:["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}]
+16:["$","meta","13",{"name":"twitter:title","content":"Data Structures from Zero in Kotlin · Learn"}]
+17:["$","meta","14",{"name":"twitter:description","content":"Delivery Board ဥပမာနဲ့ Big-O၊ arrays၊ hash maps၊ stacks၊ queues နဲ့ trees ကို Kotlin/JVM lab တွေ ဖြင့် လေ့လာမယ်။ Data Structures from Zero in Kotlin မြန်မာလို သင်ခန်းစာများ။"}]
+18:["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}]
+19:["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}]
+1a:["$","meta","17",{"name":"twitter:image:width","content":"1200"}]
+1b:["$","meta","18",{"name":"twitter:image:height","content":"630"}]
+1c:["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}]
+1d:["$","$L27","20",{}]
+1e:["$","meta",null,{"name":"next-size-adjust","content":""}]
+20:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+23:["$","$1","c",{"children":[null,["$","$L28",null,{"parallelRouterKey":"children","template":["$","$L29",null,{}]}]]}]
+26:true
+a:300
+a:C
+25:0
+1f:"$undefined"
+21:"$undefined"
+24:"$undefined"
+9:"$undefined"

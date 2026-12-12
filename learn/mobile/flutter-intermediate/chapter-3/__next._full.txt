@@ -1,0 +1,293 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","mobile","flutter-intermediate","chapter-3",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","mobile/flutter-intermediate/chapter-3","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T58c5,<p>Order စာရင်းမှာ Retry နှိပ်လိုက်တယ်ဆိုပါစို့။ Screen ရဲ့ အလုပ်က request ကို ဘယ် URL ဆီပို့ရမလဲ စဉ်းစားတာ မဟုတ်တော့ဘူး။ Orders provider ကို data အသစ် ပြန်တွက်ဖို့ ပြောလိုက်ရုံပါ။ Provider က repository ကိုခေါ်ပြီး UI က loading၊ data၊ error တို့ကို စောင့်ကြည့်မယ်။ Form route ကနေ Tea bags ပြန်ရလာရင်လည်း Drafts Notifier ကို add လုပ်ခိုင်းမယ်။ Draft ထည့်ရုံနဲ့ HTTP request ထပ်မပို့ပါဘူး။</p>
+<p>ဒီလို UI ကို state ရဲ့ ပြောင်းလဲမှုနောက် လိုက်စေတဲ့ပုံစံကို reactive state management လို့ ခေါ်နိုင်တယ်။ Riverpod မှာ provider က state ကို ဘယ်လို ဖန်တီးမလဲ ဖော်ပြတဲ့ definition ဖြစ်ပြီး အဲဒီ state ကို container က ထိန်းထားတယ်။ Flutter မှာ <code>ProviderScope</code> က container တစ်ခုကို widget tree ဆီ ပေးပါတယ်။ Global variable တစ်ခုထဲက mutable list ကို screen အားလုံးက လွတ်လပ်စွာ ပြောင်းတာနဲ့ မတူဘူး။ Test တစ်ခုစီအတွက် scope သီးသန့် ဖန်တီးနိုင်သလို dependency ကိုလည်း အစားထိုးနိုင်တယ်။</p>
+<h2 id="ဘယ်-provider-ကို-ဘာအတွက်-ရွေးမလဲ">ဘယ် provider ကို ဘာအတွက် ရွေးမလဲ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>အသုံးပြုမယ့် example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Provider</td>
+<td>OrderLoader၊ OrderCache၊ OrderRepository object တွေ တည်ဆောက်ပြီး ပြန်သုံး</td>
+</tr>
+<tr>
+<td>FutureProvider</td>
+<td>Async order snapshot ကို load လုပ်ပြီး loading/data/error သိစေ</td>
+</tr>
+<tr>
+<td>NotifierProvider</td>
+<td>Draft list ထိန်းပြီး add လို event ကို method အဖြစ် ထုတ်ပေး</td>
+</tr>
+<tr>
+<td>AsyncNotifierProvider</td>
+<td>Async state ကို method တွေနဲ့ ထပ်ပြောင်းဖို့လိုလာရင် သုံးနိုင် (ဒီ lab မှာ မလိုသေး)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Riverpod 3 မှာ code generation မပါဘဲ ရေးလို့ရပါတယ်။ ဒီ app အတွက် build_runner မထည့်ပါဘူး။ Dependency declaration နဲ့ state update နှစ်ခုကို နားလည်ပြီးမှ annotation နဲ့ generated code ကို လေ့လာတာ ပိုလွယ်မယ်။ Provider တစ်ခုက တခြား provider ကို <code>ref.watch</code> လုပ်ရင် dependency ပြောင်းသွားတဲ့အခါ သူ့ result ကိုလည်း ပြန်တွက်နိုင်တယ်။ Dependency ကို constructor ကနေ repository ဆီပေးပြီး repository ထဲကို ref မထည့်ပါဘူး။ ဒါကြောင့် repository ကို Riverpod မလိုဘဲ unit test ရေးလို့ရတယ်။</p>
+<h2 id="provider-definitions-ရေးမယ်">Provider definitions ရေးမယ်</h2>
+<p><code>lib/features/orders/presentation/orders_providers.dart</code> ဖန်တီးပါ။ Chapter 2 ရဲ့ packages ထည့်ပြီးသား ဖြစ်ရမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import '../data/order_api.dart';
+import '../data/order_cache.dart';
+import '../data/order_repository.dart';
+import '../domain/order.dart';
+
+final orderLoaderProvider = Provider&#x3C;OrderLoader>((ref) {
+  return demoOrderLoader(
+    offline: const bool.fromEnvironment('DEMO_OFFLINE'),
+  );
+});
+
+final orderCacheProvider = Provider&#x3C;OrderCache>((ref) {
+  return PreferencesOrderCache(SharedPreferencesAsync());
+});
+
+final orderRepositoryProvider = Provider&#x3C;OrderRepository>((ref) {
+  return OrderRepository(
+    ref.watch(orderLoaderProvider),
+    ref.watch(orderCacheProvider),
+  );
+});
+
+final ordersProvider = FutureProvider&#x3C;OrderSnapshot>((ref) {
+  return ref.watch(orderRepositoryProvider).load();
+}, retry: (_, _) => null);
+
+class DraftsNotifier extends Notifier&#x3C;List&#x3C;Order>> {
+  @override
+  List&#x3C;Order> build() => const [];
+
+  void add(String title) {
+    final name = title.trim();
+    if (name.isEmpty) return;
+
+    final draft = Order(
+      id: 'DRAFT-${state.length + 1}',
+      title: name,
+      status: 'Draft',
+    );
+    state = List&#x3C;Order>.unmodifiable([draft, ...state]);
+  }
+}
+
+final draftsProvider = NotifierProvider&#x3C;DraftsNotifier, List&#x3C;Order>>(
+  DraftsNotifier.new,
+);
+</code></pre></div>
+<p><code>orderLoaderProvider</code> ကို app စတင်စဉ် <code>DEMO_OFFLINE</code> ဆိုတဲ့ compile-time flag နဲ့ ဖန်တီးထားတယ်။ Flag မပေးရင် false ဖြစ်တယ်။ Demo flag ကို production connectivity detector လို့ မယူဆပါနဲ့။ Provider definitions တွေကို top-level မှာ ထားပေမဲ့ actual instance နဲ့ cached state က scope ထဲမှာ ရှိတာပါ။</p>
+<p><code>ordersProvider</code> ကို screen က ပထမဆုံး watch လုပ်မှ repository ကို ခေါ်ပြီး state စတင်တည်ဆောက်မယ်။ Future မပြီးသေးရင် AsyncLoading၊ ပြီးရင် AsyncData သို့မဟုတ် AsyncError ရနိုင်တယ်။ Riverpod 3 ရဲ့ automatic retry ကို ဒီ provider အတွက် <code>retry: (_, _) => null</code> နဲ့ ပိတ်ထားတယ်။ Dart 3.9 မှာ underscore wildcard parameter နှစ်ခု ရေးလို့ရပါတယ်။ ရည်ရွယ်ချက်က lab မှာ Retry button ကို နှိပ်မှ request ထပ်ပို့အောင် ထိန်းဖို့ပါ။ Production မှာ retry လိုမလို၊ backoff ဘယ်လိုလုပ်မလဲကို error အမျိုးအစားလိုက် သီးသန့် ဒီဇိုင်းလုပ်ရမယ်။</p>
+<p><code>DraftsNotifier.build</code> က initial list ကို ပေးတယ်။ <code>add</code> က list အဟောင်းထဲ insert မလုပ်ဘဲ list အသစ်တစ်ခု assign လုပ်တယ်။ Notifier state update ကို Riverpod က subscriber ဆီ အသိပေးနိုင်ဖို့ state အသစ် ဖန်တီးတာ အရေးကြီးတယ်။ Immutable list ကြောင့် screen က <code>state.add</code> လို တိုက်ရိုက် ပြင်မရဘူး။ ဒီ demo မှာ draft delete မပါသေးလို့ length + 1 ဖြင့် id လုပ်လို့ရပေမဲ့ delete၊ sync၊ device အများကြီး ပါလာရင် collision မဖြစ်စေမယ့် stable id လိုမယ်။ Server ids မှာ DRAFT- prefix မသုံးဘူးဆိုတဲ့ lab convention လည်း ရှိပါတယ်။</p>
+<h2 id="scope-ကို-app-root-မှာ-ထည့်မယ်">Scope ကို app root မှာ ထည့်မယ်</h2>
+<p><code>lib/main.dart</code> ကို အစားထိုးပါ။ Basics ရဲ့ <code>loadOrders</code> constructor argument ကို မသုံးတော့ဘူး။ Dependency အစားထိုးရာမှာ scope overrides ကို သုံးမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'features/orders/presentation/order_list_screen.dart';
+
+void main() {
+  runApp(const ProviderScope(child: OrderTrackerApp()));
+}
+
+class OrderTrackerApp extends StatelessWidget {
+  const OrderTrackerApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Order Tracker',
+      theme: ThemeData(colorSchemeSeed: Colors.teal),
+      home: const OrderListScreen(),
+    );
+  }
+}
+</code></pre></div>
+<p><code>ProviderScope</code> ကို MaterialApp အပြင်ဘက်ထားလို့ Navigator က ဖွင့်ပေးတဲ့ routes တွေကပါ provider ကို အသုံးပြုနိုင်မယ်။ Scope ကို screen တစ်ခုစီမှာ အသစ်ပြန်ဆောက်နေရင် provider state များကို သီးခြား container ထဲ တွေ့နိုင်ပြီး အတူတူဖြစ်မယ်လို့ မယူဆသင့်ဘူး။ Root scope တစ်ခုနဲ့ ဒီ lab အတွက် လုံလောက်ပါတယ်။</p>
+<h2 id="orders-screen-ကို-consumerstatefulwidget-ပြောင်းမယ်">Orders screen ကို ConsumerStatefulWidget ပြောင်းမယ်</h2>
+<p><code>lib/features/orders/presentation/order_list_screen.dart</code> ကို အောက်က code နဲ့ အစားထိုးပါ။ Basics က <code>order_rows.dart</code>၊ <code>order_details_screen.dart</code> နဲ့ <code>order_form_screen.dart</code> ကို အခန်း ၁ မှာ ရွှေ့ထားသလို ဆက်သုံးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../domain/order.dart';
+import 'order_details_screen.dart';
+import 'order_form_screen.dart';
+import 'order_rows.dart';
+import 'orders_providers.dart';
+
+class OrderListScreen extends ConsumerStatefulWidget {
+  const OrderListScreen({super.key});
+
+  @override
+  ConsumerState&#x3C;OrderListScreen> createState() => _OrderListScreenState();
+}
+
+class _OrderListScreenState extends ConsumerState&#x3C;OrderListScreen> {
+  bool _showDeliveredOnly = false;
+
+  void _openOrder(Order order) {
+    Navigator.of(context).push&#x3C;void>(
+      MaterialPageRoute&#x3C;void>(builder: (_) => OrderDetailsScreen(order: order)),
+    );
+  }
+
+  Future&#x3C;void> _addDraft() async {
+    final name = await Navigator.of(context).push&#x3C;String>(
+      MaterialPageRoute&#x3C;String>(builder: (_) => const OrderFormScreen()),
+    );
+    if (!mounted || name == null) return;
+
+    ref.read(draftsProvider.notifier).add(name);
+    setState(() => _showDeliveredOnly = false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final orders = ref.watch(ordersProvider);
+    final drafts = ref.watch(draftsProvider);
+    final ready = !orders.isLoading &#x26;&#x26; orders.hasValue &#x26;&#x26; !orders.hasError;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Orders'),
+        actions: [
+          IconButton(
+            tooltip: 'Refresh orders',
+            onPressed: orders.isLoading ? null : () => ref.invalidate(ordersProvider),
+            icon: const Icon(Icons.refresh),
+          ),
+        ],
+      ),
+      floatingActionButton: ready
+          ? FloatingActionButton.extended(
+              onPressed: _addDraft,
+              label: const Text('Add draft'),
+              icon: const Icon(Icons.add),
+            )
+          : null,
+      body: SafeArea(
+        child: orders.when&#x3C;Widget>(
+          skipLoadingOnRefresh: false,
+          loading: () => const Center(child: CircularProgressIndicator()),
+          error: (error, stack) => Center(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const Text('Could not load orders'),
+                FilledButton(
+                  onPressed: () => ref.invalidate(ordersProvider),
+                  child: const Text('Retry'),
+                ),
+              ],
+            ),
+          ),
+          data: (snapshot) {
+            final all = [...drafts, ...snapshot.orders];
+            final visible = _showDeliveredOnly
+                ? all.where((order) => order.status == 'Delivered').toList()
+                : all;
+            return Column(
+              children: [
+                if (snapshot.isCached)
+                  Padding(
+                    padding: const EdgeInsets.all(12),
+                    child: Text(
+                      'Cached · Remote unavailable\nLast fetched: '
+                      '${snapshot.data.fetchedAt.toLocal()}',
+                    ),
+                  ),
+                if (snapshot.cacheWriteFailed)
+                  const Padding(
+                    padding: EdgeInsets.all(12),
+                    child: Text('Could not save offline cache'),
+                  ),
+                FilterChip(
+                  label: const Text('Delivered only'),
+                  selected: _showDeliveredOnly,
+                  onSelected: (value) => setState(() => _showDeliveredOnly = value),
+                ),
+                Expanded(
+                  child: OrderRows(orders: visible, onOpen: _openOrder),
+                ),
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}
+</code></pre></div>
+<p><code>ConsumerStatefulWidget</code> က မူလ StatefulWidget လို local state နဲ့ lifecycle ကို ဆက်သုံးနိုင်ပြီး ConsumerState မှာ <code>ref</code> ကိုလည်း ရပါတယ်။ Filter bool ကို widget ထဲမှာ ထားသေးတယ်။ <code>mounted</code> စစ်တာက Navigator Future ပြန်လာတဲ့အချိန် screen ရှိနေသေးကြောင်း စစ်တာပါ။ Form route က null ပြန်လာရင် draft ထည့်စရာ မရှိဘူး။ Add method က provider state ပြောင်းပြီး <code>ref.watch(draftsProvider)</code> ရှိတဲ့ widget ကို Riverpod က rebuild လုပ်ပေးမယ်။ Filter ကို false ပြန်ထားဖို့ local setState သုံးတယ်။ State နှစ်ခုက owner မတူပေမဲ့ ရည်ရွယ်ချက် မတူလို့ duplication မဟုတ်ဘူး။</p>
+<h2 id="event-တစ်ခုကနေ-ui-ပြန်ပြောင်းတဲ့-အစဉ်">Event တစ်ခုကနေ UI ပြန်ပြောင်းတဲ့ အစဉ်</h2>
+<figure><img src="/learn-assets/mobile/flutter-intermediate/refresh-sequence.png" alt="Refresh နှိပ်ပြီး UI က provider ကို invalidate လုပ်တယ်။ Provider က repository ကို ခေါ်တယ်။ Repository က snapshot ပြန်ပေးရင် provider state ပြောင်းပြီး UI ပြန် build ဖြစ်တယ်။" loading="lazy" decoding="async"><figcaption>Refresh နှိပ်ပြီး UI က provider ကို invalidate လုပ်တယ်။ Provider က repository ကို ခေါ်တယ်။ Repository က snapshot ပြန်ပေးရင် provider state ပြောင်းပြီး UI ပြန် build ဖြစ်တယ်။</figcaption></figure>
+<ul>
+<li><code>ref.watch(provider)</code> ကို build သို့မဟုတ် provider calculation ထဲမှာ သုံးပြီး result ပြောင်းရင် ပြန်တွက်စေတယ်။</li>
+<li><code>ref.read(provider)</code> က လက်ရှိ value ကို တစ်ကြိမ်ဖတ်တယ်။ Button callback ထဲမှာ Notifier method ခေါ်ဖို့ သင့်တော်တယ်။ UI က read တစ်ခုတည်းသုံးရင် နောက် state update ကို subscription လုပ်မထားဘူး။</li>
+<li><code>ref.listen</code> က state ပြောင်းတဲ့ event အပေါ် side effect လုပ်ဖို့ သင့်တော်တယ်။ ဥပမာ error ပြောင်းလာချိန် SnackBar ပြမယ်။ ဒီ demo မှာ inline error label ရှိလို့ listener မထည့်သေးဘူး။</li>
+<li><code>ref.invalidate(ordersProvider)</code> က provider ကို ပြန်တွက်စေတယ်။ UI က watch လုပ်နေတော့ request ထပ်စတင်ပြီး result ပြောင်းလာမယ်။ <code>ref.refresh</code> က invalidate ပြီး value ကို ချက်ချင်း read လုပ်လိုက်တာနဲ့ တူပါတယ်။</li>
+</ul>
+<p>AsyncValue မှာ refresh ချိန် အဟောင်း value ပါနိုင်တယ်။ ဒီ lab မှာ <code>skipLoadingOnRefresh: false</code> ထည့်ထားတာကြောင့် request အတွင်း spinner ပြမယ်။ Screen ပေါ် အဟောင်း list ဆက်ထားပြီး progress indicator သေးသေးပြတဲ့ UX ကို production app မှာ ရွေးနိုင်ပါတယ်။ အရေးကြီးတာက loading ဖြစ်နေရင် request အသစ် ထပ်ခေါ်မယ့် Refresh button ကို disable လုပ်ထားတာပါ။ Repository ကလည်း တစ်ပြိုင်နက် call တွေကို စုပေးထားတယ်။</p>
+<p>Details route က လက်ရှိ Order object ကို snapshot အဖြစ် လက်ခံထားသေးတယ်။ Details ဖွင့်ထားစဉ် server status ပြောင်းလဲတာ အလိုအလျောက်မသိနိုင်ဘူး။ နောက်ပိုင်း live details လိုရင် id ကို pass လုပ်ပြီး အဲဒီ id နဲ့ provider မှာ lookup လုပ်ပါ။ List refresh ရတာနဲ့ details ထဲက အဟောင်း immutable object ကို တိတ်တဆိတ် ပြင်လို့မရတာကို သတိထားပါ။</p>
+<h2 id="run-လုပ်ပြီး-မူလ-behavior-ကို-စစ်မယ်">Run လုပ်ပြီး မူလ behavior ကို စစ်မယ်</h2>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">dart format lib
+flutter analyze lib
+flutter run
+</code></pre></div>
+<p>မူလ widget test က <code>OrderTrackerApp(loadOrders: ...)</code> ကို ခေါ်နေသေးလို့ chapter 4 မှာ အစားထိုးမပြီးခင် project-wide analyzer/test fail နိုင်တယ်။ အခု <code>lib</code> ကိုပဲ စစ်ပါ။ App က 350 ms လောက် mock response စောင့်ပြီး Coffee beans နဲ့ Paper filters ပြသင့်တယ်။ Delivered only ကို ရွေးရင် Paper filters တစ်ခုပဲ ကျန်မယ်။ Add draft မှာ Tea bags ထည့်ရင် DRAFT-1 ပြမယ်။ Refresh orders နှိပ်ရင် draft မပျောက်ဘဲ remote list ပြန်ရမယ်။ ProviderScope မထည့်မိလျှင် provider မတွေ့ကြောင်း error ရနိုင်တယ်။ Hot reload မဟုတ်ဘဲ full restart လုပ်ပြီး main entrypoint ကို စစ်ပါ။</p>
+<h2 id="နားလည်မှုစစ်ဆေးချက်">နားလည်မှုစစ်ဆေးချက်</h2>
+<ol>
+<li>Filter bool ကို Riverpod ထဲ မရွှေ့ထားတာ architecture မှားသလား။</li>
+<li>Draft ထည့်လိုက်ရင် ordersProvider ကို invalidate လုပ်ဖို့ လိုလား။</li>
+<li>AsyncValue က data ပေးပြီးရင် အဲဒီ data က restart ပြီးလည်း အမြဲတမ်း ရှိနေမလား။</li>
+<li>Retry ကို build method ထဲမှာ ခေါ်နေရင် ဘာဖြစ်နိုင်လဲ။</li>
+</ol>
+<p><strong>အဖြေ။</strong> (၁) မမှား၊ route-local state ဖြစ်လို့ local owner ပိုသင့်တော်တယ်။ (၂) မလို၊ draft list သီးခြားပြောင်းတယ်။ (၃) မဟုတ်၊ Riverpod state က memory ထဲမှာရှိပြီး cache က storage ထဲမှာရှိတယ်။ (၄) Build တိုင်း request ပြန်စပြီး loading loop ဖြစ်နိုင်တယ်။ Event callback ကနေ invalidate လုပ်ပါ။</p>
+<p>ဖတ်ရန်: <a href="https://riverpod.dev/docs/concepts2/containers" target="_blank" rel="noopener noreferrer">ProviderScope နှင့် container</a> · <a href="https://riverpod.dev/docs/concepts2/providers" target="_blank" rel="noopener noreferrer">Providers</a> · <a href="https://riverpod.dev/docs/concepts2/refs" target="_blank" rel="noopener noreferrer">Refs</a> · <a href="https://riverpod.dev/docs/concepts2/retry" target="_blank" rel="noopener noreferrer">Automatic retry</a> · <a href="https://pub.dev/documentation/flutter_riverpod/latest/flutter_riverpod/AsyncValue-class.html" target="_blank" rel="noopener noreferrer">AsyncValue API</a>.</p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","href":"/learn/mobile/flutter-intermediate/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-intermediate/","backLabel":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","lesson":{"label":"Chapter 3","title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","minutes":7,"lang":"mm","html":"$24","headings":[{"id":"ဘယ်-provider-ကို-ဘာအတွက်-ရွေးမလဲ","text":"ဘယ် provider ကို ဘာအတွက် ရွေးမလဲ","depth":2},{"id":"provider-definitions-ရေးမယ်","text":"Provider definitions ရေးမယ်","depth":2},{"id":"scope-ကို-app-root-မှာ-ထည့်မယ်","text":"Scope ကို app root မှာ ထည့်မယ်","depth":2},{"id":"orders-screen-ကို-consumerstatefulwidget-ပြောင်းမယ်","text":"Orders screen ကို ConsumerStatefulWidget ပြောင်းမယ်","depth":2},{"id":"event-တစ်ခုကနေ-ui-ပြန်ပြောင်းတဲ့-အစဉ်","text":"Event တစ်ခုကနေ UI ပြန်ပြောင်းတဲ့ အစဉ်","depth":2},{"id":"run-လုပ်ပြီး-မူလ-behavior-ကို-စစ်မယ်","text":"Run လုပ်ပြီး မူလ behavior ကို စစ်မယ်","depth":2},{"id":"နားလည်မှုစစ်ဆေးချက်","text":"နားလည်မှုစစ်ဆေးချက်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-intermediate/chapter-3/"}],"lessons":[{"title":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ်","label":"Chapter 1","href":"/learn/mobile/flutter-intermediate/chapter-1/","kind":"md","current":false},{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false},{"title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","label":"Chapter 3","href":"/learn/mobile/flutter-intermediate/chapter-3/","kind":"md","current":true},{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":false},{"title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","label":"Chapter 5","href":"/learn/mobile/flutter-intermediate/chapter-5/","kind":"md","current":false}],"prev":{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false},"next":{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","1",{"name":"description","content":"Order စာရင်းမှာ Retry နှိပ်လိုက်တယ်ဆိုပါစို့။ Screen ရဲ့ အလုပ်က request ကို ဘယ် URL ဆီပို့ရမလဲ စဉ်းစားတာ မဟုတ်တော့ဘူး။ Orders provider ကို data အသစ် ပြန်တွက်ဖို့ ပြောလိုက်ရုံပါ။…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-3/"}],["$","meta","3",{"property":"og:title","content":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","4",{"property":"og:description","content":"Order စာရင်းမှာ Retry နှိပ်လိုက်တယ်ဆိုပါစို့။ Screen ရဲ့ အလုပ်က request ကို ဘယ် URL ဆီပို့ရမလဲ စဉ်းစားတာ မဟုတ်တော့ဘူး။ Orders provider ကို data အသစ် ပြန်တွက်ဖို့ ပြောလိုက်ရုံပါ။…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-3/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order စာရင်းမှာ Retry နှိပ်လိုက်တယ်ဆိုပါစို့။ Screen ရဲ့ အလုပ်က request ကို ဘယ် URL ဆီပို့ရမလဲ စဉ်းစားတာ မဟုတ်တော့ဘူး။ Orders provider ကို data အသစ် ပြန်တွက်ဖို့ ပြောလိုက်ရုံပါ။…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

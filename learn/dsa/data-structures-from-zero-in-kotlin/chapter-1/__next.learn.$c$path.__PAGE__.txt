@@ -1,0 +1,126 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2936,<p>Delivery Board မှာ ပို့ရမယ့် stop သုံးခု ရှိတယ်ဆိုပါစို့။ User က <code>S-030</code> ကို ဖွင့်ချင်ရင် စာရင်းအစကနေ တစ်ခုချင်း ID စစ်လို့ ရပါတယ်။ Stop တစ်သောင်းရှိလာရင် အဆုံးက stop ကို ရှာဖို့ တစ်သောင်းလုံး စစ်ရနိုင်တယ်။ Data အရေအတွက် တိုးလာတဲ့အခါ အလုပ်ပမာဏ ဘယ်လိုတိုးမလဲ ဆိုတာကို ကြည့်ပြီး data structure ကို ရွေးပါမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>Delivery Board မှာ စမ်းမယ့်အရာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>Stop ရှာရာမှာ ဘယ်နှစ်ကြိမ် စစ်လဲ ရေတွက်မယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>Array နဲ့ ArrayList သုံးပြီး row နေရာနဲ့ order ပြောင်းမယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>ID နဲ့ stop ရှာပြီး scan တူတာကို ထပ်မထည့်အောင် စစ်မယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Undo history နဲ့ sync jobs အတွက် Stack / Queue ဆောက်မယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>Binary Search Tree နဲ့ stops ကို ID အစဉ်လိုက် ပြမယ့် board တည်ဆောက်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="terminal-မှာ-kotlinjvm-ပြင်ပါ">Terminal မှာ Kotlin/JVM ပြင်ပါ</h2>
+<p>Kotlin/JVM command-line compiler 2.x နဲ့ JDK 17 သို့ နောက်ပိုင်း version လိုပါတယ်။ Kotlin guide အတိုင်း compiler ထည့်ပြီး <code>kotlinc</code>၊ <code>java</code> နှစ်ခုလုံး terminal က ခေါ်လို့ရကြောင်း စစ်ပါ။ Android Studio project စဖို့ မလိုပါဘူး။ နမူနာတစ်ခန်းစီရဲ့ <code>main()</code> ကို သီးခြား file ထဲ run ပါမယ်။ <a href="https://kotlinlang.org/docs/command-line.html" target="_blank" rel="noopener noreferrer">Kotlin command line</a></p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc -version
+java -version
+<span class="hljs-built_in">mkdir</span> -p delivery-board-lab
+<span class="hljs-built_in">cd</span> delivery-board-lab
+</code></pre></div>
+<p>Folder ထဲ <code>Ch1.kt</code> ဖန်တီးပြီး ဒီနမူနာ ထည့်ပါ။ <code>Probe</code> ထဲတွေ့တဲ့ နေရာနဲ့ ဘယ်နှစ်ကြိမ် နှိုင်းယှဉ်ခဲ့လဲ နှစ်ခုလုံး ထည့်ပြန်ပေးမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">data</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Probe</span>(<span class="hljs-keyword">val</span> index: <span class="hljs-built_in">Int</span>?, <span class="hljs-keyword">val</span> comparisons: <span class="hljs-built_in">Int</span>)
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">findStop</span><span class="hljs-params">(ids: <span class="hljs-type">List</span>&#x3C;<span class="hljs-type">String</span>>, target: <span class="hljs-type">String</span>)</span></span>: Probe {
+    <span class="hljs-keyword">var</span> comparisons = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">for</span> ((index, id) <span class="hljs-keyword">in</span> ids.withIndex()) {
+        comparisons++
+        <span class="hljs-keyword">if</span> (id == target) <span class="hljs-keyword">return</span> Probe(index, comparisons)
+    }
+    <span class="hljs-keyword">return</span> Probe(<span class="hljs-literal">null</span>, comparisons)
+}
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+    <span class="hljs-keyword">val</span> ids = listOf(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-030"</span>)
+    <span class="hljs-keyword">for</span> (target <span class="hljs-keyword">in</span> listOf(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-030"</span>, <span class="hljs-string">"S-999"</span>)) {
+        println(<span class="hljs-string">"<span class="hljs-variable">$target</span> -> <span class="hljs-subst">${findStop(ids, target)}</span>"</span>)
+    }
+    check(findStop(emptyList(), <span class="hljs-string">"S-010"</span>) == Probe(<span class="hljs-literal">null</span>, <span class="hljs-number">0</span>))
+    check(findStop(ids, <span class="hljs-string">"S-030"</span>) == Probe(<span class="hljs-number">2</span>, <span class="hljs-number">3</span>))
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc Ch1.kt -include-runtime -d ch1.jar
+java -jar ch1.jar
+</code></pre></div>
+<p>Expected output မှာ <code>S-010 -> Probe(index=0, comparisons=1)</code>၊ <code>S-030 -> Probe(index=2, comparisons=3)</code> နဲ့ <code>S-999 -> Probe(index=null, comparisons=3)</code> ပါမယ်။ <code>index</code> က <code>0</code> ကနေ စတယ်။ နောက်က <code>check()</code> တွေက condition မှန်ရင် စာမထုတ်ဘဲ assertion ကို ဖြတ်ပါတယ်။ <code>kotlinc: command not found</code> ဆို <code>PATH</code> စစ်ပါ။ <code>Unable to access jarfile</code> ဆို compile လုပ်တဲ့ folder နဲ့ JAR filename ကို တိုက်စစ်ပါ။</p>
+<h2 id="big-o-ကို-input-တိုးပုံနဲ့-ဖတ်ပါ">Big-O ကို input တိုးပုံနဲ့ ဖတ်ပါ</h2>
+<p><strong>Data structure</strong> က တန်ဖိုးတွေကို ဘယ်လို စီသိမ်းမလဲ သတ်မှတ်တာပါ။ ဥပမာ stop တန်ဖိုးတွေကို list အစဉ်အတိုင်း သိမ်းနိုင်သလို ID ကို key လုပ်ပြီး Map နဲ့ သိမ်းနိုင်တယ်။ အဲဒီ တန်ဖိုးတွေထဲက target ကို ရှာဖို့ လုပ်ဆောင်ချက် အဆင့်ဆင့်ကတော့ <strong>algorithm</strong> ပါ။</p>
+<p><code>n</code> ကို input size လို့ သတ်မှတ်ပါတယ်။ ဒီဥပမာမှာ stop အရေအတွက် ပါ။ <strong>Big-O</strong> က <code>n</code> ကြီးလာတဲ့အခါ အလုပ်ပမာဏ တိုးပုံရဲ့ upper bound ကို ဖော်ပြပါတယ်။ နောက်ဆုံး ID ရှာရင် <code>n</code> ကြိမ်အထိ နှိုင်းရတာကြောင့် scan ရဲ့ worst-case time ကို <code>O(n)</code> လို့ ဖော်ပြနိုင်တယ်။ ပထမ ID နဲ့ တိုက်မိရင် comparison တစ်ကြိမ်တည်းနဲ့ ပြီးတာလည်း တစ်ချိန်တည်း မှန်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အလုပ်ပမာဏ</th>
+<th>Delivery Board ဥပမာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>O(1)</code></td>
+<td>Index သိပြီးသား array slot တစ်ခု ဖတ်ခြင်း</td>
+</tr>
+<tr>
+<td><code>O(log n)</code></td>
+<td>Sorted array မှာ ရှာစရာ အပိုင်းကို တစ်ဆင့်ချင်း တစ်ဝက်စီ လျှော့ခြင်း</td>
+</tr>
+<tr>
+<td><code>O(n)</code></td>
+<td>ရှိသမျှ stop IDs တစ်ကြိမ် လှည့်စစ်ခြင်း</td>
+</tr>
+<tr>
+<td><code>O(n²)</code></td>
+<td>Stop တစ်ခုစီကို အခြား stops အားလုံးနဲ့ တွဲစစ်ခြင်း</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Space complexity</strong> က data အရွယ်အစားနဲ့ memory အသုံးပြုပုံ ဘယ်လို တိုးလဲ ဆိုတာပါ။ <code>findStop</code> က မူလ list ကို အပြင်က ယူပြီး result တစ်ခုနဲ့ counters ပဲ သုံးလို့ extra space က <code>O(1)</code> ပါ။ ID တစ်ခုစီကို Map ထဲ ကြိုထည့်ရင် lookup မြန်နိုင်ပေမယ့် Map အတွက် <code>O(n)</code> နေရာ ထပ်လိုတယ်။ ဒီဥပမာတွေမှာ ID length ကို lab လို အကန့်အသတ်နဲ့ ထားတွက်ပါတယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Stops ၁,၀၀၀ ထဲမှာ target ID မပါရင် <code>findStop</code> ဘယ်နှစ်ကြိမ် နှိုင်းမလဲ။ <strong>အဖြေ။</strong> ၁,၀၀၀ ကြိမ်ပါ။ ဒီ lab မှာ milliseconds ကို မတိုင်းဘဲ အလုပ်အရေအတွက်ကို ရေတွက်တာကြောင့် စက်မြန်နှုန်း ပြောင်းလည်း algorithm တိုးပုံကို တူတူကြည့်နိုင်ပါတယ်။</p>
+<p><a href="https://xlinux.nist.gov/dads/HTML/bigOnotation.html" target="_blank" rel="noopener noreferrer">NIST Big-O notation</a> · <a href="https://kotlinlang.org/docs/command-line.html" target="_blank" rel="noopener noreferrer">Kotlin command-line compiler</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Data Structures from Zero in Kotlin","href":"/learn/dsa/data-structures-from-zero-in-kotlin/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/data-structures-from-zero-in-kotlin/","backLabel":"Data Structures from Zero in Kotlin","lesson":{"label":"Chapter 1","title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"terminal-မှာ-kotlinjvm-ပြင်ပါ","text":"Terminal မှာ Kotlin/JVM ပြင်ပါ","depth":2},{"id":"big-o-ကို-input-တိုးပုံနဲ့-ဖတ်ပါ","text":"Big-O ကို input တိုးပုံနဲ့ ဖတ်ပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/"}],"lessons":[{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":true},{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false},{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false},{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false},{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":false}],"next":{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း · Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Delivery Board မှာ ပို့ရမယ့် stop သုံးခု ရှိတယ်ဆိုပါစို့။ User က S-030 ကို ဖွင့်ချင်ရင် စာရင်းအစကနေ တစ်ခုချင်း ID စစ်လို့ ရပါတယ်။ Stop တစ်သောင်းရှိလာရင် အဆုံးက stop ကို ရှာဖို့…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း · Data Structures from Zero in Kotlin · Learn"}],["$","meta","4",{"property":"og:description","content":"Delivery Board မှာ ပို့ရမယ့် stop သုံးခု ရှိတယ်ဆိုပါစို့။ User က S-030 ကို ဖွင့်ချင်ရင် စာရင်းအစကနေ တစ်ခုချင်း ID စစ်လို့ ရပါတယ်။ Stop တစ်သောင်းရှိလာရင် အဆုံးက stop ကို ရှာဖို့…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း · Data Structures from Zero in Kotlin · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Delivery Board မှာ ပို့ရမယ့် stop သုံးခု ရှိတယ်ဆိုပါစို့။ User က S-030 ကို ဖွင့်ချင်ရင် စာရင်းအစကနေ တစ်ခုချင်း ID စစ်လို့ ရပါတယ်။ Stop တစ်သောင်းရှိလာရင် အဆုံးက stop ကို ရှာဖို့…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

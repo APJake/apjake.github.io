@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","web-basics-for-mobile-developers","chapter-5",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/web-basics-for-mobile-developers/chapter-5","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T3256,<p>Customer က order တော်တော်များများထဲက ပို့ပြီးသား order တွေပဲ ဖတ်ချင်တယ်ဆိုပါစို့။ <code>Delivered</code> ကို ရွေးရင် <code>A-102</code> ပဲ ကျန်မယ်။ <code>All</code> ပြန်ရွေးရင် <code>A-101</code> ပြန်ပေါ်မယ်။ API response တစ်ခါရပြီးမှ browser မှာပဲ filter လုပ်ပါမယ်။ User က filter ရွေးတာနဲ့ data အသစ် fetch လုပ်မယ့် <code>Reload orders</code> တို့က behavior သီးသန့်ပါ။</p>
+<h2 id="label-ပါတဲ့-filter-ထည့်ပါ">Label ပါတဲ့ filter ထည့်ပါ</h2>
+<p><code>index.html</code> ထဲ <code>.controls</code> ဖြင့် သတ်မှတ်ထားတဲ့ <code>div</code> အတွင်း <code>Reload orders</code> button အောက်မှာ အောက်က label နဲ့ select ကို ထည့်ပါ။ <code>&#x3C;label for="status-filter"></code> က <code>id="status-filter"</code> ရှိတဲ့ control ဆီ ချိတ်ပေးတယ်။ Screen reader သုံးသူက control ရဲ့ အမည်ကို သိနိုင်ပြီး <code>Tab</code> နဲ့ ရောက်လို့ရပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">label</span> <span class="hljs-attr">for</span>=<span class="hljs-string">"status-filter"</span>></span>Order status<span class="hljs-tag">&#x3C;/<span class="hljs-name">label</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">select</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"status-filter"</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">option</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"all"</span>></span>All<span class="hljs-tag">&#x3C;/<span class="hljs-name">option</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">option</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"Delivered"</span>></span>Delivered<span class="hljs-tag">&#x3C;/<span class="hljs-name">option</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">option</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"Shipped"</span>></span>Shipped<span class="hljs-tag">&#x3C;/<span class="hljs-name">option</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">option</span> <span class="hljs-attr">value</span>=<span class="hljs-string">"Pending"</span>></span>Pending<span class="hljs-tag">&#x3C;/<span class="hljs-name">option</span>></span>
+<span class="hljs-tag">&#x3C;/<span class="hljs-name">select</span>></span>
+</code></pre></div>
+<p><code>app.js</code> ရဲ့ <code>reloadButton</code> declaration အောက်မှာ ဒီ line ထည့်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>javascript</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-javascript"><span class="hljs-keyword">const</span> statusFilter = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">"#status-filter"</span>);
+</code></pre></div>
+<p>ပြီးရင် အခန်း ၄ က <code>render()</code> function ကို အောက်က version နဲ့ အစားထိုးပါ။ ရွေးထားတဲ့ value အလိုက် <code>visibleOrders</code> တွက်တယ်။ Server က ရခဲ့တဲ့ <code>state.orders</code> ကို ဆက်သိမ်းထားလို့ filter ပြန်ဖြုတ်ရင် list အပြည့် ရတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>javascript</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-javascript"><span class="hljs-keyword">function</span> <span class="hljs-title function_">render</span>(<span class="hljs-params"></span>) {
+  reloadButton.<span class="hljs-property">disabled</span> = state.<span class="hljs-property">phase</span> === <span class="hljs-string">"loading"</span>;
+  <span class="hljs-keyword">const</span> selected = statusFilter.<span class="hljs-property">value</span>;
+  <span class="hljs-keyword">const</span> visibleOrders = selected === <span class="hljs-string">"all"</span>
+    ? state.<span class="hljs-property">orders</span>
+    : state.<span class="hljs-property">orders</span>.<span class="hljs-title function_">filter</span>(<span class="hljs-function">(<span class="hljs-params">order</span>) =></span> order.<span class="hljs-property">status</span> === selected);
+  ordersElement.<span class="hljs-title function_">replaceChildren</span>(...visibleOrders.<span class="hljs-title function_">map</span>(orderCard));
+
+  <span class="hljs-keyword">if</span> (state.<span class="hljs-property">phase</span> === <span class="hljs-string">"loading"</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"Loading orders…"</span>;
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (state.<span class="hljs-property">phase</span> === <span class="hljs-string">"error"</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"Could not load orders. Try Reload orders."</span>;
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (state.<span class="hljs-property">orders</span>.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"No orders yet."</span>;
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (visibleOrders.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"No orders match this filter."</span>;
+  } <span class="hljs-keyword">else</span> {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">`Orders shown: <span class="hljs-subst">${visibleOrders.length}</span>`</span>;
+  }
+}
+</code></pre></div>
+<p>ဖိုင်အဆုံးမှာ <code>loadOrders();</code> မခေါ်ခင် ဒီ line ထည့်ပါ။ <code>change</code> event မှာ network မခေါ်ဘဲ display ကိုပဲ ပြန်စီသင့်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>javascript</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-javascript">statusFilter.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">"change"</span>, render);
+</code></pre></div>
+<h2 id="browser-check-ကို-အဆင့်လိုက်-လုပ်ပါ">Browser check ကို အဆင့်လိုက် လုပ်ပါ</h2>
+<p><code>node server.mjs</code> ဖွင့်ပြီး <code>http://127.0.0.1:8000/</code> မှာ normal lab ကို သုံးပါ။ Browser DevTools <code>Network</code> panel ကို ဖွင့်ထားပြီး အောက်က states တစ်ခုစီ စမ်းပါ။ <code>Reload orders</code> က <code>/orders</code> request ထပ်ပို့ရမယ်။ Filter ကို <code>Delivered</code> ပြောင်းရင် request ထပ်မထွက်ဘဲ <code>A-102</code> ပဲ မြင်ရမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>စမ်းရမယ့်အခြေအနေ</th>
+<th>မျှော်လင့်ထားတဲ့ရလဒ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>All</code></td>
+<td><code>A-102</code> နဲ့ <code>A-101</code> ပါပြီး <code>Orders shown: 2</code> ပြ</td>
+</tr>
+<tr>
+<td><code>Delivered</code></td>
+<td>Card တစ်ခုပဲ ကျန်ပြီး <code>Orders shown: 1</code> ပြ</td>
+</tr>
+<tr>
+<td><code>Pending</code></td>
+<td><code>No orders match this filter.</code> ပြ</td>
+</tr>
+<tr>
+<td><code>/?demo=empty</code></td>
+<td><code>No orders yet.</code> ပြ</td>
+</tr>
+<tr>
+<td><code>/?demo=error</code></td>
+<td>Error message ပေါ်ပြီး <code>Reload orders</code> ပြန်နှိပ်နိုင်</td>
+</tr>
+<tr>
+<td><code>360px</code> နဲ့ <code>1024px</code> viewport</td>
+<td>Page ကို ဘေးတိုက် scroll လုပ်စရာမလိုဘဲ cards က screen ပေါ် ဆံ့</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>Pending</code> ရွေးတာနဲ့ <code>No orders yet.</code> ပေါ်နေတယ်ဆိုရင် server list length နဲ့ filtered list length ကို ခွဲစစ်ထားလား ကြည့်ပါ။ <code>No orders match this filter.</code> ဆိုတာ user ရဲ့ filter ကြောင့် အလွတ်ပြတာဖြစ်လို့ <code>All</code> ပြန်ရွေးတဲ့ action က အကျိုးရှိနိုင်ပါတယ်။ API က <code>[]</code> ပေးတာကတော့ မူလ data မရှိတာပါ။</p>
+<h2 id="နောက်ဆုံး-လက်တွေ့-project">နောက်ဆုံး လက်တွေ့ project</h2>
+<p>Endpoint ကို ခေါ်တဲ့ page URL၊ JSON response နဲ့ UI state တစ်ခုစီကို တစ်ခါထပ် စစ်ပါ။ DevTools မှာ browser width <code>360px</code> ထားပြီး keyboard ဖြင့် <code>Reload orders</code> နဲ့ <code>Order status</code> ကို focus လုပ်ပါ။ Focus outline ပေါ်သင့်တယ်။ <code>Arrow</code> keys နဲ့ select value ပြောင်းပြီး status message တုံ့ပြန်တာ စစ်ပါ။ Wide viewport ပြန်ပြောင်းကာ နောက်ဆုံး order list လက်ရှိ filter မှန်နေသေးတာ စစ်ပါ။</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> <code>index.html</code>၊ <code>styles.css</code>၊ <code>app.js</code> နဲ့ <code>server.mjs</code> ကို project root တစ်ခုတည်းမှာ ထားပြီး page ဖွင့်နိုင်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> API <code>200</code>၊ <code>[]</code> နဲ့ <code>503</code> ကို UI မှာ ခွဲပြနိုင်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Status filter က API request မပို့ဘဲ list ကို update လုပ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Status စာသား၊ labels နဲ့ keyboard focus ကို အသုံးပြုလို့ရတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Browser <code>Network</code> ထဲ <code>/orders</code> request နဲ့ page အကျယ် ပြောင်းလဲမှုကို စစ်နိုင်တယ်။</li>
+</ul>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Filter ကို <code>Pending</code> ထားပြီး Reload နှိပ်ရင် dataset မှာ pending order မပါတဲ့အခါ ဘာပြန်ပေါ်မလဲ။ <strong>အဖြေ။</strong> Request စချိန် Loading ပြပြီး data ပြန်ရချိန် <code>No orders match this filter.</code> ပြန်ပေါ်မယ်။ <code>select</code> ရဲ့ value ကို DOM ထဲမှာ ဆက်ထားပြီး ပြန်ရတဲ့ orders ကို အဲဒီ value နဲ့ ထပ်စစ်လို့ပါ။</p>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/select" target="_blank" rel="noopener noreferrer">HTML select</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter" target="_blank" rel="noopener noreferrer">Array.filter()</a> · <a href="https://developer.chrome.com/docs/devtools/network" target="_blank" rel="noopener noreferrer">Chrome DevTools Network</a></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Web Basics for Mobile Developers","href":"/learn/web/web-basics-for-mobile-developers/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/web-basics-for-mobile-developers/","backLabel":"Web Basics for Mobile Developers","lesson":{"label":"Chapter 5","title":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ်","minutes":3,"lang":"mm","html":"$24","headings":[{"id":"label-ပါတဲ့-filter-ထည့်ပါ","text":"Label ပါတဲ့ filter ထည့်ပါ","depth":2},{"id":"browser-check-ကို-အဆင့်လိုက်-လုပ်ပါ","text":"Browser check ကို အဆင့်လိုက် လုပ်ပါ","depth":2},{"id":"နောက်ဆုံး-လက်တွေ့-project","text":"နောက်ဆုံး လက်တွေ့ project","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/web-basics-for-mobile-developers/chapter-5/"}],"lessons":[{"title":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ်","label":"Chapter 1","href":"/learn/web/web-basics-for-mobile-developers/chapter-1/","kind":"md","current":false},{"title":"၂။ CSS နဲ့ Phone၊ Desktop အကျယ်အလိုက် Layout ချိန်မယ်","label":"Chapter 2","href":"/learn/web/web-basics-for-mobile-developers/chapter-2/","kind":"md","current":false},{"title":"၃။ JavaScript Event ကနေ Order List ကို Update လုပ်မယ်","label":"Chapter 3","href":"/learn/web/web-basics-for-mobile-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ်","label":"Chapter 4","href":"/learn/web/web-basics-for-mobile-developers/chapter-4/","kind":"md","current":false},{"title":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ်","label":"Chapter 5","href":"/learn/web/web-basics-for-mobile-developers/chapter-5/","kind":"md","current":true}],"prev":{"title":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ်","label":"Chapter 4","href":"/learn/web/web-basics-for-mobile-developers/chapter-4/","kind":"md","current":false},"next":"$undefined"}]}]
+1e:null
+22:[["$","title","0",{"children":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","1",{"name":"description","content":"Customer က order တော်တော်များများထဲက ပို့ပြီးသား order တွေပဲ ဖတ်ချင်တယ်ဆိုပါစို့။ Delivered ကို ရွေးရင် A-102 ပဲ ကျန်မယ်။ All ပြန်ရွေးရင် A-101 ပြန်ပေါ်မယ်။ API response တစ်ခါရပ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"Customer က order တော်တော်များများထဲက ပို့ပြီးသား order တွေပဲ ဖတ်ချင်တယ်ဆိုပါစို့။ Delivered ကို ရွေးရင် A-102 ပဲ ကျန်မယ်။ All ပြန်ရွေးရင် A-101 ပြန်ပေါ်မယ်။ API response တစ်ခါရပ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Customer က order တော်တော်များများထဲက ပို့ပြီးသား order တွေပဲ ဖတ်ချင်တယ်ဆိုပါစို့။ Delivered ကို ရွေးရင် A-102 ပဲ ကျန်မယ်။ All ပြန်ရွေးရင် A-101 ပြန်ပေါ်မယ်။ API response တစ်ခါရပ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

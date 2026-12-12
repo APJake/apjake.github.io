@@ -1,0 +1,151 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","dsa","daily-dsa","01-sliding-window",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/daily-dsa/01-sliding-window","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"Sliding Window · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"Find the best piece of an array or string in one pass, instead of checking every piece."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/01-sliding-window/"}],["$","meta","3",{"property":"og:title","content":"Sliding Window · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"Find the best piece of an array or string in one pass, instead of checking every piece."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/01-sliding-window/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Sliding Window · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Find the best piece of an array or string in one pass, instead of checking every piece."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+25:T160c,<p>Find the best piece of an array or string in one pass, instead of checking every piece.</p>
+<h2 id="1-the-idea">1. The idea</h2>
+<p>A <strong>window</strong> is a part of the array between two pointers, <code>left</code> and <code>right</code>.</p>
+<ul>
+<li><code>right</code> moves forward every step. This makes the window bigger.</li>
+<li>When the window breaks the rule, <code>left</code> moves forward. This makes it smaller.</li>
+<li>Both pointers only go forward. Each item comes in once and goes out once.</li>
+</ul>
+<p>So the time is <strong>O(n)</strong>, not O(n²) like checking every subarray.</p>
+<h2 id="2-how-to-spot-it">2. How to spot it</h2>
+<p>Think "sliding window" when the problem says:</p>
+<p><code>longest / shortest</code> · <code>subarray</code> · <code>substring</code> · <code>contiguous</code> · <code>at most k</code> · <code>without repeating</code></p>
+<p>The input is usually an array or a string, and the answer is about a piece of it that has no gaps.</p>
+<h2 id="3-see-it-move">3. See it move</h2>
+<p><strong>Example:</strong> find the longest subarray with sum ≤ 5. <code>nums = [2, 1, 3, 1, 1, 4]</code>. The window is in brackets.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Window</th>
+<th>Sum</th>
+<th>What happened</th>
+<th>Best</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>[2]</strong> 1 3 1 1 4</td>
+<td>2</td>
+<td>Add 2. OK.</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>[2 1]</strong> 3 1 1 4</td>
+<td>3</td>
+<td>Add 1. OK.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2 <strong>[1 3]</strong> 1 1 4</td>
+<td>4</td>
+<td>Add 3 → sum 6, too big. Remove 2.</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2 <strong>[1 3 1]</strong> 1 4</td>
+<td>5</td>
+<td>Add 1. OK.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2 1 <strong>[3 1 1]</strong> 4</td>
+<td>5</td>
+<td>Add 1 → sum 6. Remove 1.</td>
+<td>3</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2 1 3 1 <strong>[1 4]</strong></td>
+<td>5</td>
+<td>Add 4 → sum 9. Remove 3, then 1.</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<p>Answer: <strong>3</strong>, from <code>[1, 3, 1]</code>. We looked at each number only a few times.</p>
+<h2 id="4-the-template">4. The template</h2>
+<p>Every sliding window problem follows the same 3 moves:</p>
+<ol>
+<li><strong>Add:</strong> put <code>nums[right]</code> into the window.</li>
+<li><strong>Shrink:</strong> while the window breaks the rule, remove <code>nums[left]</code>, then <code>left++</code>.</li>
+<li><strong>Record:</strong> the window is valid now. Update the best answer.</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">longestWindow</span><span class="hljs-params">(nums: <span class="hljs-type">IntArray</span>, limit: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+    <span class="hljs-keyword">var</span> left = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">var</span> sum = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">var</span> best = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">for</span> (right <span class="hljs-keyword">in</span> nums.indices) {
+        sum += nums[right]                    <span class="hljs-comment">// 1. Add</span>
+        <span class="hljs-keyword">while</span> (sum > limit) {                 <span class="hljs-comment">// 2. Shrink while broken</span>
+            sum -= nums[left]
+            left++
+        }
+        best = maxOf(best, right - left + <span class="hljs-number">1</span>)  <span class="hljs-comment">// 3. Record</span>
+    }
+    <span class="hljs-keyword">return</span> best
+}
+</code></pre></div>
+<p>For a new problem, you only change two things: <strong>what you track</strong> (here, <code>sum</code>) and <strong>the rule</strong> (here, <code>sum > limit</code>).</p>
+<h2 id="5-practice-problem">5. Practice problem</h2>
+<p><strong><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/" target="_blank" rel="noopener noreferrer">Longest Substring Without Repeating Characters</a></strong> (LC 3, Medium). Also on <a href="https://neetcode.io/problems/longest-substring-without-duplicates" target="_blank" rel="noopener noreferrer">NeetCode</a>.</p>
+<p>Given a string <code>s</code>, return the length of the longest substring with no repeated characters. Example: <code>"abcabcbb"</code> → <code>3</code> (<code>"abc"</code>). Goal: <strong>O(n)</strong> time.</p>
+<p>Try for 20 minutes first. Stuck? Read one hint at a time.</p>
+<ol>
+<li><strong>What is the rule?</strong> The window is valid when no character shows up twice in it.</li>
+<li><strong>What do you track?</strong> You need to check fast if a character is already in the window. Which data structure answers "is this inside?" in O(1)?</li>
+<li><strong>How do you shrink?</strong> Use a <code>HashSet&#x3C;Char></code>. If <code>s[right]</code> is already in the set, remove <code>s[left]</code> from the set and do <code>left++</code>. Repeat until <code>s[right]</code> is gone. Then add it.</li>
+</ol>
+<p><strong>Bonus:</strong> <a href="https://leetcode.com/problems/longest-repeating-character-replacement/" target="_blank" rel="noopener noreferrer">Longest Repeating Character Replacement</a> (LC 424). Same template, harder rule.</p>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Remember: Add, Shrink, Record.</p>
+</div>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 1","title":"Sliding Window","minutes":2,"lang":"en","html":"$25","headings":[{"id":"1-the-idea","text":"1. The idea","depth":2},{"id":"2-how-to-spot-it","text":"2. How to spot it","depth":2},{"id":"3-see-it-move","text":"3. See it move","depth":2},{"id":"4-the-template","text":"4. The template","depth":2},{"id":"5-practice-problem","text":"5. Practice problem","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/01-sliding-window/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":true},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":"$undefined","next":{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false}}]}]

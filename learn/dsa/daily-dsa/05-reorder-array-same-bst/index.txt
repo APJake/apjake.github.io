@@ -1,0 +1,254 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","dsa","daily-dsa","05-reorder-array-same-bst",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/daily-dsa/05-reorder-array-same-bst","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T38a0,<p>The full walk-through for the problem from the previous chapter. Try it yourself first.</p>
+<p>Problem: <a href="https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>. Hard.</p>
+<h2 id="1-what-the-problem-asks">1. What the problem asks</h2>
+<p>You insert the numbers of <code>nums</code> one by one into an empty BST. That gives one tree.</p>
+<p>Question: how many <strong>other</strong> orders of the same numbers build the <strong>exact same tree</strong>?</p>
+<p><code>n</code> can be 1000, and there are up to 1000! orders. We can't try them all. We need to <strong>count</strong> them with math.</p>
+<h2 id="2-look-at-the-root-first">2. Look at the root first</h2>
+<p>The first number you insert becomes the root. Forever.</p>
+<p>So in every valid order, <code>nums[0]</code> must still be <strong>first</strong>. If anything else goes first, it becomes the root, and the tree is different.</p>
+<p>Example: <code>nums = [3, 4, 5, 1, 2]</code>. Every valid order starts with <code>3</code>.</p>
+<h2 id="3-split-the-rest-into-two-groups">3. Split the rest into two groups</h2>
+<p>After the root, every number goes left or right:</p>
+<ul>
+<li><strong>small</strong> = numbers <code>&#x3C; root</code> go to the left subtree</li>
+<li><strong>big</strong> = numbers <code>> root</code> go to the right subtree</li>
+</ul>
+<p>For <code>[3, 4, 5, 1, 2]</code>:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>small = [1, 2]    (in the order they appear)
+big   = [4, 5]
+
+        3
+       / \
+      1   4
+       \   \
+        2   5
+</code></pre></div>
+<h2 id="4-which-order-matters-and-which-doesnt">4. Which order matters, and which doesn't</h2>
+<p><strong>Inside one group, order matters.</strong> In <code>small</code>, <code>1</code> comes before <code>2</code>, so <code>1</code> is the parent of <code>2</code>. If you swap them, <code>2</code> becomes the parent. Different tree.</p>
+<p><strong>Between groups, order does NOT matter.</strong> A small number and a big number go to different sides. They never compare with each other, only with the root. So <code>1</code> before <code>4</code>, or <code>4</code> before <code>1</code>, gives the same tree.</p>
+<p>So a valid order is:</p>
+<blockquote>
+<p>root first, then any mix of <code>small</code> and <code>big</code>, as long as each group keeps its own order <strong>and</strong> each group's order is itself valid for its subtree.</p>
+</blockquote>
+<h2 id="5-count-the-ways-to-mix">5. Count the ways to mix</h2>
+<p>How many ways can you mix <code>[1, 2]</code> with <code>[4, 5]</code>, keeping each group's order?</p>
+<p>After the root there are 4 slots. Pick which 2 slots get small numbers. The rest get big numbers. Inside each group the order is fixed, so the picking is all that matters.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>_ _ _ _   choose 2 slots for small:  C(4, 2) = 6
+
+S S B B   ->  1 2 4 5
+S B S B   ->  1 4 2 5
+S B B S   ->  1 4 5 2
+B S S B   ->  4 1 2 5
+B S B S   ->  4 1 5 2
+B B S S   ->  4 5 1 2
+</code></pre></div>
+<p>General rule: mixing <code>a</code> items with <code>b</code> items = <strong>C(a + b, a)</strong>.</p>
+<h2 id="6-go-deeper-recursion">6. Go deeper: recursion</h2>
+<p>Wait. The <code>small</code> group is not just "fixed order". It builds the left subtree, and that subtree <strong>also</strong> has many valid orders. Same for <code>big</code>.</p>
+<p>So it's the same question again, on a smaller list. That is the recursion.</p>
+<p>Three independent choices at each node:</p>
+<ol>
+<li>How to mix the two groups: <code>C(a + b, a)</code></li>
+<li>Which valid order for the left group: <code>ways(small)</code></li>
+<li>Which valid order for the right group: <code>ways(big)</code></li>
+</ol>
+<p>Independent choices <strong>multiply</strong>:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>ways(list) = C(small.size + big.size, small.size) * ways(small) * ways(big)
+</code></pre></div>
+<p>Base case: a list with 0, 1 or 2 items has only <strong>1</strong> valid order. (With 2 items, the first is the parent, the second is its child. You can't swap them.)</p>
+<h2 id="7-worked-example-1-3-4-5-1-2">7. Worked example 1: <code>[3, 4, 5, 1, 2]</code></h2>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>ways([3,4,5,1,2])
+  root 3, small [1,2], big [4,5]
+  = C(4, 2) * ways([1,2]) * ways([4,5])
+  = 6 * 1 * 1
+  = 6
+</code></pre></div>
+<p><code>6</code> includes the original order. The question wants <strong>other</strong> orders, so answer = <code>6 - 1 = 5</code>. Matches example 2.</p>
+<h2 id="8-worked-example-2-a-full-tree">8. Worked example 2: a full tree</h2>
+<p><code>nums = [4, 2, 6, 1, 3, 5, 7]</code></p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>          4
+        /   \
+       2     6
+      / \   / \
+     1   3 5   7
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>ways([4,2,6,1,3,5,7])
+  root 4, small [2,1,3], big [6,5,7]
+  = C(6, 3) * ways([2,1,3]) * ways([6,5,7])
+
+ways([2,1,3])
+  root 2, small [1], big [3]
+  = C(2, 1) * 1 * 1 = 2        // [2,1,3] and [2,3,1]
+
+ways([6,5,7]) = 2              // same shape
+
+total = 20 * 2 * 2 = 80
+answer = 80 - 1 = 79
+</code></pre></div>
+<p>I checked 79 by brute force over all 5040 orders.</p>
+<h2 id="9-why-1-2-3-gives-0">9. Why <code>[1, 2, 3]</code> gives 0</h2>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>ways([1,2,3])
+  root 1, small [], big [2,3]
+  = C(2, 0) * ways([]) * ways([2,3])
+  = 1 * 1 * 1 = 1
+answer = 1 - 1 = 0
+</code></pre></div>
+<p>A straight line tree has only one order. Nothing can move.</p>
+<h2 id="10-computing-cn-k-mod-1e97">10. Computing C(n, k) mod 1e9+7</h2>
+<p>C(n, k) is huge (C(1000, 500) has about 300 digits). We need it mod <code>1_000_000_007</code>.</p>
+<p>Since n ≤ 1000, build <strong>Pascal's triangle</strong> once:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>C[i][0] = 1
+C[i][j] = (C[i-1][j-1] + C[i-1][j]) % MOD
+</code></pre></div>
+<p>Only additions, so <code>%</code> is safe. 1000 × 1000 = 1 million cells. Fast.</p>
+<h2 id="11-code-walkthrough-kotlin">11. Code walkthrough (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">ways</span><span class="hljs-params">(list: <span class="hljs-type">List</span>&#x3C;<span class="hljs-type">Int</span>>)</span></span>: <span class="hljs-built_in">Long</span> {
+    <span class="hljs-keyword">if</span> (list.size &#x3C;= <span class="hljs-number">2</span>) <span class="hljs-keyword">return</span> <span class="hljs-number">1</span>               <span class="hljs-comment">// base case</span>
+    <span class="hljs-keyword">val</span> root = list[<span class="hljs-number">0</span>]
+    <span class="hljs-keyword">val</span> small = list.filter { it &#x3C; root }      <span class="hljs-comment">// filter keeps the order</span>
+    <span class="hljs-keyword">val</span> big = list.filter { it > root }
+    <span class="hljs-keyword">val</span> mix = c[small.size + big.size][small.size]
+    <span class="hljs-keyword">return</span> mix * ways(small) % MOD * ways(big) % MOD
+}
+
+<span class="hljs-comment">// in numOfWays:</span>
+<span class="hljs-keyword">return</span> ((ways(nums.toList()) - <span class="hljs-number">1</span> + MOD) % MOD).toInt()
+</code></pre></div>
+<p>Three details to notice:</p>
+<ul>
+<li><code>filter</code> keeps the original order. That's exactly the "order inside a group" we need.</li>
+<li><code>% MOD</code> after <strong>every</strong> multiply. Two numbers below 1e9 multiply to below 1e18, which fits in <code>Long</code>. Three would not.</li>
+<li><code>- 1 + MOD</code>: if <code>ways</code> came out as <code>0</code> after mod, then <code>0 - 1</code> is negative. Adding <code>MOD</code> first keeps it positive.</li>
+</ul>
+<h2 id="12-complexity">12. Complexity</h2>
+<ul>
+<li>Pascal table: <strong>O(n²)</strong> time and memory.</li>
+<li>Recursion: each level filters lists. The total work is the sum of subtree sizes, which is <strong>O(n²)</strong> in the worst case (a straight-line tree) and about O(n log n) for a balanced one.</li>
+<li>Recursion depth can be 1000 (straight line). That's fine on LeetCode.</li>
+</ul>
+<h2 id="13-common-mistakes">13. Common mistakes</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Forgetting <code>- 1</code></td>
+<td>Off by one on every test</td>
+</tr>
+<tr>
+<td>Multiplying three numbers before <code>%</code></td>
+<td><code>Long</code> overflow, wrong answer</td>
+</tr>
+<tr>
+<td>Computing C(n, k) with factorials and <code>/</code></td>
+<td>Division doesn't work with <code>%</code></td>
+</tr>
+<tr>
+<td>Base case only <code>size == 0</code></td>
+<td>Still works, just slower. <code>size &#x3C;= 2</code> is a shortcut</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="14-the-pattern-to-remember">14. The pattern to remember</h2>
+<blockquote>
+<p>When two groups never affect each other, you can <strong>mix them freely</strong>. The count of mixes is <strong>C(a + b, a)</strong>. Multiply by the ways inside each group.</p>
+</blockquote>
+<p>You'll see this again in problems like counting topological orders of a tree, or "ways to build rooms" (LC 1916, Hard).</p>
+<h2 id="15-retry-plan">15. Retry plan</h2>
+<ol>
+<li>Close this file.</li>
+<li>Write <code>ways(list)</code> from memory: root, split, mix, multiply.</li>
+<li>Add Pascal's triangle.</li>
+<li>Don't forget <code>- 1</code>.</li>
+<li>Test on <code>[4, 2, 6, 1, 3, 5, 7]</code>. You should get 79.</li>
+</ol>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 1569. Number of Ways to Reorder Array to Get Same BST (Hard)</span>
+<span class="hljs-comment">// Idea:</span>
+<span class="hljs-comment">//   - nums[0] is the root. It can never move.</span>
+<span class="hljs-comment">//   - The rest split into "small" (&#x3C; root) and "big" (> root).</span>
+<span class="hljs-comment">//   - Order inside each side must stay. Order between sides is free.</span>
+<span class="hljs-comment">//   - ways(list) = C(small + big, small) * ways(small) * ways(big)</span>
+<span class="hljs-comment">//   - The answer counts OTHER orders, so subtract 1 (the original).</span>
+<span class="hljs-comment">//</span>
+<span class="hljs-comment">// Time: O(n^2) (Pascal table + splitting lists). Space: O(n^2).</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> MOD = <span class="hljs-number">1_000_000_007L</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> c: Array&#x3C;LongArray>   <span class="hljs-comment">// c[n][k] = C(n, k) % MOD</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">numOfWays</span><span class="hljs-params">(nums: <span class="hljs-type">IntArray</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">val</span> n = nums.size
+        c = Array(n + <span class="hljs-number">1</span>) { LongArray(n + <span class="hljs-number">1</span>) }
+        <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0.</span>.n) {
+            c[i][<span class="hljs-number">0</span>] = <span class="hljs-number">1</span>
+            <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> <span class="hljs-number">1.</span>.i) c[i][j] = (c[i - <span class="hljs-number">1</span>][j - <span class="hljs-number">1</span>] + c[i - <span class="hljs-number">1</span>][j]) % MOD
+        }
+        <span class="hljs-comment">// -1 removes the original order. +MOD keeps it non-negative.</span>
+        <span class="hljs-keyword">return</span> ((ways(nums.toList()) - <span class="hljs-number">1</span> + MOD) % MOD).toInt()
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">ways</span><span class="hljs-params">(list: <span class="hljs-type">List</span>&#x3C;<span class="hljs-type">Int</span>>)</span></span>: <span class="hljs-built_in">Long</span> {
+        <span class="hljs-keyword">if</span> (list.size &#x3C;= <span class="hljs-number">2</span>) <span class="hljs-keyword">return</span> <span class="hljs-number">1</span>               <span class="hljs-comment">// only one valid order</span>
+        <span class="hljs-keyword">val</span> root = list[<span class="hljs-number">0</span>]
+        <span class="hljs-keyword">val</span> small = list.filter { it &#x3C; root }      <span class="hljs-comment">// keeps their order</span>
+        <span class="hljs-keyword">val</span> big = list.filter { it > root }
+        <span class="hljs-keyword">val</span> mix = c[small.size + big.size][small.size]
+        <span class="hljs-keyword">return</span> mix * ways(small) % MOD * ways(big) % MOD
+    }
+}
+
+<span class="hljs-comment">// Examples:</span>
+<span class="hljs-comment">//   [2,1,3]     -> 1</span>
+<span class="hljs-comment">//   [3,4,5,1,2] -> 5</span>
+<span class="hljs-comment">//   [1,2,3]     -> 0</span>
+</code></pre></div>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 5","title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","minutes":4,"lang":"en","html":"$24","headings":[{"id":"1-what-the-problem-asks","text":"1. What the problem asks","depth":2},{"id":"2-look-at-the-root-first","text":"2. Look at the root first","depth":2},{"id":"3-split-the-rest-into-two-groups","text":"3. Split the rest into two groups","depth":2},{"id":"4-which-order-matters-and-which-doesnt","text":"4. Which order matters, and which doesn't","depth":2},{"id":"5-count-the-ways-to-mix","text":"5. Count the ways to mix","depth":2},{"id":"6-go-deeper-recursion","text":"6. Go deeper: recursion","depth":2},{"id":"7-worked-example-1-3-4-5-1-2","text":"7. Worked example 1: [3, 4, 5, 1, 2]","depth":2},{"id":"8-worked-example-2-a-full-tree","text":"8. Worked example 2: a full tree","depth":2},{"id":"9-why-1-2-3-gives-0","text":"9. Why [1, 2, 3] gives 0","depth":2},{"id":"10-computing-cn-k-mod-1e97","text":"10. Computing C(n, k) mod 1e9+7","depth":2},{"id":"11-code-walkthrough-kotlin","text":"11. Code walkthrough (Kotlin)","depth":2},{"id":"12-complexity","text":"12. Complexity","depth":2},{"id":"13-common-mistakes","text":"13. Common mistakes","depth":2},{"id":"14-the-pattern-to-remember","text":"14. The pattern to remember","depth":2},{"id":"15-retry-plan","text":"15. Retry plan","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":true},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},"next":{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"LC 1569: Number of Ways to Reorder Array to Get Same BST · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"The full walk-through for the problem from the previous chapter. Try it yourself first."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/05-reorder-array-same-bst/"}],["$","meta","3",{"property":"og:title","content":"LC 1569: Number of Ways to Reorder Array to Get Same BST · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"The full walk-through for the problem from the previous chapter. Try it yourself first."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/05-reorder-array-same-bst/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 1569: Number of Ways to Reorder Array to Get Same BST · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"The full walk-through for the problem from the previous chapter. Try it yourself first."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

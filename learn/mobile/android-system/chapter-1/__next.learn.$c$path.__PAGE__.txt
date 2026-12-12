@@ -1,0 +1,106 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T270f,<p>ဖုန်းကို ပြန်ဖွင့်ပြီး <code>SystemLab</code> app icon ကို ပထမဆုံး နှိပ်လိုက်တယ်ဆိုပါစို့။ ခဏလေးအကြာမှာ <code>Home</code> screen ပေါ်လာတယ်။ Home ခလုတ်နှိပ်ပြီး ချက်ချင်း icon ပြန်နှိပ်ရင် ပိုမြန်နိုင်ပါတယ်။ အကြောင်းက ဒုတိယအကြိမ်မှာ Android ဆီမှာ အရင် process နဲ့ screen တချို့ ရှိနေပြီးသား ဖြစ်နိုင်လို့ပါ။ ဒီ guide တစ်လျှောက် အဲဒီအခြေအနေတွေကို App နှစ်မျက်နှာနဲ့ Logcat မှာ စစ်ကြည့်မယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>ပြီးရင် လုပ်နိုင်မယ့်အရာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>Launcher ကနေ ပထမ frame ပေါ်တဲ့အထိ အဆင့်တွေ ခွဲဖတ်မယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>Components နဲ့ Intents သုံးတဲ့ Kotlin lab ကို build လုပ်မယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>Home၊ Back နဲ့ rotation ကို lifecycle logs နဲ့ ခွဲကြည့်မယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Task၊ Back Stack နဲ့ Activity instance တွေ ဆက်စပ်ပုံ စမ်းမယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>Process death ကို လက်တွေ့ စမ်းပြီး state ပြန်ရတာ စစ်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="အစိတ်အပိုင်း-သုံးခုကို-အရင်ခွဲမယ်">အစိတ်အပိုင်း သုံးခုကို အရင်ခွဲမယ်</h2>
+<p><strong>App package</strong> ဆိုတာ install လုပ်ထားတဲ့ app ရဲ့ code၊ resources နဲ့ manifest အစုပါ။ Lab ရဲ့ application ID က <code>com.example.systemlab</code> ပါ။ <strong>Process</strong> က Android က RAM ထဲမှာ code run ဖို့ ဖွင့်ပေးထားတဲ့ environment ပါ။ Process ရဲ့ ID ကို <strong>PID</strong> လို့ခေါ်တယ်။ <strong>Activity</strong> က user မြင်ပြီး အပြန်အလှန် သုံးနိုင်တဲ့ UI entry point ပါ။ Lab မှာ <code>MainActivity</code> နဲ့ <code>DetailsActivity</code> ရှိပြီး ပုံမှန်အားဖြင့် process တစ်ခုတည်းထဲ နှစ်ခုလုံး run ဖြစ်ပါတယ်။ Activity နှစ်ခုဆို PID နှစ်ခုလို့ မတွက်ရပါဘူး။</p>
+<h2 id="launcher-က-activity-ကို-ဘယ်လို-ရောက်သလဲ">Launcher က Activity ကို ဘယ်လို ရောက်သလဲ</h2>
+<figure><img src="/learn-assets/mobile/android-system/launch-sequence.png" alt="Launcher က Intent ဖြင့် Activity စတင်ခိုင်းတယ်။ Android system က task နဲ့ process ရှိမရှိ စစ်ပြီး app က UI frame ဆွဲတယ်။ Cold start မှာ process အသစ် လိုတယ်။" loading="lazy" decoding="async"><figcaption>Launcher က Intent ဖြင့် Activity စတင်ခိုင်းတယ်။ Android system က task နဲ့ process ရှိမရှိ စစ်ပြီး app က UI frame ဆွဲတယ်။ Cold start မှာ process အသစ် လိုတယ်။</figcaption></figure>
+<ol>
+<li><strong>Launcher က launch request ပို့တယ်။</strong> <code>AndroidManifest.xml</code> မှာ <code>MAIN</code> action နဲ့ <code>LAUNCHER</code> category ပါတဲ့ Activity ကို launcher entry အဖြစ် သိနိုင်ပါတယ်။ <strong>Intent</strong> က Android component တစ်ခုကို လုပ်ဆောင်ချက်တစ်ခု ခိုင်းဖို့ သုံးတဲ့ message ပါ။</li>
+<li><strong>Android system က task နဲ့ process ကို စီမံတယ်။</strong> <strong>Task</strong> က user လုပ်လက်စ flow တစ်ခုနဲ့ ဆက်စပ်တဲ့ Activity stack ပါ။ Android က သက်ဆိုင်ရာ task ရှိရင် ရှေ့ပြန်တင်နိုင်တယ်။ App process လိုရင် system က process စတင်ပေးတယ်။ AOSP မှာ Android app processes အတွက် ကြိုတင်ပြင်ထားတဲ့ runtime ဖြစ်တဲ့ <strong>Zygote</strong> ကို အသုံးပြုပါတယ်။</li>
+<li><strong>App process ထဲမှာ startup နဲ့ rendering လုပ်တယ်။</strong> Process အသစ်မှာ app initialization လုပ်တယ်။ Activity အသစ် လိုရင် <code>onCreate()</code> ကနေ UI စဆောက်ပြီး Activity visible ဖြစ်လာပါတယ်။ ပထမ frame ပေါ်တာက user တုံ့ပြန်မှု ချက်ချင်း အဆင်သင့်ဖြစ်ပြီလို့ အမြဲ မဆိုလိုပါဘူး။ Data ဆွဲနေရင် loading indicator ကို အရင်မြင်နိုင်ပါတယ်။</li>
+</ol>
+<h2 id="cold-warm-hot-start-ကို-ဘယ်လို-ခွဲမလဲ">Cold၊ warm၊ hot start ကို ဘယ်လို ခွဲမလဲ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခြေအနေ</th>
+<th>ဥပမာ</th>
+<th>လေ့လာရာမှာ စစ်ဖို့</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cold start</td>
+<td>Process မရှိတဲ့အချိန် app ကို ဖွင့်မယ်</td>
+<td>PID အသစ်နဲ့ Activity <code>onCreate</code></td>
+</tr>
+<tr>
+<td>Warm start</td>
+<td>Process ရှိပြီး UI တစ်စိတ်တစ်ပိုင်း ပြန်ဆောက်ရတယ်</td>
+<td>PID တူနိုင်ပေမယ့် Activity <code>onCreate</code> ပြန်တွေ့နိုင်တယ်</td>
+</tr>
+<tr>
+<td>Hot start</td>
+<td>Process နဲ့ Activity ရှိပြီး အရင် screen ကို ရှေ့ပြန်တင်တယ်</td>
+<td>PID နဲ့ Activity instance တူနေတတ်တယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>ဒီအမျိုးအစားတွေကို နားလည်ရင် Home ပြန်ရောက်တာနဲ့ <code>onCreate()</code> အမြဲပြန်ခေါ်မယ်လို့ မယူဆတော့ဘူး။ Network request ကို Activity <code>onCreate()</code> မှာ ချိတ်ထားရင် data ပြန်ယူမယ့် policy ကို သီးသန့် သတ်မှတ်ရပါမယ်။ လက်ရှိ state ကို သိမ်းမယ့်နေရာအကြောင်း အခန်း ၃ နဲ့ ၅ မှာ ဆက်လေ့လာမယ်။</p>
+<h2 id="lab-အတွက်-ပြင်ထားရန်">Lab အတွက် ပြင်ထားရန်</h2>
+<p>Android Studio၊ Android SDK Platform-Tools (<code>adb</code>) နဲ့ API 30 သို့မဟုတ် နောက်ပိုင်း emulator/device တစ်ခု လိုပါတယ်။ Insets code ကို API 30+ မှာ သုံးထားလို့ lab ရဲ့ <code>minSdk</code> ကို <code>30</code> ရွေးပါ။ Android 12 နဲ့ နောက်ပိုင်း root Back behavior ကို စမ်းဖို့ API 35 emulator သုံးလို့ရပါတယ်။ Laptop terminal မှာ အောက်က command run ပါ။ Emulator ဖွင့်ထားပြီး device status <code>device</code> ပေါ်ရပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">adb devices
+</code></pre></div>
+<p><code>adb</code> command မတွေ့ရင် SDK Manager မှာ Android SDK Platform-Tools ထည့်ပြီး <code>platform-tools</code> လမ်းကြောင်းကို <code>PATH</code> ထဲ ထည့်ပါ။ <code>unauthorized</code> ဆို lab phone မှာ USB debugging prompt ကို အတည်ပြုပါ။ Devices များနေရင် lab emulator တစ်ခုတည်း ချိတ်ထားပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> PID တူပြီး <code>onCreate()</code> ထပ်ခေါ်တာ ဖြစ်နိုင်လား။ <strong>အဖြေ။</strong> ဖြစ်နိုင်ပါတယ်။ Process ထဲမှာ Activity အသစ် ဖန်တီးခြင်းနဲ့ process အသစ် စတင်ခြင်းက သီးခြား ဖြစ်ရပ်တွေပါ။</p>
+<p><a href="https://developer.android.com/topic/performance/issues/launch-time" target="_blank" rel="noopener noreferrer">App startup time</a> · <a href="https://developer.android.com/guide/components/fundamentals" target="_blank" rel="noopener noreferrer">App fundamentals</a> · <a href="https://source.android.com/docs/core/runtime/zygote" target="_blank" rel="noopener noreferrer">AOSP Zygote</a> · <a href="https://developer.android.com/tools/adb" target="_blank" rel="noopener noreferrer">ADB</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","href":"/learn/mobile/android-system/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/android-system/","backLabel":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","lesson":{"label":"Chapter 1","title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","minutes":4,"lang":"mm","html":"$3","headings":[{"id":"အစိတ်အပိုင်း-သုံးခုကို-အရင်ခွဲမယ်","text":"အစိတ်အပိုင်း သုံးခုကို အရင်ခွဲမယ်","depth":2},{"id":"launcher-က-activity-ကို-ဘယ်လို-ရောက်သလဲ","text":"Launcher က Activity ကို ဘယ်လို ရောက်သလဲ","depth":2},{"id":"cold-warm-hot-start-ကို-ဘယ်လို-ခွဲမလဲ","text":"Cold၊ warm၊ hot start ကို ဘယ်လို ခွဲမလဲ","depth":2},{"id":"lab-အတွက်-ပြင်ထားရန်","text":"Lab အတွက် ပြင်ထားရန်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/android-system/chapter-1/"}],"lessons":[{"title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","label":"Chapter 1","href":"/learn/mobile/android-system/chapter-1/","kind":"md","current":true},{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":false},{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":false},{"title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","label":"Chapter 4","href":"/learn/mobile/android-system/chapter-4/","kind":"md","current":false},{"title":"၅။ Process Death Lab နဲ့ UI State ပြန်တည်ဆောက်မယ်","label":"Chapter 5","href":"/learn/mobile/android-system/chapter-5/","kind":"md","current":false}],"next":{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","1",{"name":"description","content":"ဖုန်းကို ပြန်ဖွင့်ပြီး SystemLab app icon ကို ပထမဆုံး နှိပ်လိုက်တယ်ဆိုပါစို့။ ခဏလေးအကြာမှာ Home screen ပေါ်လာတယ်။ Home ခလုတ်နှိပ်ပြီး ချက်ချင်း icon ပြန်နှိပ်ရင် ပိုမြန်နိုင်ပါတ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/android-system/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","4",{"property":"og:description","content":"ဖုန်းကို ပြန်ဖွင့်ပြီး SystemLab app icon ကို ပထမဆုံး နှိပ်လိုက်တယ်ဆိုပါစို့။ ခဏလေးအကြာမှာ Home screen ပေါ်လာတယ်။ Home ခလုတ်နှိပ်ပြီး ချက်ချင်း icon ပြန်နှိပ်ရင် ပိုမြန်နိုင်ပါတ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/android-system/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","14",{"name":"twitter:description","content":"ဖုန်းကို ပြန်ဖွင့်ပြီး SystemLab app icon ကို ပထမဆုံး နှိပ်လိုက်တယ်ဆိုပါစို့။ ခဏလေးအကြာမှာ Home screen ပေါ်လာတယ်။ Home ခလုတ်နှိပ်ပြီး ချက်ချင်း icon ပြန်နှိပ်ရင် ပိုမြန်နိုင်ပါတ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

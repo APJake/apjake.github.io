@@ -1,0 +1,207 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2db1,<p>LeetCode daily, 4 Nov 2026. Hard. Problem: <a href="https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="the-big-idea">The big idea</h2>
+<p>Split the problem into <strong>two easy parts</strong>:</p>
+<ol>
+<li><strong>Cost of one window.</strong> For every window of size <code>x</code>, find the cost to make it all equal.</li>
+<li><strong>Pick k windows.</strong> Choose <code>k</code> windows that don't overlap, with the smallest total cost. This is DP.</li>
+</ol>
+<h2 id="part-1-cost-of-one-window-move-everything-to-the-median">Part 1: cost of one window = move everything to the median</h2>
+<p>To make numbers equal with <code>+1</code> / <code>-1</code> steps, the best target is the <strong>median</strong> (the middle number when sorted).</p>
+<p>Why: if you move the target up by 1, every number below gets 1 more step, and every number above gets 1 less. At the median, "below" and "above" are balanced. So you can't do better.</p>
+<p>Example: <code>[5, -2, 1]</code> → sorted <code>[-2, 1, 5]</code> → median <code>1</code>.
+Cost = <code>|−2−1| + |1−1| + |5−1| = 3 + 0 + 4 = 7</code>.</p>
+<h3 id="doing-it-fast-sliding-median-with-two-halves">Doing it fast: sliding median with two halves</h3>
+<p>Sorting each window is too slow (<code>n</code> windows × <code>x log x</code>). Instead, keep the window in <strong>two halves</strong>:</p>
+<ul>
+<li><code>low</code> = the smaller half. Its <strong>max</strong> is the median.</li>
+<li><code>high</code> = the bigger half.</li>
+<li>Keep sizes equal, or <code>low</code> has one extra.</li>
+</ul>
+<p>Also keep the <strong>sum</strong> of each half. Then:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>cost = (median * low.size - low.sum)     // small numbers go UP
+     + (high.sum - median * high.size)   // big numbers go DOWN
+</code></pre></div>
+<p>When the window slides: add the new number, remove the old one, rebalance. Each step is <code>O(log x)</code>.</p>
+<p>In Kotlin, each half is a <code>TreeMap&#x3C;value, count></code> (a multiset), because numbers can repeat.</p>
+<h2 id="part-2-pick-k-windows-dp">Part 2: pick k windows (DP)</h2>
+<p><code>dp[j][i]</code> = best cost to place <code>j</code> windows using only the first <code>i</code> numbers.</p>
+<p>At position <code>i</code>, two choices for the last number <code>nums[i-1]</code>:</p>
+<ul>
+<li><strong>Skip it:</strong> <code>dp[j][i-1]</code></li>
+<li><strong>End a window here:</strong> the window is <code>nums[i-x .. i-1]</code>, so <code>dp[j-1][i-x] + cost[i-x]</code></li>
+</ul>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>dp[j][i] = min(dp[j][i-1], dp[j-1][i-x] + cost[i-x])
+</code></pre></div>
+<p>Start: <code>dp[0][i] = 0</code> (no windows = no cost). Answer: <code>dp[k][n]</code>.</p>
+<p>This is the same "take it or skip it" shape as House Robber, just with blocks of size <code>x</code>.</p>
+<h2 id="walk-through-example-1">Walk through Example 1</h2>
+<p><code>nums = [5,-2,1,3,7,3,6,4,-1]</code>, <code>x = 3</code>, <code>k = 2</code></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Start</th>
+<th>Window</th>
+<th>Median</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>5,-2,1</td>
+<td>1</td>
+<td>7</td>
+</tr>
+<tr>
+<td>1</td>
+<td>-2,1,3</td>
+<td>1</td>
+<td><strong>5</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>1,3,7</td>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>3</td>
+<td>3,7,3</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>4</td>
+<td>7,3,6</td>
+<td>6</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>3,6,4</td>
+<td>4</td>
+<td><strong>3</strong></td>
+</tr>
+<tr>
+<td>6</td>
+<td>6,4,-1</td>
+<td>4</td>
+<td>7</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two windows can't overlap, so their starts must be at least 3 apart.
+Best pair: start 1 (cost 5) + start 5 (cost 3) = <strong>8</strong>. ✅</p>
+<h2 id="cost">Cost</h2>
+<ul>
+<li>Part 1: <code>O(n log x)</code></li>
+<li>Part 2: <code>O(n * k)</code>, and <code>k &#x3C;= 15</code>, so this is small.</li>
+</ul>
+<p>Use <code>Long</code>. Values go up to 10^6 and windows up to 10^5 long, so sums pass the <code>Int</code> limit.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li><strong>"Make all equal with +1/-1"</strong> → the target is the <strong>median</strong>. (Same idea as LC 462 <em>Minimum Moves to Equal Array Elements II</em>.)</li>
+<li><strong>Sliding median</strong> → two halves (two heaps or two TreeMaps). Keep their sums to get the cost in <code>O(1)</code>. (Practice: LC 480 <em>Sliding Window Median</em>.)</li>
+<li><strong>"Pick k non-overlapping blocks"</strong> → DP with "skip or take a block". Small <code>k</code> (≤ 15) is the hint.</li>
+<li>Hard problems are often <strong>two medium problems glued together</strong>. Split them first.</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal</span>
+<span class="hljs-comment">// Step 1: cost[i] = cost to make window nums[i..i+x-1] all equal</span>
+<span class="hljs-comment">//         (move every number to the window's MEDIAN). Sliding median with 2 TreeMaps.</span>
+<span class="hljs-comment">// Step 2: DP. dp[j][i] = min cost to pick j windows inside the first i numbers.</span>
+<span class="hljs-comment">// Time O(n log x + n * k). Space O(n * k).</span>
+<span class="hljs-keyword">import</span> java.util.TreeMap
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-comment">// A "multiset": number -> how many times it appears</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Bag</span> {
+        <span class="hljs-keyword">val</span> map = TreeMap&#x3C;<span class="hljs-built_in">Int</span>, <span class="hljs-built_in">Int</span>>()
+        <span class="hljs-keyword">var</span> size = <span class="hljs-number">0</span>
+        <span class="hljs-keyword">var</span> sum = <span class="hljs-number">0L</span>
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">add</span><span class="hljs-params">(v: <span class="hljs-type">Int</span>)</span></span> { map[v] = (map[v] ?: <span class="hljs-number">0</span>) + <span class="hljs-number">1</span>; size++; sum += v }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">remove</span><span class="hljs-params">(v: <span class="hljs-type">Int</span>)</span></span> {
+            <span class="hljs-keyword">val</span> c = map[v]!!
+            <span class="hljs-keyword">if</span> (c == <span class="hljs-number">1</span>) map.remove(v) <span class="hljs-keyword">else</span> map[v] = c - <span class="hljs-number">1</span>
+            size--; sum -= v
+        }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">max</span><span class="hljs-params">()</span></span> = map.lastKey()
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">min</span><span class="hljs-params">()</span></span> = map.firstKey()
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">minOperations</span><span class="hljs-params">(nums: <span class="hljs-type">IntArray</span>, x: <span class="hljs-type">Int</span>, k: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Long</span> {
+        <span class="hljs-keyword">val</span> n = nums.size
+        <span class="hljs-keyword">val</span> low = Bag()   <span class="hljs-comment">// smaller half. Its max is the median.</span>
+        <span class="hljs-keyword">val</span> high = Bag()  <span class="hljs-comment">// bigger half</span>
+
+        <span class="hljs-comment">// keep low.size == high.size or high.size + 1</span>
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">balance</span><span class="hljs-params">()</span></span> {
+            <span class="hljs-keyword">while</span> (low.size > high.size + <span class="hljs-number">1</span>) { <span class="hljs-keyword">val</span> v = low.max(); low.remove(v); high.add(v) }
+            <span class="hljs-keyword">while</span> (low.size &#x3C; high.size) { <span class="hljs-keyword">val</span> v = high.min(); high.remove(v); low.add(v) }
+        }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">add</span><span class="hljs-params">(v: <span class="hljs-type">Int</span>)</span></span> {
+            <span class="hljs-keyword">if</span> (low.size == <span class="hljs-number">0</span> || v &#x3C;= low.max()) low.add(v) <span class="hljs-keyword">else</span> high.add(v)
+            balance()
+        }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">remove</span><span class="hljs-params">(v: <span class="hljs-type">Int</span>)</span></span> {
+            <span class="hljs-keyword">if</span> (v &#x3C;= low.max()) low.remove(v) <span class="hljs-keyword">else</span> high.remove(v)
+            balance()
+        }
+
+        <span class="hljs-comment">// cost[i] for the window that STARTS at i</span>
+        <span class="hljs-keyword">val</span> cost = LongArray(n - x + <span class="hljs-number">1</span>)
+        <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) {
+            add(nums[i])
+            <span class="hljs-keyword">if</span> (i >= x) remove(nums[i - x])
+            <span class="hljs-keyword">if</span> (i >= x - <span class="hljs-number">1</span>) {
+                <span class="hljs-keyword">val</span> med = low.max().toLong()
+                <span class="hljs-comment">// numbers below median go UP to it, numbers above go DOWN to it</span>
+                cost[i - x + <span class="hljs-number">1</span>] = (med * low.size - low.sum) + (high.sum - med * high.size)
+            }
+        }
+
+        <span class="hljs-comment">// dp[j][i]: best cost for j windows using only nums[0 until i]</span>
+        <span class="hljs-keyword">val</span> INF = <span class="hljs-built_in">Long</span>.MAX_VALUE / <span class="hljs-number">2</span>
+        <span class="hljs-keyword">val</span> dp = Array(k + <span class="hljs-number">1</span>) { LongArray(n + <span class="hljs-number">1</span>) { INF } }
+        <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0.</span>.n) dp[<span class="hljs-number">0</span>][i] = <span class="hljs-number">0L</span>
+        <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> <span class="hljs-number">1.</span>.k) {
+            <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> j * x..n) {
+                <span class="hljs-comment">// skip nums[i-1], or end a window right at i-1</span>
+                dp[j][i] = minOf(dp[j][i - <span class="hljs-number">1</span>], dp[j - <span class="hljs-number">1</span>][i - x] + cost[i - x])
+            }
+        }
+        <span class="hljs-keyword">return</span> dp[k][n]
+    }
+}
+</code></pre></div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 16","title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","minutes":2,"lang":"en","html":"$3","headings":[{"id":"the-big-idea","text":"The big idea","depth":2},{"id":"part-1-cost-of-one-window-move-everything-to-the-median","text":"Part 1: cost of one window = move everything to the median","depth":2},{"id":"doing-it-fast-sliding-median-with-two-halves","text":"Doing it fast: sliding median with two halves","depth":3},{"id":"part-2-pick-k-windows-dp","text":"Part 2: pick k windows (DP)","depth":2},{"id":"walk-through-example-1","text":"Walk through Example 1","depth":2},{"id":"cost","text":"Cost","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":true}],"prev":{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 4 Nov 2026. Hard. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/"}],["$","meta","3",{"property":"og:title","content":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 4 Nov 2026. Hard. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 4 Nov 2026. Hard. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

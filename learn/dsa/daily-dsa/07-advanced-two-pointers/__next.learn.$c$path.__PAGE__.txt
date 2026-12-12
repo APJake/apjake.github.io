@@ -1,0 +1,143 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T22ea,<p>You already know the basic idea: one pointer on each end, move them closer. Hard problems use the same idea. The skill is knowing <strong>why a move is safe</strong>, and <strong>what you get from each move</strong>.</p>
+<h2 id="1-the-one-question-to-ask">1. The one question to ask</h2>
+<p>Brute force checks every pair: O(n²). Two pointers is fast because each move <strong>throws away many pairs at once</strong>.</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Before you move a pointer, ask:</strong> "Can any answer still use this item?" If no, move past it. That's the whole trick.</p>
+</div>
+<p>If you can explain <strong>why</strong> the item is useless, your solution is correct. If you can't, two pointers may be the wrong tool.</p>
+<h2 id="2-pattern-a-move-the-weaker-side">2. Pattern A: move the weaker side</h2>
+<p>Example: <strong>Container With Most Water</strong> (LC 11). Area = <code>min(h[l], h[r]) × (r − l)</code>.</p>
+<p>Say <code>h[l] &#x3C; h[r]</code>. Pair <code>l</code> with any closer <code>r</code>:</p>
+<ul>
+<li>The width gets smaller.</li>
+<li>The height can't go above <code>h[l]</code>.</li>
+</ul>
+<p>So <code>l</code> can never do better than right now. Record the area, then <code>l++</code>.</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>The smaller side is the limit.</strong> It has already given its best answer. Drop it.</p>
+</div>
+<p>You will use this exact idea in the practice problem.</p>
+<h2 id="3-pattern-b-count-many-pairs-in-one-step">3. Pattern B: count many pairs in one step</h2>
+<p>Question: in a <strong>sorted</strong> array, how many pairs have sum &#x3C; target?</p>
+<p>If <code>a[l] + a[r] &#x3C; target</code>, then <code>a[l]</code> plus <strong>anything between l and r</strong> is also small enough. That's <code>r − l</code> pairs at once.</p>
+<p>Sorted <code>[1, 2, 3, 5, 8]</code>, target = 7:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code> 1   2   3   5   8
+ l           r
+</code></pre></div>
+<p><code>1 + 5 = 6 &#x3C; 7</code>, so (1,2), (1,3), (1,5) all work. Add <code>r − l = 3</code>, then <code>l++</code>.</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">var</span> count = <span class="hljs-number">0L</span>
+<span class="hljs-keyword">var</span> l = <span class="hljs-number">0</span>; <span class="hljs-keyword">var</span> r = a.size - <span class="hljs-number">1</span>
+<span class="hljs-keyword">while</span> (l &#x3C; r) {
+    <span class="hljs-keyword">if</span> (a[l] + a[r] &#x3C; target) { count += r - l; l++ }  <span class="hljs-comment">// all of l's pairs counted</span>
+    <span class="hljs-keyword">else</span> r--                                            <span class="hljs-comment">// a[r] too big for everyone left</span>
+}
+</code></pre></div>
+<p>Answer: 4. Time <strong>O(n)</strong> after sorting. Many Hard problems say "count", not "find". This is how you count fast.</p>
+<h2 id="4-pattern-c-fix-one-then-two-pointers">4. Pattern C: fix one, then two pointers</h2>
+<p>For 3 numbers (3Sum), loop over <code>i</code>. Then solve 2Sum on the rest with two pointers. O(n²) instead of O(n³).</p>
+<p>The hard part is <strong>duplicates</strong>. Skip the same value in two places:</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin">nums.sort()
+<span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> nums.indices) {
+    <span class="hljs-keyword">if</span> (i > <span class="hljs-number">0</span> &#x26;&#x26; nums[i] == nums[i - <span class="hljs-number">1</span>]) <span class="hljs-keyword">continue</span>   <span class="hljs-comment">// skip 1: same first number</span>
+    <span class="hljs-keyword">var</span> l = i + <span class="hljs-number">1</span>; <span class="hljs-keyword">var</span> r = nums.size - <span class="hljs-number">1</span>
+    <span class="hljs-keyword">while</span> (l &#x3C; r) {
+        <span class="hljs-keyword">val</span> s = nums[i] + nums[l] + nums[r]
+        <span class="hljs-keyword">when</span> {
+            s &#x3C; <span class="hljs-number">0</span> -> l++
+            s > <span class="hljs-number">0</span> -> r--
+            <span class="hljs-keyword">else</span> -> {
+                res.add(listOf(nums[i], nums[l], nums[r]))
+                l++; r--
+                <span class="hljs-keyword">while</span> (l &#x3C; r &#x26;&#x26; nums[l] == nums[l - <span class="hljs-number">1</span>]) l++  <span class="hljs-comment">// skip 2: same second number</span>
+            }
+        }
+    }
+}
+</code></pre></div>
+<p>For 4Sum, add one more outer loop. Use <code>Long</code> for the sum, or it can overflow.</p>
+<h2 id="5-pattern-d-read-and-write-pointers">5. Pattern D: read and write pointers</h2>
+<p>Both pointers go the same way. <code>i</code> reads every item. <code>w</code> marks where the next "kept" item goes. This edits the array in place with O(1) space.</p>
+<p>Example: <strong>Remove Duplicates II</strong> (LC 80), keep each number at most twice:</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">var</span> w = <span class="hljs-number">0</span>
+<span class="hljs-keyword">for</span> (x <span class="hljs-keyword">in</span> nums) {
+    <span class="hljs-keyword">if</span> (w &#x3C; <span class="hljs-number">2</span> || x != nums[w - <span class="hljs-number">2</span>]) nums[w++] = x   <span class="hljs-comment">// compare with 2 kept spots back</span>
+}
+<span class="hljs-keyword">return</span> w
+</code></pre></div>
+<p>Change <code>2</code> to <code>k</code> and it keeps each number at most k times.</p>
+<h2 id="6-which-pattern-quick-guide">6. Which pattern? Quick guide</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>You see…</th>
+<th>Try</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Best pair from two ends, the smaller one limits</td>
+<td>A: move the weaker side</td>
+</tr>
+<tr>
+<td>"How many pairs…" + you can sort</td>
+<td>B: add <code>r − l</code></td>
+</tr>
+<tr>
+<td>3 or 4 numbers, no repeats in output</td>
+<td>C: fix one, skip duplicates</td>
+</tr>
+<tr>
+<td>"In place", "O(1) extra space"</td>
+<td>D: read / write pointers</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="7-practice-problem">7. Practice problem</h2>
+<p><strong><a href="https://leetcode.com/problems/trapping-rain-water/" target="_blank" rel="noopener noreferrer">Trapping Rain Water</a></strong> (LC 42, Hard). Pattern A.</p>
+<p>Bars have heights <code>height[i]</code>. Rain falls. How much water stays between the bars?</p>
+<p><strong>Your challenge:</strong> solve it in O(n) time and O(1) space. Don't read the hints until you've tried for 20 minutes.</p>
+<ol>
+<li>Look at one bar only. Water on top of it = <code>min(tallest on its left, tallest on its right) − height[i]</code>. If that is negative, it's 0.</li>
+<li>You don't need both maxes exactly. You only need the <strong>smaller</strong> one. Keep <code>leftMax</code> and <code>rightMax</code> as you move the two pointers in.</li>
+<li><strong>Big hint:</strong> if <code>leftMax &#x3C; rightMax</code>, the bar at <code>l</code> is limited by <code>leftMax</code>. The right side is at least <code>rightMax</code>, which is taller. So water at <code>l</code> = <code>leftMax − height[l]</code>, for sure. Add it, then <code>l++</code>. Otherwise do the same on the right. This is Pattern A again.</li>
+</ol>
+<h2 id="8-level-up-after">8. Level up after</h2>
+<ul>
+<li><a href="https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/" target="_blank" rel="noopener noreferrer">Count Pairs Whose Sum is Less than Target</a> (LC 2824, Easy). Warm up for Pattern B.</li>
+<li><a href="https://leetcode.com/problems/number-of-subsequences-that-satisfy-the-given-sum-condition/" target="_blank" rel="noopener noreferrer">Number of Subsequences That Satisfy the Given Sum Condition</a> (LC 1498, Medium). Pattern B, but each step adds <code>2^(r − l)</code>, not <code>r − l</code>.</li>
+<li><a href="https://leetcode.com/problems/4sum/" target="_blank" rel="noopener noreferrer">4Sum</a> (LC 18, Medium). Pattern C with two outer loops. Watch for overflow.</li>
+</ul>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Remember: before every move, ask "can any answer still use this item?" The smaller side is the limit. Sorted + "count" means add many pairs at once.</p>
+</div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 7","title":"Advanced Two Pointers","minutes":3,"lang":"en","html":"$3","headings":[{"id":"1-the-one-question-to-ask","text":"1. The one question to ask","depth":2},{"id":"2-pattern-a-move-the-weaker-side","text":"2. Pattern A: move the weaker side","depth":2},{"id":"3-pattern-b-count-many-pairs-in-one-step","text":"3. Pattern B: count many pairs in one step","depth":2},{"id":"4-pattern-c-fix-one-then-two-pointers","text":"4. Pattern C: fix one, then two pointers","depth":2},{"id":"5-pattern-d-read-and-write-pointers","text":"5. Pattern D: read and write pointers","depth":2},{"id":"6-which-pattern-quick-guide","text":"6. Which pattern? Quick guide","depth":2},{"id":"7-practice-problem","text":"7. Practice problem","depth":2},{"id":"8-level-up-after","text":"8. Level up after","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":true},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},"next":{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Advanced Two Pointers · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"You already know the basic idea: one pointer on each end, move them closer. Hard problems use the same idea. The skill is knowing why a move is safe, and what you get from each…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/07-advanced-two-pointers/"}],["$","meta","3",{"property":"og:title","content":"Advanced Two Pointers · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"You already know the basic idea: one pointer on each end, move them closer. Hard problems use the same idea. The skill is knowing why a move is safe, and what you get from each…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/07-advanced-two-pointers/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Advanced Two Pointers · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"You already know the basic idea: one pointer on each end, move them closer. Hard problems use the same idea. The skill is knowing why a move is safe, and what you get from each…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

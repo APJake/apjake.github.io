@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T23e2,<p>Mobile app မှာ <code>https://api.example.com/health</code> ရုတ်တရက် အလုပ်မလုပ်တော့ရင် DNS → port → TLS → proxy → API အစဉ်နဲ့ စစ်ပါ။ အစောဆုံး မအောင်မြင်တဲ့ အဆင့်က ဘယ် settings နဲ့ logs ကြည့်ရမလဲ ပြောပေးတယ်။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/troubleshooting-path.png" alt="DNS၊ connection၊ TLS နဲ့ HTTP response ကို အစဉ်လိုက် စစ်တယ်။ အဆင့်တစ်ခုခုမှာ fail ရင် သက်ဆိုင်တဲ့ DNS records၊ firewall၊ certificate သို့မဟုတ် API logs ကို ကြည့်တယ်။" loading="lazy" decoding="async"><figcaption>DNS၊ connection၊ TLS နဲ့ HTTP response ကို အစဉ်လိုက် စစ်တယ်။ အဆင့်တစ်ခုခုမှာ fail ရင် သက်ဆိုင်တဲ့ DNS records၊ firewall၊ certificate သို့မဟုတ် API logs ကို ကြည့်တယ်။</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>တွေ့ရတာ</th>
+<th>အရင်စစ်ရမယ့်နေရာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>NXDOMAIN</code></td>
+<td>Hostname နဲ့ record ရှိလား၊ registrar မှာ nameservers မှန်လား</td>
+</tr>
+<tr>
+<td><code>SERVFAIL</code></td>
+<td>Authoritative DNS ဖြေနိုင်လား၊ DNSSEC <code>DS</code> နဲ့ DNS keys ကိုက်လား</td>
+</tr>
+<tr>
+<td><code>Connection timed out</code> / <code>refused</code></td>
+<td>IP၊ <code>A</code>/<code>AAAA</code>၊ provider firewall၊ <code>ufw</code> နဲ့ port မှာ process listen လုပ်နေလား</td>
+</tr>
+<tr>
+<td>Certificate expired / hostname mismatch</td>
+<td>Client clock၊ certificate expiry၊ SAN နဲ့ domain ဘယ် server ကို ညွှန်းသလဲ</td>
+</tr>
+<tr>
+<td><code>301</code>/<code>308</code> အကြိမ်ကြိမ်</td>
+<td><code>Location</code> headers စစ်ပြီး Caddy၊ CDN နဲ့ app redirect rules တွေ ကိုက်လား</td>
+</tr>
+<tr>
+<td><code>404</code></td>
+<td>Browser ခေါ်တဲ့ path နဲ့ proxy/app route ကိုက်လား</td>
+</tr>
+<tr>
+<td><code>502</code> / <code>504</code></td>
+<td>Proxy က upstream ချိတ်လို့ရလား၊ service အလုပ်လုပ်လား၊ API response ကြာနေလား</td>
+</tr>
+<tr>
+<td><code>500</code></td>
+<td>API logs၊ secrets၊ permissions နဲ့ database connection</td>
+</tr>
+</tbody>
+</table></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-comment"># Client စက်မှာ DNS၊ HTTPS နဲ့ redirect chain စစ်ပါ။</span>
+dig api.example.com A +noall +answer
+curl -v --connect-timeout 5 https://api.example.com/health
+curl -sSIL --max-redirs 5 http://www.example.com/
+
+<span class="hljs-comment"># VPS မှာ proxy မဖြတ်ဘဲ API နဲ့ service logs စစ်ပါ။</span>
+curl -fsS http://127.0.0.1:8000/health
+<span class="hljs-built_in">sudo</span> ss -ltnp
+<span class="hljs-built_in">sudo</span> journalctl -u caddy -u delivery-api --since <span class="hljs-string">'15 min ago'</span> --no-pager
+</code></pre></div>
+<p><code>dig</code> အဖြေ မှားနေတယ်ထင်ရင် <code>curl --resolve api.example.com:443:203.0.113.10 https://api.example.com/health</code> နဲ့ ကိုယ့် VPS ရဲ့ IP ကို တိုက်ရိုက်သတ်မှတ်ပြီး စမ်းပါ။ ဒီ request တစ်ခုအတွက် DNS lookup ကို ကျော်ပြီး hostname နဲ့ TLS verification ကို ထိန်းထားလို့ DNS နဲ့ server error ခွဲလို့ရတယ်။</p>
+<h2 id="ဥပမာ-502-တစ်ခုကို-အစကနေ-ရှာမယ်">ဥပမာ <code>502</code> တစ်ခုကို အစကနေ ရှာမယ်</h2>
+<ol>
+<li>Laptop က <code>curl -v https://api.example.com/health</code> မှာ TLS ချိတ်ပြီး <code>502</code> ရတယ်။ Public hostname အတွက် HTTP response ပြန်ရပြီဆိုတော့ proxy နောက်က API ကို ဆက်စစ်ပါ။</li>
+<li>VPS ထဲ SSH ဝင်ပြီး <code>curl -fsS http://127.0.0.1:8000/health</code> ရိုက်ပါ။ <code>Connection refused</code> ဆို အဲဒီ address နဲ့ port မှာ API process အလုပ်မလုပ်နေတာ ဖြစ်နိုင်တယ်။ <code>sudo ss -ltnp</code> နဲ့ <code>8000</code> မှာ listener ရှိလား စစ်ပါ။</li>
+<li><code>sudo systemctl status delivery-api --no-pager</code> နဲ့ service state၊ <code>sudo journalctl -u delivery-api -n 50 --no-pager</code> နဲ့ နောက်ဆုံး error ကို ကြည့်ပါ။ ဥပမာ <code>SyntaxError</code> တွေ့ရင် နောက်ဆုံးပြင်ထားတဲ့ Python file ကို စစ်ပါ။ ပြင်ပြီး restart လုပ်ကာ VPS ထဲက <code>/health</code> နဲ့ public <code>/health</code> နှစ်ခုလုံး <code>200</code> ပြန်မပြန် စမ်းပါ။</li>
+</ol>
+<h2 id="mobile-developer-အတွက်-သီးသန့်-စစ်ရန်">Mobile developer အတွက် သီးသန့် စစ်ရန်</h2>
+<ul>
+<li><strong><code>localhost</code></strong> က request လုပ်နေတဲ့ device ကိုယ်တိုင် ဖြစ်တယ်။ Phone ပေါ်က <code>127.0.0.1</code> က phone ကို ညွှန်းတယ်။ VPS ရဲ့ API ကို production domain နဲ့ ခေါ်ပါ။</li>
+<li><strong>Cleartext HTTP</strong> မှာ traffic ကို encrypt မလုပ်ထားပါ။ Android network security settings နဲ့ iOS App Transport Security (ATS) ကြောင့် HTTP request ပိတ်နိုင်တယ်။ App ရဲ့ production <code>baseUrl</code> ကို <code>https://</code> နဲ့ တန်းသုံးပါ။</li>
+<li><strong>CORS (Cross-Origin Resource Sharing)</strong> ကို browser က စစ်တယ်။ Flutter Web မှာ site က <code>example.com</code> ဖြစ်ပြီး API က <code>api.example.com</code> ဆို origin မတူပါ။ လိုအပ်တဲ့ origin ကို API ဘက်က allow လုပ်ပါ။ Browser အပြင်ဘက်က native HTTP client က request လုပ်ရင် CORS check မဖြတ်ရပါ။</li>
+<li>Wi-Fi နဲ့ mobile data နှစ်မျိုးလုံးကနေ စမ်းပါ။ တစ်ခုမှာပဲ fail ရင် IPv6 အတွက် <code>AAAA</code> record၊ resolver cache နဲ့ device network ကို စစ်ပါ။</li>
+</ul>
+<h2 id="launch-checklist">Launch Checklist</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Domain renewal နဲ့ active nameservers မှန်ပြီး <code>A</code>၊ <code>AAAA</code>၊ <code>www</code>၊ <code>api</code> ကို သီးခြား စစ်ပြီးပြီ။</li>
+<li class="task-list-item"><input type="checkbox" disabled> SSH access ကန့်သတ်ထားပြီး public အတွက် <code>80</code> နဲ့ <code>443</code> ဖွင့်ထားတယ်။ API port <code>8000</code> က loopback မှာပဲ listen လုပ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> HTTPS certificate မှန်တယ်။ HTTP redirect နဲ့ <code>www</code> redirect က main URL မှာ အဆုံးသတ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> App က HTTPS API ကို ခေါ်နိုင်ပြီး <code>/health</code> က <code>200</code> ပြန်တယ်။ Reboot ပြီး service တွေ ပြန်တက်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Logs နဲ့ expiry/uptime alert ရှိပြီး backup restore နဲ့ release rollback စမ်းပြီးပြီ။</li>
+</ul>
+<p><a href="https://developer.android.com/privacy-and-security/security-config" target="_blank" rel="noopener noreferrer">Android Network Security</a> · <a href="https://developer.apple.com/documentation/security/preventing-insecure-network-connections" target="_blank" rel="noopener noreferrer">Apple App Transport Security</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS" target="_blank" rel="noopener noreferrer">MDN CORS</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 10","title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"ဥပမာ-502-တစ်ခုကို-အစကနေ-ရှာမယ်","text":"ဥပမာ 502 တစ်ခုကို အစကနေ ရှာမယ်","depth":2},{"id":"mobile-developer-အတွက်-သီးသန့်-စစ်ရန်","text":"Mobile developer အတွက် သီးသန့် စစ်ရန်","depth":2},{"id":"launch-checklist","text":"Launch Checklist","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-10/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":false},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":false},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":true}],"prev":{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"Mobile app မှာ https://api.example.com/health ရုတ်တရက် အလုပ်မလုပ်တော့ရင် DNS → port → TLS → proxy → API အစဉ်နဲ့ စစ်ပါ။ အစောဆုံး မအောင်မြင်တဲ့ အဆင့်က ဘယ် settings နဲ့ logs ကြည့်ရ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-10/"}],["$","meta","3",{"property":"og:title","content":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"Mobile app မှာ https://api.example.com/health ရုတ်တရက် အလုပ်မလုပ်တော့ရင် DNS → port → TLS → proxy → API အစဉ်နဲ့ စစ်ပါ။ အစောဆုံး မအောင်မြင်တဲ့ အဆင့်က ဘယ် settings နဲ့ logs ကြည့်ရ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-10/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Mobile app မှာ https://api.example.com/health ရုတ်တရက် အလုပ်မလုပ်တော့ရင် DNS → port → TLS → proxy → API အစဉ်နဲ့ စစ်ပါ။ အစောဆုံး မအောင်မြင်တဲ့ အဆင့်က ဘယ် settings နဲ့ logs ကြည့်ရ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1b76,<p>This lesson gives you the three tools for a Hard problem about BSTs and counting. It does not give you the answer. The full walk-through is in the next chapter.</p>
+<h2 id="1-tool-one-how-a-bst-is-built">1. Tool one: how a BST is built</h2>
+<p>Insert numbers one by one into an empty BST.</p>
+<ul>
+<li>The <strong>first</strong> number always becomes the root.</li>
+<li>Every number <strong>smaller</strong> than the root goes to the left side. Every <strong>bigger</strong> one goes right.</li>
+<li>The left side is built only from the small numbers, in the order they came. Same for the right.</li>
+</ul>
+<p>Example: insert <code>[5, 2, 8, 1, 9]</code>.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>       5
+     /   \
+    2     8        small: 2, 1
+   /       \       big:   8, 9
+  1         9
+</code></pre></div>
+<p>Now ask yourself: does it matter if <code>8</code> comes before or after <code>2</code>? They live on different sides. They never meet.</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Key fact:</strong> the order <strong>inside</strong> one side matters. The order <strong>between</strong> the two sides does not.</p>
+</div>
+<h2 id="2-tool-two-mixing-two-lists">2. Tool two: mixing two lists</h2>
+<p>You have two lists. You want to merge them into one, but each list must keep its own order. How many ways?</p>
+<p>Lists <code>A B</code> and <code>x y</code>:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>A B x y    A x B y    A x y B
+x A B y    x A y B    x y A B
+</code></pre></div>
+<p>6 ways. Why 6? The result has 4 slots. Pick which 2 slots get the letters from the first list. Then the order fills itself.</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Ways to mix a list of size a with a list of size b = C(a + b, a).</strong> C(n, k) means "choose k from n". C(4, 2) = 6.</p>
+</div>
+<p>This idea shows up a lot: "keep the order inside each group, mix freely between groups."</p>
+<h2 id="3-tool-three-cn-k-without-overflow">3. Tool three: C(n, k) without overflow</h2>
+<p>C(n, k) gets huge fast. Problems ask for the answer modulo <code>1_000_000_007</code>. You can't just compute factorials and divide, because division doesn't work with <code>%</code> directly.</p>
+<p>When n is small (up to about 1000 to 5000), use <strong>Pascal's triangle</strong>. It only adds, so <code>%</code> is safe.</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>C(n, k) = C(n−1, k−1) + C(n−1, k).</strong> Either you pick item n, or you don't.</p>
+</div>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> MOD = <span class="hljs-number">1_000_000_007L</span>
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">pascal</span><span class="hljs-params">(n: <span class="hljs-type">Int</span>)</span></span>: Array&#x3C;LongArray> {
+    <span class="hljs-keyword">val</span> c = Array(n + <span class="hljs-number">1</span>) { LongArray(n + <span class="hljs-number">1</span>) }
+    <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0.</span>.n) {
+        c[i][<span class="hljs-number">0</span>] = <span class="hljs-number">1</span>
+        <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> <span class="hljs-number">1.</span>.i) {
+            c[i][j] = (c[i - <span class="hljs-number">1</span>][j - <span class="hljs-number">1</span>] + c[i - <span class="hljs-number">1</span>][j]) % MOD
+        }
+    }
+    <span class="hljs-keyword">return</span> c   <span class="hljs-comment">// c[n][k] = C(n, k) % MOD</span>
+}
+</code></pre></div>
+<p>Time and memory: <strong>O(n²)</strong>. For n = 1000 that is 1 million cells. Fine.</p>
+<p>For bigger n (like 10⁵), people use factorials plus "modular inverse" (Fermat's little theorem). Pascal is enough here.</p>
+<h2 id="4-putting-tools-together-divide-and-conquer">4. Putting tools together: divide and conquer</h2>
+<p>Many tree counting problems follow one shape:</p>
+<ul>
+<li>Split the problem at the root into a <strong>left part</strong> and a <strong>right part</strong>.</li>
+<li>Count each part with the same function (recursion).</li>
+<li>Combine the counts. Independent choices <strong>multiply</strong>.</li>
+</ul>
+<p>"Multiply" is the rule of product: 3 shirts and 4 pants give 3 × 4 = 12 outfits. If the left side can be done in L ways and the right in R ways, and they don't affect each other, together it's L × R. Ask yourself what else is a free, independent choice here.</p>
+<p>Remember to do <code>% MOD</code> after every multiply, using <code>Long</code>.</p>
+<h2 id="5-practice-problem">5. Practice problem</h2>
+<p><strong><a href="https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst/" target="_blank" rel="noopener noreferrer">Number of Ways to Reorder Array to Get Same BST</a></strong> (LC 1569, Hard).</p>
+<p>You get an array. Build a BST by inserting its numbers in order. Count how many <strong>other</strong> orders of the array build the exact same BST.</p>
+<p>Warm-up if you want one: <a href="https://leetcode.com/problems/unique-binary-search-trees/" target="_blank" rel="noopener noreferrer">Unique Binary Search Trees</a> (LC 96, Medium). Same "split at the root and multiply" shape, smaller.</p>
+<p>Try for 25 minutes first. Draw the tree for each example on paper. Read a hint only when stuck.</p>
+<ol>
+<li>Which number can never move? Look at section 1.</li>
+<li>After that number, you have a "small" list and a "big" list. Which of these orders are you allowed to change, and which not? Section 1's key fact again.</li>
+<li>The small list builds the left subtree. That subtree has the same question inside it. So write one function <code>ways(list)</code> and call it on both sides.</li>
+<li><strong>Big hint:</strong> for one node you have three independent choices: how to mix the two sides (section 2), how to order the left side, how to order the right side. Multiply them. A list of size 0, 1 or 2 has only one way.</li>
+</ol>
+<div class="callout callout-warning" role="note"><p class="callout-title">warning</p>
+<p>Read the question again: it asks for <strong>other</strong> orders. The original array is one of the orders you counted. And check example 3 to see the answer can be 0.</p>
+</div>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Remember: order inside a side matters, order between sides doesn't. Mixing two lists = C(a + b, a).</p>
+</div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 4","title":"Same BST, New Order","minutes":3,"lang":"en","html":"$3","headings":[{"id":"1-tool-one-how-a-bst-is-built","text":"1. Tool one: how a BST is built","depth":2},{"id":"2-tool-two-mixing-two-lists","text":"2. Tool two: mixing two lists","depth":2},{"id":"3-tool-three-cn-k-without-overflow","text":"3. Tool three: C(n, k) without overflow","depth":2},{"id":"4-putting-tools-together-divide-and-conquer","text":"4. Putting tools together: divide and conquer","depth":2},{"id":"5-practice-problem","text":"5. Practice problem","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":true},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},"next":{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Same BST, New Order · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"This lesson gives you the three tools for a Hard problem about BSTs and counting. It does not give you the answer. The full walk-through is in the next chapter."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/04-same-bst-new-order/"}],["$","meta","3",{"property":"og:title","content":"Same BST, New Order · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"This lesson gives you the three tools for a Hard problem about BSTs and counting. It does not give you the answer. The full walk-through is in the next chapter."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/04-same-bst-new-order/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Same BST, New Order · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"This lesson gives you the three tools for a Hard problem about BSTs and counting. It does not give you the answer. The full walk-through is in the next chapter."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

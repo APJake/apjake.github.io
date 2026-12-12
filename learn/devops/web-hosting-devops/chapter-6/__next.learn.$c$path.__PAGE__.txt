@@ -1,0 +1,87 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1f19,<p>သုံးနေကျ <code>https://www.example.com/help?lang=my</code> ကို <code>https://example.com/help?lang=my</code> ဆီ ပို့ချင်တယ်ဆိုပါစို့။ Browser က <code>www</code> ကို အရင်ခေါ်တယ်။ Server က <code>3xx</code> status နဲ့ <code>Location</code> header ပြန်ပေးတယ်။ Browser က URL အသစ်ကို ထပ်ခေါ်တယ်။ <code>www</code> ရဲ့ DNS က ဘယ် server ဆီ သွားမလဲ ဖြေပြီး server ရဲ့ <strong>HTTP redirect</strong> က ဘယ် URL ဆီ သွားမလဲ ဆုံးဖြတ်ပါတယ်။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/redirect-round-trip.png" alt="Client က www hostname ဆီ request ပို့တယ်။ 308 နဲ့ Location ရလာမှ main domain ဆီ ဒုတိယ request ပို့ပြီး 200 ရတယ်။" loading="lazy" decoding="async"><figcaption>Client က www hostname ဆီ request ပို့တယ်။ 308 နဲ့ Location ရလာမှ main domain ဆီ ဒုတိယ request ပို့ပြီး 200 ရတယ်။</figcaption></figure>
+<p><strong>Redirect ကို အလွယ်မြင်ဖို့</strong> browser က request နှစ်ခါ ပို့တာကို သတိထားပါ။ ပထမ request ကို လက်ခံတဲ့ server က <code>Location</code> နဲ့ URL အသစ် ပြောပေးတယ်။ Client က အဲဒီ URL ကို ထပ်ခေါ်လို့ address bar ပြောင်းသွားတယ်။ <code>CNAME</code> တစ်ခုထည့်တာက <code>www</code> ကို ဘယ် IP မှာ ရှာရမလဲ ဆုံးဖြတ်ရာမှာ သုံးတာပါ။ Address bar ပြောင်းဖို့ Caddy လို HTTP server က redirect ပြန်ပေးရပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Status</th>
+<th>သုံးရမယ့်အချိန်</th>
+<th>Request method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>301</code></td>
+<td>GET page သို့မဟုတ် hostname အပြီးပြောင်း</td>
+<td>Client က <code>POST</code> ကို <code>GET</code> ပြောင်းနိုင်တယ်</td>
+</tr>
+<tr>
+<td><code>302</code></td>
+<td>Page ကို ယာယီအခြားနေရာ ပြောင်း</td>
+<td>Client က <code>POST</code> ကို <code>GET</code> ပြောင်းနိုင်တယ်</td>
+</tr>
+<tr>
+<td><code>307</code></td>
+<td>Method နဲ့ body ဆက်သုံးရမယ့် ယာယီ redirect</td>
+<td>Method နဲ့ body ထိန်းထားတယ်</td>
+</tr>
+<tr>
+<td><code>308</code></td>
+<td>Method နဲ့ body ဆက်သုံးရမယ့် အပြီး redirect</td>
+<td>Method နဲ့ body ထိန်းထားတယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="www-ကို-main-domain-ဆီ-ပို့မယ်">www ကို main domain ဆီ ပို့မယ်</h2>
+<p>အခန်း ၄ က <code>example.com</code> block ကို ထားပြီး အောက်က block တွေကို Caddyfile မှာ ထပ်ထည့်ပါ။ <code>www</code> ရဲ့ CNAME ကို အခန်း ၂ မှာ ထည့်ထားရပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>caddyfile</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-caddyfile">http://www.example.com, https://www.example.com {
+    redir https://example.com{uri} 308
+}
+</code></pre></div>
+<p><code>{uri}</code> က path နဲ့ query string ကို ဆက်ထည့်ပေးတယ်။ HTTP <code>www</code> ကနေ HTTPS apex ဆီ တစ်ချက်တည်းရောက်တယ်။ HTTPS <code>www</code> ကတော့ TLS handshake အရင်လုပ်ရလို့ <code>www.example.com</code> အတွက်ပါ certificate လိုတယ်။ Caddy ရဲ့ HTTPS hostname က အဲဒီ certificate ကို စီမံပေးတယ်။</p>
+<p>Page URL သီးသန့်ပြောင်းမယ်ဆို <code>example.com</code> block <strong>အတွင်း</strong> မှာ <code>redir /old-help / 301</code> ထည့်နိုင်တယ်။ အခန်း ၄ အတိုင်း validate ပြီး reload လုပ်ပါ။ Browser တွေက permanent redirect ကို cache လုပ်နိုင်လို့ migration စမ်းနေချိန် <code>302</code> သို့မဟုတ် <code>307</code> နဲ့ စမ်းပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">curl -sSI <span class="hljs-string">'http://www.example.com/?lang=my'</span>
+curl -sSI <span class="hljs-string">'https://www.example.com/?lang=my'</span>
+curl -sSIL --max-redirs 5 <span class="hljs-string">'https://www.example.com/?lang=my'</span>
+</code></pre></div>
+<p>ပထမနှစ်ခုက <code>308</code> နဲ့ <code>Location: https://example.com/?lang=my</code> ပြသင့်တယ်။ နောက်ဆုံး command က redirect ကို လိုက်ပြီး <code>200</code> မှာ အဆုံးသတ်သင့်တယ်။ တူညီတဲ့ URL တွေကြား ပြန်လည်နေတယ်ဆို Caddy၊ app နဲ့ CDN ဘယ်အပိုင်းမှာ redirect rule ရှိလဲ စစ်ပါ။</p>
+<p><code>-L</code> ထည့်ထားတဲ့ အဖြေကို ဖတ်တဲ့အခါ status block တစ်ခုက request တစ်ခါကို ကိုယ်စားပြုပါတယ်။ <code>curl -sSI</code> နဲ့ အရင်စစ်ရင် ပထမ hop ကိုပဲ တွေ့ရမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">HTTP/2 308
+location: https://example.com/?lang=my
+
+HTTP/2 200
+</code></pre></div>
+<p>ဥပမာ <code>www</code> က apex ဆီ ပို့ပြီး apex က ပြန်ပြီး <code>www</code> ဆီ ပို့နေရင် <strong>redirect loop</strong> ဖြစ်တယ်။ <code>Location</code> နှစ်ခုကို ကြည့်ပြီး ဘယ် rule က အပြန်လမ်း သတ်မှတ်ထားလဲ ရှာပါ။</p>
+<p>Mobile app ရဲ့ production <code>baseUrl</code> ကို နောက်ဆုံး HTTPS URL တန်းသုံးပါ။ App version အဟောင်းတွေက API hostname အဟောင်းကို ဆက်ခေါ်နိုင်သေးလို့ API ပြောင်းရွှေ့ချိန်မှာ hostname အဟောင်းကို certificate နဲ့အတူ ခဏဆက်ထားပြီး client အစစ်နဲ့ စမ်းပါ။ Host ပြောင်းတဲ့ redirect မှာ client တချို့က <code>Authorization</code> header ကို ဖြုတ်နိုင်ပါတယ်။</p>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections" target="_blank" rel="noopener noreferrer">MDN HTTP Redirections</a> · <a href="https://caddyserver.com/docs/caddyfile/directives/redir" target="_blank" rel="noopener noreferrer">Caddy redir</a> · <a href="https://developers.cloudflare.com/ssl/troubleshooting/too-many-redirects/" target="_blank" rel="noopener noreferrer">Cloudflare Redirect Loops</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 6","title":"Redirects၊ www နဲ့ URL အဟောင်းများ","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"www-ကို-main-domain-ဆီ-ပို့မယ်","text":"www ကို main domain ဆီ ပို့မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-6/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":false},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":false},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":true},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}],"prev":{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},"next":{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Redirects၊ www နဲ့ URL အဟောင်းများ · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"သုံးနေကျ https://www.example.com/help?lang=my ကို https://example.com/help?lang=my ဆီ ပို့ချင်တယ်ဆိုပါစို့။ Browser က www ကို အရင်ခေါ်တယ်။ Server က 3xx status နဲ့ Location heade…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-6/"}],["$","meta","3",{"property":"og:title","content":"Redirects၊ www နဲ့ URL အဟောင်းများ · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"သုံးနေကျ https://www.example.com/help?lang=my ကို https://example.com/help?lang=my ဆီ ပို့ချင်တယ်ဆိုပါစို့။ Browser က www ကို အရင်ခေါ်တယ်။ Server က 3xx status နဲ့ Location heade…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-6/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Redirects၊ www နဲ့ URL အဟောင်းများ · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"သုံးနေကျ https://www.example.com/help?lang=my ကို https://example.com/help?lang=my ဆီ ပို့ချင်တယ်ဆိုပါစို့။ Browser က www ကို အရင်ခေါ်တယ်။ Server က 3xx status နဲ့ Location heade…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

@@ -1,0 +1,240 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T47e8,<p>Order Tracker ထဲမှာ Coffee beans က Shipped ဖြစ်နေပြီး Paper filters က Delivered ဖြစ်နေတယ်ဆိုပါစို့။ Basics မှာ စာရင်းပြတဲ့ screen တစ်ခုတည်းက HTTP request စတင်ခြင်း၊ response စောင့်ခြင်း၊ filter ရွေးခြင်းနဲ့ draft ထည့်ခြင်းတို့ကို တာဝန်ယူခဲ့ပါတယ်။ နောက်တစ်နေ့မှာ Details screen ကလည်း order စာရင်းကို လိုလာရင် ဘယ်လိုလုပ်မလဲ။ Screen နှစ်ခုလုံးက HTTP request သီးသန့်ပို့ရင် တစ်ခုက data အသစ်ရပြီး တစ်ခုက အဟောင်းပြနေနိုင်တယ်။ App ပိတ်ပြီး ပြန်ဖွင့်ချိန်မှာ internet မရရင် အရင်ကြည့်ထားတဲ့ order တွေပါ မမြင်ရတော့ဘူး။</p>
+<p>ဒီ series မှာ UI ပုံစံအသစ် အများကြီးထည့်တာထက် ရှိပြီးသား app ကို အတွင်းပိုင်းကနေ ပိုယုံကြည်ရအောင် ပြောင်းမယ်။ အရင်အလုပ်လုပ်နေတဲ့ behavior ကို မပျက်စေဘဲ code အစိတ်အပိုင်းတွေကို နေရာမှန်မှာ ပြန်ခွဲပြီး စမ်းသပ်နိုင်အောင် ပြောင်းခြင်းကို <strong>refactor</strong> လို့ ခေါ်ပါတယ်။ ဒီနေရာမှာ order draft ဆိုတာ server မှာ မတင်ရသေးတဲ့ စာရင်း item တစ်ခုသာ ဖြစ်တယ်။ ငွေပေးချေမှု၊ account နဲ့ တကယ့် order submission မပါဝင်ပါဘူး။</p>
+<h2 id="မစခင်-ပြင်ဆင်ရန်">မစခင် ပြင်ဆင်ရန်</h2>
+<ul>
+<li>Flutter Basics chapter 6 အထိ လုပ်ထားတဲ့ <code>order_tracker</code> project လိုပါတယ်။ မရှိရင် Mobile shelf ထဲက Flutter Basics guide ကို အရင်လိုက်လုပ်ပါ။ ဒီ series က အဲဒီ project ရဲ့ ဆက်လက်လုပ်ဆောင်ချက်ပါ။</li>
+<li>Flutter 3.35 / Dart 3.9 အနည်းဆုံးရှိတဲ့ compatible stable SDK၊ device သို့မဟုတ် emulator၊ editor တစ်ခု ရှိရမယ်။ ဒီ lab မှာ Riverpod 3.3.2 နဲ့ shared_preferences 2.5.5 ကို အတိအကျရွေးထားပါတယ်။ နောက်ဆုံး version လို့ မဆိုလိုပါဘူး။ တူညီတဲ့ API နဲ့ လိုက်လုပ်နိုင်ဖို့ pin လုပ်ထားတာပါ။ Dependency resolver က platform တစ်ခုအတွက် ပိုမြင့်တဲ့ SDK လိုကြောင်း ပြောရင် Flutter stable ကို update လုပ်ပါ။</li>
+<li>မူလ Basics ရဲ့ <code>http</code> dependency ကို ဆက်သုံးမယ်။ တကယ့် server မလိုဘူး။ Mock HTTP response ထဲက A-101 နဲ့ A-102 ကိုပဲ သုံးမယ်။</li>
+<li>မူလ project ကို backup သို့မဟုတ် Git commit လုပ်ထားပါ။ ဒီ guide ထဲက command တွေကို ကိုယ့် local demo project root (pubspec.yaml ရှိတဲ့ folder) မှာ run ပါ။ Website repository ထဲမှာ Flutter project ဖန်တီးရမှာ မဟုတ်ပါဘူး။</li>
+</ul>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter --version
+flutter doctor
+flutter pub get
+flutter analyze
+flutter <span class="hljs-built_in">test</span>
+</code></pre></div>
+<p>မျှော်လင့်ရတဲ့ output က မူလ test နှစ်ခု pass ဖြစ်ပြီး emulator မှာ order နှစ်ခု ပြနိုင်တာပါ။ မူလကတည်းက failure ရှိရင် အခု refactor မစခင် ပြင်ပါ။ မူလ bug နဲ့ အသစ်ဖြစ်လာမယ့် bug ကို ခွဲသိနိုင်ဖို့ ဒီလိုစစ်တာကို <strong>baseline</strong> ထားတယ်လို့ ခေါ်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>လုပ်နိုင်မယ့်အရာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>State ownership ကို သတ်မှတ်ပြီး feature folder ပြောင်းမယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>HTTP service၊ cache နှင့် repository တည်ဆောက်မယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>Riverpod providers နဲ့ UI ကို ချိတ်မယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Unit၊ provider နဲ့ widget tests ရေးမယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>Offline စမ်းသပ်ပြီး tradeoffs၊ final project ကို သုံးသပ်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="app-တစ်ခုထဲက-တာဝန်တွေကို-ခွဲကြည့်မယ်">App တစ်ခုထဲက တာဝန်တွေကို ခွဲကြည့်မယ်</h2>
+<figure><img src="/learn-assets/mobile/flutter-intermediate/architecture.png" alt="Order List က Riverpod provider ကို ကြည့်တယ်။ Provider က repository ကို ခေါ်ပြီး repository က HTTP နှင့် local cache ကို သုံးတယ်။ မြားက dependency ဦးတည်ရာကို ပြတယ်။" loading="lazy" decoding="async"><figcaption>Order List က Riverpod provider ကို ကြည့်တယ်။ Provider က repository ကို ခေါ်ပြီး repository က HTTP နှင့် local cache ကို သုံးတယ်။ မြားက dependency ဦးတည်ရာကို ပြတယ်။</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အပိုင်း</th>
+<th>ဒီ app ထဲမှာ ဘာလုပ်မလဲ</th>
+<th>ဘာမလုပ်သင့်လဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presentation (UI)</td>
+<td>Button၊ list၊ form၊ navigation၊ loading/error text</td>
+<td>JSON decode၊ cache ရေး</td>
+</tr>
+<tr>
+<td>Presentation state</td>
+<td>Provider က UI အတွက် async state နဲ့ draft တွေကို ထိန်း</td>
+<td>BuildContext ဖြင့် route push၊ plugin API ကို တိုက်ရိုက်ခေါ်</td>
+</tr>
+<tr>
+<td>Domain model</td>
+<td>Order ရဲ့ id၊ title၊ status သတ်မှတ်</td>
+<td>Widget၊ HTTP response၊ plugin ကို import</td>
+</tr>
+<tr>
+<td>Data service</td>
+<td>HTTP response ဖတ်၊ JSON မှ Order ပြောင်း၊ preferences ဖတ်/ရေး</td>
+<td>ဘယ် screen သွားမလဲ ဆုံးဖြတ်</td>
+</tr>
+<tr>
+<td>Repository</td>
+<td>Remote-first / cached fallback policy ထိန်း</td>
+<td>SnackBar ပြ၊ widget တည်ဆောက်</td>
+</tr>
+</tbody>
+</table></div>
+<p>ဥပမာ API က <code>status: "Delivered"</code> ပေးတယ်။ Order model က အဲဒီ status ကို ထိန်းထားမယ်။ Filter ရွေးထားတာနဲ့ delivered ဖြစ်တဲ့ item တွေပဲ ပြမပြ ဆုံးဖြတ်တာက UI အတွက် presentation logic ပါ။ Network မရရင် နောက်ဆုံး cache ကို သုံးလို့ရမရက repository ရဲ့ data policy ပါ။ Order status ကို Shipped ကနေ Delivered ပြောင်းခွင့်ရှိသူ ဘယ်သူလဲဆိုတဲ့ အရေးကြီး business rule က server မှာလည်း စစ်ရမယ်။ UI filter နဲ့ authorization ကို မရောထွေးပါနဲ့။</p>
+<p>ဒီပုံစံဟာ Flutter ရဲ့ architecture guide မှာ ဖော်ပြထားတဲ့ view၊ view model၊ repository၊ service တာဝန်ခွဲပုံကို ရိုးရှင်းစွာ အသုံးချထားတာပါ။ Domain layer မှာ use case class တစ်ခုစီ ထပ်ထည့်ခြင်းက ဒီ lab အတွက် မလိုသေးပါဘူး။ Project ကြီးလာပြီး business rule ပြန်သုံးရတာများလာရင် သီးသန့် use case ထုတ်နိုင်ပါတယ်။ Folder အရေအတွက်များလာတာကို architecture ကောင်းတယ်လို့ မသတ်မှတ်ဘဲ ဘယ် class ပြောင်းရင် ဘယ်အပိုင်းထိ သက်ရောက်လဲ စဉ်းစားပါ။</p>
+<h2 id="state-ownership-ကို-အရင်ဆုံး-ဆုံးဖြတ်မယ်">State ownership ကို အရင်ဆုံး ဆုံးဖြတ်မယ်</h2>
+<p>Owner ဆိုတာ state ပြောင်းခွင့်နဲ့ lifecycle ကို တာဝန်ယူတဲ့ အပိုင်းပါ။ State တစ်ခုကို နေရာနှစ်ခုမှာ copy သိမ်းပြီး နှစ်ခုလုံးက ပြောင်းနေရင် sync မှားနိုင်တယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>Owner</th>
+<th>Lifetime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Order name ရိုက်နေတဲ့ text</td>
+<td>OrderFormScreen / controller</td>
+<td>Form route ပိတ်သည်အထိ</td>
+</tr>
+<tr>
+<td>Delivered only</td>
+<td>OrderListScreen</td>
+<td>List route အသက်ရှိသည်အထိ</td>
+</tr>
+<tr>
+<td>Remote order snapshot (loading/data/error)</td>
+<td>Riverpod FutureProvider</td>
+<td>ProviderScope အသက်ရှိသည်အထိ၊ invalidate လုပ်လျှင် ပြန်တွက်</td>
+</tr>
+<tr>
+<td>Draft orders</td>
+<td>Drafts Notifier</td>
+<td>ProviderScope အသက်ရှိသည်အထိ</td>
+</tr>
+<tr>
+<td>Last successful remote snapshot</td>
+<td>OrderCache / repository</td>
+<td>App restart ကျော်နိုင် (cache ဖျက်မထားလျှင်)</td>
+</tr>
+<tr>
+<td>Filtered order list</td>
+<td>Owner မလို၊ remote + drafts + filter မှ တွက်</td>
+<td>Build တစ်ကြိမ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Form မှာ ရိုက်နေတဲ့ စာလုံးတိုင်းကို global provider ထဲ ရွှေ့ဖို့ မလိုဘူး။ Route တစ်ခုတည်း သုံးတဲ့ state ကို widget ထဲမှာ <code>setState</code> နဲ့ ထိန်းတာ ပိုရိုးရှင်းတယ်။ Draft ကိုတော့ နောက်ပိုင်း screen အများကြီးက ဖတ်နိုင်တဲ့ feature state အဖြစ် Riverpod ထဲ ရွှေ့မယ်။ ဒါကြောင့် filter ပြောင်းရုံနဲ့ HTTP request မပြန်ပို့သင့်ဘူး။ Filtered list ကို state အဖြစ် ထပ်မသိမ်းဘဲ build ချိန်မှာ တွက်မယ်။</p>
+<p>Persistence ဆိုတာ app process ပိတ်သွားပြီးနောက် ပြန်ယူနိုင်ဖို့ data ကို storage ထဲ ရေးတာပါ။ Riverpod ရဲ့ memory ထဲက state ကို persistent database နဲ့ တူတယ်လို့ မထင်ပါနဲ့။ ဒီ lab မှာ Riverpod ကို UI data စီးဆင်းမှုအတွက် သုံးပြီး shared_preferences ကို remote cache ရေးဖို့သာ သုံးပါတယ်။</p>
+<h2 id="ဖိုင်တွေကို-တစ်ဆင့်စီ-ရွှေ့မယ်">ဖိုင်တွေကို တစ်ဆင့်စီ ရွှေ့မယ်</h2>
+<p>အောက်က folder tree က အခန်း ၃ ပြီးရင် ရောက်မယ့် final structure ဖြစ်ပါတယ်။ အခု အရင်ဆုံး ရှိပြီးသား file တွေကိုပဲ ရွှေ့ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">lib/
+  main.dart
+  features/
+    orders/
+      domain/
+        order.dart
+      data/
+        order_api.dart
+        order_cache.dart       (chapter 2)
+        order_repository.dart  (chapter 2)
+        order_codec.dart       (chapter 2)
+      presentation/
+        order_list_screen.dart
+        order_rows.dart
+        order_details_screen.dart
+        order_form_screen.dart
+        orders_providers.dart  (chapter 3)
+test/
+  order_repository_test.dart
+  orders_providers_test.dart
+  widget_test.dart
+</code></pre></div>
+<p>Editor ထဲမှာ <code>lib/features/orders/domain</code>၊ <code>data</code> နဲ့ <code>presentation</code> ဆိုတဲ့ folder တွေ ဖန်တီးပါ။ <code>order.dart</code> ကို domain ဆီ၊ <code>order_api.dart</code> ကို data ဆီ၊ screen သုံးခုနဲ့ <code>order_rows.dart</code> ကို presentation ဆီ ရွှေ့ပါ။ မူလ <code>lib/main.dart</code> ကို မရွှေ့ပါနဲ့။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>ပြောင်းမယ့် imports</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lib/main.dart</td>
+<td>features/orders/data/order_api.dart နှင့် features/orders/presentation/order_list_screen.dart</td>
+</tr>
+<tr>
+<td>order_api.dart</td>
+<td>../domain/order.dart</td>
+</tr>
+<tr>
+<td>order_rows.dart</td>
+<td>../domain/order.dart</td>
+</tr>
+<tr>
+<td>order_details_screen.dart</td>
+<td>../domain/order.dart</td>
+</tr>
+<tr>
+<td>order_list_screen.dart</td>
+<td>../domain/order.dart နှင့် ../data/order_api.dart</td>
+</tr>
+<tr>
+<td>order_form_screen.dart</td>
+<td>မပြောင်းရ</td>
+</tr>
+<tr>
+<td>test/widget_test.dart</td>
+<td>package:order_tracker/features/orders/data/order_api.dart</td>
+</tr>
+</tbody>
+</table></div>
+<p>Presentation folder တစ်ခုတည်းထဲက rows၊ details နဲ့ form import တွေ မပြောင်းရပါဘူး။ Move ပြီးရင် မူလ file တွေ ထပ်ကျန်မနေစေပါနဲ့။ အခုအခန်းမှာ model၊ HTTP logic သို့မဟုတ် UI behavior ကို မပြောင်းသေးဘူး။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter analyze
+flutter <span class="hljs-built_in">test</span>
+flutter run
+</code></pre></div>
+<p>မျှော်လင့်ရတာက မူလ Orders၊ Delivered only၊ Add draft နဲ့ Details တို့ အရင်အတိုင်း အလုပ်လုပ်တာပါ။ Target of URI doesn't exist ဆိုတဲ့ error ရရင် import လမ်းကြောင်းက file တည်နေရာအသစ်ကို ညွှန်မညွှန် စစ်ပါ။ <code>package:order_tracker/...</code> က pubspec ရဲ့ name တန်ဖိုးနဲ့ ကိုက်ဖို့လိုတယ်။ ကိုယ့် project name က တခြားနာမည်ဖြစ်ရင် test imports ကို လိုက်ပြောင်းပါ။</p>
+<h2 id="နားလည်မှုစစ်ဆေးချက်">နားလည်မှုစစ်ဆေးချက်</h2>
+<ol>
+<li>Filter ပြောင်းတဲ့အခါ repository က HTTP request ပြန်ပို့သင့်လား။</li>
+<li>TextEditingController ကို app-wide provider ထဲ ထားဖို့လိုလား။</li>
+<li>App restart မှာ draft ပြန်ပေါ်ဖို့ Riverpod တစ်ခုတည်းနဲ့ လုံလောက်လား။</li>
+<li>Folder တွေ ပြောင်းပြီးမှ tests run ရတဲ့ အကြောင်းရင်းက ဘာလဲ။</li>
+</ol>
+<p><strong>အဖြေ။</strong> (၁) မလို၊ ရှိပြီးသား orders ပေါ်မှာ filter လုပ်နိုင်တယ်။ (၂) မလို၊ form route ပိတ်ရင် dispose လုပ်ရမယ့် ephemeral state ပါ။ (၃) မလုံလောက်၊ durable storage နဲ့ read/write policy ထပ်လိုတယ်။ (၄) Behavior မပြောင်းဘဲ import paths အမှန်ရှိသေးကြောင်း အတည်ပြုဖို့ပါ။</p>
+<p>ဖတ်ရန်: <a href="https://docs.flutter.dev/app-architecture/guide" target="_blank" rel="noopener noreferrer">Flutter app architecture</a> · <a href="https://docs.flutter.dev/data-and-backend/state-mgmt/ephemeral-vs-app" target="_blank" rel="noopener noreferrer">Flutter state management fundamentals</a> · <a href="https://pub.dev/packages/flutter_riverpod/versions" target="_blank" rel="noopener noreferrer">Riverpod versions</a> · <a href="https://pub.dev/packages/shared_preferences/versions" target="_blank" rel="noopener noreferrer">shared_preferences versions</a>.</p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","href":"/learn/mobile/flutter-intermediate/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-intermediate/","backLabel":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","lesson":{"label":"Chapter 1","title":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ်","minutes":7,"lang":"mm","html":"$3","headings":[{"id":"မစခင်-ပြင်ဆင်ရန်","text":"မစခင် ပြင်ဆင်ရန်","depth":2},{"id":"app-တစ်ခုထဲက-တာဝန်တွေကို-ခွဲကြည့်မယ်","text":"App တစ်ခုထဲက တာဝန်တွေကို ခွဲကြည့်မယ်","depth":2},{"id":"state-ownership-ကို-အရင်ဆုံး-ဆုံးဖြတ်မယ်","text":"State ownership ကို အရင်ဆုံး ဆုံးဖြတ်မယ်","depth":2},{"id":"ဖိုင်တွေကို-တစ်ဆင့်စီ-ရွှေ့မယ်","text":"ဖိုင်တွေကို တစ်ဆင့်စီ ရွှေ့မယ်","depth":2},{"id":"နားလည်မှုစစ်ဆေးချက်","text":"နားလည်မှုစစ်ဆေးချက်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-intermediate/chapter-1/"}],"lessons":[{"title":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ်","label":"Chapter 1","href":"/learn/mobile/flutter-intermediate/chapter-1/","kind":"md","current":true},{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false},{"title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","label":"Chapter 3","href":"/learn/mobile/flutter-intermediate/chapter-3/","kind":"md","current":false},{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":false},{"title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","label":"Chapter 5","href":"/learn/mobile/flutter-intermediate/chapter-5/","kind":"md","current":false}],"next":{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ် · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","1",{"name":"description","content":"Order Tracker ထဲမှာ Coffee beans က Shipped ဖြစ်နေပြီး Paper filters က Delivered ဖြစ်နေတယ်ဆိုပါစို့။ Basics မှာ စာရင်းပြတဲ့ screen တစ်ခုတည်းက HTTP request စတင်ခြင်း၊ response စော…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ် · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","4",{"property":"og:description","content":"Order Tracker ထဲမှာ Coffee beans က Shipped ဖြစ်နေပြီး Paper filters က Delivered ဖြစ်နေတယ်ဆိုပါစို့။ Basics မှာ စာရင်းပြတဲ့ screen တစ်ခုတည်းက HTTP request စတင်ခြင်း၊ response စော…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ် · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order Tracker ထဲမှာ Coffee beans က Shipped ဖြစ်နေပြီး Paper filters က Delivered ဖြစ်နေတယ်ဆိုပါစို့။ Basics မှာ စာရင်းပြတဲ့ screen တစ်ခုတည်းက HTTP request စတင်ခြင်း၊ response စော…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

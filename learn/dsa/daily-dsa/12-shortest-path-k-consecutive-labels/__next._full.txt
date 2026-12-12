@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+13:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+11:X
+0:{"P":null,"c":["","learn","dsa","daily-dsa","12-shortest-path-k-consecutive-labels",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/daily-dsa/12-shortest-path-k-consecutive-labels","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":"$L8"}],"$L9"]}]]}]]}]],["$La"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Lb","$Lc","$Ld"]}]}]]}],{"children":["$Le",{"children":["$Lf",{"children":["$L10",{},null,false,null]},null,false,"$11"]},null,false,"$11"]},null,false,null],"$L12",false]],"m":"$undefined","G":["$13",["$L14"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+15:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+16:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+17:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+19:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+1e:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":[["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}],["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}],["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}],["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]]}]
+9:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L15",null,{}]]}]]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+b:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+c:["$","$L16",null,{}]
+d:["$","$L17",null,{}]
+e:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":["$L18",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}]
+12:["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","div",null,{"hidden":true,"children":["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L1f"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+20:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+21:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1b:null
+1f:[["$","title","0",{"children":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 30 Oct 2026. Medium. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/"}],["$","meta","3",{"property":"og:title","content":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 30 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 30 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","20",{}]]
+22:T1a5d,<p>LeetCode daily, 30 Oct 2026. Medium. Problem: <a href="https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="hints-try-before-reading-on">Hints (try before reading on)</h2>
+<ol>
+<li>Without the label rule, this is plain <strong>Dijkstra</strong> from node 0.</li>
+<li>Two paths can reach the same node with the same cost, but one has a long run of the same letter. That path is <strong>worse for the future</strong>. So "node" alone is not enough.</li>
+<li>Add the run length to the state: <strong>(node, run)</strong>. <code>k</code> is at most 50, so this is small.</li>
+</ol>
+<h2 id="1-the-key-idea-grow-the-state">1. The key idea: grow the state</h2>
+<p>Normal Dijkstra: <code>dist[node]</code>.
+Here: <code>dist[node][run]</code>, where <code>run</code> = how many same letters in a row end at this node.</p>
+<p>Moving along edge <code>u -> v</code>:</p>
+<ul>
+<li><code>labels[v] == labels[u]</code> → new run = <code>run + 1</code></li>
+<li>different letter → new run = <code>1</code></li>
+<li>if new run <code>> k</code> → skip this edge</li>
+</ul>
+<p>Start: <code>(0, run = 1)</code> with cost 0. Answer: smallest <code>dist[n-1][run]</code> over all runs.</p>
+<h2 id="2-example">2. Example</h2>
+<p><code>labels = "aab"</code>, edges <code>0→1 (1)</code>, <code>1→2 (1)</code>, <code>0→2 (3)</code>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>k</th>
+<th>Path 0→1→2</th>
+<th>Path 0→2</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>"aa" has run 2 > 1 ❌</td>
+<td>"ab" ✅ cost 3</td>
+<td><strong>3</strong></td>
+</tr>
+<tr>
+<td>2</td>
+<td>"aab" ✅ cost 2</td>
+<td>✅ cost 3</td>
+<td><strong>2</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-cost">3. Cost</h2>
+<p>States = <code>n × k</code> ≤ 2.5 million. Each edge is tried once per run value, so about <code>E × k</code> pushes.
+Time: O(E·k·log(E·k)). Use <code>Long</code> for distances to be safe.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li><strong>"Shortest path + an extra rule" → put the rule's info into the state.</strong> Same trick as "shortest path with at most K stops" (LC 787) or "with K discounts".</li>
+<li>Ask: <em>"What do I need to know at this node to decide the next move?"</em> That is your state.</li>
+<li>Small limit like <code>k ≤ 50</code> is a hint that <code>k</code> goes in the state.</li>
+<li>Edge case: <code>n == 1</code> → answer 0.</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 3970. Shortest Path With At Most K Consecutive Identical Characters (Medium)</span>
+<span class="hljs-comment">// Idea:</span>
+<span class="hljs-comment">//   - Dijkstra, but the state is (node, run).</span>
+<span class="hljs-comment">//     run = how many same letters in a row end at this node.</span>
+<span class="hljs-comment">//   - Edge u -> v: same letter -> run + 1, else run = 1. Skip if run > k.</span>
+<span class="hljs-comment">//   - Answer = min dist[n-1][run] over all runs.</span>
+<span class="hljs-comment">//</span>
+<span class="hljs-comment">// Time: O(E * k * log(E * k)). Space: O(n * k).</span>
+
+<span class="hljs-keyword">import</span> java.util.PriorityQueue
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">shortestPath</span><span class="hljs-params">(n: <span class="hljs-type">Int</span>, edges: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>, labels: <span class="hljs-type">String</span>, k: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">val</span> adj = Array(n) { mutableListOf&#x3C;IntArray>() }
+        <span class="hljs-keyword">for</span> ((u, v, w) <span class="hljs-keyword">in</span> edges) adj[u].add(intArrayOf(v, w))
+
+        <span class="hljs-comment">// dist[node * (k + 1) + run]</span>
+        <span class="hljs-keyword">val</span> dist = LongArray(n * (k + <span class="hljs-number">1</span>)) { <span class="hljs-built_in">Long</span>.MAX_VALUE }
+        <span class="hljs-keyword">val</span> pq = PriorityQueue&#x3C;LongArray>(compareBy { it[<span class="hljs-number">0</span>] })   <span class="hljs-comment">// [cost, node, run]</span>
+        dist[<span class="hljs-number">0</span> * (k + <span class="hljs-number">1</span>) + <span class="hljs-number">1</span>] = <span class="hljs-number">0</span>
+        pq.add(longArrayOf(<span class="hljs-number">0</span>, <span class="hljs-number">0</span>, <span class="hljs-number">1</span>))
+
+        <span class="hljs-keyword">while</span> (pq.isNotEmpty()) {
+            <span class="hljs-keyword">val</span> (cost, nodeL, runL) = pq.poll()
+            <span class="hljs-keyword">val</span> u = nodeL.toInt()
+            <span class="hljs-keyword">val</span> run = runL.toInt()
+            <span class="hljs-keyword">if</span> (cost > dist[u * (k + <span class="hljs-number">1</span>) + run]) <span class="hljs-keyword">continue</span>   <span class="hljs-comment">// old entry</span>
+            <span class="hljs-keyword">if</span> (u == n - <span class="hljs-number">1</span>) <span class="hljs-keyword">return</span> cost.toInt()           <span class="hljs-comment">// first pop of target is the best</span>
+
+            <span class="hljs-keyword">for</span> ((v, w) <span class="hljs-keyword">in</span> adj[u]) {
+                <span class="hljs-keyword">val</span> newRun = <span class="hljs-keyword">if</span> (labels[v] == labels[u]) run + <span class="hljs-number">1</span> <span class="hljs-keyword">else</span> <span class="hljs-number">1</span>
+                <span class="hljs-keyword">if</span> (newRun > k) <span class="hljs-keyword">continue</span>                   <span class="hljs-comment">// too many same letters</span>
+                <span class="hljs-keyword">val</span> id = v * (k + <span class="hljs-number">1</span>) + newRun
+                <span class="hljs-keyword">val</span> newCost = cost + w
+                <span class="hljs-keyword">if</span> (newCost &#x3C; dist[id]) {
+                    dist[id] = newCost
+                    pq.add(longArrayOf(newCost, v.toLong(), newRun.toLong()))
+                }
+            }
+        }
+        <span class="hljs-keyword">return</span> -<span class="hljs-number">1</span>
+    }
+}
+</code></pre></div>18:["$","main",null,{"id":"main","children":["$","$L21",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 12","title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","minutes":1,"lang":"en","html":"$22","headings":[{"id":"hints-try-before-reading-on","text":"Hints (try before reading on)","depth":2},{"id":"1-the-key-idea-grow-the-state","text":"1. The key idea: grow the state","depth":2},{"id":"2-example","text":"2. Example","depth":2},{"id":"3-cost","text":"3. Cost","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":true},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},"next":{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false}}]}]

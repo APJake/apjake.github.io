@@ -1,0 +1,187 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-7",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-7","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"Off-page SEO: Link, Brand နဲ့ Local · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"Google ရဲ့ မူလ algorithm PageRank (1998) ရဲ့ အယူအဆက ရိုးရှင်းပါတယ်။ Link တစ်ခုက မဲ တစ်မဲ လိုပါပဲ။ Page ကောင်းတွေက ညွှန်းထားတဲ့ page က ကောင်းတဲ့ page ဖြစ်နိုင်ခြေ များပါတယ်။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-7/"}],["$","meta","3",{"property":"og:title","content":"Off-page SEO: Link, Brand နဲ့ Local · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"Google ရဲ့ မူလ algorithm PageRank (1998) ရဲ့ အယူအဆက ရိုးရှင်းပါတယ်။ Link တစ်ခုက မဲ တစ်မဲ လိုပါပဲ။ Page ကောင်းတွေက ညွှန်းထားတဲ့ page က ကောင်းတဲ့ page ဖြစ်နိုင်ခြေ များပါတယ်။"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-7/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Off-page SEO: Link, Brand နဲ့ Local · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Google ရဲ့ မူလ algorithm PageRank (1998) ရဲ့ အယူအဆက ရိုးရှင်းပါတယ်။ Link တစ်ခုက မဲ တစ်မဲ လိုပါပဲ။ Page ကောင်းတွေက ညွှန်းထားတဲ့ page က ကောင်းတဲ့ page ဖြစ်နိုင်ခြေ များပါတယ်။"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+25:T446b,<h2 id="off-page-seo-ဆိုတာ">Off-page SEO ဆိုတာ</h2>
+<p><strong>Off-page SEO</strong> ဆိုတာ ကိုယ့် site <strong>အပြင်ဘက်</strong> မှာ ဖြစ်နေတဲ့ signal တွေပါ။ တခြား site တွေက ကိုယ့်ကို link ချိတ်တာ၊ လူတွေက ကိုယ့် brand နာမည်နဲ့ ရှာတာ၊ Google Maps မှာ ကိုယ့်ဆိုင် ပေါ်တာ စတာတွေပါ။</p>
+<h2 id="၁-backlink">၁။ Backlink</h2>
+<p><strong>Backlink</strong> (inbound link) ဆိုတာ တခြား site တစ်ခုကနေ ကိုယ့် site ကို ချိတ်ထားတဲ့ link ပါ။</p>
+<h3 id="ဘာကြောင့်-အရေးကြီးလဲ">ဘာကြောင့် အရေးကြီးလဲ</h3>
+<p>Google ရဲ့ မူလ algorithm <strong>PageRank</strong> (1998) ရဲ့ အယူအဆက ရိုးရှင်းပါတယ်။ <strong>Link တစ်ခုက မဲ တစ်မဲ လိုပါပဲ</strong>။ Page ကောင်းတွေက ညွှန်းထားတဲ့ page က ကောင်းတဲ့ page ဖြစ်နိုင်ခြေ များပါတယ်။</p>
+<p>ဒီနေ့ Google က signal ရာချီ သုံးပေမဲ့ link တွေက အရေးကြီးတုန်းပါ။ ဒါပေမဲ့ <strong>အရေအတွက် ထက် အရည်အသွေး</strong> က အများကြီး ပိုအရေးကြီးပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>✅ Link ကောင်း</th>
+<th>❌ Link မကောင်း</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Topic တူ site ကနေ (ဟင်းချက် blog ကနေ ဟင်းချက် site)</td>
+<td>မဆိုင်တဲ့ site ကနေ (casino site ကနေ ဟင်းချက် site)</td>
+</tr>
+<tr>
+<td>စာထဲမှာ သဘာဝကျကျ ညွှန်းထားတာ</td>
+<td>Footer ထဲမှာ link ၁၀၀ ခု စုထားတာ</td>
+</tr>
+<tr>
+<td>ယုံကြည်ရတဲ့ site (သတင်း၊ တက္ကသိုလ်၊ အစိုးရ)</td>
+<td>Link farm, PBN (private blog network)</td>
+</tr>
+<tr>
+<td>ဖတ်သူ နှိပ်ချင်လို့ ထည့်ထားတာ</td>
+<td>ပိုက်ဆံပေး ဝယ်ထားတာ</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="link-attribute-များ">Link attribute များ</h3>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-comment">&#x3C;!-- ပုံမှန် link: ranking signal ပေးတယ် --></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/"</span>></span>ရွှေမီးဖိုချောင်<span class="hljs-tag">&#x3C;/<span class="hljs-name">a</span>></span>
+
+<span class="hljs-comment">&#x3C;!-- ပိုက်ဆံပေးထားတဲ့/ကြော်ငြာ link --></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/"</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"sponsored"</span>></span>...<span class="hljs-tag">&#x3C;/<span class="hljs-name">a</span>></span>
+
+<span class="hljs-comment">&#x3C;!-- User တွေ ရေးတဲ့ link (comment, forum) --></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/"</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"ugc"</span>></span>...<span class="hljs-tag">&#x3C;/<span class="hljs-name">a</span>></span>
+
+<span class="hljs-comment">&#x3C;!-- "ဒီ link ကို အာမခံမပေးဘူး" --></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/"</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"nofollow"</span>></span>...<span class="hljs-tag">&#x3C;/<span class="hljs-name">a</span>></span>
+</code></pre></div>
+<div class="callout callout-warning" role="note"><p class="callout-title">warning</p>
+<p>Link ဝယ်တာ၊ "link ချင်းလဲမယ်" လို့ ညှိတာ၊ link ပါတဲ့ guest post တွေကို အစုလိုက် ရေးတာ — ဒါတွေက Google ရဲ့ <strong>link spam</strong> policy ကို ချိုးဖောက်ပါတယ်။ ပိုက်ဆံပေး link ဆိုရင် <code>rel="sponsored"</code> ထည့်ရပါမယ်။</p>
+</div>
+<h3 id="link-ကောင်းကောင်း-ဘယ်လို-ရမလဲ">Link ကောင်းကောင်း ဘယ်လို ရမလဲ</h3>
+<p>အကောင်းဆုံးနည်းက <strong>link ချိတ်ချင်စရာ content</strong> ကို ရေးတာပါ။ ဒါကို <strong>"link earning"</strong> လို့ ခေါ်ပါတယ်။</p>
+<ol>
+<li><strong>ကိုယ်ပိုင် data/သုတေသန:</strong> "ရန်ကုန်မြို့ နယ်အလိုက် အိမ်ငှားခ ၂၀၂၆" လို ဇယား/ခွဲခြမ်းစိတ်ဖြာချက်က သတင်း site တွေ ကိုးကားကြပါတယ်။</li>
+<li><strong>အသုံးဝင်တဲ့ tool:</strong> Unicode/Zawgyi converter, ငွေလဲနှုန်း calculator လို tool တွေကို လူတွေ ညွှန်းကြပါတယ်။</li>
+<li><strong>အပြည့်စုံဆုံး guide:</strong> မြန်မာလို မရှိသေးတဲ့ topic ကို အပြည့်စုံ ရေးထားရင် ကျောင်းသားတွေ၊ blog တွေ ညွှန်းကြပါတယ်။</li>
+<li><strong>Community ထဲ ပါဝင်ပါ:</strong> Open source project, meetup, conference မှာ ပါဝင်ရင် အဲဒီ site တွေက ကိုယ့်ကို ချိတ်ကြပါတယ်။</li>
+<li><strong>Link မပါတဲ့ ဖော်ပြချက် ရှာပါ:</strong> သတင်းထဲမှာ ကိုယ့် brand နာမည် ပါပေမဲ့ link မပါရင် ယဉ်ကျေးစွာ link ထည့်ပေးဖို့ တောင်းဆိုနိုင်ပါတယ်။</li>
+</ol>
+<p><strong>Real-world ဥပမာ:</strong> <strong>python.org</strong> က backlink အများဆုံး site တွေထဲ ပါပါတယ်။ Link ဝယ်လို့ မဟုတ်ပါဘူး။ Python ကို သုံးတဲ့ tutorial, စာအုပ်၊ တက္ကသိုလ် သင်ခန်းစာ သန်းချီက download page နဲ့ documentation ကို ညွှန်းရလို့ပါ။ <strong>အသုံးဝင်ရင် link က အလိုလို လာပါတယ်။</strong></p>
+<h2 id="၂-brand-နဲ့-entity">၂။ Brand နဲ့ entity</h2>
+<p>ကိုယ့် brand နာမည်ကို ရှာတဲ့သူ (<strong>branded search</strong>) တွေ ပိုများလာရင် Google က အဲဒီ brand ကို ပိုသိလာပါတယ်။</p>
+<h3 id="knowledge-panel">Knowledge Panel</h3>
+<p>Wikipedia လို site တွေမှာ အချက်အလက် ရှိတဲ့ လူ၊ ကုမ္ပဏီ၊ နေရာတွေအတွက် Google က ညာဘက် (phone မှာ အပေါ်) မှာ <strong>Knowledge Panel</strong> ပြပါတယ်။ ဒါက Google ရဲ့ <strong>Knowledge Graph</strong> (entity တွေရဲ့ database) ကနေ လာတာပါ။</p>
+<p>Knowledge Graph ထဲ ရောက်ဖို့ တိုက်ရိုက် submit လုပ်လို့ မရပါဘူး။ ဒါပေမဲ့:</p>
+<ul>
+<li>ကိုယ့် site မှာ <code>Organization</code> ဒါမှမဟုတ် <code>Person</code> structured data နဲ့ <code>sameAs</code> ထည့်ပါ (အခန်း ၅)။</li>
+<li>Social profile တွေ (Facebook, LinkedIn, GitHub, YouTube) မှာ <strong>နာမည်၊ logo၊ ဖော်ပြချက် တစ်ညီတည်း</strong> ထားပါ။</li>
+<li>Profile တွေကနေ website ကို ပြန်ချိတ်ပါ။</li>
+<li>Knowledge Panel ပေါ်လာရင် "Claim this knowledge panel" နဲ့ ကိုယ်ပိုင်အဖြစ် verify လုပ်ပြီး ပြင်ဆင်ချက် အကြံပြုလို့ရပါတယ်။</li>
+</ul>
+<h3 id="နာမည်-တစ်ညီတည်း-ဖြစ်ပါစေ">နာမည် တစ်ညီတည်း ဖြစ်ပါစေ</h3>
+<p>မြန်မာနာမည်တွေက ရောမစာလုံးနဲ့ ရေးရင် ပုံစံ အမျိုးမျိုး ဖြစ်တတ်ပါတယ် ("Aung", "Aong"၊ "Kyaw", "Kyawt")။ <strong>အဓိက ပုံစံ တစ်ခုကို ရွေးပြီး နေရာတိုင်းမှာ အဲဒါကိုပဲ သုံးပါ။</strong> တခြား ပုံစံတွေနဲ့ မြန်မာစာ နာမည်ကို <code>alternateName</code> မှာ ထည့်ပါ။</p>
+<h2 id="၃-local-seo">၃။ Local SEO</h2>
+<p>ဆိုင်၊ စားသောက်ဆိုင်၊ ဆေးခန်း၊ ဝန်ဆောင်မှု လုပ်ငန်းလို <strong>နေရာ တစ်ခုမှာ ရှိတဲ့</strong> လုပ်ငန်းတွေအတွက် <strong>local SEO</strong> က အရေးအကြီးဆုံးပါ။</p>
+<p>"လက်ဖက်ရည်ဆိုင် အနီး" လို့ ရှာရင် Google Maps နဲ့ ဆိုင် ၃ ဆိုင်ပါတဲ့ <strong>Local Pack</strong> ပေါ်လာပါတယ်။ အဲဒီမှာ ပေါ်ဖို့:</p>
+<h3 id="google-business-profile">Google Business Profile</h3>
+<ol>
+<li><a href="https://business.google.com/" target="_blank" rel="noopener noreferrer">business.google.com</a> မှာ ဆိုင်ကို ထည့်ပါ ဒါမှမဟုတ် ရှိပြီးသားကို claim လုပ်ပါ။</li>
+<li><strong>Verify</strong> လုပ်ပါ (ဖုန်း၊ email, video, စာတိုက် စသည်ဖြင့် Google က ရွေးပေးတဲ့ နည်း)။</li>
+<li>အချက်အလက် <strong>အပြည့်အစုံ</strong> ဖြည့်ပါ။ Category, ဖွင့်ချိန်၊ ဖုန်း၊ website, ဓာတ်ပုံ၊ menu။</li>
+<li><strong>Review</strong> တွေကို ပြန်ဖြေပါ (ကောင်းတာရော ဆိုးတာရော)။</li>
+<li>ပိတ်ရက်၊ အထူး ဖွင့်ချိန်တွေကို update လုပ်ပါ။</li>
+</ol>
+<h3 id="nap-consistency">NAP consistency</h3>
+<p><strong>NAP</strong> = <strong>N</strong>ame, <strong>A</strong>ddress, <strong>P</strong>hone။ ဆိုင်နာမည်၊ လိပ်စာ၊ ဖုန်းနံပါတ်ကို website, Google Business Profile, Facebook page, directory တွေ အားလုံးမှာ <strong>တစ်ထပ်တည်း</strong> ရေးပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>❌ မညီ</th>
+<th>✅ ညီ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Website: "ရွှေလက်ဖက်ရည်၊ အမှတ် ၁၂"</td>
+<td>နေရာတိုင်း: "ရွှေလက်ဖက်ရည်၊ အမှတ် ၁၂၊ ဗိုလ်တထောင်လမ်း၊ ဗိုလ်တထောင်မြို့နယ်၊ ရန်ကုန်"</td>
+</tr>
+<tr>
+<td>Facebook: "Shwe Tea Shop, No.12 BTH"</td>
+<td></td>
+</tr>
+<tr>
+<td>Maps: "Shwe Laphet Yay"</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="website-မှာ">Website မှာ</h3>
+<ul>
+<li><code>LocalBusiness</code> structured data ထည့်ပါ (နာမည်၊ လိပ်စာ၊ ဖုန်း၊ ဖွင့်ချိန်၊ geo coordinates)။</li>
+<li><strong>Contact/လမ်းညွှန် page</strong> မှာ လိပ်စာ အပြည့်၊ Google Maps embed, ဖုန်းကို <code>tel:</code> link နဲ့ ထားပါ။</li>
+<li>ဆိုင်ခွဲ အများကြီး ရှိရင် ဆိုင်ခွဲ တစ်ခုချင်းအတွက် <strong>သီးသန့် page</strong> (မတူတဲ့ content နဲ့) လုပ်ပါ။</li>
+</ul>
+<h2 id="၄-social-media">၄။ Social media</h2>
+<p>Facebook like, share အရေအတွက်က Google ranking ကို <strong>တိုက်ရိုက် မထိခိုက်ပါဘူး</strong>။ ဒါပေမဲ့:</p>
+<ul>
+<li>Content ကို လူမြင်အောင် ဖြန့်ပေးတယ်။ မြင်တဲ့သူတွေထဲက တချို့က blog, သတင်း site တွေမှာ link ချိတ်ပေးတယ်။</li>
+<li>Brand နာမည်ကို လူသိများစေတယ် → branded search တက်တယ်။</li>
+<li>Social profile တွေက ကိုယ်တိုင် Google ရလဒ်မှာ ပေါ်တယ် (brand နာမည် ရှာရင် website, Facebook, LinkedIn page တွေ အစီအစဉ်လိုက်)။</li>
+</ul>
+<p>မြန်မာနိုင်ငံမှာ Facebook က အဓိက ဆက်သွယ်ရေး platform ဖြစ်လို့ <strong>Facebook page မှာ website link ထည့်ထားပြီး website မှာလည်း Facebook page ကို ပြန်ချိတ်ထားတာ</strong> ကောင်းပါတယ်။</p>
+<h2 id="အနှစ်ချုပ်">အနှစ်ချုပ်</h2>
+<ul>
+<li><strong>Backlink</strong> က အရေးကြီးတုန်း၊ ဒါပေမဲ့ <strong>အရည်အသွေး > အရေအတွက်</strong>။ Link ဝယ်တာ spam ပါ။</li>
+<li>အကောင်းဆုံး link strategy = <strong>link ချိတ်ချင်စရာ content</strong> (data, tool, guide)။</li>
+<li><strong>Brand/entity:</strong> နာမည် တစ်ညီတည်း၊ <code>sameAs</code>၊ social profile တွေ ချိတ်ဆက်ထား။</li>
+<li><strong>Local SEO:</strong> Google Business Profile ကို အပြည့်ဖြည့်၊ <strong>NAP</strong> တစ်ညီတည်း၊ review တွေ ပြန်ဖြေ။</li>
+<li>Social signal က တိုက်ရိုက် ranking factor မဟုတ်ပေမဲ့ brand နဲ့ link ကို ကူညီတယ်။</li>
+</ul>
+<h2 id="လေ့ကျင့်ခန်း">လေ့ကျင့်ခန်း</h2>
+<ol>
+<li>ကြိုက်တဲ့ ကုမ္ပဏီ ဒါမှမဟုတ် အဖွဲ့အစည်း နာမည်ကို Google မှာ ရှာပါ။ Knowledge Panel ပေါ်လား။ ဘယ်ကနေ အချက်အလက် ယူထားလဲ (Wikipedia link ပါလား)။</li>
+<li>သင့်အနီးက ဆိုင်တစ်ဆိုင်ကို Google Maps မှာ ရှာပါ။ Business Profile ပြည့်စုံလား။ ဘာ လိုနေလဲ။</li>
+<li>"ဘယ်လို content မျိုးဆိုရင် သင် link ချိတ်ပေးချင်လဲ" — စာရင်း ၅ ခု ရေးပါ။</li>
+</ol>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/essentials/spam-policies#link-spam" target="_blank" rel="noopener noreferrer">Link spam</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links" target="_blank" rel="noopener noreferrer">Qualify your outbound links</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/organization" target="_blank" rel="noopener noreferrer">Organization structured data</a> — Google Search Central</li>
+<li><a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Tips to improve your local ranking on Google</a> — Google Business Profile Help</li>
+<li><a href="https://support.google.com/knowledgepanel/answer/9163198" target="_blank" rel="noopener noreferrer">About knowledge panels</a> — Google Help</li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 7","title":"Off-page SEO: Link, Brand နဲ့ Local","minutes":6,"lang":"mm","html":"$25","headings":[{"id":"off-page-seo-ဆိုတာ","text":"Off-page SEO ဆိုတာ","depth":2},{"id":"၁-backlink","text":"၁။ Backlink","depth":2},{"id":"ဘာကြောင့်-အရေးကြီးလဲ","text":"ဘာကြောင့် အရေးကြီးလဲ","depth":3},{"id":"link-attribute-များ","text":"Link attribute များ","depth":3},{"id":"link-ကောင်းကောင်း-ဘယ်လို-ရမလဲ","text":"Link ကောင်းကောင်း ဘယ်လို ရမလဲ","depth":3},{"id":"၂-brand-နဲ့-entity","text":"၂။ Brand နဲ့ entity","depth":2},{"id":"knowledge-panel","text":"Knowledge Panel","depth":3},{"id":"နာမည်-တစ်ညီတည်း-ဖြစ်ပါစေ","text":"နာမည် တစ်ညီတည်း ဖြစ်ပါစေ","depth":3},{"id":"၃-local-seo","text":"၃။ Local SEO","depth":2},{"id":"google-business-profile","text":"Google Business Profile","depth":3},{"id":"nap-consistency","text":"NAP consistency","depth":3},{"id":"website-မှာ","text":"Website မှာ","depth":3},{"id":"၄-social-media","text":"၄။ Social media","depth":2},{"id":"အနှစ်ချုပ်","text":"အနှစ်ချုပ်","depth":2},{"id":"လေ့ကျင့်ခန်း","text":"လေ့ကျင့်ခန်း","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-7/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":true},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},"next":{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false}}]}]

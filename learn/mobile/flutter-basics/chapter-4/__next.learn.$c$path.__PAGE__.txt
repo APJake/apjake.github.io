@@ -1,0 +1,121 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2143,<p>User က စာရင်းထဲ <code>Tea bags</code> ဆိုတဲ့ order draft ကို ထည့်ချင်တယ်ဆိုပါစို့။ <code>Add draft</code> နှိပ်ရင် form screen ဖွင့်မယ်။ Name ရိုက်ပြီး Save နှိပ်တဲ့အခါ စာသားကို list screen ဆီ ပြန်ပို့မယ်။ ဒီ app မှာ <strong>draft</strong> က ကိုယ့်စက်က UI ပေါ် ခဏပေါ်နေမယ့် စမ်းသပ် data ပါ။ App process ပြန်စရင် draft ပြန်ပျောက်မယ်။</p>
+<figure><img src="/learn-assets/mobile/flutter-basics/form-result.png" alt="Order List က form route ကို ဖွင့်တယ်။ Form valid ဖြစ်ရင် name ပြန်ပေးပြီး list ထဲ draft ထည့်တယ်။ Back နှိပ်ရင် null ပြန်လာတယ်။" loading="lazy" decoding="async"><figcaption>Order List က form route ကို ဖွင့်တယ်။ Form valid ဖြစ်ရင် name ပြန်ပေးပြီး list ထဲ draft ထည့်တယ်။ Back နှိပ်ရင် null ပြန်လာတယ်။</figcaption></figure>
+<h2 id="form-က-ဘာကို-တာဝန်ယူမလဲ">Form က ဘာကို တာဝန်ယူမလဲ</h2>
+<p><code>Form</code> က fields တွေကို စုပေးပါတယ်။ <strong>Validation</strong> က input ကို လက်ခံနိုင်မနိုင် စစ်တာပါ။ <code>TextFormField</code> ရဲ့ <code>validator</code> က valid ဖြစ်ရင် <code>null</code>၊ မဖြစ်ရင် field အောက်မှာ ပြမယ့် စာသား ပြန်ပေးတယ်။ <code>GlobalKey&#x3C;FormState></code> ကို State ထဲတစ်ခါ ဖန်တီးထားလို့ Save callback က <code>validate()</code> ကို ခေါ်နိုင်ပါတယ်။</p>
+<p><code>lib/order_form_screen.dart</code> ကို ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter/material.dart';
+
+class OrderFormScreen extends StatefulWidget {
+  const OrderFormScreen({super.key});
+
+  @override
+  State&#x3C;OrderFormScreen> createState() => _OrderFormScreenState();
+}
+
+class _OrderFormScreenState extends State&#x3C;OrderFormScreen> {
+  final _formKey = GlobalKey&#x3C;FormState>();
+  final _name = TextEditingController();
+
+  void _save() {
+    if (_formKey.currentState?.validate() != true) return;
+    Navigator.of(context).pop(_name.text.trim());
+  }
+
+  @override
+  void dispose() {
+    _name.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('New order draft')),
+      body: SafeArea(
+        child: Form(
+          key: _formKey,
+          child: ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              TextFormField(
+                controller: _name,
+                decoration: const InputDecoration(labelText: 'Order name'),
+                validator: (value) {
+                  if (value == null || value.trim().isEmpty) {
+                    return 'Enter an order name';
+                  }
+                  return null;
+                },
+              ),
+              const SizedBox(height: 16),
+              FilledButton(onPressed: _save, child: const Text('Save')),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+</code></pre></div>
+<p><code>TextEditingController</code> က field ထဲက စာကို ဖတ်ဖို့နဲ့ programmatically ပြောင်းဖို့ သုံးနိုင်ပါတယ်။ Screen ဖယ်လိုက်ချိန် <code>dispose()</code> မှာ controller ကိုလည်း ရှင်းပေးပါတယ်။ <code>trim()</code> က အစနဲ့ အဆုံးက spaces ကို ဖြုတ်တယ်။ Space တွေချည်း ရိုက်ထားရင် validation fail မယ်။ Form က order တစ်ခုလုံး မဆောက်ဘဲ အတည်ပြုပြီးသား name ကို list screen ဆီ ပြန်ပေးပါတယ်။</p>
+<h2 id="list-screen-မှာ-draft-ထည့်မယ်">List screen မှာ draft ထည့်မယ်</h2>
+<p><code>lib/order_list_screen.dart</code> ထိပ်က imports ထဲ <code>import 'order_form_screen.dart';</code> ထည့်ပါ။ <code>_OrderListScreenState</code> ထဲမှာ <code>_orders</code> declaration အောက်ကနေ အောက်ပါ field နဲ့ method ကို ထည့်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">  int _nextDraftId = 1;
+
+  Future&#x3C;void> _addDraft() async {
+    final name = await Navigator.of(context).push&#x3C;String>(
+      MaterialPageRoute&#x3C;String>(builder: (_) => const OrderFormScreen()),
+    );
+    if (!mounted || name == null) return;
+
+    setState(() {
+      _orders.insert(
+        0,
+        Order(id: 'DRAFT-${_nextDraftId++}', title: name, status: 'Draft'),
+      );
+      _showDeliveredOnly = false;
+    });
+  }
+</code></pre></div>
+<p>အဲဒီ file ရဲ့ <code>Scaffold</code> ထဲ <code>appBar</code> နဲ့ <code>body</code> ကြားမှာ ဒီ field ထည့်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">      floatingActionButton: FloatingActionButton.extended(
+        onPressed: _addDraft,
+        label: const Text('Add draft'),
+        icon: const Icon(Icons.add),
+      ),
+</code></pre></div>
+<p><code>push&#x3C;String>()</code> ရဲ့ result က နောက်မှ ပြန်ရလို့ <code>Future&#x3C;String?></code> ဖြစ်ပါတယ်။ <code>await</code> က result ရတဲ့အထိ ဒီ function ရဲ့ နောက်အပိုင်းကို စောင့်စေတယ်။ User က Back နှိပ်ရင် result က <code>null</code> ဖြစ်လို့ draft မထည့်ပါဘူး။ <code>mounted</code> က ဒီ State က widget tree ထဲမှာ ရှိနေသေးလား ပြောပါတယ်။ <code>await</code> ကနေ ပြန်ရောက်ချိန် screen ပိတ်သွားနိုင်လို့ <code>setState()</code> မခေါ်ခင် စစ်ထားတယ်။ Draft အသစ်က <code>Delivered</code> မဟုတ်သေးလို့ filter ကို ပိတ်ပြီး အသစ်ထည့်တာ တန်းမြင်အောင် ပြထားပါတယ်။</p>
+<p><strong>မျှော်လင့်ရမယ့် ရလဒ်။</strong> <code>Add draft</code> ဖွင့်ပြီး အလွတ် Save နှိပ်ရင် <code>Enter an order name</code> ပေါ်မယ်။ <code>Tea bags</code> ထည့်ပြီး Save လုပ်ရင် <code>DRAFT-1 · Draft</code> ကို list ရဲ့ အပေါ်ဆုံးမှာ မြင်ရမယ်။ Form ဖွင့်ပြီး Back ပြန်ရင် item မတိုးရပါဘူး။</p>
+<p><strong>စမ်းကြည့်ပါ။</strong> <code>setState()</code> မပါဘဲ <code>_orders.insert()</code> လုပ်ရင် ဘာဖြစ်နိုင်လဲ။ List object ထဲက data က ပြောင်းနိုင်ပေမယ့် Flutter ကို ဒီ widget ပြန်ဆောက်ဖို့ မပြောရသေးတာကြောင့် row အသစ် ချက်ချင်း မပေါ်နိုင်ပါဘူး။</p>
+<p><a href="https://docs.flutter.dev/cookbook/forms/validation" target="_blank" rel="noopener noreferrer">Form validation</a> · <a href="https://docs.flutter.dev/cookbook/navigation/returning-data" target="_blank" rel="noopener noreferrer">Return data from a screen</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","href":"/learn/mobile/flutter-basics/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-basics/","backLabel":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","lesson":{"label":"Chapter 4","title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"form-က-ဘာကို-တာဝန်ယူမလဲ","text":"Form က ဘာကို တာဝန်ယူမလဲ","depth":2},{"id":"list-screen-မှာ-draft-ထည့်မယ်","text":"List screen မှာ draft ထည့်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-basics/chapter-4/"}],"lessons":[{"title":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App","label":"Chapter 1","href":"/learn/mobile/flutter-basics/chapter-1/","kind":"md","current":false},{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false},{"title":"State၊ Filter နဲ့ Screen Navigation","label":"Chapter 3","href":"/learn/mobile/flutter-basics/chapter-3/","kind":"md","current":false},{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":true},{"title":"HTTP API၊ Loading၊ Error နဲ့ Retry","label":"Chapter 5","href":"/learn/mobile/flutter-basics/chapter-5/","kind":"md","current":false},{"title":"Widget Tests နဲ့ Order Tracker ကို အစအဆုံး စစ်မယ်","label":"Chapter 6","href":"/learn/mobile/flutter-basics/chapter-6/","kind":"md","current":false}],"prev":{"title":"State၊ Filter နဲ့ Screen Navigation","label":"Chapter 3","href":"/learn/mobile/flutter-basics/chapter-3/","kind":"md","current":false},"next":{"title":"HTTP API၊ Loading၊ Error နဲ့ Retry","label":"Chapter 5","href":"/learn/mobile/flutter-basics/chapter-5/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ် · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","1",{"name":"description","content":"User က စာရင်းထဲ Tea bags ဆိုတဲ့ order draft ကို ထည့်ချင်တယ်ဆိုပါစို့။ Add draft နှိပ်ရင် form screen ဖွင့်မယ်။ Name ရိုက်ပြီး Save နှိပ်တဲ့အခါ စာသားကို list screen ဆီ ပြန်ပို့မယ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ် · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","4",{"property":"og:description","content":"User က စာရင်းထဲ Tea bags ဆိုတဲ့ order draft ကို ထည့်ချင်တယ်ဆိုပါစို့။ Add draft နှိပ်ရင် form screen ဖွင့်မယ်။ Name ရိုက်ပြီး Save နှိပ်တဲ့အခါ စာသားကို list screen ဆီ ပြန်ပို့မယ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ် · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","14",{"name":"twitter:description","content":"User က စာရင်းထဲ Tea bags ဆိုတဲ့ order draft ကို ထည့်ချင်တယ်ဆိုပါစို့။ Add draft နှိပ်ရင် form screen ဖွင့်မယ်။ Name ရိုက်ပြီး Save နှိပ်တဲ့အခါ စာသားကို list screen ဆီ ပြန်ပို့မယ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

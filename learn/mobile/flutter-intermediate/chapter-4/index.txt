@@ -1,0 +1,376 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","mobile","flutter-intermediate","chapter-4",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","mobile/flutter-intermediate/chapter-4","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"၄။ Repository၊ Provider နှင့် Widget Tests · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","1",{"name":"description","content":"Order Tracker ကို phone မှာ တစ်ကြိမ် ဖွင့်ကြည့်ပြီး list ပေါ်တယ်ဆိုတာနဲ့ offline fallback မှန်ပြီလို့ မပြောနိုင်သေးပါဘူး။ ဥပမာ cache ရှိတဲ့အခါ request fail ဖြစ်ရင် cached data က…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"၄။ Repository၊ Provider နှင့် Widget Tests · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","4",{"property":"og:description","content":"Order Tracker ကို phone မှာ တစ်ကြိမ် ဖွင့်ကြည့်ပြီး list ပေါ်တယ်ဆိုတာနဲ့ offline fallback မှန်ပြီလို့ မပြောနိုင်သေးပါဘူး။ ဥပမာ cache ရှိတဲ့အခါ request fail ဖြစ်ရင် cached data က…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၄။ Repository၊ Provider နှင့် Widget Tests · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order Tracker ကို phone မှာ တစ်ကြိမ် ဖွင့်ကြည့်ပြီး list ပေါ်တယ်ဆိုတာနဲ့ offline fallback မှန်ပြီလို့ မပြောနိုင်သေးပါဘူး။ ဥပမာ cache ရှိတဲ့အခါ request fail ဖြစ်ရင် cached data က…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+25:T4b72,<p>Order Tracker ကို phone မှာ တစ်ကြိမ် ဖွင့်ကြည့်ပြီး list ပေါ်တယ်ဆိုတာနဲ့ offline fallback မှန်ပြီလို့ မပြောနိုင်သေးပါဘူး။ ဥပမာ cache ရှိတဲ့အခါ request fail ဖြစ်ရင် cached data ကို ပြသင့်တယ်။ Cache မရှိရင်တော့ empty list မဟုတ်ဘဲ Retry screen ပြသင့်တယ်။ Request success ဖြစ်ပြီး cache write fail ရင် fresh rows ကို မပစ်သင့်ဘူး။ ဒီ case တွေကို manual စမ်းတာထက် automatic tests ရေးထားရင် နောက်ထပ် refactor လုပ်တိုင်း အချိန်သက်သာမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>စစ်မယ့် behavior</th>
+<th>External dependency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repository unit test</td>
+<td>Remote/cache policy၊ timestamp၊ concurrent calls</td>
+<td>MemoryOrderCache နှင့် fake loader</td>
+</tr>
+<tr>
+<td>Provider test</td>
+<td>Dependency wiring၊ draft state update</td>
+<td>ProviderContainer နှင့် overrides</td>
+</tr>
+<tr>
+<td>Widget test</td>
+<td>Loading၊ retry၊ draft form၊ stale label</td>
+<td>ProviderScope overrides</td>
+</tr>
+<tr>
+<td>Device manual test</td>
+<td>Process restart ကျော်ပြီး cache ပြန်ရ</td>
+<td>Real preferences plugin</td>
+</tr>
+</tbody>
+</table></div>
+<p>Test case တစ်ခုမှာ Arrange (dependency/data ပြင်ဆင်)၊ Act (စမ်းမယ့် action လုပ်)၊ Assert (result စစ်) ဆိုပြီး ခွဲဖတ်ပါ။ Mock service က live backend မလိုဘူး။ Memory cache က plugin မလိုဘူး။ Clock ကို inject လုပ်လို့ test run သည့်နေ့မတူရင်လည်း expected timestamp တူနေမယ်။ ဒီလို input ကိုထိန်းပြီး output ကို စစ်နိုင်တာက chapter 2 မှာ repository ကို constructor dependency နဲ့ ရေးခဲ့တဲ့ အကျိုးကျေးဇူးပါ။</p>
+<h2 id="unit-tests-data-policy">Unit tests — data policy</h2>
+<p>Project root ရဲ့ <code>test/order_repository_test.dart</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'dart:async';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:order_tracker/features/orders/domain/order.dart';
+import 'package:order_tracker/features/orders/data/order_api.dart';
+import 'package:order_tracker/features/orders/data/order_cache.dart';
+import 'package:order_tracker/features/orders/data/order_repository.dart';
+
+const sample = [
+  Order(id: 'A-101', title: 'Coffee beans', status: 'Shipped'),
+];
+
+class BrokenCache implements OrderCache {
+  @override
+  Future&#x3C;CachedOrders?> read() async {
+    throw const FormatException('Corrupt cache');
+  }
+
+  @override
+  Future&#x3C;void> write(CachedOrders value) async {
+    throw Exception('Storage unavailable');
+  }
+}
+
+void main() {
+  final morning = DateTime.utc(2026, 1, 1, 8);
+  final noon = DateTime.utc(2026, 1, 1, 12);
+
+  test('fresh snapshot is stored with its timestamp', () async {
+    final cache = MemoryOrderCache();
+    final repo = OrderRepository(() async => sample, cache, now: () => morning);
+
+    final result = await repo.load();
+
+    expect(result.isCached, isFalse);
+    expect(result.orders.single.id, 'A-101');
+    expect(cache.value!.fetchedAt, morning);
+  });
+
+  test('remote failure returns cache with original timestamp', () async {
+    final cache = MemoryOrderCache();
+    await cache.write(CachedOrders(sample, morning));
+    final repo = OrderRepository(
+      () async => throw const OrderRequestException(503),
+      cache,
+      now: () => noon,
+    );
+
+    final result = await repo.load();
+
+    expect(result.isCached, isTrue);
+    expect(result.data.fetchedAt, morning);
+    expect(result.orders.single.id, 'A-101');
+  });
+
+  test('no cache and remote failure throws unavailable', () async {
+    final repo = OrderRepository(
+      () async => throw const OrderRequestException(503),
+      MemoryOrderCache(),
+    );
+
+    await expectLater(repo.load(), throwsA(isA&#x3C;OrdersUnavailable>()));
+  });
+
+  test('corrupt cache does not masquerade as an empty list', () async {
+    final repo = OrderRepository(
+      () async => throw const OrderRequestException(503),
+      BrokenCache(),
+    );
+
+    await expectLater(
+      repo.load(),
+      throwsA(isA&#x3C;OrdersUnavailable>().having(
+        (error) => error.cacheError, 'cacheError', isA&#x3C;FormatException>(),
+      )),
+    );
+  });
+
+  test('successful empty response replaces older cache', () async {
+    final cache = MemoryOrderCache();
+    await cache.write(CachedOrders(sample, morning));
+    final repo = OrderRepository(() async => [], cache, now: () => noon);
+
+    final result = await repo.load();
+
+    expect(result.isCached, isFalse);
+    expect(result.orders, isEmpty);
+    expect(cache.value!.orders, isEmpty);
+    expect(cache.value!.fetchedAt, noon);
+  });
+
+  test('cache write failure still returns fresh data', () async {
+    final repo = OrderRepository(() async => sample, BrokenCache());
+
+    final result = await repo.load();
+
+    expect(result.orders.single.id, 'A-101');
+    expect(result.isCached, isFalse);
+    expect(result.cacheWriteFailed, isTrue);
+  });
+
+  test('concurrent loads share one request; later load starts again', () async {
+    final gate = Completer&#x3C;List&#x3C;Order>>();
+    var calls = 0;
+    final repo = OrderRepository(() {
+      calls++;
+      return gate.future;
+    }, MemoryOrderCache());
+
+    final first = repo.load();
+    final second = repo.load();
+    expect(identical(first, second), isTrue);
+    expect(calls, 1);
+
+    gate.complete(sample);
+    await first;
+    await second;
+    await repo.load();
+    expect(calls, 2);
+  });
+}
+</code></pre></div>
+<p><code>expectLater</code> ကို await လုပ်တာက Future error ကို test framework က အမှန်တကယ် စောင့်စစ်နိုင်ဖို့ပါ။ Cache failure test နှစ်ခုမှာ class တစ်ခုတည်းကို fake သုံးထားပေမဲ့ behavior က မတူဘူး။ Remote success ဖြစ်လို့ write() ခေါ်ရင် exception ပေးမယ်။ Remote failure ဖြစ်လို့ read() ခေါ်ရင် FormatException ပေးမယ်။ Completer က Future ဘယ်အချိန်ပြီးမလဲ ကို test ကိုယ်တိုင် ထိန်းနိုင်အောင်လုပ်ပေးတယ်။ အချိန်တစ်ခု sleep လုပ်မယ့်အစား concurrent calls နှစ်ခုစလုံး same Future ဟုတ်မဟုတ် စစ်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter <span class="hljs-built_in">test</span> <span class="hljs-built_in">test</span>/order_repository_test.dart
+</code></pre></div>
+<p>မျှော်လင့်ရတဲ့ result က tests 7 ခု pass ဖြစ်တာပါ။ Error ဖြစ်ရင် assertion line ကိုကြည့်ပြီး ပထမဆုံး policy အမှန်မမှန် စစ်ပါ။ Test အောင်ဖို့ production code ကို မမှန်တဲ့ expected value နဲ့ အတင်းကိုက်အောင် မပြောင်းပါနဲ့။ ဥပမာ fallback timestamp ကို noon လို့ assert လုပ်ထားရင် test ကို morning ဖြစ်အောင် ပြင်ရမှာပါ။</p>
+<h2 id="provider-tests-state-နဲ့-overrides">Provider tests — state နဲ့ overrides</h2>
+<p><code>test/orders_providers_test.dart</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:order_tracker/features/orders/domain/order.dart';
+import 'package:order_tracker/features/orders/data/order_cache.dart';
+import 'package:order_tracker/features/orders/presentation/orders_providers.dart';
+
+void main() {
+  test('provider loads from overridden dependencies', () async {
+    final cache = MemoryOrderCache();
+    final container = ProviderContainer.test(overrides: [
+      orderCacheProvider.overrideWith((ref) => cache),
+      orderLoaderProvider.overrideWith((ref) => () async => [
+        const Order(id: 'TEST-1', title: 'Tea', status: 'Shipped'),
+      ]),
+    ]);
+
+    final snapshot = await container.read(ordersProvider.future);
+    expect(snapshot.orders.single.id, 'TEST-1');
+    expect(cache.value!.orders.single.title, 'Tea');
+  });
+
+  test('draft list is immutable and independent of remote data', () {
+    final container = ProviderContainer.test();
+    final initial = container.read(draftsProvider);
+    final notifier = container.read(draftsProvider.notifier);
+
+    notifier.add('  Tea bags  ');
+    notifier.add('   ');
+
+    final result = container.read(draftsProvider);
+    expect(initial, isEmpty);
+    expect(result.single.id, 'DRAFT-1');
+    expect(result.single.title, 'Tea bags');
+    expect(() => result.clear(), throwsUnsupportedError);
+  });
+
+  test('new container starts with a separate draft state', () {
+    final first = ProviderContainer.test();
+    final second = ProviderContainer.test();
+
+    first.read(draftsProvider.notifier).add('Tea');
+    expect(first.read(draftsProvider), hasLength(1));
+    expect(second.read(draftsProvider), isEmpty);
+  });
+}
+</code></pre></div>
+<p>Riverpod 3 ရဲ့ ProviderContainer.test က test ပြီးရင် container ကို dispose လုပ်ပေးတယ်။ Unit test မှာ widget tree မရှိလည်း provider ကို read လို့ရပါတယ်။ Override မလုပ်ရင် default orderCacheProvider က platform preferences plugin ကို သုံးမယ်။ Test မှာ real plugin dependency ကို ထည့်မသုံးဘဲ orderCacheProvider ကို memory object ဖြင့် override လုပ်တာက အရေးကြီးတယ်။ <code>ordersProvider.future</code> ကို read လုပ်ရင် async data ပြီးအောင် စောင့်နိုင်တယ်။ <code>container.read(ordersProvider)</code> ကတော့ ချက်ချင်း AsyncValue ပြန်လာမှာဖြစ်လို့ တစ်ကြိမ်တည်းဖတ်ပြီး data ရပြီလို့ မယူဆနိုင်ဘူး။</p>
+<h2 id="widget-tests-user-တကယ်မြင်ရတဲ့-state">Widget tests — user တကယ်မြင်ရတဲ့ state</h2>
+<p>Basics ရဲ့ <code>test/widget_test.dart</code> ကို အောက်က code နဲ့ အစားထိုးပါ။ မူလ <code>OrderTrackerApp(loadOrders: ...)</code> constructor မရှိတော့လို့ ProviderScope override သုံးမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:order_tracker/main.dart';
+import 'package:order_tracker/features/orders/domain/order.dart';
+import 'package:order_tracker/features/orders/data/order_api.dart';
+import 'package:order_tracker/features/orders/data/order_cache.dart';
+import 'package:order_tracker/features/orders/presentation/orders_providers.dart';
+
+const sample = [
+  Order(id: 'A-101', title: 'Coffee beans', status: 'Shipped'),
+  Order(id: 'A-102', title: 'Paper filters', status: 'Delivered'),
+];
+
+Widget testApp(OrderLoader loader, MemoryOrderCache cache) {
+  return ProviderScope(
+    overrides: [
+      orderLoaderProvider.overrideWith((ref) => loader),
+      orderCacheProvider.overrideWith((ref) => cache),
+    ],
+    child: const OrderTrackerApp(),
+  );
+}
+
+void main() {
+  testWidgets('loading resolves to order rows', (tester) async {
+    final gate = Completer&#x3C;List&#x3C;Order>>();
+    await tester.pumpWidget(testApp(() => gate.future, MemoryOrderCache()));
+
+    expect(find.byType(CircularProgressIndicator), findsOneWidget);
+    gate.complete(sample);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Coffee beans'), findsOneWidget);
+    expect(find.text('Paper filters'), findsOneWidget);
+  });
+
+  testWidgets('retry recovers after first error', (tester) async {
+    var calls = 0;
+    await tester.pumpWidget(testApp(() async {
+      calls++;
+      if (calls == 1) throw const OrderRequestException(503);
+      return sample;
+    }, MemoryOrderCache()));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Could not load orders'), findsOneWidget);
+    expect(calls, 1);
+    await tester.tap(find.text('Retry'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Coffee beans'), findsOneWidget);
+    expect(calls, 2);
+  });
+
+  testWidgets('cached fallback clearly identifies older data', (tester) async {
+    final cache = MemoryOrderCache();
+    await cache.write(CachedOrders(sample, DateTime.utc(2026, 1, 1, 8)));
+
+    await tester.pumpWidget(testApp(
+      () async => throw const OrderRequestException(503),
+      cache,
+    ));
+    await tester.pumpAndSettle();
+
+    expect(find.textContaining('Cached · Remote unavailable'), findsOneWidget);
+    expect(find.text('Coffee beans'), findsOneWidget);
+    expect(find.text('Could not load orders'), findsNothing);
+  });
+
+  testWidgets('filter, validation, draft and refresh keep their roles', (tester) async {
+    var calls = 0;
+    await tester.pumpWidget(testApp(() async {
+      calls++;
+      return sample;
+    }, MemoryOrderCache()));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Delivered only'));
+    await tester.pumpAndSettle();
+    expect(find.text('Coffee beans'), findsNothing);
+    expect(find.text('Paper filters'), findsOneWidget);
+    expect(calls, 1);
+
+    await tester.tap(find.text('Add draft'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save'));
+    await tester.pump();
+    expect(find.text('Enter an order name'), findsOneWidget);
+    await tester.enterText(find.byType(TextFormField), 'Tea bags');
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('DRAFT-1 · Draft'), findsOneWidget);
+    expect(find.text('Coffee beans'), findsOneWidget);
+    expect(calls, 1);
+
+    await tester.tap(find.byTooltip('Refresh orders'));
+    await tester.pumpAndSettle();
+    expect(find.text('Tea bags'), findsOneWidget);
+    expect(calls, 2);
+  });
+}
+</code></pre></div>
+<p>ပထမ test မှာ loading spinner လည်နေတုန်း <code>pumpAndSettle</code> မခေါ်ပါနဲ့။ Animation မရပ်ဘဲ အချိန်ကုန်သွားနိုင်တယ်။ အရင်ဆုံး Completer ကို complete လုပ်ပြီးမှ UI settle ဖြစ်အောင် pump လုပ်တယ်။ Retry test မှာ 503 တစ်ကြိမ်ပဲ ပြန်ပေးလို့ button နှိပ်တဲ့အခါ ဒုတိယ attempt က success ဖြစ်မယ်။ Automatic retry ပိတ်ထားလို့ calls အရေအတွက် တိတိကျကျ စစ်နိုင်တယ်။ Test မှာ app state ကို inspect လုပ်ရုံမဟုတ်ဘဲ user မြင်တဲ့ text နဲ့ button action တို့ကို စစ်ထားတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">dart format lib <span class="hljs-built_in">test</span>
+flutter analyze
+flutter <span class="hljs-built_in">test</span>
+</code></pre></div>
+<p>Expected (ဥပမာ output): <code>All tests passed!</code> — စုစုပေါင်း 14 tests ဖြစ်ရမယ်။ Analyzer က error မပေးသင့်ပါဘူး။ တကယ့် preferences storage ကို ဒီ tests က မစမ်းသေးတာကို မှတ်ထားပါ။ <code>MissingPluginException</code> ရရင် test overrides တွေ scope အောက်မှာရှိမရှိ စစ်ပါ။ <code>No ProviderScope found</code> ရရင် app ကို root scope နဲ့ wrap လုပ်ထားမထား ကြည့်ပါ။ <code>pumpAndSettle timed out</code> ရရင် Future အမြဲ pending ဖြစ်နေသလား၊ spinner မရပ်သေးဘူးလား စစ်ပါ။</p>
+<h2 id="နားလည်မှုစစ်ဆေးချက်">နားလည်မှုစစ်ဆေးချက်</h2>
+<ul>
+<li>MemoryOrderCache test pass ဖြစ်တာက app restart ကျော်ပြီး real data ပြန်ရမယ်လို့ အာမခံလား။ <strong>အဖြေ:</strong> မဟုတ်၊ device ပေါ်မှာ preferences plugin ပါ စမ်းရမယ်။</li>
+<li>Provider ကို fake dependency ပေးတာ ဘာကြောင့်လဲ။ <strong>အဖြေ:</strong> UI နဲ့ data policy ကို platform/network မရှိဘဲ predictable input ဖြင့် စစ်နိုင်ဖို့။</li>
+<li>Draft test က calls အရေအတွက်ပါ ဘာကြောင့် စစ်သလဲ။ <strong>အဖြေ:</strong> Draft state ပြောင်းတာနဲ့ network request အသစ် မထွက်ကြောင်း behavior ကို စစ်ဖို့။</li>
+<li>Test ပျက်သွားရင် ပထမဆုံး စစ်ရမယ့်အရာကဘာလဲ။ <strong>အဖြေ:</strong> Expected behavior၊ dependency setup နဲ့ actual result တို့ကို ခွဲစစ်ပါ။</li>
+</ul>
+<p>ဖတ်ရန်: <a href="https://docs.flutter.dev/testing/overview" target="_blank" rel="noopener noreferrer">Flutter testing overview</a> · <a href="https://docs.flutter.dev/testing/plugins-in-tests" target="_blank" rel="noopener noreferrer">Plugins in Flutter tests</a> · <a href="https://riverpod.dev/docs/how_to/testing" target="_blank" rel="noopener noreferrer">Testing Riverpod providers</a>.</p>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","href":"/learn/mobile/flutter-intermediate/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-intermediate/","backLabel":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","lesson":{"label":"Chapter 4","title":"၄။ Repository၊ Provider နှင့် Widget Tests","minutes":4,"lang":"mm","html":"$25","headings":[{"id":"unit-tests-data-policy","text":"Unit tests — data policy","depth":2},{"id":"provider-tests-state-နဲ့-overrides","text":"Provider tests — state နဲ့ overrides","depth":2},{"id":"widget-tests-user-တကယ်မြင်ရတဲ့-state","text":"Widget tests — user တကယ်မြင်ရတဲ့ state","depth":2},{"id":"နားလည်မှုစစ်ဆေးချက်","text":"နားလည်မှုစစ်ဆေးချက်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-intermediate/chapter-4/"}],"lessons":[{"title":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ်","label":"Chapter 1","href":"/learn/mobile/flutter-intermediate/chapter-1/","kind":"md","current":false},{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false},{"title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","label":"Chapter 3","href":"/learn/mobile/flutter-intermediate/chapter-3/","kind":"md","current":false},{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":true},{"title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","label":"Chapter 5","href":"/learn/mobile/flutter-intermediate/chapter-5/","kind":"md","current":false}],"prev":{"title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","label":"Chapter 3","href":"/learn/mobile/flutter-intermediate/chapter-3/","kind":"md","current":false},"next":{"title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","label":"Chapter 5","href":"/learn/mobile/flutter-intermediate/chapter-5/","kind":"md","current":false}}]}]

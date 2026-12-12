@@ -1,0 +1,1541 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2af81,<p>Mobile app တွေအတွက်<br>
+ရေရှည်အသုံးဝင်တဲ့ API Design</p>
+<p>URL၊ status code၊ error၊ pagination နဲ့ version တွေကို senior developer တစ်ယောက်လို စဉ်းစားတတ်ဖို့ လေ့လာပါမယ်။ နှစ်နှစ်ကြာပြီး app release ငါးခု ထွက်သွားချိန်မှာလည်း API ဆက်အလုပ်လုပ်နေဖို့ ရည်ရွယ်ပါတယ်။</p>
+<p><strong>ဒီနေ့ရဲ့ ရည်မှန်းချက်</strong><br>
+AI ရေးပေးတဲ့ API ကိုကြည့်ပြီး release မလုပ်ခင်မှာပဲ “ဒီနေရာက နောက်ပိုင်း ဘာကြောင့်ပြဿနာတက်နိုင်သလဲ” ဆိုတာ ရှင်းပြနိုင်ရပါမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Time</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read</td>
+<td>60 min</td>
+<td>Parts 1–8 နဲ့ code</td>
+</tr>
+<tr>
+<td>Break</td>
+<td>10 min</td>
+<td>ခဏအနားယူပါ</td>
+</tr>
+<tr>
+<td>Quiz</td>
+<td>30 min</td>
+<td>မေးခွန်း 30 ခု</td>
+</tr>
+</tbody>
+</table></div>
+<p>Technical terms ကို English အတိုင်း ထိန်းထားသော မြန်မာပြန်မူ<br>
+Backend concepts အတွက် ရှင်းလင်းချက်များ ပါဝင်သည်</p>
+<h2 id="မစခင်-သိထားရန်">မစခင် သိထားရန်</h2>
+<h3 id="ဒီမြန်မာပြန်မူအကြောင်း">ဒီမြန်မာပြန်မူအကြောင်း</h3>
+<p>Mobile developer တစ်ယောက်အတွက် နားလည်ရလွယ်အောင် မူရင်းသင်ခန်းစာကို မြန်မာလို ပြန်ရေးထားပါတယ်။ Technical terms၊ code၊ JSON fields နဲ့ endpoint paths တွေကို English အတိုင်း ထိန်းထားပါတယ်။ Backend-specific term တွေအတွက် သက်ဆိုင်ရာနေရာအောက်မှာ ရှင်းလင်းချက် box ထည့်ထားပါတယ်။</p>
+<p>မူရင်း ၈ ပိုင်း၊ examples၊ review checklist၊ quiz မေးခွန်း ၃၀ နဲ့ answer key အားလုံး ပါဝင်ပါတယ်။ ထပ်ဖြည့်ထားတဲ့ ရှင်းလင်းချက်နဲ့ correction တွေကို သီးခြားအမှတ်အသားလုပ်ထားပါတယ်။ Reading time တွေက မူရင်းသင်ခန်းစာရဲ့ ခန့်မှန်းချိန် ဖြစ်ပါတယ်။</p>
+<p>မစခင် ဖတ်ရန် · 3 min</p>
+<p>မနေ့က Go code ကို <strong>ဖတ်တတ်ဖို့</strong> လေ့လာခဲ့ပါတယ်။ ဒီနေ့တော့ <strong>အဲဒီ Go code က client ဆီ ဘယ်လို API ကို expose လုပ်မလဲ</strong> ဆိုတာ design လုပ်ပါမယ်။ Mobile developer ဖြစ်တဲ့အတွက် API အမျိုးမျိုး သုံးဖူးပြီးသားပါ။ Status code ကို အဆင်ပြေသလို ပြန်တာ၊ list ရသင့်တဲ့နေရာမှာ <code>null</code> ပြန်တာ၊ ဘာဖြစ်တာမှန်းမသိရဘဲ “Something went wrong” လို့ပဲ ပြန်တဲ့ error တွေကိုလည်း ကြုံဖူးမှာပါ။ ဒီနေ့ အဲဒီ API တွေကို ကိုယ်တိုင် တာဝန်ယူရေးဆွဲမယ့်ဘက်ကနေ စဉ်းစားပါမယ်။</p>
+<p>ဘာကြောင့် API design ကို အရင်လုပ်ရသလဲ။ Code ကို တစ်ရက်အတွင်း ပြန်ရေးလို့ရပေမယ့် <strong>API က client ကို ပေးထားတဲ့ ကတိတစ်ခု</strong> ဖြစ်လို့ပါ။ App Store ပေါ်က app version တစ်ခုဟာ <code>/v1/orders</code> ကို ခေါ်နေပြီဆိုရင် နောက်ဆုံး user ကပါ update လုပ်ပြီးသွားတဲ့အထိ အဲဒီ contract ကို ဆက်ထိန်းထားရပါတယ်။ AI က handler ကို စက္ကန့်ပိုင်းအတွင်း ရေးပေးနိုင်ပေမယ့် ဘယ်လို contract ပေးမလဲဆိုတာတော့ ကိုယ့်အစား ဆုံးဖြတ်မပေးနိုင်ပါဘူး။</p>
+<p><strong>API contract</strong></p>
+<p>Client နဲ့ server နှစ်ဖက်ကြား သဘောတူထားတဲ့ URL, request/response field, type, status code နဲ့ error behavior တွေကို ဆိုလိုပါတယ်။ Mobile app ရဲ့ decoder နဲ့ UI logic က အဲဒီ contract ကို အားကိုးပြီး အလုပ်လုပ်နေတာပါ။</p>
+<h3 id="ဒီသင်ခန်းစာကို-ဘယ်လိုလေ့လာမလဲ">ဒီသင်ခန်းစာကို ဘယ်လိုလေ့လာမလဲ</h3>
+<p>Day 1 လိုပဲ အပိုင်းတိုင်းရဲ့ အဆုံးမှာ <strong>Review rules</strong> box ပါပါတယ်။ ကိုယ့် review checklist ထဲ ထည့်ထားပါ။ သင်ခန်းစာအဆုံးမှာ <strong>API review checklist</strong> နဲ့ Quiz ပါပါတယ်။ စာပြန်မကြည့်ဘဲ Quiz ကို အရင်ဖြေပါ။ ပြီးမှ Answer key နဲ့စစ်ပြီး မှားသွားတဲ့ အပိုင်းတွေကို ပြန်ဖတ်ပါ။</p>
+<h3 id="မာတိကာ">မာတိကာ</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Topic</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Think like the API owner</td>
+<td>6 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Resources, URLs and HTTP methods</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Status codes that actually matter</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Request and response shape (JSON rules)</td>
+<td>9 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Errors the client can use</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Lists: pagination, filtering, sorting</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Safe writes: idempotency, PATCH, conflicts</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Versioning and changing an API without breaking apps</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>Checklist</td>
+<td>API review checklist</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Quiz</td>
+<td>မေးခွန်း 30 ခု၊ အဆုံးမှာ Answer key ပါဝင်ပါတယ်</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ai-နဲ့အလုပ်လုပ်တဲ့အခါ-ကိုယ့်တာဝန်">AI နဲ့အလုပ်လုပ်တဲ့အခါ ကိုယ့်တာဝန်</h3>
+<p>AI ကိုသုံးပြီး vibe-code လုပ်မယ်ဆိုရင် ဒီနေ့သင်ခန်းစာဟာ နှစ်ပတ်စာ သင်တန်းထဲမှာ အရေးကြီးဆုံး အပိုင်းတစ်ခုပါ။ AI က implementation ကို ရေးပေးသူပါ။ <strong>ကိုယ်က API owner ပါ။</strong> ကိုယ့်တာဝန်က URL, data shape နဲ့ error တွေပါဝင်တဲ့ contract ကို ရေးဆွဲဖို့နဲ့ အဲဒီ contract ကို ချိုးဖောက်တဲ့ code ကို review မှာ လက်မခံဖို့ ဖြစ်ပါတယ်။</p>
+<h2 id="part-1-api-owner-တစ်ယောက်လို-စဉ်းစားခြင်း">Part 1. API owner တစ်ယောက်လို စဉ်းစားခြင်း</h2>
+<p>Mobile view နဲ့ server view · 6 min</p>
+<p>Mobile ဘက်မှာ “ဒီ screen က ဘာ data လိုသလဲ” လို့ မေးပါတယ်။ Server ဘက်မှာတော့ “<strong>Client အားလုံးက နှစ်ပေါင်းများစွာ ဘာတွေလိုမလဲ။ API ကို မှားသုံးရင် ဘာဖြစ်မလဲ</strong>” လို့ မေးရပါတယ်။</p>
+<h3 id="design-စဉ်းစားပုံ-ပြောင်းစေမယ့်-အချက်-၄-ချက်">Design စဉ်းစားပုံ ပြောင်းစေမယ့် အချက် ၄ ချက်</h3>
+<ol>
+<li><strong>Client တွေကို ကိုယ်က ထိန်းချုပ်လို့မရပါဘူး။</strong> App version အဟောင်းတွေက user ရဲ့ဖုန်းထဲမှာ နှစ်နဲ့ချီ ကျန်နေနိုင်ပါတယ်။ တချို့ user တွေက လုံးဝ update မလုပ်ပါဘူး။ ကိုယ့် API ကို web app, partner app နဲ့ script တွေကလည်း ခေါ်နိုင်ပါတယ်။</li>
+<li><strong>Client တွေက retry လုပ်ပါတယ်။</strong> Mobile network ပြတ်သွားနိုင်ပြီး timeout ဖြစ်ရင် app က request ကို ပြန်ပို့တတ်ပါတယ်။ Server က request တစ်ခုတည်းကို နှစ်ကြိမ် လက်ခံရနိုင်တာကြောင့် အဲဒီအခြေအနေအတွက် ကြိုတင် design လုပ်ပါ။ Part 7 မှာ ဆက်လေ့လာပါမယ်။</li>
+<li><strong>Client ပို့တဲ့ data ကို အလိုအလျောက် မယုံရပါဘူး။</strong> Request ထဲက user ID, price, role, limit စတာတွေကို ပြောင်းပို့နိုင်ပါတယ်။ ဘာက မှန်ကန်ပြီး ဘာကို ခွင့်ပြုမလဲဆိုတာ server က ဆုံးဖြတ်ရပါတယ်။</li>
+<li><strong>API ကို ပြောင်းရတဲ့ ကုန်ကျစရိတ်က ကြီးပါတယ်။</strong> Go code ထဲမှာ field name ပြောင်းတာက 5 စက္ကန့်ပဲ ကြာနိုင်ပေမယ့် app release အမျိုးမျိုးနဲ့ ပြန်ညှိဖို့ လနဲ့ချီ ကြာနိုင်ပါတယ်။ Part 8 မှာ ဆက်လေ့လာပါမယ်။</li>
+</ol>
+<h3 id="ဘယ်-api-style-ကို-ရွေးမလဲ">ဘယ် API style ကို ရွေးမလဲ</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Style</th>
+<th>ဘယ်အခါ သုံးမလဲ</th>
+<th>Senior ရဲ့ default ရွေးချယ်မှု</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>REST + JSON</strong></td>
+<td>Mobile app, web app, public API နဲ့ partner API တွေအတွက်။ <code>curl</code> နဲ့ debug လုပ်ရလွယ်ပြီး HTTP caching နဲ့လည်း တွဲသုံးနိုင်ပါတယ်။</td>
+<td><strong>ဒီကနေ စပါ။</strong> ပုံမှန်ရွေးချယ်မှုအဖြစ် သုံးလို့ရပါတယ်။</td>
+</tr>
+<tr>
+<td><strong>gRPC</strong></td>
+<td>ကိုယ့် backend အတွင်း service တစ်ခုနဲ့တစ်ခု ဆက်သွယ်တဲ့အခါ။ Typed contract နဲ့ generated code ကိုသုံးပြီး လျင်မြန်စွာ ဆက်သွယ်နိုင်ပါတယ်။</td>
+<td>နောက်ပိုင်း ကိုယ့် service တွေ အချင်းချင်း ဆက်သွယ်ဖို့ လိုလာတဲ့အခါ စဉ်းစားပါ။</td>
+</tr>
+<tr>
+<td><strong>GraphQL</strong></td>
+<td>Data တူပေမယ့် client တစ်ခုစီက လိုအပ်တဲ့ data shape တွေ အလွန်ကွာခြားတဲ့အခါ။</td>
+<td>ရွေးဖို့ အကြောင်းပြချက် ရှင်းရှင်းလင်းလင်းရှိမှ သုံးပါ။ Caching, security နဲ့ performance ပိုင်းမှာ ထပ်လုပ်ရတာတွေ ရှိပါတယ်။</td>
+</tr>
+<tr>
+<td><strong>WebSocket / SSE</strong></td>
+<td>Chat, live score, progress လို live update တွေအတွက်။</td>
+<td>REST နဲ့ တွဲသုံးပါ။ REST တစ်ခုလုံးကို အစားထိုးစရာအဖြစ် မယူဆပါနဲ့။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Service-to-service</strong></p>
+<p>Mobile app က server ကို ခေါ်တာမျိုးမဟုတ်ဘဲ backend service တစ်ခုက နောက် backend service တစ်ခုကို ခေါ်တာပါ။ ဥပမာ order service က payment service ဆီ request ပို့တာမျိုး ဖြစ်ပါတယ်။</p>
+<p>ဒီနေ့သင်ခန်းစာရဲ့ ကျန်အပိုင်းတွေမှာ <strong>REST + JSON</strong> ကို အဓိကထားပါမယ်။ မူရင်းသင်ခန်းစာက ကိုယ်တည်ဆောက်မယ့် API အများစုအတွက် ဒီရွေးချယ်မှုနဲ့ လုံလောက်နိုင်တယ်ဆိုတဲ့ သဘောနဲ့ “90% ခန့်” လို့ ဖော်ပြထားပါတယ်။ ဒါကို တိုင်းတာထားတဲ့ ကိန်းဂဏန်းတစ်ခုအဖြစ် မယူဆဘဲ လက်တွေ့ default ရွေးချယ်မှုအတွက် လမ်းညွှန်ချက်အဖြစ် ယူပါ။</p>
+<h3 id="contract-ကို-အရင်-design-လုပ်ပြီးမှ-code-ရေးပါ">Contract ကို အရင် design လုပ်ပြီးမှ code ရေးပါ</h3>
+<p>Senior developer တစ်ယောက်က handler မရေးခင် API contract ကို အရင်ရေးပါတယ်။ အသုံးများတဲ့ standard format က <strong>OpenAPI</strong> ပါ။ Endpoint, field နဲ့ error တွေကို YAML file နဲ့ ဖော်ပြနိုင်ပါတယ်။ အဲဒီ file ကို mobile team ဆီပေးနိုင်သလို iOS/Android client code generate လုပ်ဖို့နဲ့ AI ကို implementation ရေးခိုင်းတဲ့အခါ source of truth အဖြစ်လည်း သုံးနိုင်ပါတယ်။</p>
+<p><strong>OpenAPI / source of truth</strong></p>
+<p>OpenAPI က API contract ကို machine ကပါ ဖတ်လို့ရအောင် ဖော်ပြတဲ့ specification ပါ။ Source of truth လို့ ဆိုတာက implementation နဲ့ documentation မတူရင် ဘယ် contract ကို အတည်ယူမလဲဆိုတဲ့ တစ်နေရာတည်းသော ကိုးကားချက်ကို ဆိုလိုပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>yaml</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-yaml"><span class="hljs-comment"># openapi.yaml (small piece)</span>
+<span class="hljs-attr">paths:</span>
+  <span class="hljs-string">/v1/notes/{id}:</span>
+    <span class="hljs-attr">get:</span>
+      <span class="hljs-attr">summary:</span> <span class="hljs-string">Get</span> <span class="hljs-string">one</span> <span class="hljs-string">note</span>
+      <span class="hljs-attr">responses:</span>
+        <span class="hljs-attr">"200":</span> { <span class="hljs-string">$ref:</span> <span class="hljs-string">"#/components/responses/Note"</span> }
+        <span class="hljs-attr">"404":</span> { <span class="hljs-string">$ref:</span> <span class="hljs-string">"#/components/responses/Problem"</span> }
+</code></pre></div>
+<h3 id="လက်တွေ့အသုံးဝင်တဲ့-prompt-ပုံစံ">လက်တွေ့အသုံးဝင်တဲ့ Prompt ပုံစံ</h3>
+<p>AI ကို ဒီလို ရှင်းရှင်းလင်းလင်း ညွှန်ကြားနိုင်ပါတယ်။ Prompt ကို ကူးသုံးလို့ရအောင် English အတိုင်း ထားထားပါတယ်။</p>
+<blockquote>
+<p>Here is <code>openapi.yaml</code>. Implement these endpoints in Go with <code>net/http</code>. Do not add, rename or remove any field, status code or endpoint. If the spec is unclear, ask me instead of guessing.</p>
+</blockquote>
+<p>အဓိပ္ပာယ်က “ပေးထားတဲ့ contract အတိုင်းပဲ implement လုပ်ပါ။ Field, status code နဲ့ endpoint တွေကို မပြောင်းပါနဲ့။ Spec မရှင်းရင် ခန့်မှန်းမယ့်အစား မေးပါ” ဆိုတာပါ။ နောက်ဆုံးစာကြောင်းက ပြန်ပြင်ရတဲ့ အချိန်အများကြီး သက်သာစေပါတယ်။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>Endpoint တိုင်းကို OpenAPI သို့မဟုတ် အနည်းဆုံး table အတိုလေးတစ်ခုနဲ့ အရင်ဖော်ပြထားပြီးမှ release လုပ်ပါ။</li>
+<li>Endpoint တိုင်းအတွက် “ဒီ request နှစ်ခါရောက်လာရင် ဘာဖြစ်မလဲ။ Client က မမှန်တဲ့ data ပို့ရင် ဘာဖြစ်မလဲ။ လွန်ခဲ့တဲ့ နှစ်နှစ်က app version က ခေါ်ရင် ဘာဖြစ်မလဲ” လို့ မေးပါ။</li>
+<li>Use case အတွက် design လုပ်ပါ။ Database table ကို API အဖြစ် တိုက်ရိုက် ကူးမချပါနဲ့။ API ဟာ database schema နဲ့ အတိအကျ တူစရာမလိုပါဘူး။</li>
+</ul>
+<h2 id="part-2-resources-urls-နဲ့-http-methods">Part 2. Resources, URLs နဲ့ HTTP methods</h2>
+<p>URL မှာ noun၊ HTTP method မှာ action · 8 min</p>
+<p><strong>Resource</strong> ဆိုတာ API က စီမံပေးနေတဲ့ အရာတစ်ခုပါ။ User, note, order စတာတွေကို resource အဖြစ် ယူနိုင်ပါတယ်။ URL က ဘယ် resource လဲဆိုတာ ဖော်ပြပြီး HTTP method က အဲဒီ resource ကို ဘာလုပ်ချင်သလဲဆိုတာ ဖော်ပြပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>http</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-http">GET    /v1/notes          # list notes
+POST   /v1/notes          # create a note
+GET    /v1/notes/{id}     # get one note
+PATCH  /v1/notes/{id}     # change some fields
+PUT    /v1/notes/{id}     # replace the whole note
+DELETE /v1/notes/{id}     # delete it
+
+GET    /v1/users/{id}/notes # notes that belong to a user
+GET    /v1/me/notes         # notes of the logged-in user (common for mobile)
+</code></pre></div>
+<h3 id="url-ရေးတဲ့အခါ-လိုက်နာရန်">URL ရေးတဲ့အခါ လိုက်နာရန်</h3>
+<ol>
+<li><strong>Noun, plural နဲ့ lowercase ကို သုံးပါ။</strong> <code>/notes</code> လို့ ရေးပါ။ <code>/getNotes</code> သို့မဟုတ် <code>/Note</code> လို့ မရေးပါနဲ့။</li>
+<li><strong>စကားလုံးတစ်ခုထက်ပိုတဲ့ path အတွက် kebab-case သုံးပါ။</strong> ဥပမာ <code>/payment-methods</code> ဖြစ်ပါတယ်။</li>
+<li><strong>Nesting ကို တစ်ဆင့်လောက်ပဲ ထားပါ။</strong> <code>/users/{id}/notes</code> က နားလည်လွယ်ပါတယ်။ <code>/users/{id}/notes/{noteId}/comments/{cid}/likes</code> လို အလွန်ရှည်တဲ့ path အစား <code>/comments/{cid}/likes</code> ကို သုံးပါ။</li>
+<li><strong>Identity အတွက် path၊ option အတွက် query ကို သုံးပါ။</strong> <code>/notes/{id}</code> က note တစ်ခုကို ရွေးတာပါ။ <code>/notes?done=true&#x26;sort=-created_at</code> က list ကို filter နဲ့ sort လုပ်ဖို့ပါ။</li>
+<li><strong>CRUD နဲ့ ရှင်းရှင်းလင်းလင်း မဖော်ပြနိုင်တဲ့ action ကို sub-resource အဖြစ် ဖော်ပြနိုင်ပါတယ်။</strong> <code>POST /v1/orders/{id}/cancel</code> က လုပ်ဆောင်ချက်ကို ရှင်းရှင်းလင်းလင်း ဖော်ပြပါတယ်။ ဒါကို မသဘာဝကျတဲ့ PATCH request ဖြစ်အောင် အတင်းမပြောင်းပါနဲ့။</li>
+</ol>
+<h3 id="methods-safe-နဲ့-idempotent">Methods: Safe နဲ့ Idempotent</h3>
+<p>Senior API review တွေမှာ မကြာခဏ ကြားရမယ့် စကားလုံးနှစ်လုံးက <strong>safe</strong> နဲ့ <strong>idempotent</strong> ပါ။</p>
+<p><strong>Safe</strong></p>
+<p>Client က data ကို ဖတ်ဖို့ပဲ တောင်းဆိုတာ ဖြစ်ပြီး resource ရဲ့ business state ကို ပြောင်းဖို့ မတောင်းဆိုတဲ့ method ကို ဆိုလိုပါတယ်။ ဥပမာ GET နဲ့ note ဖတ်တာကြောင့် note ကို မဖျက်သင့်၊ paid status ကို မပြောင်းသင့်ပါဘူး။ Access log ရေးတာလို server ရဲ့ နောက်ကွယ်က incidental operation တွေကိုတော့ ဒီစကားလုံးက တားမြစ်တာမဟုတ်ပါဘူး။</p>
+<p><strong>Idempotent</strong></p>
+<p>Request တူတူကို တစ်ကြိမ်လုပ်တာနဲ့ အကြိမ်များစွာလုပ်တာကြား server မှာ ရည်ရွယ်ထားတဲ့ နောက်ဆုံး effect တူနေခြင်းကို ဆိုလိုပါတယ်။ ဥပမာ note တစ်ခုကို DELETE နှစ်ခါခေါ်လည်း နောက်ဆုံးမှာ အဲဒီ note မရှိတော့တာပဲ ဖြစ်ပါတယ်။ HTTP response နှစ်ကြိမ်လုံး တူရမယ်လို့ မဆိုလိုပါဘူး။ ပထမအကြိမ် 204၊ နောက်အကြိမ် 404 ဖြစ်နိုင်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>အသုံးပြုပုံ</th>
+<th>Safe</th>
+<th>Idempotent</th>
+<th>ပုံမှန် success code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET</code></td>
+<td>Read</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>200</td>
+</tr>
+<tr>
+<td><code>POST</code></td>
+<td>Create သို့မဟုတ် action တစ်ခုလုပ်ရန်</td>
+<td>No</td>
+<td>No</td>
+<td>201 (create), 200 သို့မဟုတ် 202 (action)</td>
+</tr>
+<tr>
+<td><code>PUT</code></td>
+<td>Resource တစ်ခုလုံး အစားထိုးရန်</td>
+<td>No</td>
+<td>Yes</td>
+<td>200</td>
+</tr>
+<tr>
+<td><code>PATCH</code></td>
+<td>Field အချို့ကို ပြောင်းရန်</td>
+<td>No</td>
+<td>အာမခံမထားပါ</td>
+<td>200</td>
+</tr>
+<tr>
+<td><code>DELETE</code></td>
+<td>ဖျက်ရန်</td>
+<td>No</td>
+<td>Yes</td>
+<td>204</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="သတိထားရန်-data-ပြောင်းတဲ့-get">သတိထားရန်: Data ပြောင်းတဲ့ GET</h3>
+<p>AI က တစ်ခါတလေ <code>GET /notes/5/delete</code> သို့မဟုတ် state ပြောင်းသွားစေတဲ့ <code>GET /verify?token=...</code> ကို ရေးပေးတတ်ပါတယ်။ Browser က link ကို prefetch လုပ်နိုင်သလို proxy က GET ကို retry လုပ်နိုင်ပါတယ်။ Chat app က link preview လုပ်ဖို့ link ကို ဖွင့်နိုင်ပါတယ်။ အဲဒီလို preview လုပ်ရုံနဲ့ data ပျက်သွားတာမျိုး မဖြစ်သင့်ပါဘူး။ <strong>GET ကို business data ပြောင်းလဲစေဖို့ မသုံးပါနဲ့။</strong></p>
+<h3 id="go-122-မှာ-routing-ရေးပုံ">Go 1.22+ မှာ Routing ရေးပုံ</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">mux := http.NewServeMux()
+mux.HandleFunc(<span class="hljs-string">"GET /v1/notes"</span>, h.listNotes)
+mux.HandleFunc(<span class="hljs-string">"POST /v1/notes"</span>, h.createNote)
+mux.HandleFunc(<span class="hljs-string">"GET /v1/notes/{id}"</span>, h.getNote)
+mux.HandleFunc(<span class="hljs-string">"PATCH /v1/notes/{id}"</span>, h.updateNote)
+mux.HandleFunc(<span class="hljs-string">"DELETE /v1/notes/{id}"</span>, h.deleteNote)
+mux.HandleFunc(<span class="hljs-string">"POST /v1/notes/{id}/archive"</span>, h.archiveNote) <span class="hljs-comment">// action</span>
+
+<span class="hljs-comment">// inside a handler</span>
+id := r.PathValue(<span class="hljs-string">"id"</span>)
+</code></pre></div>
+<p>အဆင်ပြေတဲ့အချက်တစ်ခုက client က <code>DELETE /v1/notes</code> ကို ပို့ပေမယ့် အဲဒီ path အတွက် GET နဲ့ POST ကိုပဲ register လုပ်ထားရင် Go က <strong>405 Method Not Allowed</strong> ကို ပြန်ပေးပါတယ်။ ဒီလို routing အတွက် extra library မဖြစ်မနေ ထည့်စရာ မလိုတော့ပါဘူး။ AI က အလေ့အထကြောင့် <code>gorilla/mux</code> သို့မဟုတ် <code>gin</code> ကို ထည့်တတ်ပါတယ်။ နှစ်ခုလုံး သုံးလို့ရပေမယ့် ကိုယ့် project အတွက် တကယ်လိုသလားဆိုတာ စဉ်းစားပါ။</p>
+<h3 id="mobile-အတွက်-chatty-api-မဖြစ်စေဖို့">Mobile အတွက်: Chatty API မဖြစ်စေဖို့</h3>
+<p>Home screen တစ်ခုဖွင့်ဖို့ request 9 ခု လိုနေတယ်ဆိုရင် 3G connection မှာ နှေးမှာပါ။ Screen တစ်ခုရဲ့ လိုအပ်ချက်အတွက် <code>GET /v1/me/home</code> လို endpoint တစ်ခု ထပ်ထည့်လို့ရပါတယ်။ ဒါမှမဟုတ် ဆက်စပ် data ပါလာဖို့ <code>?expand=author</code> လို option ပေးလို့ရပါတယ်။ REST စည်းမျဉ်းနဲ့ အပြည့်အဝကိုက်ဖို့ထက် network round trip နည်းပြီး app သုံးရအဆင်ပြေဖို့ကို ဦးစားပေးပါ။</p>
+<p><strong>Chatty API / round trip</strong></p>
+<p>Screen တစ်ခုလုပ်ဆောင်ဖို့ request အသေးလေးတွေ အများကြီး ဆက်တိုက်ခေါ်နေရတဲ့ API ကို chatty API လို့ ခေါ်တတ်ပါတယ်။ Round trip က client က request ပို့ပြီး server response ပြန်ရတဲ့ အကြိမ်တစ်ကြိမ်ကို ဆိုလိုပါတယ်။ Mobile network latency မြင့်တဲ့အခါ request အရေအတွက်က user ခံစားရတဲ့ speed ကို သက်ရောက်စေပါတယ်။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-1">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li><code>/createUser</code>, <code>/getAll</code> လို verb တွေကို URL မှာထည့်ထားရင် HTTP method ကို ကောင်းကောင်းအသုံးမချထားတာ ဖြစ်နိုင်ပါတယ်။ CRUD endpoint တွေကို ပြန်ပြင်ခိုင်းပါ။ အထက်မှာ ဖော်ပြထားတဲ့ explicit action endpoint တွေကတော့ ရည်ရွယ်ချက်ရှိတဲ့ ခြွင်းချက်ပါ။</li>
+<li>GET ကို business data ပြောင်းတဲ့ database write လုပ်ဖို့ သုံးထားရင် “အလုပ်လုပ်နေတယ်” ဆိုရင်တောင် design bug ဖြစ်ပါတယ်။</li>
+<li>Path parameter <code>{id}</code> ကို သုံးတဲ့အခါ “ဒီ user က ဒီ resource ကို access လုပ်ခွင့်ရှိသလား” စစ်ရပါတယ်။ Security အကြောင်းကို Day 5 မှာ ဆက်လေ့လာပါမယ်။</li>
+</ul>
+<h2 id="part-3-တကယ်အသုံးဝင်တဲ့-status-codes">Part 3. တကယ်အသုံးဝင်တဲ့ Status codes</h2>
+<p>မကြာခဏ သုံးရတဲ့ status code တွေ · 7 min</p>
+<p>Client က response ရလာတဲ့အခါ အရင်ဆုံးစစ်တာ status code ပါ။ ကိုယ့် mobile code မှာ <code>if (code == 401) logout()</code> လို logic ရှိနေနိုင်ပါတယ်။ Server က 401 ကို မသင့်တဲ့နေရာမှာ ပြန်လိုက်ရင် user ကို အကြောင်းမဲ့ logout ဖြစ်စေနိုင်ပါတယ်။ Status code အကုန် အလွတ်ကျက်စရာမလိုပါဘူး။ အောက်က code တွေကို အဓိပ္ပာယ်နဲ့တွဲ နားလည်ထားရင် ပုံမှန်အခြေအနေအများစုကို ကိုင်တွယ်နိုင်ပါတယ်။</p>
+<h3 id="status-code-အုပ်စုများ">Status code အုပ်စုများ</h3>
+<ul>
+<li><strong>2xx</strong> = request အောင်မြင်ပါတယ်။</li>
+<li><strong>4xx</strong> = request သို့မဟုတ် client ဘက်က အခြေအနေကြောင့် server က လက်မခံနိုင်တာပါ။ ယေဘုယျအားဖြင့် တူညီတဲ့ request ကို ဘာမှမပြင်ဘဲ ချက်ချင်း retry လုပ်ရုံနဲ့ မပြေလည်ပါဘူး။ မူရင်းသင်ခန်းစာက 408 နဲ့ 429 ကို retry စဉ်းစားရမယ့် ခြွင်းချက်အဖြစ် ဖော်ပြထားပါတယ်။</li>
+<li><strong>5xx</strong> = server ဘက်မှာ မအောင်မြင်တာပါ။ Client က နောက်မှ retry လုပ်ဖို့ စဉ်းစားနိုင်ပါတယ်။ Write request တွေအတွက်တော့ duplicate effect မဖြစ်အောင် Part 7 က idempotency စည်းမျဉ်းတွေကိုပါ ထည့်စဉ်းစားပါ။</li>
+</ul>
+<h3 id="မှတ်ထားသင့်တဲ့-status-codes">မှတ်ထားသင့်တဲ့ Status codes</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>အဓိပ္ပာယ်</th>
+<th>ဘယ်အခါ သုံးမလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>200 OK</strong></td>
+<td>အောင်မြင်ပြီး response body ပါပါတယ်။</td>
+<td>GET, PATCH, PUT နဲ့ action အများစုအတွက်။</td>
+</tr>
+<tr>
+<td><strong>201 Created</strong></td>
+<td>Resource အသစ်တစ်ခု ဖန်တီးပြီးပါပြီ။</td>
+<td>Resource create လုပ်တဲ့ POST အတွက်။ Object အသစ်နဲ့အတူ <code>Location: /v1/notes/abc</code> header ပြန်ပေးပါ။</td>
+</tr>
+<tr>
+<td><strong>202 Accepted</strong></td>
+<td>Request ကို လက်ခံထားပြီး processing မပြီးသေးပါဘူး။</td>
+<td>ကြာမယ့်အလုပ်ကို background job ဆီ လွှဲထားတဲ့အခါ။ Part 7 မှာ ဆက်လေ့လာပါမယ်။</td>
+</tr>
+<tr>
+<td><strong>204 No Content</strong></td>
+<td>အောင်မြင်ပြီး body မပါပါဘူး။</td>
+<td>DELETE သို့မဟုတ် ပြန်ပေးစရာ data မရှိတဲ့ action အတွက်။</td>
+</tr>
+<tr>
+<td><strong>400 Bad Request</strong></td>
+<td>Request မှာ ပြဿနာရှိပါတယ်။</td>
+<td>JSON မှားတာ၊ type မှားတာ၊ required field မပါတာ။</td>
+</tr>
+<tr>
+<td><strong>401 Unauthorized</strong></td>
+<td>“သင် ဘယ်သူလဲဆိုတာ အတည်မပြုနိုင်သေးပါဘူး။”</td>
+<td>Token မပါ၊ token မမှန်၊ token သက်တမ်းကုန်တဲ့အခါ။ Client က login သို့မဟုတ် token refresh လုပ်ရပါမယ်။</td>
+</tr>
+<tr>
+<td><strong>403 Forbidden</strong></td>
+<td>“သင် ဘယ်သူလဲ သိပါတယ်။ ဒါပေမယ့် ဒီအလုပ်ကို ခွင့်မပြုပါဘူး။”</td>
+<td>Login ဝင်ထားပေမယ့် permission မရှိတာ၊ admin မဟုတ်တာ၊ subscription plan မကိုက်တာ။</td>
+</tr>
+<tr>
+<td><strong>404 Not Found</strong></td>
+<td>ဒီ resource မရှိပါဘူး၊ သို့မဟုတ် ဒီ user အတွက် မတွေ့နိုင်ပါဘူး။</td>
+<td>ID မရှိတဲ့အခါ။ သူများပိုင် resource ရှိကြောင်း မဖော်ပြချင်တဲ့အခါလည်း သုံးနိုင်ပါတယ်။</td>
+</tr>
+<tr>
+<td><strong>409 Conflict</strong></td>
+<td>လုပ်ချင်တဲ့ action က လက်ရှိ state နဲ့ မကိုက်ပါဘူး။</td>
+<td>Email ကို တခြားသူ သုံးထားပြီးသား၊ version မတူ၊ order က shipped ဖြစ်ပြီးသား။</td>
+</tr>
+<tr>
+<td><strong>422 Unprocessable Content</strong></td>
+<td>JSON syntax မှန်ပေမယ့် စည်းမျဉ်းတစ်ခုနဲ့ မကိုက်ပါဘူး။</td>
+<td>Validation error အတွက် တချို့ team က 422 သုံးပြီး တချို့က 400 သုံးပါတယ်။ တစ်မျိုးကိုရွေးပြီး API တစ်လျှောက် တစ်သမတ်တည်းသုံးပါ။</td>
+</tr>
+<tr>
+<td><strong>429 Too Many Requests</strong></td>
+<td>Request ပို့တာ လျှော့ဖို့လိုပါတယ်။</td>
+<td>Rate limit ပြည့်သွားတဲ့အခါ။ <code>Retry-After</code> header ထည့်ပေးပါ။</td>
+</tr>
+<tr>
+<td><strong>500 Internal Server Error</strong></td>
+<td>Server ဘက်က မမျှော်လင့်ထားတဲ့ failure ဖြစ်ပါတယ်။</td>
+<td>အသေးစိတ်ကို server log မှာရေးပြီး internal detail တွေကို client ဆီ မပြန်ပေးပါနဲ့။</td>
+</tr>
+<tr>
+<td><strong>503 Service Unavailable</strong></td>
+<td>လောလောဆယ် service မပေးနိုင်ပါဘူး။</td>
+<td>Overload, maintenance သို့မဟုတ် dependency down ဖြစ်နေတဲ့အခါ။ သင့်တော်ရင် <code>Retry-After</code> ထည့်ပေးပါ။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Background job</strong></p>
+<p>HTTP request တစ်ခုကို ဖွင့်ထားပြီး အလုပ်ပြီးတဲ့အထိ စောင့်မယ့်အစား နောက်ကွယ်က worker ကို လွှဲပေးတဲ့ အလုပ်ပါ။ ဥပမာ report အကြီးကြီး generate လုပ်တာမျိုးမှာ 202 နဲ့ လက်ခံကြောင်းပြန်ပြီး job status ကို နောက်မှ စစ်နိုင်အောင် design လုပ်နိုင်ပါတယ်။</p>
+<p><strong>Rate limit / Retry-After</strong></p>
+<p>Rate limit က user, API key သို့မဟုတ် IP တစ်ခုအတွက် သတ်မှတ်ထားတဲ့အချိန်အတွင်း request ဘယ်လောက်ပို့ခွင့်ရှိမလဲ ကန့်သတ်တာပါ။ <code>Retry-After</code> က ဘယ်လောက်စောင့်ပြီးမှ ပြန်ကြိုးစားသင့်သလဲဆိုတာ client ကို ပြောတဲ့ HTTP header ပါ။</p>
+<h3 id="မှားသုံးမိတတ်တဲ့-401-နဲ့-403">မှားသုံးမိတတ်တဲ့ 401 နဲ့ 403</h3>
+<p><strong>401</strong> က “login အချက်အလက် မရှိဘူး သို့မဟုတ် မမှန်ဘူး” ဆိုတာပါ။ App က token refresh လုပ်ဖို့ သို့မဟုတ် login screen ပြဖို့ လိုပါတယ်။ <strong>403</strong> က “login က မှန်ပါတယ်။ ဒါပေမယ့် ဒီ action ကို လုပ်ခွင့်မရှိပါဘူး” ဆိုတာပါ။ App က “လုပ်ဆောင်ခွင့်မရှိပါ” လို့ပြသင့်ပြီး user ကို logout မလုပ်သင့်ပါဘူး။</p>
+<p>Permission ပြဿနာကို 401 ပြန်လိုက်ရင် admin button ကို နှိပ်မိတဲ့ user တိုင်း logout ဖြစ်သွားနိုင်ပါတယ်။</p>
+<p><strong>Authentication vs authorization</strong></p>
+<p><strong>Authentication</strong> က “ဒီ request ပို့သူဟာ ဘယ်သူလဲ” ဆိုတာ အတည်ပြုခြင်းပါ။ <strong>Authorization</strong> က “အဲဒီသူဟာ ဒီ resource ကို ဖတ်ခွင့်၊ ပြင်ခွင့် ရှိသလား” ဆိုတာ ဆုံးဖြတ်ခြင်းပါ။ Login ဝင်ပြီးသား ဖြစ်နေရုံနဲ့ resource အားလုံးကို access လုပ်ခွင့်ရသွားတာ မဟုတ်ပါဘူး။</p>
+<h3 id="သူများပိုင်တဲ့-data-အတွက်-403-လား-404-လား">သူများပိုင်တဲ့ data အတွက် 403 လား၊ 404 လား</h3>
+<p>User A က user B ပိုင်တဲ့ <code>/v1/invoices/123</code> ကို တောင်းတယ်ဆိုပါစို့။ 403 ပြန်လိုက်ရင် “ဒီ invoice တကယ်ရှိတယ်” ဆိုတဲ့ အချက်ကို ဖော်ထုတ်သလို ဖြစ်နိုင်ပါတယ်။ Resource ရှိကြောင်းပါ မဖော်ပြလိုတဲ့ design မှာ <strong>404</strong> ကိုပြန်ပြီး “သင့်အတွက်တော့ ဒီ resource ကို မတွေ့ပါဘူး” လို့ တုံ့ပြန်နိုင်ပါတယ်။</p>
+<h3 id="ai-မှားရေးမိတတ်တဲ့-နေရာများ">AI မှားရေးမိတတ်တဲ့ နေရာများ</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// BAD: always 200, error hidden in the body</span>
+json.NewEncoder(w).Encode(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]any{<span class="hljs-string">"success"</span>: <span class="hljs-literal">false</span>, <span class="hljs-string">"error"</span>: <span class="hljs-string">"not found"</span>})
+
+<span class="hljs-comment">// BAD: every error is a 500, even user mistakes</span>
+http.Error(w, <span class="hljs-string">"error"</span>, http.StatusInternalServerError)
+
+<span class="hljs-comment">// GOOD: map known errors to codes, everything else is 500</span>
+<span class="hljs-keyword">switch</span> {
+<span class="hljs-keyword">case</span> errors.Is(err, note.ErrNotFound):
+    writeError(w, http.StatusNotFound, <span class="hljs-string">"note_not_found"</span>, <span class="hljs-string">"Note not found"</span>)
+<span class="hljs-keyword">case</span> errors.Is(err, note.ErrTitleTaken):
+    writeError(w, http.StatusConflict, <span class="hljs-string">"title_taken"</span>, <span class="hljs-string">"A note with this title exists"</span>)
+<span class="hljs-keyword">default</span>:
+    h.log.Error(<span class="hljs-string">"update note"</span>, <span class="hljs-string">"err"</span>, err)
+    writeError(w, http.StatusInternalServerError, <span class="hljs-string">"internal"</span>, <span class="hljs-string">"Something went wrong"</span>)
+}
+</code></pre></div>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-2">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li><code>200</code> ပြန်ပြီး body ထဲမှာ <code>success:false</code> ထည့်ထားတာကို သတိထားပါ။ Status code က တကယ့်အခြေအနေကို မှန်မှန်ကန်ကန် ဖော်ပြရပါမယ်။</li>
+<li>User input မှားတာကို 5xx မပြန်ပါနဲ့။ Monitoring alert တွေကို 5xx နဲ့ ချိတ်ထားတတ်လို့ မမှန်တဲ့ 500 response တွေကြောင့် မလိုအပ်ဘဲ alert တက်နိုင်ပါတယ်။</li>
+<li>401 နဲ့ 403 ကို နေရာမှန်မှာ သုံးထားသလား စစ်ပါ။ မှားရွေးထားရင် mobile app မှာ user ကို မလိုအပ်ဘဲ logout လုပ်စေနိုင်ပါတယ်။</li>
+</ul>
+<h2 id="part-4-request-နဲ့-response-shape">Part 4. Request နဲ့ Response shape</h2>
+<p>Mobile team အလုပ်ရှုပ်တာ လျှော့ပေးနိုင်တဲ့ JSON rules · 9 min</p>
+<p>API bug အတော်များများက logic ကြောင့်မဟုတ်ဘဲ data shape ကြောင့် ဖြစ်ပါတယ်။ String ဖြစ်သင့်တာကို number ပြန်တာ၊ date format ထူးထူးခြားခြား ပြန်တာ၊ array ဖြစ်သင့်တဲ့နေရာမှာ <code>null</code> ပြန်တာမျိုးပါ။</p>
+<h3 id="json-rules-၈-ချက်">JSON rules ၈ ချက်</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Rule</th>
+<th>Good</th>
+<th>Bad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Naming style တစ်မျိုးတည်းကို API တစ်လျှောက် သုံးပါ။</td>
+<td><code>created_at</code> သို့မဟုတ် <code>createdAt</code> တစ်မျိုးရွေးပါ။</td>
+<td>နှစ်မျိုးရောသုံးခြင်း</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Time ကို RFC 3339 format၊ UTC နဲ့ ပို့ပါ။</td>
+<td><code>"2026-11-09T10:18:48Z"</code></td>
+<td><code>"09/11/2026"</code>, <code>1731147528</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Money ကို integer minor unit နဲ့ currency တွဲပို့ပါ။</td>
+<td><code>{"amount":1999,"currency":"USD"}</code></td>
+<td>Float <code>19.99</code></td>
+</tr>
+<tr>
+<td>4</td>
+<td>ID တွေကို string အဖြစ်ပို့ပါ။</td>
+<td><code>"id":"01JC3X..."</code></td>
+<td><code>"id":9007199254740993</code></td>
+</tr>
+<tr>
+<td>5</td>
+<td>Empty list ကို <code>[]</code> ပြန်ပါ။</td>
+<td><code>"items":[]</code></td>
+<td><code>"items":null</code></td>
+</tr>
+<tr>
+<td>6</td>
+<td>Enum တွေကို lowercase string အဖြစ်ပို့ပါ။</td>
+<td><code>"status":"shipped"</code></td>
+<td><code>"status":3</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>List ကို object ထဲမှာ ထည့်ပို့ပါ။</td>
+<td><code>{"items":[...],"next_cursor":"..."}</code></td>
+<td>Top level မှာ <code>[...]</code> ပဲပို့ခြင်း</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Boolean ကို boolean type အတိုင်းပို့ပါ။</td>
+<td><code>"done":true</code></td>
+<td><code>"done":"yes"</code>, <code>1</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ဘာကြောင့် ဒီလိုသတ်မှတ်ထားသလဲ။</strong> Float က 0.1 ကို အတိအကျ မသိမ်းနိုင်လို့ money တွက်ချက်မှုမှာ အလွဲတွေ စုပေါင်းလာနိုင်ပါတယ်။ JavaScript number က integer အကြီးတွေကို အတိအကျ မကိုယ်စားပြုနိုင်တဲ့အတွက် 253 - 1 ထက်ကျော်တဲ့ numeric ID တွေ web ပေါ်မှာ တိတ်တိတ်လေး ပြောင်းသွားနိုင်ပါတယ်။ Top-level array သက်သက် ပို့ထားရင် နောက်ပိုင်း <code>next_cursor</code> လို metadata field ထပ်ထည့်စရာနေရာ မရှိတော့ပါဘူး။ Enum ကို number နဲ့ပို့ရင် log ဖတ်တဲ့အခါ ဘာ status လဲ တန်းနားမလည်နိုင်ပါဘူး။</p>
+<p><strong>Minor unit</strong></p>
+<p>Currency တစ်ခုရဲ့ အသေးဆုံးငွေယူနစ်ကို ဆိုလိုပါတယ်။ ဥပမာ USD အတွက် 1999 cents ကို <code>{"amount":1999,"currency":"USD"}</code> လို့ပို့ပြီး UI မှာ $19.99 လို့ပြနိုင်ပါတယ်။ Currency အားလုံးမှာ decimal နှစ်နေရာရှိတယ်လို့ မယူဆပါနဲ့။ Currency ရဲ့ သတ်မှတ်ချက်အတိုင်း unit ကို သဘောတူထားရပါတယ်။</p>
+<h3 id="database-struct-ကို-တိုက်ရိုက်-မပို့ပါနဲ့">Database struct ကို တိုက်ရိုက် မပို့ပါနဲ့</h3>
+<p>AI ရေးပေးတဲ့ API ကို review လုပ်တဲ့အခါ အထူးသတိထားရမယ့် security ပြဿနာတစ်ခုပါ။ Database model ကို JSON အဖြစ် တိုက်ရိုက် encode လုပ်တာ၊ request JSON ကို database model ထဲ တိုက်ရိုက် decode လုပ်တာတွေက မလိုလားတဲ့ field တွေကို ဖော်ထုတ်မိတာ၊ ပြင်ခွင့်ပေးမိတာ ဖြစ်စေနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// The DB model</span>
+<span class="hljs-keyword">type</span> User <span class="hljs-keyword">struct</span> {
+    ID           <span class="hljs-type">string</span>
+    Email        <span class="hljs-type">string</span>
+    PasswordHash <span class="hljs-type">string</span>
+    Role         <span class="hljs-type">string</span> <span class="hljs-comment">// "user" or "admin"</span>
+}
+
+<span class="hljs-comment">// BAD 1: response leaks the password hash</span>
+json.NewEncoder(w).Encode(user)
+
+<span class="hljs-comment">// BAD 2: "mass assignment". Client sends {"role":"admin"} and becomes admin</span>
+<span class="hljs-keyword">var</span> u User
+json.NewDecoder(r.Body).Decode(&#x26;u)
+store.UpdateUser(u)
+</code></pre></div>
+<p><strong>Mass assignment</strong></p>
+<p>Client ပို့တဲ့ field တွေကို storage model ထဲ တိုက်ရိုက်ကူးပြီး save လုပ်တာကြောင့် client မပြင်သင့်တဲ့ field ကိုပါ ပြင်နိုင်သွားတာပါ။ Profile edit endpoint တစ်ခုက <code>role</code> ကို လက်ခံမိရင် request ကို ပြောင်းပို့သူက မိမိကိုယ်ကို admin ဖြစ်အောင် လုပ်နိုင်ပါတယ်။</p>
+<p>ဖြေရှင်းနည်းက <strong>request type နဲ့ response type ကို ခွဲရေးခြင်း</strong> ဖြစ်ပါတယ်။ ဒီ type တွေကို DTO လို့လည်း ခေါ်ပါတယ်။ Request DTO မှာ client က ပို့ခွင့်ရှိတဲ့ field တွေပဲ ပါရပြီး response DTO မှာ client က မြင်ခွင့်ရှိတဲ့ field တွေပဲ ပါရပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> updateProfileRequest <span class="hljs-keyword">struct</span> {
+    Name *<span class="hljs-type">string</span> <span class="hljs-string">`json:"name"`</span> <span class="hljs-comment">// only fields the user may change</span>
+    Bio  *<span class="hljs-type">string</span> <span class="hljs-string">`json:"bio"`</span>
+}
+
+<span class="hljs-keyword">type</span> userResponse <span class="hljs-keyword">struct</span> {
+    ID        <span class="hljs-type">string</span>    <span class="hljs-string">`json:"id"`</span>
+    Email     <span class="hljs-type">string</span>    <span class="hljs-string">`json:"email"`</span>
+    Name      <span class="hljs-type">string</span>    <span class="hljs-string">`json:"name"`</span>
+    CreatedAt time.Time <span class="hljs-string">`json:"created_at"`</span> <span class="hljs-comment">// Go writes RFC 3339 for you</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">toUserResponse</span><span class="hljs-params">(u User)</span></span> userResponse { ... }
+</code></pre></div>
+<p>Code ပိုရေးရတာ မှန်ပါတယ်။ ဒါပေမယ့် AI ကို ဒီလို mapping code တွေ ရေးခိုင်းလို့ရပြီး database မှာ column အသစ်တိုးလိုက်တာနဲ့ response ထဲ မတော်တဆ ပါသွားမယ့် အန္တရာယ်ကိုလည်း လျှော့ပေးပါတယ်။ အထက်က code တွေဟာ သဘောတရားပြတဲ့ extract တွေဖြစ်ပြီး <code>toUserResponse</code> mapping implementation ကို ချန်ထားပါတယ်။</p>
+<h3 id="request-body-ကို-အကန့်အသတ်နဲ့-ဖတ်ပါ">Request body ကို အကန့်အသတ်နဲ့ ဖတ်ပါ</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">decodeJSON</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request, dst any)</span></span> <span class="hljs-type">error</span> {
+    r.Body = http.MaxBytesReader(w, r.Body, <span class="hljs-number">1</span>&#x3C;&#x3C;<span class="hljs-number">20</span>) <span class="hljs-comment">// max 1 MB</span>
+    dec := json.NewDecoder(r.Body)
+    <span class="hljs-keyword">if</span> err := dec.Decode(dst); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"decode body: %w"</span>, err) <span class="hljs-comment">// handler returns 400</span>
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+}
+</code></pre></div>
+<p><code>MaxBytesReader</code> မရှိရင် တစ်ယောက်ယောက်က 2 GB body ပို့လာတဲ့အခါ server က အကုန်ဖတ်ဖို့ ကြိုးစားနေမှာပါ။ Decode လုပ်ပြီးရင် required field, length, range နဲ့ format တွေကို <strong>validate</strong> လုပ်ပါ။ App မှာ စစ်ထားပြီးသားဆိုရင်တောင် server မှာ ထပ်စစ်ရပါတယ်။ Mobile app ကို မသုံးဘဲ <code>curl</code> နဲ့ တိုက်ရိုက်ခေါ်လို့ရလို့ပါ။</p>
+<h3 id="ထပ်ဆောင်းရှင်းလင်းချက်-ဒီ-decoding-example-ရဲ့-အကန့်အသတ်">ထပ်ဆောင်းရှင်းလင်းချက်: ဒီ decoding example ရဲ့ အကန့်အသတ်</h3>
+<p>မူရင်း code က size limit နဲ့ ပထမ JSON value ကို decode လုပ်တာကိုပဲ ပြထားပါတယ်။ <code>1&#x3C;&#x3C;20</code> ဟာ အတိအကျ 1 MiB ဖြစ်ပါတယ်။ Production helper မှာ trailing JSON value မရှိကြောင်းလည်း စစ်ပါ။ Body size ကျော်တာကို သီးသန့်ခွဲပြီး <strong>413 Content Too Large</strong> ပြန်သင့်သလို malformed JSON ကိုတော့ 400 ပြန်နိုင်ပါတယ်။ အမှားအားလုံးကို တစ်မျိုးတည်းအဖြစ် မပေါင်းမိဖို့ သတိထားပါ။</p>
+<p>ကိုးကားချက်: [2] · [3] · [1]</p>
+<h3 id="go-မှာ-json-နဲ့ပတ်သက်ပြီး-မှားတတ်တဲ့နေရာများ">Go မှာ JSON နဲ့ပတ်သက်ပြီး မှားတတ်တဲ့နေရာများ</h3>
+<ul>
+<li><code>nil</code> slice ကို encode လုပ်ရင် <code>null</code> ဖြစ်ပါတယ်။ Empty list အတွက် <code>make([]T, 0)</code> ကို သုံးပါ။ Day 1 မှာလည်း တွေ့ခဲ့ပြီးပါပြီ။</li>
+<li><code>omitempty</code> က <code>false</code>, <code>0</code>, <code>""</code> လို value တွေကို ဖြုတ်ပစ်ပါတယ်။ <code>"done":false</code> ဆိုတဲ့ field က response ထဲက ပျောက်သွားနိုင်ပါတယ်။ Field မပါခြင်းက “မသတ်မှတ်ရသေး” ဆိုတဲ့ အဓိပ္ပာယ်ကို တကယ်လိုချင်တဲ့နေရာမှာပဲ သုံးပါ။</li>
+<li><code>json:"..."</code> tag မပါတဲ့ field က <code>"CreatedAt"</code> လို Go field name အတိုင်း encode ဖြစ်ပါတယ်။ Response field တိုင်းမှာ ရည်ရွယ်ထားတဲ့ JSON tag ရှိသလား စစ်ပါ။</li>
+</ul>
+<h3 id="mobile-ဘက်မှာလည်း-သုံးဖူးတဲ့-နည်းလမ်း">Mobile ဘက်မှာလည်း သုံးဖူးတဲ့ နည်းလမ်း</h3>
+<p>Server က တစ်ရက်မှာ <code>"price":"19.99"</code> ပို့ပြီး နောက်တစ်ရက်မှာ number <code>19.99</code> ပို့လို့ Swift သို့မဟုတ် Kotlin မှာ custom decoder ရေးခဲ့ရဖူးသလား။ အဲဒါ server team မှာ JSON rule တစ်သမတ်တည်း မရှိလို့ပါ။ ဒီတစ်ခါ အဲဒီ rules တွေကို ကိုယ်တိုင် သတ်မှတ်ရမယ့်သူ ဖြစ်လာပါပြီ။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-3">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>Request ကို DB model ထဲ တိုက်ရိုက် decode လုပ်တာ၊ DB model ကို response အဖြစ် တိုက်ရိုက် encode လုပ်တာ တွေ့ရင် review မှာ ပြန်ပြင်ခိုင်းပါ။</li>
+<li>Price, amount, balance လို field တွေနားမှာ <code>float64</code> သုံးထားသလား စစ်ပါ။ Money အတွက် integer minor unit ကို သုံးဖို့ တောင်းဆိုပါ။</li>
+<li>Request body ဖတ်တဲ့နေရာတိုင်းမှာ size limit ရှိရပါမယ်။ Input တိုင်းကို server မှာ validate လုပ်ရပါမယ်။</li>
+</ul>
+<h2 id="part-5-client-က-အသုံးချနိုင်တဲ့-errors">Part 5. Client က အသုံးချနိုင်တဲ့ Errors</h2>
+<p>Error format တစ်မျိုးတည်း၊ stable machine codes၊ internal details မပေါက်ကြားစေခြင်း — 7 မိနစ်</p>
+<p>Error response ကောင်းတစ်ခုက မေးခွန်းသုံးခုကို ဖြေနိုင်ရပါမယ်။ App code အတွက် <strong>ဘာမှားသွားသလဲ</strong>၊ user အတွက် <strong>ဘာပြသသင့်သလဲ</strong>၊ developer အတွက် <strong>logs ထဲမှာ ဘယ်လိုပြန်ရှာမလဲ</strong> ဆိုတာတွေပါ။</p>
+<h3 id="api-တစ်ခုလုံးမှာ-error-format-တစ်မျိုးတည်း-သုံးပါ">API တစ်ခုလုံးမှာ Error format တစ်မျိုးတည်း သုံးပါ</h3>
+<p>ဒီအတွက် <strong>Problem Details (RFC 9457)</strong> ဆိုတဲ့ standard ရှိပါတယ်။ Content type က <code>application/problem+json</code> ဖြစ်ပါတယ်။ မူရင်းသင်ခန်းစာရဲ့ အဓိကအချက်က API တစ်ခုလုံးမှာ error shape တစ်မျိုးတည်း သုံးဖို့ပါ။ Standard ကိုသုံးမယ်ဆိုရင် သူ့ရဲ့ field meanings နဲ့ content type rules တွေကိုလည်း လိုက်နာရပါတယ်။</p>
+<p><strong>Problem Details</strong></p>
+<p>HTTP error တစ်ခုကို JSON object ပုံစံတူတူနဲ့ ဖော်ပြဖို့ သတ်မှတ်ထားတဲ့ format ပါ။ Mobile app မှာ endpoint တစ်ခုချင်းစီအတွက် error parser သီးသန့်မရေးဘဲ common parser တစ်ခုနဲ့ ကိုင်တွယ်နိုင်စေပါတယ်။ <code>code</code>၊ <code>request_id</code>၊ <code>errors</code> တို့က ဒီဥပမာမှာ ထည့်သုံးထားတဲ့ extension fields တွေပါ။</p>
+<p>ကိုးကားချက်: [4]</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://api.example.com/errors/validation"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Some fields are invalid"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">400</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"validation_failed"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"request_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"req_8f2a91c4"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"errors"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"field"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"title"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"too_long"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Max 200 characters"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"field"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"due_date"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"in_past"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Must be in the future"</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>ဘယ်သူသုံးမလဲ</th>
+<th>ဘာအတွက်လဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td>App code</td>
+<td><code>switch</code> နဲ့ branch ခွဲနိုင်တဲ့ stable string ပါ။ Message ကို ပြင်နိုင်ပေမဲ့ code ကို အလွယ်တကူ မပြောင်းရပါ။</td>
+</tr>
+<tr>
+<td><code>title</code> / <code>message</code></td>
+<td>Developers၊ တစ်ခါတစ်ရံ users</td>
+<td>လူဖတ်ဖို့ text ပါ။ App က <code>code</code> ကိုကြည့်ပြီး ကိုယ့်ဘာသာစကားအလိုက် localized message ပြနိုင်ပါတယ်။</td>
+</tr>
+<tr>
+<td><code>errors[]</code></td>
+<td>Form screens</td>
+<td>သက်ဆိုင်ရာ input field အောက်မှာ error text ကို မှန်မှန်ပြနိုင်စေပါတယ်။</td>
+</tr>
+<tr>
+<td><code>request_id</code></td>
+<td>Developer၊ support team</td>
+<td>User ပို့လာတဲ့ screenshot ထဲက <code>req_8f2a91c4</code> ကို logs ထဲမှာရှာပြီး သက်ဆိုင်ရာ request ကို မြန်မြန်တွေ့နိုင်ပါတယ်။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Request ID</strong></p>
+<p>Request တစ်ခုကို server ဘက် logs နဲ့ response ကြား ချိတ်ဆက်ပေးတဲ့ identifier ပါ။ User ID နဲ့ မတူပါ။ User တစ်ယောက်ရဲ့ request တစ်ကြိမ်ချင်းစီကို ခွဲရှာဖို့ သုံးတာဖြစ်ပါတယ်။</p>
+<h3 id="helper-တစ်ခုကို-နေရာတိုင်းမှာ-သုံးပါ">Helper တစ်ခုကို နေရာတိုင်းမှာ သုံးပါ</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> problem <span class="hljs-keyword">struct</span> {
+    Title     <span class="hljs-type">string</span>       <span class="hljs-string">`json:"title"`</span>
+    Status    <span class="hljs-type">int</span>          <span class="hljs-string">`json:"status"`</span>
+    Code      <span class="hljs-type">string</span>       <span class="hljs-string">`json:"code"`</span>
+    RequestID <span class="hljs-type">string</span>       <span class="hljs-string">`json:"request_id,omitempty"`</span>
+    Errors    []fieldError <span class="hljs-string">`json:"errors,omitempty"`</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">writeError</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request,
+    status <span class="hljs-type">int</span>, code, title <span class="hljs-type">string</span>)</span></span> {
+    w.Header().Set(<span class="hljs-string">"Content-Type"</span>, <span class="hljs-string">"application/problem+json"</span>)
+    w.WriteHeader(status)
+    json.NewEncoder(w).Encode(problem{
+        Title: title, Status: status, Code: code,
+        RequestID: requestIDFrom(r.Context()), <span class="hljs-comment">// set by a middleware</span>
+    })
+}
+</code></pre></div>
+<p><strong>Middleware</strong></p>
+<p>Handler မရောက်ခင် သို့မဟုတ် response ပြန်မပို့ခင် common logic ကို လုပ်ပေးတဲ့ အလွှာပါ။ ဒီဥပမာမှာ request ID ထည့်ပေးပါတယ်။ Authentication၊ logging တို့ကိုလည်း middleware နဲ့ လုပ်လေ့ရှိပါတယ်။ Mobile networking interceptor နဲ့ ဆင်တူတဲ့ နေရာတချို့ရှိပေမဲ့ ဒီမှာ server ပေါ်မှာ run နေတာပါ။</p>
+<p>Handler တစ်ခုက <code>{"error":"..."}</code> ပြန်ပေးပြီး နောက်တစ်ခုက <code>{"message":"..."}</code>၊ တခြားတစ်ခုက plain text ပြန်ပေးနေမယ်ဆိုရင် mobile team က parser သုံးခုရေးရပါလိမ့်မယ်။ Endpoint တွေကို တစ်ခုချင်းစီ AI နဲ့ရေးခိုင်းရင် ဒီလိုမတူညီတာတွေ ဖြစ်လာတတ်ပါတယ်။ Common helper တစ်ခုကို အားလုံးသုံးစေခြင်းက အဲဒီပြဿနာကို ကာကွယ်ပေးပါတယ်။</p>
+<h3 id="internal-details-မပေါက်ကြားစေပါနဲ့">Internal details မပေါက်ကြားစေပါနဲ့</h3>
+<p><code>http.Error(w, err.Error(), 500)</code> လို့ရေးထားရင် <code>pq: duplicate key value violates unique constraint "users_email_key"</code> လို internal error ကို user ဆီ တိုက်ရိုက်ပို့မိနိုင်ပါတယ်။ အဲဒီ message က attacker ကို database၊ table၊ column နာမည်တွေ သိသွားစေနိုင်ပါတယ်။ <strong>Error အစစ်ကို log လုပ်ပါ။ Client ဆီကို generic message နဲ့ request ID ပဲ ပြန်ပို့ပါ။</strong></p>
+<p><strong>Unique constraint</strong></p>
+<p>Column တစ်ခု သို့မဟုတ် column ပေါင်းစပ်မှုမှာ value ထပ်မနေစေဖို့ database က စစ်ပေးတဲ့ rule ပါ။ ဥပမာ user နှစ်ယောက်က email တစ်ခုတည်းကို တစ်ပြိုင်တည်း register လုပ်ရင်တောင် DB က duplicate ကို တားပေးနိုင်ပါတယ်။</p>
+<h3 id="expected-နဲ့-unexpected-errors">Expected နဲ့ Unexpected errors</h3>
+<ul>
+<li><strong>Expected errors</strong> — not found၊ invalid input၊ conflict၊ not allowed စတာတွေပါ။ သင့်တော်တဲ့ 4xx နဲ့ ရှင်းလင်းတဲ့ error code ပြန်ပေးပါ။ မူရင်းသင်ခန်းစာက Info level နဲ့ log လုပ်ရန် သို့မဟုတ် မလိုအပ်ရင် log မလုပ်ရန် အကြံပြုထားပါတယ်။</li>
+<li><strong>Unexpected errors</strong> — DB down၊ nil pointer၊ bug စတာတွေပါ။ 500 နဲ့ generic message ပြန်ပေးပြီး Error level မှာ လိုအပ်တဲ့ details ကို log လုပ်ပါ။ ဒီလို failure တွေအတွက် monitoring alerts စီစဉ်ထားသင့်ပါတယ်။</li>
+</ul>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-4">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>Diff ထဲမှာ <code>err.Error()</code> ကို response ထဲ ထည့်ထားသလား ရှာပါ။ အများအားဖြင့် internal details ပေါက်ကြားစေနိုင်ပါတယ်။</li>
+<li>Error အားလုံးကို helper တစ်ခု၊ response shape တစ်မျိုးတည်းကနေ ထုတ်ပါ။</li>
+<li>Error <code>code</code> တွေက API contract ရဲ့ အစိတ်အပိုင်းပါ။ Code ကို rename လုပ်တာကို response field rename လုပ်သလို သဘောထားပါ။</li>
+</ul>
+<h2 id="part-6-lists-pagination-filtering-sorting">Part 6. Lists: Pagination, Filtering, Sorting</h2>
+<p>List endpoint တိုင်းမှာ data ပမာဏ တိုးလာမယ်လို့ တွေးထားပါ — 8 မိနစ်</p>
+<p>ပထမဆုံး rule က <strong>list endpoint တစ်ခုက “အကုန်လုံး” ပြန်မပေးရပါ</strong>။ ဒီနေ့ rows 50 ပဲရှိတဲ့ table က နောက်တစ်နှစ်မှာ rows 5 million ဖြစ်နေနိုင်ပါတယ်။ အဲဒီအခါ <code>GET /notes</code> တစ်ခါခေါ်တာနဲ့ 30 seconds ကြာပြီး memory အများကြီး သုံးနေရနိုင်ပါတယ်။</p>
+<h3 id="pagination-လုပ်နည်း-နှစ်မျိုး">Pagination လုပ်နည်း နှစ်မျိုး</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အချက်</th>
+<th>Offset — page numbers</th>
+<th>Cursor — keyset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Request</td>
+<td><code>?limit=20&#x26;offset=40</code></td>
+<td><code>?limit=20&#x26;cursor=eyJ0IjoiMj...</code></td>
+</tr>
+<tr>
+<td>သင့်တော်တဲ့နေရာ</td>
+<td>Admin tables၊ “page 7 ကို ခုန်သွားမယ်” ဆိုတဲ့ UI</td>
+<td>Feeds၊ infinite scroll၊ sync၊ tables ကြီးတွေ</td>
+</tr>
+<tr>
+<td>Speed</td>
+<td>နောက်ကျတဲ့ page တွေမှာ နှေးလာတတ်ပါတယ်။ DB က ရှေ့ rows 100,000 ကို ဖတ်ပြီး skip လုပ်နေရနိုင်ပါတယ်။</td>
+<td>သင့်တော်တဲ့ index ရှိရင် နောက် page တွေမှာလည်း efficient ဖြစ်နိုင်ပါတယ်။</td>
+</tr>
+<tr>
+<td>Rows အသစ်ဝင်လာတဲ့အခါ</td>
+<td>Item position တွေ ရွေ့သွားပြီး duplicates သို့မဟုတ် skipped items ဖြစ်နိုင်ပါတယ်။</td>
+<td>တည်ငြိမ်တဲ့ sort keys သုံးထားရင် offset ရွေ့ခြင်းကြောင့် ဖြစ်တဲ့ duplicates/skips ကို ရှောင်နိုင်ပါတယ်။</td>
+</tr>
+<tr>
+<td>Page N ကို တိုက်ရိုက်သွားခြင်း</td>
+<td>လွယ်ပါတယ်။</td>
+<td>ရိုးရိုး cursor chain နဲ့တော့ မလုပ်နိုင်ပါ။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Keyset pagination / opaque cursor</strong></p>
+<p>Keyset pagination က “ရှေ့က rows ဘယ်နှခု ကျော်မလဲ” လို့မတွက်ဘဲ နောက်ဆုံးဖတ်ခဲ့တဲ့ item ရဲ့ sort values နောက်ကနေ ဆက်ဖတ်တာပါ။ Cursor က အဲဒီ position ကို encode လုပ်ထားတဲ့ token ဖြစ်ပါတယ်။ <em>Opaque</em> ဆိုတာ client က token အတွင်းက structure ကို မသိဘဲ server ပြန်ပေးတဲ့အတိုင်း နောက် request မှာ ပြန်ပို့ရမယ်ဆိုတဲ့ သဘောပါ။</p>
+<p>Infinite scroll ပါတဲ့ mobile app အတွက် <strong>cursor ကို default ရွေးချယ်မှုအဖြစ် စဉ်းစားနိုင်ပါတယ်</strong>။ Client developer အနေနဲ့ “load more” လုပ်တဲ့အခါ <code>next</code> token ပြန်ပို့ဖူးပြီးသားဖြစ်ပါလိမ့်မယ်။</p>
+<h3 id="cursor-pagination-အလုပ်လုပ်ပုံ">Cursor pagination အလုပ်လုပ်ပုံ</h3>
+<p>Cursor က “ဘယ်နေရာမှာ ရပ်ခဲ့သလဲ” ဆိုတဲ့အချက်ကို encode လုပ်ထားတာပါ။ ပုံမှန်အားဖြင့် နောက်ဆုံး item ရဲ့ <strong>sort value နဲ့ ID နှစ်ခုလုံး</strong> ပါပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-comment">-- First page</span>
+<span class="hljs-keyword">SELECT</span> id, title, created_at <span class="hljs-keyword">FROM</span> notes
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-operator">=</span> $<span class="hljs-number">1</span>
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> created_at <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span>
+LIMIT <span class="hljs-number">21</span>;                <span class="hljs-comment">-- ask for limit + 1</span>
+
+<span class="hljs-comment">-- Next page: continue after the last item (created_at, id)</span>
+<span class="hljs-keyword">SELECT</span> id, title, created_at <span class="hljs-keyword">FROM</span> notes
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-operator">=</span> $<span class="hljs-number">1</span> <span class="hljs-keyword">AND</span> (created_at, id) <span class="hljs-operator">&#x3C;</span> ($<span class="hljs-number">2</span>, $<span class="hljs-number">3</span>)
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> created_at <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span>
+LIMIT <span class="hljs-number">21</span>;
+</code></pre></div>
+<p>ဒီမှာ အသုံးဝင်တဲ့ နည်းလမ်းနှစ်ခုရှိပါတယ်။</p>
+<ol>
+<li>
+<p><strong>လိုချင်တဲ့အရေအတွက်ထက် row တစ်ခု ပိုတောင်းပါ။</strong> Rows 21 ရလာရင် နောက် page ရှိတယ်ဆိုတာ သိနိုင်ပါတယ်။ Client ဆီကို rows 20 နဲ့ <code>next_cursor</code> ပြန်ပေးပါ။ Rows 20 သို့မဟုတ် အဲဒီထက်နည်းရင် <code>next_cursor</code> က <code>null</code> ဖြစ်ပါတယ်။ Next page ရှိမရှိသိဖို့ သီးခြား <code>COUNT(*)</code> query ခေါ်စရာမလိုပါ။</p>
+<p>ဒီမှာ next_cursor ကို client ဆီ ပြန်ပေးတဲ့ နောက်ဆုံး row (row 20) ကနေ ဖန်တီးရပါတယ်။ ပိုယူထားတဲ့ row 21 ကနေ မဖန်တီးရပါ။ Row 21 က နောက် page ရှိကြောင်း စစ်ဖို့သာ ဖြစ်ပါတယ်။</p>
+</li>
+<li>
+<p><strong>ID ကို tie-breaker အဖြစ် အမြဲထည့်ပါ။</strong> Notes နှစ်ခုမှာ <code>created_at</code> တူနေနိုင်ပါတယ်။ <code>id</code> မပါဘဲ timestamp တစ်ခုတည်းနဲ့ ဆက်ဖတ်ရင် တချို့ item တွေကို လွတ်သွားနိုင်ပါတယ်။</p>
+</li>
+</ol>
+<p><strong>Tie-breaker / database index</strong></p>
+<p><strong>Tie-breaker</strong> က sort value တူတဲ့ items တွေကြား order ကို တိတိကျကျ ဆုံးဖြတ်ပေးတဲ့ နောက်ထပ် field ပါ။ ဒီမှာ unique ID ကို သုံးပါတယ်။ <strong>Database index</strong> က DB ကို rows အားလုံး လိုက်ရှာစရာမလိုဘဲ သက်ဆိုင်ရာ data ဆီ ပိုမြန်မြန်ရောက်အောင် ကူညီပေးတဲ့ structure ပါ။ Query ရဲ့ filter နဲ့ sort order ကို ထောက်ပံ့ပေးနိုင်တဲ့ index လိုအပ်ပါတယ်။</p>
+<h3 id="ဖြည့်စွက်ရှင်းလင်းချက်-cursor-ရဲ့-ကန့်သတ်ချက်">ဖြည့်စွက်ရှင်းလင်းချက် — cursor ရဲ့ ကန့်သတ်ချက်</h3>
+<p>မူရင်း table မှာ cursor ကို “no duplicates, no skips” လို့ အကျဉ်းရေးထားပါတယ်။ တကယ်တော့ sort values မပြောင်းလဲဘဲ unique ordering ရှိနေဖို့ လိုပါတယ်။ Pagination လုပ်နေတုန်း sort field တွေ ပြောင်းသွားရင် cursor သုံးထားလည်း duplicates/skips ဖြစ်နိုင်ပါတယ်။ Cursor က database snapshot တစ်ခုကို အလိုအလျောက် အာမခံပေးတာ မဟုတ်ပါ။</p>
+<p>ကိုးကားချက်: [6]</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"n_91"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Buy milk"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"created_at"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-11-09T08:00:00Z"</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"next_cursor"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"eyJ0IjoiMjAyNi0xMS0wOVQwODowMDowMFoiLCJpZCI6Im5fOTEifQ"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<h3 id="limits-filters-နဲ့-sorting">Limits, Filters နဲ့ Sorting</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">limit := <span class="hljs-number">20</span>                                 <span class="hljs-comment">// default</span>
+<span class="hljs-keyword">if</span> v := r.URL.Query().Get(<span class="hljs-string">"limit"</span>); v != <span class="hljs-string">""</span> {
+    n, err := strconv.Atoi(v)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> || n &#x3C; <span class="hljs-number">1</span> {
+        writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"invalid_limit"</span>,
+            <span class="hljs-string">"limit must be a positive number"</span>)
+        <span class="hljs-keyword">return</span>
+    }
+    limit = min(n, <span class="hljs-number">100</span>)                      <span class="hljs-comment">// clamp: never trust the client</span>
+}
+</code></pre></div>
+<ul>
+<li><strong>Default limit နဲ့ max limit သတ်မှတ်ပါ။</strong> <code>?limit=1000000</code> ပို့လိုက်ရုံနဲ့ items တစ်သန်းပြန်မပေးရပါ။ ဒီဥပမာက allowed maximum အထိ clamp လုပ်ထားပါတယ်။</li>
+<li><strong>Filters ကို query params အဖြစ်ပို့ပါ။</strong> ဥပမာ <code>?status=open&#x26;created_after=2026-01-01T00:00:00Z</code>။</li>
+<li><strong>Sort fields ကို allow-list နဲ့ ကန့်သတ်ပါ။</strong> ဥပမာ <code>?sort=-created_at</code> မှာ minus က descending ကိုဆိုလိုပါတယ်။ ကိုယ်သတ်မှတ်ထားပြီး database support ရှိတဲ့ fields တွေကိုပဲ လက်ခံပါ။ Client ပို့တဲ့ sort value ကို SQL ထဲ တိုက်ရိုက်ထည့်မရေးပါနဲ့။ အဲဒါ SQL injection ဖြစ်နိုင်ပါတယ်။</li>
+<li>ခွင့်ပြုထားတဲ့ filter နဲ့ sort queries တွေအတွက် သင့်တော်တဲ့ <strong>database index</strong> ရှိမရှိ စစ်ပါ။ Data ကြီးလာမှ နှေးသွားတာ မဖြစ်စေဖို့ပါ။ Day 4 မှာ databases ကို ဆက်လေ့လာပါမယ်။</li>
+</ul>
+<p><strong>Allow-list / SQL injection</strong></p>
+<p><strong>Allow-list</strong> ဆိုတာ လက်ခံမယ့် values ကို ကြိုတင်စာရင်းသတ်မှတ်ထားတာပါ။ ဥပမာ <code>created_at</code> နဲ့ <code>title</code> ကိုပဲ sort field အဖြစ် ခွင့်ပြုတာမျိုးပါ။ <strong>SQL injection</strong> က client ပို့တဲ့ text ကို SQL command ရဲ့ အစိတ်အပိုင်းအဖြစ် ဆက်ရေးမိလို့ attacker က query ရဲ့လုပ်ဆောင်ပုံကို ပြောင်းနိုင်သွားတာပါ။ Values အတွက် parameters သုံးပါ။ Column နာမည်နဲ့ sort direction အတွက်တော့ server က သတ်မှတ်ထားတဲ့ safe SQL fragment ကို allow-list ကနေ ရွေးပေးပါ။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-5">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>Limit မပါတဲ့ list endpoint ကို အနာဂတ် outage တစ်ခုဖြစ်လာနိုင်တယ်လို့ သဘောထားပါ။</li>
+<li>Cursor query ရဲ့ ordering က unique ဖြစ်ရပါမယ်။ ဥပမာ sort value + ID ဖြစ်ပါတယ်။</li>
+<li>Sort နဲ့ filter fields တွေကို allow-list ကနေ ရွေးပါ။ Client text ကို SQL string ထဲ တိုက်ရိုက်မထည့်ပါနဲ့။</li>
+</ul>
+<h2 id="part-7-safe-writes-idempotency-patch-conflicts">Part 7. Safe writes: Idempotency, PATCH, Conflicts</h2>
+<p>တစ်ခါတလေ ကျော်သွားမိပေမဲ့ production မှာ ပြဿနာကြီးဖြစ်စေတဲ့အပိုင်း — 8 မိနစ်</p>
+<p>User က “Pay” ကိုနှိပ်လိုက်တယ်လို့ စဉ်းစားကြည့်ပါ။ Request က server ဆီရောက်ပြီး payment လည်း အောင်မြင်ပါတယ်။ ဒါပေမဲ့ user က လိုဏ်ခေါင်းထဲရောက်သွားလို့ response ပျောက်သွားပါတယ်။ App က timeout ဖြစ်ပြီး retry လုပ်ပါတယ်။ အဲဒီအခါ <strong>ငွေကို နှစ်ကြိမ်ဖြတ်မိနိုင်ပါတယ်</strong>။ Mobile API တွေမှာ သတိထားရတဲ့ ကြီးမားတဲ့ bug တစ်မျိုးပါ။</p>
+<h3 id="idempotency-keys">Idempotency keys</h3>
+<p>ဒီပြဿနာကိုဖြေရှင်းဖို့ Stripe နဲ့ payment APIs တွေမှာ တွေ့ရတဲ့ pattern က အောက်ပါအတိုင်းပါ။</p>
+<ol>
+<li>Client က <strong>user action တစ်ကြိမ်အတွက် key တစ်ခု</strong> (ဥပမာ UUID) ထုတ်ပါတယ်။ HTTP attempt တစ်ကြိမ်တိုင်းအတွက် key အသစ်ထုတ်တာ မဟုတ်ပါ။</li>
+<li>Retry တိုင်းမှာ အဲဒီ key ကိုပဲ ပြန်ပို့ပါတယ် — <code>Idempotency-Key: 7c9e6679-7425-40de-944b-e07fc1f90ae7</code>။</li>
+<li>Server က key နဲ့ result ကို သိမ်းထားပါတယ်။ Key တူတူ ပြန်လာရင် <strong>သိမ်းထားတဲ့ response</strong> ကို ပြန်ပေးပြီး action ကို နောက်တစ်ခါ ထပ်မလုပ်ပါ။</li>
+</ol>
+<p><strong>Idempotency key</strong></p>
+<p>Network retry တွေကို “ဒါဟာ မူလ user action ကို ထပ်ကြိုးစားတာပဲ” လို့ server က ခွဲသိဖို့ identifier ပါ။ Mobile ဘက်မှာ payment action တစ်ကြိမ်စတုန်းက key ကို သိမ်းထားပြီး အဲဒီ action ရဲ့ retry အားလုံးမှာ ပြန်သုံးရပါတယ်။ Server ဘက်ကလည်း key ကို atomic ပုံစံနဲ့ claim လုပ်ပြီး duplicate work ကို တားရပါတယ်။ Header တစ်ခု ထည့်ပို့ရုံနဲ့ အလိုအလျောက် idempotent ဖြစ်မသွားပါ။</p>
+<p>အောက်က code က မူရင်းသင်ခန်းစာရဲ့ simplified excerpt ပါ။ Production payment implementation အဖြစ် တိုက်ရိုက်မသုံးမီ အောက်ပါ correction ကိုဖတ်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">key := r.Header.Get(<span class="hljs-string">"Idempotency-Key"</span>)
+<span class="hljs-keyword">if</span> key == <span class="hljs-string">""</span> {
+    writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"missing_idempotency_key"</span>,
+        <span class="hljs-string">"Idempotency-Key is required"</span>)
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-comment">// Saved per user, so two users can't clash on the same key.</span>
+<span class="hljs-keyword">if</span> saved, ok, err := h.idem.Get(ctx, userID, key); err == <span class="hljs-literal">nil</span> &#x26;&#x26; ok {
+    writeSaved(w, saved)     <span class="hljs-comment">// same status + body as the first time</span>
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-comment">// ... charge the card, then save (userID, key, status, body) for 24h.</span>
+<span class="hljs-comment">// A UNIQUE index on (user_id, key) stops two parallel retries both running.</span>
+</code></pre></div>
+<h3 id="မူရင်း-code-အတွက်-အရေးကြီးတဲ့-correction">မူရင်း code အတွက် အရေးကြီးတဲ့ correction</h3>
+<p><strong>Charge လုပ်ပြီးမှ result သိမ်းရာမှာ UNIQUE index စစ်တာက parallel charges နှစ်ခုကို မတားနိုင်ပါ။</strong> Request နှစ်ခုလုံးက saved result မတွေ့ဘဲ charge အရင်လုပ်သွားနိုင်ပါတယ်။ Side effect မလုပ်ခင် <code>(user_id, key)</code> ကို atomic claim လုပ်ရပါမယ်။ In-progress၊ completed၊ failed အခြေအနေတွေနဲ့ process ပြတ်သွားရင် recovery လုပ်ပုံကို သတ်မှတ်ပြီး key တူပေမဲ့ request payload မတူတာကိုလည်း စစ်ရပါတယ်။ Payment provider ကိုခေါ်တဲ့အခါ provider ရဲ့ idempotency support ကိုပါ အသုံးပြုရပါတယ်။ Idempotency store error တက်ရင်လည်း “result မရှိဘူး” လို့သတ်မှတ်ပြီး charge ဆက်မလုပ်သင့်ပါ။ မူရင်း comment ထဲက 24h က ဥပမာ retention period ဖြစ်ပြီး API contract အလိုက် သတ်မှတ်ရပါတယ်။</p>
+<p>ကိုးကားချက်: [5]</p>
+<p><strong>Atomic claim / race condition</strong></p>
+<p><strong>Atomic claim</strong> က key တစ်ခုကို request တစ်ခုပဲ လုပ်ခွင့်ရအောင် database operation တစ်ခုအဖြစ် စစ်ပြီး မှတ်ယူတာပါ။ “ရှိသလားကြည့်၊ မရှိရင် လုပ်” ဆိုတဲ့ အဆင့်နှစ်ခုကြား request တခြားတစ်ခု ဝင်လာနိုင်တာကို <strong>race condition</strong> လို့ခေါ်ပါတယ်။</p>
+<p>နှစ်ခါလုပ်မိရင် ထိခိုက်စေတဲ့ POST action တွေမှာ ဒီ pattern ကိုသုံးပါ — payments၊ orders၊ messages ပို့ခြင်း၊ booking စတာတွေပါ။ “Create a note” လိုမျိုးမှာ duplicate က စိတ်ရှုပ်စေပေမဲ့ payment လောက် မပြင်းထန်နိုင်ပါ။ ဘယ်နေရာမှာ ဘာ trade-off ယူမလဲဆိုတာကို ရှင်းပြနိုင်ခြင်းက senior review ရဲ့ အစိတ်အပိုင်းပါ။</p>
+<h3 id="put-နဲ့-patch">PUT နဲ့ PATCH</h3>
+<ul>
+<li><strong>PUT</strong> က resource ရဲ့ representation တစ်ခုလုံးကို replace လုပ်တဲ့ semantics ပါ။ ဒီသင်ခန်းစာရဲ့ design မှာ မပို့လိုက်တဲ့ fields တွေ reset ဖြစ်နိုင်ပါတယ်။ Mobile APIs မှာ full replacement ထက် partial edit ကို ပိုလိုတတ်ပါတယ်။</li>
+<li><strong>PATCH</strong> က ပို့လိုက်တဲ့ fields တွေကိုပဲ ပြင်တာပါ။ “Edit profile” မှာ လိုချင်တာက ဒီပုံစံဖြစ်လေ့ရှိပါတယ်။</li>
+</ul>
+<p>Go မှာ <strong>“မပို့လိုက်ဘူး”</strong> နဲ့ <strong>“empty value အဖြစ် ပြောင်းချင်တယ်”</strong> ကို ခွဲသိဖို့လိုပါတယ်။ Day 1 က zero values ကို သတိရပါ။ ဒီအတွက် pointer fields သုံးနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> patchNoteRequest <span class="hljs-keyword">struct</span> {
+    Title *<span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+    Done  *<span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-comment">// {"done": false} -> Title is nil (leave it),</span>
+<span class="hljs-comment">// Done points to false (change it)</span>
+<span class="hljs-keyword">if</span> req.Title != <span class="hljs-literal">nil</span> { note.Title = *req.Title }
+<span class="hljs-keyword">if</span> req.Done  != <span class="hljs-literal">nil</span> { note.Done  = *req.Done }
+</code></pre></div>
+<p>Plain fields သုံးပြီး request values အားလုံးကို ပြန်ကူးရေးမိရင် <code>{"done": false}</code> ပို့ရုံနဲ့ <code>Title</code> ရဲ့ zero value <code>""</code> ကိုပါ သိမ်းမိပြီး မူလ title ပျက်သွားနိုင်ပါတယ်။</p>
+<h3 id="ဖြည့်စွက်ရှင်းလင်းချက်-omitted-နဲ့-null">ဖြည့်စွက်ရှင်းလင်းချက် — omitted နဲ့ null</h3>
+<p>Pointer fields က omitted value နဲ့ explicit <code>false</code>၊ <code>""</code> တို့ကို ခွဲပေးပါတယ်။ ဒါပေမဲ့ ပုံမှန် Go JSON decoding မှာ omitted နဲ့ explicit <code>null</code> နှစ်မျိုးလုံးက pointer <code>nil</code> ဖြစ်နိုင်ပါတယ်။ “မပို့”၊ “null သတ်မှတ်”၊ “value သတ်မှတ်” သုံးမျိုးလုံး ခွဲရတဲ့ API ဆိုရင် presence tracking ပါတဲ့ custom type သို့မဟုတ် သင့်တော်တဲ့ PATCH format လိုပါတယ်။</p>
+<p>ကိုးကားချက်: [2]</p>
+<h3 id="lost-updates-လူနှစ်ယောက်-တစ်ပြိုင်တည်း-ပြင်တဲ့အခါ">Lost updates: လူနှစ်ယောက် တစ်ပြိုင်တည်း ပြင်တဲ့အခါ</h3>
+<p>Admin A နဲ့ admin B က product တစ်ခုတည်းကို ဖွင့်ထားပါတယ်။ A က price ပြင်တယ်၊ B က name ပြင်တယ်။ B က နောက်ဆုံး save လုပ်ပြီး သူဖတ်ခဲ့တုန်းက price အဟောင်းနဲ့ A ရဲ့ price အသစ်ကို overwrite လုပ်မိပါတယ်။ Error လည်း မပြပါဘူး။ ဒီလိုဖြစ်တာကို <strong>lost update</strong> လို့ခေါ်ပါတယ်။</p>
+<p><strong>Optimistic concurrency</strong> နဲ့ ကာကွယ်နိုင်ပါတယ်။ Resource တစ်ခုစီမှာ <code>version</code> number သို့မဟုတ် <code>ETag</code> header တစ်ခုရှိစေပါ။</p>
+<p><strong>Optimistic concurrency / ETag / If-Match</strong></p>
+<p><strong>Optimistic concurrency</strong> က user edit လုပ်နေတုန်း resource ကို lock မချထားဘဲ save ချိန်မှာ “သင်ဖတ်ခဲ့တဲ့ version ပဲ ရှိသေးလား” လို့စစ်တာပါ။ <strong>ETag</strong> က representation တစ်ခုရဲ့ version ကို ကိုယ်စားပြုနိုင်တဲ့ HTTP validator ပါ။ Client က <strong>If-Match</strong> header နဲ့ မူလ ETag ကိုပြန်ပို့ရင် server က တူသေးမှ update ခွင့်ပြုနိုင်ပါတယ်။ မတူတော့ရင် client က reload သို့မဟုတ် conflict resolution လုပ်ရပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> products <span class="hljs-keyword">SET</span> name <span class="hljs-operator">=</span> $<span class="hljs-number">1</span>, version <span class="hljs-operator">=</span> version <span class="hljs-operator">+</span> <span class="hljs-number">1</span>
+<span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> $<span class="hljs-number">2</span> <span class="hljs-keyword">AND</span> version <span class="hljs-operator">=</span> $<span class="hljs-number">3</span>;    <span class="hljs-comment">-- the version the client read</span>
+<span class="hljs-comment">-- 0 rows changed? Someone saved first. Return 409 Conflict</span>
+<span class="hljs-comment">-- (or 412 Precondition Failed when using an If-Match header).</span>
+</code></pre></div>
+<p>App က “ဒီ item ကို တခြားနေရာက ပြင်ပြီးသွားပါပြီ။ Reload လုပ်ပေးပါ” လို့ပြနိုင်ပါတယ်။ User အတွက် နည်းနည်းအနှောင့်အယှက်ရှိပေမဲ့ data တိတ်တိတ်ပျောက်သွားတာထက် ပိုကောင်းပါတယ်။ Row မရှိတော့ခြင်းနဲ့ version မတူခြင်းကို ဘယ်လိုခွဲပြမလဲဆိုတာလည်း API contract မှာ သတ်မှတ်ပါ။</p>
+<h3 id="ကြာမယ့်အလုပ်အတွက်-202-accepted">ကြာမယ့်အလုပ်အတွက် 202 Accepted</h3>
+<p>Report export၊ video processing လို seconds အတော်ကြာနိုင်တဲ့အလုပ်ကို HTTP request ဖွင့်ထားပြီး စောင့်ခိုင်းမယ့်အစား <strong>202 Accepted</strong> နဲ့ job reference ပြန်ပေးနိုင်ပါတယ်။ Client က job status ကို နောက်မှ စစ်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>http</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-http">POST /v1/reports     -> 202  {"job_id":"job_42","status":"pending"}
+GET /v1/jobs/job_42  -> 200  {"status":"done","result_url":"..."}
+</code></pre></div>
+<p><strong>Background job / queue</strong></p>
+<p><strong>Background job</strong> က မူလ HTTP request ပြီးသွားပြီးနောက် worker က ဆက်လုပ်တဲ့အလုပ်ပါ။ <strong>Queue</strong> က လုပ်ရမယ့် jobs တွေကို worker ဆီ အစီအစဉ်တကျ ပို့ပေးဖို့ သုံးပါတယ်။ <code>202</code> ဆိုတာ request ကို လက်ခံထားပြီလို့သာ ဆိုလိုပြီး အလုပ်ပြီးပြီ၊ အောင်မြင်ပြီလို့ မဆိုလိုပါ။</p>
+<p>အလုပ်ပြီးတဲ့အခါ push notification ပို့လည်းရပါတယ်။ Background processing ဘက်ကို Day 8 ရဲ့ queues အပိုင်းမှာ ဆက်လေ့လာပါမယ်။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-6">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>Payment၊ order၊ message POST မှာ duplicate action က ပြဿနာဖြစ်နိုင်ပြီး idempotency design မပါရင် PR ကို block လုပ်ပါ။</li>
+<li>PATCH request မှာ field presence ကို ခွဲသိနိုင်ရပါမယ်။ ဒီဥပမာမှာ pointer fields သုံးထားပါတယ်။ Plain zero values ကို အကုန်ကူးရေးရင် data ပျက်နိုင်ပါတယ်။</li>
+<li>လူအများတစ်ပြိုင်တည်း edit လုပ်နိုင်တဲ့ resource မှာ version check ထည့်ပါ။</li>
+<li>မူရင်းသင်ခန်းစာက ခန့်မှန်း 5 seconds ထက်ကြာနိုင်တဲ့အလုပ်ကို <code>202 + job</code> အဖြစ်ပြောင်းရန် အကြံပြုထားပါတယ်။ ဒီအချိန်က universal HTTP rule မဟုတ်ဘဲ UI needs၊ timeout budget နဲ့ workload အပေါ်မူတည်တဲ့ design guideline ဖြစ်ပါတယ်။</li>
+</ul>
+<h2 id="part-8-app-မပျက်အောင်-api-version-ပြောင်းခြင်း">Part 8. App မပျက်အောင် API version ပြောင်းခြင်း</h2>
+<p>Users ရဲ့ဖုန်းထဲက app အဟောင်းတွေကို မပျက်စေဘဲ API ပြောင်းခြင်း — 7 မိနစ်</p>
+<p>Web frontend မှာ version အသစ် deploy လုပ်ပြီး users ဆီ မြန်မြန်ရောက်စေနိုင်ပါတယ်။ Mobile မှာတော့ လွန်ခဲ့တဲ့ 18 လက app version က အခုထိ API ကို ခေါ်နေနိုင်ပါတယ်။ ဒါကြောင့် API change တိုင်းမှာ <strong>old clients တွေ ဆက်အလုပ်လုပ်မလား</strong> စဉ်းစားရပါတယ်။</p>
+<h3 id="breaking-change-ဖြစ်သလား">Breaking change ဖြစ်သလား</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>ပုံမှန်အားဖြင့် non-breaking</th>
+<th>Breaking change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Endpoint အသစ်ထည့်ခြင်း</td>
+<td>ရှိပြီးသား endpoint ကို remove / rename လုပ်ခြင်း</td>
+</tr>
+<tr>
+<td>Optional request field အသစ်ထည့်ခြင်း</td>
+<td>Required request field အသစ်ထည့်ခြင်း</td>
+</tr>
+<tr>
+<td>Response field အသစ်ထည့်ခြင်း</td>
+<td>Response field ကို remove / rename လုပ်ခြင်း</td>
+</tr>
+<tr>
+<td>Optional query param အသစ်ထည့်ခြင်း</td>
+<td>Field type ပြောင်းခြင်း၊ ဥပမာ <code>"5"</code> မှ <code>5</code></td>
+</tr>
+<tr>
+<td>Validation ကို ပိုလျော့ပေးခြင်း</td>
+<td>Validation ကို ပိုတင်းကျပ်ခြင်း</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Field သို့မဟုတ် status code ရဲ့ meaning ကို ပြောင်းခြင်း</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Old clients က unknown values မကိုင်တွယ်နိုင်ဘဲ enum value အသစ်ထည့်ခြင်း</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="the-enum-trap-mobile-ဘက်က-ပြန်ကြည့်ခြင်း">The enum trap — mobile ဘက်က ပြန်ကြည့်ခြင်း</h3>
+<p>Server က <code>"status":"refunded"</code> ထည့်လိုက်ပါတယ်။ iOS app အဟောင်းရဲ့ Swift <code>enum</code> မှာ unknown case မရှိရင် decoder fail ဖြစ်ပြီး orders screen တစ်ခုလုံး empty ဖြစ်သွားနိုင်ပါတယ်။ နှစ်ဘက်လုံးက ကာကွယ်ရပါမယ်။ Client မှာ unknown fallback ထည့်ပြီး server team က enum values အသစ်ကို compatibility risk အဖြစ် သဘောထားရပါတယ်။ Mobile developer အနေနဲ့ ဒီအချက်ကို team နှစ်ဘက်လုံးမှာ အလေးထားစေနိုင်ပါတယ်။</p>
+<h3 id="ဖြည့်စွက်ရှင်းလင်းချက်-additive-change-လည်း-assumptions-ရှိပါတယ်">ဖြည့်စွက်ရှင်းလင်းချက် — additive change လည်း assumptions ရှိပါတယ်</h3>
+<p>Response field အသစ်ထည့်တာ non-breaking ဖြစ်ဖို့ old client က unknown fields ကို လက်ခံနိုင်ရပါတယ်။ Validation လျော့ပေးတာက input လက်ခံနိုင်မှုကို တိုးစေပေမဲ့ output meanings သို့မဟုတ် behavior ပြောင်းသွားရင် compatibility ကို ပြန်စစ်ရပါတယ်။</p>
+<h3 id="version-ဘယ်လိုသတ်မှတ်မလဲ">Version ဘယ်လိုသတ်မှတ်မလဲ</h3>
+<p>Major version ကို URL ထဲ <code>/v1/notes</code> လိုထည့်တာက ရိုးရှင်းပြီး logs ထဲမှာမြင်ရလွယ်သလို route ခွဲရလည်းလွယ်ပါတယ်။ Header-based versioning လည်းရှိပါတယ်။ ဒီသင်ခန်းစာမှာ URL versioning ကို လက်တွေ့အသုံးချရလွယ်တဲ့ default အဖြစ် ယူထားပါတယ်။</p>
+<ul>
+<li>Safe changes တွေပဲလုပ်ပြီး <strong>v1</strong> ကို တတ်နိုင်သလောက် ဆက်ထိန်းပါ။</li>
+<li>Redesign ကြီးမှ <strong>v2</strong> ထုတ်ပါ။ ထုတ်ပြီးရင် v1 နဲ့ v2 နှစ်ခုလုံးကို လပေါင်းများစွာ ထိန်းရနိုင်တဲ့ maintenance cost ရှိပါတယ်။</li>
+<li>တစ်ခုခုဖယ်ချင်ရင် docs မှာ deprecated လို့ကြေညာပါ။ သင့်တော်တဲ့ <code>Deprecation</code> သို့မဟုတ် <code>Sunset</code> header ထည့်ပြီး traffic နည်းသွားပြီလား logs နဲ့စောင့်ကြည့်ပါ။ Clients ရွှေ့ပြောင်းနိုင်တဲ့ အစီအစဉ်နဲ့အတူမှ ဖယ်ပါ။</li>
+</ul>
+<p><strong>Deprecation / Sunset</strong></p>
+<p><strong>Deprecation</strong> က “ဒီ API ကို အနာဂတ်အတွက် ဆက်မမှီခိုတော့ဘဲ version အသစ်ဆီ ရွှေ့ဖို့ စီစဉ်ပါ” လို့အသိပေးတာပါ။ <strong>Sunset</strong> က resource သို့မဟုတ် API ကို ဘယ်အချိန်နောက်ပိုင်း မရတော့မလဲဆိုတာ အသိပေးဖို့ သုံးတဲ့ header ပါ။ Deprecated ဆိုတာ ချက်ချင်းပျက်သွားပြီလို့ မဆိုလိုပါ။</p>
+<h3 id="minimum-app-version-ကို-ကြိုစီစဉ်ထားခြင်း">Minimum app version ကို ကြိုစီစဉ်ထားခြင်း</h3>
+<p>App အဟောင်းကို “update လုပ်ပေးပါ” လို့ အသိပေးနိုင်တဲ့ mechanism ကို ပထမ release ကတည်းက စီစဉ်ထားပါ။ ဥပမာ request တိုင်းမှာ <code>X-App-Version: 3.4.1</code> ပို့ပြီး server က အရမ်းဟောင်းတဲ့ version ကို stable error code <code>app_update_required</code> နဲ့ ပြန်ပေးနိုင်ပါတယ်။ မူရင်းစာမှာ <code>426</code> သို့မဟုတ် <code>400</code> ကို ဥပမာပေးထားပေမဲ့ <code>426</code> ရဲ့ meaning အတွက် အောက်က correction ကိုကြည့်ပါ။</p>
+<p>အခြားပုံစံက <code>GET /v1/config</code> response မှာ <code>min_version</code> ထည့်ပေးတာပါ။ Launch မလုပ်ခင် app ထဲမှာ update flow မထည့်ထားရင် ထွက်ပြီးသား binary ကို နောက်မှ အလိုအလျောက် update UI လုပ်ခိုင်းဖို့ မဖြစ်နိုင်ပါ။ Server က request တားနိုင်ပေမဲ့ user ကို ကောင်းကောင်း update လမ်းညွှန်နိုင်ဖို့ client က ကြိုတင် support လုပ်ထားရပါတယ်။</p>
+<h3 id="မူရင်း-status-code-ဥပမာအတွက်-correction">မူရင်း status-code ဥပမာအတွက် correction</h3>
+<p><strong>426 Upgrade Required</strong> ရဲ့ HTTP meaning က protocol upgrade ဖြစ်ပါတယ်။ App Store / Play Store မှာ app version update လုပ်ခိုင်းဖို့ သီးသန့် status မဟုတ်ပါ။ Minimum-app-version policy အတွက် documented error contract၊ stable <code>app_update_required</code> code နဲ့ client update flow ကို သတ်မှတ်ပါ။ မူရင်း <code>400</code> ဥပမာလို ရွေးထားတဲ့ status ကို app နဲ့ server နှစ်ဘက်လုံး သဘောတူထားဖို့ လိုပါတယ်။</p>
+<p>ကိုးကားချက်: [1]</p>
+<h3 id="production-api-မှာ-လိုအပ်တဲ့-အခြားအချက်များ">Production API မှာ လိုအပ်တဲ့ အခြားအချက်များ</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အချက်</th>
+<th>ဘာကြောင့် လိုသလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rate limits — <code>429</code> + <code>Retry-After</code></td>
+<td>Buggy app loop တစ်ခု သို့မဟုတ် attacker တစ်ယောက်က requests အများကြီးပို့ပြီး API ကို ထိခိုက်စေတာကို ကန့်သတ်ပေးပါတယ်။</td>
+</tr>
+<tr>
+<td>HTTPS only</td>
+<td>Traffic ကို ကာကွယ်ဖို့ပါ။ “Internal API” ဆိုတာနဲ့ unencrypted traffic ကို အလိုအလျောက် safe လို့ မယူဆပါနဲ့။</td>
+</tr>
+<tr>
+<td>Response တိုင်းမှာ request ID</td>
+<td>User ရဲ့ bug report နဲ့ server logs ကို ချိတ်ဆက်ပေးပါတယ်။</td>
+</tr>
+<tr>
+<td>Server timeouts</td>
+<td>ဥပမာ <code>http.Server{ReadHeaderTimeout: 5 * time.Second, ...}</code>။ Go HTTP server ရဲ့ timeout fields တွေကို default zero အတိုင်းထားရင် သက်ဆိုင်ရာ timeout မရှိနိုင်ပါ။</td>
+</tr>
+<tr>
+<td>Spec ကနေ docs ထုတ်ခြင်း</td>
+<td>OpenAPI file ကနေ docs page နဲ့ client code ထုတ်ပါ။ Wiki အဟောင်းထက် spec ကို source of truth အဖြစ် ထိန်းပါ။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rate limiting / Retry-After</strong></p>
+<p><strong>Rate limiting</strong> က user၊ API key၊ IP စတဲ့ scope တစ်ခုအလိုက် အချိန်ကာလတစ်ခုအတွင်း requests ဘယ်နှကြိမ် လက်ခံမလဲ သတ်မှတ်တာပါ။ Limit ကျော်ရင် <code>429</code> ပြန်ပေးနိုင်ပါတယ်။ <strong>Retry-After</strong> က client ကို ဘယ်လောက်ကြာမှ ပြန်ကြိုးစားသင့်သလဲ အသိပေးပါတယ်။ Mobile app က ချက်ချင်းအဆက်မပြတ် retry မလုပ်ဘဲ ဒီညွှန်ကြားချက်ကို လေးစားရပါတယ်။</p>
+<h3 id="review-rules-စစ်ဆေးရန်အချက်များ-7">Review rules — စစ်ဆေးရန်အချက်များ</h3>
+<ul>
+<li>API ကိုထိတဲ့ PR တိုင်းမှာ “လွန်ခဲ့တဲ့တစ်နှစ်က app က ဆက်အလုပ်လုပ်မလား” လို့မေးပါ။</li>
+<li>ရှိပြီးသား response field ကို rename / remove လုပ်ထားရင် version အသစ်နဲ့ migration plan မရှိသေးသရွေ့ PR ကိုတားပါ။</li>
+<li>ပထမ release မတိုင်မီ update လုပ်ခိုင်းနိုင်တဲ့ client flow ရှိထားပါစေ။</li>
+</ul>
+<h2 id="api-review-checklist">API review checklist</h2>
+<p>ဒီ checklist ကို ထုတ်ထားပြီး ကိုယ်ရေးတဲ့ PR ဖြစ်ဖြစ် AI ရေးတဲ့ PR ဖြစ်ဖြစ် API review တိုင်းမှာ သုံးပါ။</p>
+<h3 id="design">Design</h3>
+<ul>
+<li>Code မရေးခင် endpoint ကို spec (OpenAPI) ထဲ ရေးထားပြီးပြီလား။</li>
+<li>URL က plural noun၊ lowercase ဖြစ်သလား။ Nesting ကို လိုအပ်သလောက်ပဲထားပြီး ဒီသင်ခန်းစာရဲ့ guideline အရ one level ထက် မများအောင် စဉ်းစားထားသလား။</li>
+<li>Method မှန်သလား — GET က read၊ POST က create/action၊ PATCH က edit၊ DELETE က delete ဖြစ်သလား။</li>
+<li>Screen တစ်ခုအတွက် network round trips နည်းသလား။ Home screen တစ်ခုကို calls 9 ခု ခေါ်ခိုင်းနေတာမျိုး မရှိဘူးလား။</li>
+</ul>
+<h3 id="responses">Responses</h3>
+<ul>
+<li>Status code က အခြေအနေအမှန်ကို ပြသလား။ <code>200 + success:false</code> နဲ့ error ဖုံးထားတာ မရှိဘူးလား။</li>
+<li>401 ကို authentication ပြဿနာ၊ 403 ကို permission ပြဿနာအတွက် သုံးထားသလား။ တခြား user ရဲ့ data ရှိ/မရှိ ဖုံးကွယ်ဖို့ သင့်တော်ရာမှာ 404 သုံးထားသလား။</li>
+<li>Response အတွက် သီးခြား struct ရှိသလား။ DB model ကို တိုက်ရိုက် encode မလုပ်ထားဘူးလား။</li>
+<li>Times က RFC 3339 UTC၊ money က integer + currency၊ IDs က strings ဖြစ်သလား။</li>
+<li>Empty lists က <code>[]</code> ဖြစ်သလား၊ <code>null</code> မဖြစ်ဘူးလား။ List response ကို object ထဲ wrap လုပ်ထားသလား။</li>
+</ul>
+<h3 id="input">Input</h3>
+<ul>
+<li>Request အတွက် သီးခြား struct သုံးပြီး allowed fields တွေပဲ လက်ခံသလား။ Mass assignment မဖြစ်ဘူးလား။</li>
+<li><code>http.MaxBytesReader</code> နဲ့ body size ကန့်သတ်ထားသလား။</li>
+<li>Input အားလုံးကို server ဘက်မှာ validate လုပ်သလား။</li>
+<li>PATCH မှာ pointer fields သို့မဟုတ် field presence ခွဲနိုင်တဲ့နည်း သုံးထားသလား။</li>
+</ul>
+<h3 id="errors">Errors</h3>
+<ul>
+<li>နေရာတိုင်းမှာ error shape တူပြီး stable <code>code</code> နဲ့ <code>request_id</code> ပါသလား။</li>
+<li>Response ထဲမှာ <code>err.Error()</code>၊ SQL၊ stack trace တွေ မပေါက်ကြားဘူးလား။</li>
+<li>User input mistakes ကို 4xx နဲ့ပြပြီး 5xx လို့ မမှားသတ်မှတ်ထားဘူးလား။</li>
+</ul>
+<h3 id="lists">Lists</h3>
+<ul>
+<li>Pagination မှာ default limit နဲ့ max limit ရှိသလား။</li>
+<li>Cursor ordering က value + ID ပါသလား။</li>
+<li>Sort/filter fields တွေ allow-list ကလာပြီး queries ကို သင့်တော်တဲ့ index က support လုပ်သလား။</li>
+</ul>
+<h3 id="writes-and-change">Writes and change</h3>
+<ul>
+<li>Money၊ orders၊ messages လို duplicate မဖြစ်သင့်တဲ့ action တွေမှာ idempotency key နဲ့ atomic duplicate protection ပါသလား။</li>
+<li>Shared edits မှာ version / ETag check ပါသလား။ Conflict ကို 409 သို့မဟုတ် <code>If-Match</code> failure အတွက် 412 နဲ့ ကိုင်တွယ်သလား။</li>
+<li>Slow work အတွက် <code>202 + job</code> pattern သင့်တော်သလား။</li>
+<li>Change က app အဟောင်းတွေအတွက် safe ဖြစ်သလား၊ မဖြစ်ရင် version အသစ်နဲ့ ထုတ်ထားသလား။</li>
+<li>Rate limits နဲ့ server timeouts သတ်မှတ်ထားသလား။</li>
+</ul>
+<h2 id="quiz-api-owner-တစ်ယောက်လို-စဉ်းစားကြည့်ပါ">Quiz: API owner တစ်ယောက်လို စဉ်းစားကြည့်ပါ</h2>
+<p>မေးခွန်း 30 — 30 မိနစ် — မေးခွန်းတစ်ခုလျှင် အကောင်းဆုံးအဖြေတစ်ခုကို ရွေးပါ</p>
+<p>သင်ခန်းစာကို ပြန်မကြည့်သေးဘဲ real code review မှာ senior တစ်ယောက် ရွေးမယ့်အဖြေကို စဉ်းစားပါ။ မှားတဲ့ရွေးချယ်စရာတချို့က “အလုပ်ဖြစ်” ပေမဲ့ နောက်မှ ပြဿနာတက်စေပါတယ်။ အဖြေတွေကို အောက်က sheet မှာ မှတ်ပြီး နောက်ဆုံးပိုင်းက answer key နဲ့ စစ်ပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 ____</td>
+<td>2 ____</td>
+<td>3 ____</td>
+<td>4 ____</td>
+<td>5 ____</td>
+<td>6 ____</td>
+</tr>
+<tr>
+<td>7 ____</td>
+<td>8 ____</td>
+<td>9 ____</td>
+<td>10 ____</td>
+<td>11 ____</td>
+<td>12 ____</td>
+</tr>
+<tr>
+<td>13 ____</td>
+<td>14 ____</td>
+<td>15 ____</td>
+<td>16 ____</td>
+<td>17 ____</td>
+<td>18 ____</td>
+</tr>
+<tr>
+<td>19 ____</td>
+<td>20 ____</td>
+<td>21 ____</td>
+<td>22 ____</td>
+<td>23 ____</td>
+<td>24 ____</td>
+</tr>
+<tr>
+<td>25 ____</td>
+<td>26 ____</td>
+<td>27 ____</td>
+<td>28 ____</td>
+<td>29 ____</td>
+<td>30 ____</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="section-a-urls-နဲ့-methods">Section A. URLs နဲ့ Methods</h3>
+<p>Q1–Q5</p>
+<h3 id="1-user-42-ရဲ့-orders-list-ကိုယူမယ်-ဆိုရင်-ဘယ်-endpoint-design-က-အကောင်းဆုံးလဲ">1. “User 42 ရဲ့ orders list ကိုယူမယ်” ဆိုရင် ဘယ် endpoint design က အကောင်းဆုံးလဲ။</h3>
+<ul>
+<li>A. <code>GET /getOrders?userId=42</code></li>
+<li>B. <code>POST /orders/list</code> နဲ့ <code>{"user_id":42}</code></li>
+<li>C. <code>GET /v1/users/42/orders</code></li>
+<li>D. <code>GET /v1/Order/User/42/All</code></li>
+</ul>
+<h3 id="2-ဘယ်-method-အုပ်စုက-idempotent-ဖြစ်သလဲ-ဆိုလိုတာက-တူညီတဲ့-request-ကို-retry-လုပ်လည်း-ရည်ရွယ်ထားတဲ့-နောက်ဆုံး-state-က-မပြောင်းတာပါ">2. ဘယ် method အုပ်စုက idempotent ဖြစ်သလဲ။ ဆိုလိုတာက တူညီတဲ့ request ကို retry လုပ်လည်း ရည်ရွယ်ထားတဲ့ နောက်ဆုံး state က မပြောင်းတာပါ။</h3>
+<ul>
+<li>A. GET, POST, PUT</li>
+<li>B. POST, PATCH</li>
+<li>C. HTTP methods အားလုံး</li>
+<li>D. GET, PUT, DELETE</li>
+</ul>
+<h3 id="3-ai-က-get-v1notesiddelete-လို့ရေးထားတယ်-အဓိကပြဿနာက-ဘာလဲ">3. AI က <code>GET /v1/notes/{id}/delete</code> လို့ရေးထားတယ်။ အဓိကပြဿနာက ဘာလဲ။</h3>
+<ul>
+<li>A. GET က data မပြောင်းသင့်ပါ။ Link preview၊ prefetch၊ retry တို့က note ကို မရည်ရွယ်ဘဲ ဖျက်မိစေနိုင်ပါတယ်။</li>
+<li>B. URL ရှည်လွန်းတယ်။</li>
+<li>C. GET requests မှာ path parameters ထည့်လို့မရဘူး။</li>
+<li>D. ပြဿနာမရှိဘူး။ Postman မှာ အလုပ်ဖြစ်တယ်။</li>
+</ul>
+<h3 id="4-cancel-order-feature-လုပ်ဖို့-ဘယ်-design-က-အရှင်းလင်းဆုံးလဲ">4. “Cancel order” feature လုပ်ဖို့ ဘယ် design က အရှင်းလင်းဆုံးလဲ။</h3>
+<ul>
+<li>A. <code>POST /v1/orders/{id}/cancel</code></li>
+<li>B. <code>GET /v1/cancelOrder?id=5</code></li>
+<li>C. <code>DELETE /v1/orders/{id}</code> ခေါ်ပြီး order ကို cancelled state နဲ့ ဆက်သိမ်းထားခြင်း</li>
+<li>D. <code>PUT /v1/orders</code> နဲ့ orders list အကုန်ပို့ခြင်း</li>
+</ul>
+<h3 id="5-go-122-routing-မှာ-အောက်က-route-တစ်ခုပဲ-register-လုပ်ထားပါတယ်-client-က-delete-v1notes5-ပို့လာရင်-ဘာဖြစ်မလဲ">5. Go 1.22+ routing မှာ အောက်က route တစ်ခုပဲ register လုပ်ထားပါတယ်။ Client က <code>DELETE /v1/notes/5</code> ပို့လာရင် ဘာဖြစ်မလဲ။</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">mux.HandleFunc(<span class="hljs-string">"GET /v1/notes/{id}"</span>, h.getNote)
+</code></pre></div>
+<ul>
+<li>A. <code>getNote</code> က ဆက် run သွားမယ်။</li>
+<li>B. Server က panic ဖြစ်မယ်။</li>
+<li>C. Go က <code>405 Method Not Allowed</code> ကို အလိုအလျောက် ပြန်ပေးမယ်။</li>
+<li>D. Go က body အလွတ်နဲ့ <code>200</code> ပြန်ပေးမယ်။</li>
+</ul>
+<h3 id="section-b-status-codes">Section B. Status codes</h3>
+<p>မေးခွန်း 6 မှ 11 အထိ</p>
+<h3 id="6-post-v1users-က-user-အသစ်တစ်ယောက်ကို-ဖန်တီးပြီးသွားပြီ-ဘယ်-response-က-အသင့်တော်ဆုံးလဲ">6. <code>POST /v1/users</code> က user အသစ်တစ်ယောက်ကို ဖန်တီးပြီးသွားပြီ။ ဘယ် response က အသင့်တော်ဆုံးလဲ။</h3>
+<ul>
+<li>A. <code>200</code> နဲ့ body ထဲမှာ <code>"ok"</code> ပြန်ပေးမယ်။</li>
+<li>B. <code>201</code> နဲ့ user အသစ်ရဲ့ data၊ <code>Location</code> header တို့ကို ပြန်ပေးမယ်။</li>
+<li>C. Body မပါဘဲ <code>204</code> ပြန်ပေးမယ်။</li>
+<li>D. <code>202 Accepted</code> ပြန်ပေးမယ်။</li>
+</ul>
+<h3 id="7-user-ရဲ့-access-token-က-expire-ဖြစ်နေပြီ-ဘယ်-status-ကို-သုံးသင့်လဲ">7. User ရဲ့ access token က expire ဖြစ်နေပြီ။ ဘယ် status ကို သုံးသင့်လဲ။</h3>
+<ul>
+<li>A. <code>400</code></li>
+<li>B. <code>403</code></li>
+<li>C. <code>500</code></li>
+<li>D. <code>401</code></li>
+</ul>
+<h3 id="8-login-ဝင်ထားတဲ့-ပုံမှန်-user-တစ်ယောက်က-admin-only-endpoint-ကို-ခေါ်လိုက်တယ်-ဘယ်-status-ပြန်ပေးသင့်ပြီး-app-က-ဘာလုပ်သင့်လဲ">8. Login ဝင်ထားတဲ့ ပုံမှန် user တစ်ယောက်က admin-only endpoint ကို ခေါ်လိုက်တယ်။ ဘယ် status ပြန်ပေးသင့်ပြီး app က ဘာလုပ်သင့်လဲ။</h3>
+<ul>
+<li>A. <code>403</code> ပြန်ပေးမယ်။ App က “ခွင့်ပြုချက်မရှိပါ” လို့ ပြပြီး user ကို login ဝင်ထားဆဲအတိုင်း ထားမယ်။</li>
+<li>B. <code>401</code> ပြန်ပေးမယ်။ App က user ကို logout လုပ်မယ်။</li>
+<li>C. <code>500</code> ပြန်ပေးမယ်။ App က “server error” လို့ ပြမယ်။</li>
+<li>D. <code>200</code> နဲ့ <code>{"allowed":false}</code> ပြန်ပေးမယ်။</li>
+</ul>
+<h3 id="9-user-a-က-user-b-ပိုင်တဲ့-v1invoices123-ကို-request-ပို့လာတယ်-senior-developer-အများစုက-ဘာပြန်ပေးမလဲ">9. User A က User B ပိုင်တဲ့ <code>/v1/invoices/123</code> ကို request ပို့လာတယ်။ Senior developer အများစုက ဘာပြန်ပေးမလဲ။</h3>
+<ul>
+<li>A. <code>200</code> နဲ့ invoice ကို ပြန်ပေးပြီး client ဘက်မှာ ဖျောက်ထားမယ်။</li>
+<li>B. <code>403</code> ပြန်ပေးမယ်။ ဒါဆို A က ဒီ invoice ဟာ private ဖြစ်ကြောင်း သိမယ်။</li>
+<li>C. <code>404</code> ပြန်ပေးမယ်။ ဒါဆို A က invoice 123 ရှိနေတာကိုပါ မသိနိုင်တော့ဘူး။</li>
+<li>D. <code>409 Conflict</code> ပြန်ပေးမယ်။</li>
+</ul>
+<h3 id="10-client-က-title-ဆိုတဲ့-မပြည့်စုံတဲ့-json-ကို-ပို့လာတယ်-ai-ရေးပေးထားတဲ့-handler-က-500-ပြန်ပေးတယ်-ဒါက-ဘာကြောင့်-ပြဿနာဖြစ်တာလဲ">10. Client က <code>{"title":</code> ဆိုတဲ့ မပြည့်စုံတဲ့ JSON ကို ပို့လာတယ်။ AI ရေးပေးထားတဲ့ handler က <code>500</code> ပြန်ပေးတယ်။ ဒါက ဘာကြောင့် ပြဿနာဖြစ်တာလဲ။</h3>
+<ul>
+<li>A. ပြဿနာမရှိပါဘူး။ Error ဘာပဲဖြစ်ဖြစ် <code>500</code> သုံးလို့ရတယ်။</li>
+<li>B. ဒါက client input မှားတာဖြစ်လို့ <code>400</code> ဖြစ်သင့်တယ်။ မလိုအပ်ဘဲ <code>500</code> ပြန်ပေးနေရင် alert တွေ တက်လာပြီး တကယ့် server bug တွေကို ရှာရခက်စေတယ်။</li>
+<li>C. <code>404</code> ပြန်ပေးသင့်တယ်။</li>
+<li>D. App မ crash အောင် <code>200</code> ပြန်ပေးသင့်တယ်။</li>
+</ul>
+<h3 id="11-client-တစ်ခုက-သတ်မှတ်ထားတဲ့-limit-ကို-ကျော်ပြီး-တစ်စက္ကန့်မှာ-request-50-ပို့နေတယ်-ဘယ်-response-က-အသင့်တော်ဆုံးလဲ">11. Client တစ်ခုက သတ်မှတ်ထားတဲ့ limit ကို ကျော်ပြီး တစ်စက္ကန့်မှာ request 50 ပို့နေတယ်။ ဘယ် response က အသင့်တော်ဆုံးလဲ။</h3>
+<ul>
+<li>A. <code>403 Forbidden</code></li>
+<li>B. Header မပါဘဲ <code>503</code></li>
+<li>C. <code>Retry-After</code> header ပါတဲ့ <code>429 Too Many Requests</code></li>
+<li>D. Response မပေးဘဲ connection ကို ပိတ်ချမယ်။</li>
+</ul>
+<h3 id="section-c-request-နဲ့-response-shape">Section C. Request နဲ့ Response shape</h3>
+<p>မေးခွန်း 12 မှ 18 အထိ</p>
+<h3 id="12-product-price-ကို-json-မှာ-ဘယ်လိုပို့သင့်လဲ">12. Product price ကို JSON မှာ ဘယ်လိုပို့သင့်လဲ။</h3>
+<ul>
+<li>A. <code>"price": 19.99</code></li>
+<li>B. <code>"price": "$19.99"</code></li>
+<li>C. <code>"price": {"amount": 1999, "currency": "USD"}</code></li>
+<li>D. <code>"price": 20</code> — ပိုလွယ်အောင် round လုပ်ထားမယ်။</li>
+</ul>
+<h3 id="13-ဘယ်-time-value-က-ဒီသင်ခန်းစာရဲ့-senior-review-rule-နဲ့-ကိုက်ညီလဲ">13. ဘယ် time value က ဒီသင်ခန်းစာရဲ့ senior review rule နဲ့ ကိုက်ညီလဲ။</h3>
+<ul>
+<li>A. <code>"09/11/2026 10:18"</code></li>
+<li>B. Server ရဲ့ local time zone နဲ့ <code>"2026-11-09 10:18:48"</code></li>
+<li>C. <code>"Nov 9, 2026"</code></li>
+<li>D. <code>"2026-11-09T10:18:48Z"</code></li>
+</ul>
+<h3 id="14-database-မှာ-big-integer-သုံးထားရင်တောင်-id-တွေကို-api-မှာ-string-အနေနဲ့-ပို့လေ့ရှိတာ-ဘာကြောင့်လဲ">14. Database မှာ big integer သုံးထားရင်တောင် ID တွေကို API မှာ string အနေနဲ့ ပို့လေ့ရှိတာ ဘာကြောင့်လဲ။</h3>
+<ul>
+<li>A. JavaScript က <code>2^53</code> အထက်က integer တွေကို တိတိကျကျ မထိန်းသိမ်းနိုင်လို့ ID ကြီးတွေ တန်ဖိုးပြောင်းသွားနိုင်တယ်။ String သုံးထားရင် နောက်ပိုင်း ID type ပြောင်းရတာလည်း လွယ်တယ်။</li>
+<li>B. String တွေက ပို့ရတာ ပိုမြန်တယ်။</li>
+<li>C. JSON က number ကို support မလုပ်ဘူး။</li>
+<li>D. Go က <code>int64</code> ကို encode မလုပ်နိုင်ဘူး။</li>
+</ul>
+<h3 id="15-ဒီ-handler-မှာ-အဓိကအန္တရာယ်က-ဘာလဲ">15. ဒီ handler မှာ အဓိကအန္တရာယ်က ဘာလဲ။</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> User <span class="hljs-keyword">struct</span> {
+    ID           <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>
+    Email        <span class="hljs-type">string</span> <span class="hljs-string">`json:"email"`</span>
+    PasswordHash <span class="hljs-type">string</span> <span class="hljs-string">`json:"password_hash"`</span>
+    Role         <span class="hljs-type">string</span> <span class="hljs-string">`json:"role"`</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> getMe(w http.ResponseWriter, r *http.Request) {
+    u, _ := h.store.GetUser(r.Context(), userIDFrom(r))
+    json.NewEncoder(w).Encode(u)
+}
+</code></pre></div>
+<ul>
+<li>A. JSON tags တွေမှာ <code>snake_case</code> သုံးထားတယ်။</li>
+<li>B. <code>password_hash</code> ကို client ဆီ ထုတ်ပေးမိတယ်။ Error ကိုလည်း လျစ်လျူရှုထားတယ်။ သီးခြား response struct သုံးသင့်တယ်။</li>
+<li>C. <code>json.NewEncoder</code> က နှေးတယ်။</li>
+<li>D. Method ကို <code>POST</code> ပြောင်းသင့်တယ်။</li>
+</ul>
+<h3 id="16-အပေါ်က-user-struct-ကိုပဲ-သုံးထားတယ်-ဒီ-edit-profile-handler-ကို-attacker-က-ဘယ်လို-အလွဲသုံးစားလုပ်နိုင်လဲ">16. အပေါ်က <code>User</code> struct ကိုပဲ သုံးထားတယ်။ ဒီ “edit profile” handler ကို attacker က ဘယ်လို အလွဲသုံးစားလုပ်နိုင်လဲ။</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> u User
+json.NewDecoder(r.Body).Decode(&#x26;u)
+u.ID = userIDFrom(r)
+h.store.SaveUser(r.Context(), u)
+</code></pre></div>
+<ul>
+<li>A. ဘာမှလုပ်လို့မရဘူး။ ID ကို server က သတ်မှတ်ထားပြီးသား။</li>
+<li>B. Server ကို <code>405</code> ပြန်ပေးအောင် လုပ်နိုင်တယ်။</li>
+<li>C. တခြား user တွေရဲ့ email တွေကို ဖတ်နိုင်တယ်။</li>
+<li>D. <code>{"role":"admin"}</code> ပို့ပြီး admin ဖြစ်အောင် လုပ်နိုင်တယ်။ ဒါကို mass assignment လို့ ခေါ်တယ်။</li>
+</ul>
+<h3 id="17-note-မရှိတဲ့-user-အတွက်-items-null-ပြန်လာပြီး-android-app-က-crash-ဖြစ်သွားတယ်-go-ဘက်က-အကြောင်းရင်းနဲ့-ဖြေရှင်းနည်းက-ဘာလဲ">17. Note မရှိတဲ့ user အတွက် <code>{"items": null}</code> ပြန်လာပြီး Android app က crash ဖြစ်သွားတယ်။ Go ဘက်က အကြောင်းရင်းနဲ့ ဖြေရှင်းနည်းက ဘာလဲ။</h3>
+<ul>
+<li>A. Nil slice ကို encode လုပ်ရင် <code>null</code> ဖြစ်တယ်။ <code>make([]Note, 0)</code> ကို သုံးမယ်။</li>
+<li>B. DB ပျက်နေတယ်။ Restart လုပ်မယ်။</li>
+<li>C. Field မှာ <code>omitempty</code> ထည့်မယ်။</li>
+<li>D. List အလွတ်ဖြစ်ရင် <code>404</code> ပြန်ပေးမယ်။</li>
+</ul>
+<h3 id="18-request-body-ကို-decode-မလုပ်ခင်-httpmaxbytesreader-ထည့်သုံးရတာ-ဘာကြောင့်လဲ">18. Request body ကို decode မလုပ်ခင် <code>http.MaxBytesReader</code> ထည့်သုံးရတာ ဘာကြောင့်လဲ။</h3>
+<ul>
+<li>A. JSON parsing ကို ပိုမြန်စေတယ်။</li>
+<li>B. HTTPS အတွက် မဖြစ်မနေလိုတယ်။</li>
+<li>C. JSON fields တွေကို validate လုပ်ပေးတယ်။</li>
+<li>D. Server memory အများကြီး သုံးမိစေနိုင်တဲ့ body အကြီးကြီးကို client က ပို့လာတာမျိုးကို တားဆီးပေးတယ်။</li>
+</ul>
+<h3 id="section-d-errors">Section D. Errors</h3>
+<p>မေးခွန်း 19 မှ 21 အထိ</p>
+<h3 id="19-handler-ထဲက-ဒီတစ်ကြောင်းမှာ-ဘာပြဿနာရှိလဲ">19. Handler ထဲက ဒီတစ်ကြောင်းမှာ ဘာပြဿနာရှိလဲ။</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">http.Error(w, err.Error(), http.StatusInternalServerError)
+</code></pre></div>
+<ul>
+<li>A. ပြဿနာမရှိဘူး။ ဒါက ပုံမှန်သုံးနေကျနည်းပဲ။</li>
+<li>B. SQL၊ table names၊ file paths လို internal details တွေ client ဆီ ပေါက်ကြားသွားနိုင်တယ်။</li>
+<li>C. <code>500</code> ဆိုတာ တကယ့် status code မဟုတ်ဘူး။</li>
+<li>D. Go မှာ <code>http.Error</code> မရှိဘူး။</li>
+</ul>
+<h3 id="20-mobile-app-အတွက်-ဘယ်-error-response-က-အသင့်တော်ဆုံးလဲ">20. Mobile app အတွက် ဘယ် error response က အသင့်တော်ဆုံးလဲ။</h3>
+<ul>
+<li>A. Plain text နဲ့ <code>Error!</code></li>
+<li>B. Status <code>200</code> နဲ့ <code>{"success": false}</code></li>
+<li>C. <code>{"code":"validation_failed","title":"...","request_id":"req_8f2a","errors":[{"field":"email","code":"invalid"}]}</code></li>
+<li>D. Endpoint တစ်ခုချင်းစီမှာ အဆင်ပြေသလို JSON shape မတူတာတွေ သုံးမယ်။</li>
+</ul>
+<h3 id="21-app-က-error-message-ကို-မကြည့်ဘဲ-error-code-အပေါ်မှာ-switch-လုပ်သင့်တာ-ဘာကြောင့်လဲ">21. App က error message ကို မကြည့်ဘဲ error <code>code</code> အပေါ်မှာ <code>switch</code> လုပ်သင့်တာ ဘာကြောင့်လဲ။</h3>
+<ul>
+<li>A. Message စာသားကို ပြန်ရေးတာ၊ ဘာသာပြန်တာ လုပ်နိုင်တယ်။ Code ကတော့ contract ရဲ့ တည်ငြိမ်တဲ့ အစိတ်အပိုင်းဖြစ်တယ်။</li>
+<li>B. Code တွေက ပိုတိုတယ်။</li>
+<li>C. Message တွေကို JSON မှာ မပို့ဘူး။</li>
+<li>D. ဘာကွာခြားချက်မှ မရှိဘူး။</li>
+</ul>
+<h3 id="section-e-lists">Section E. Lists</h3>
+<p>မေးခွန်း 22 မှ 25 အထိ</p>
+<h3 id="22-social-feed-တစ်ခုမှာ-စက္ကန့်တိုင်း-post-အသစ်တွေ-ဝင်နေတယ်-pagination-ကို-page3size20-ဆိုတဲ့-offset-နည်းနဲ့-လုပ်ထားရင်-user-က-ဘာတွေ-သတိထားမိမလဲ">22. Social feed တစ်ခုမှာ စက္ကန့်တိုင်း post အသစ်တွေ ဝင်နေတယ်။ Pagination ကို <code>?page=3&#x26;size=20</code> ဆိုတဲ့ offset နည်းနဲ့ လုပ်ထားရင် user က ဘာတွေ သတိထားမိမလဲ။</h3>
+<ul>
+<li>A. ဘာမှမဖြစ်ဘူး။ Feed တွေအတွက် offset က အကောင်းဆုံးပဲ။</li>
+<li>B. API က <code>409</code> ပြန်ပေးမယ်။</li>
+<li>C. App က ပုံတွေ ပြလို့မရတော့ဘူး။</li>
+<li>D. Scroll လုပ်နေတုန်း post တွေ ထပ်လာတာ၊ ပျောက်သွားတာတွေ ဖြစ်နိုင်ပြီး နောက်ပိုင်း page တွေ နှေးလာမယ်။ Cursor pagination က ဒီပြဿနာနှစ်ခုကို ဖြေရှင်းပေးတယ်။</li>
+</ul>
+<h3 id="23-cursor-query-က-order-by-createdat-desc-နဲ့-where-createdat-cursor-နှစ်ခုပဲ-သုံးထားတယ်-ဘာမှားနိုင်လဲ">23. Cursor query က <code>ORDER BY created_at DESC</code> နဲ့ <code>WHERE created_at &#x3C; $cursor</code> နှစ်ခုပဲ သုံးထားတယ်။ ဘာမှားနိုင်လဲ။</h3>
+<ul>
+<li>A. ဘာမှမမှားနိုင်ဘူး။</li>
+<li>B. Page အကူးမှာ <code>created_at</code> တူတဲ့ row နှစ်ခုရှိရင် တစ်ခုကို လုံးဝကျော်သွားနိုင်တယ်။ Tie-breaker အဖြစ် <code>id</code> ထည့်သုံးရမယ်။</li>
+<li>C. Query က row တွေကို random order နဲ့ ပြန်ပေးမယ်။</li>
+<li>D. Cursor တွေက UUID နဲ့ပဲ အလုပ်လုပ်တယ်။</li>
+</ul>
+<h3 id="24-client-က-get-v1noteslimit500000-ကို-ခေါ်လာတယ်-server-က-ဘာလုပ်သင့်လဲ">24. Client က <code>GET /v1/notes?limit=500000</code> ကို ခေါ်လာတယ်။ Server က ဘာလုပ်သင့်လဲ။</h3>
+<ul>
+<li>A. Client တောင်းထားတဲ့အတိုင်း item 500,000 လုံးကို ပြန်ပေးမယ်။</li>
+<li>B. <code>500 Internal Server Error</code> ပြန်ပေးမယ်။</li>
+<li>C. သတ်မှတ်ထားတဲ့ maximum — ဥပမာ 100 — အထိပဲ ခွင့်ပြုမယ်၊ ဒါမှမဟုတ် <code>400</code> နဲ့ reject လုပ်မယ်။</li>
+<li>D. ဒီ request အတွက် pagination ကို လျစ်လျူရှုမယ်။</li>
+</ul>
+<h3 id="25-sorting-အတွက်-ai-က-ဒီလိုရေးပေးထားတယ်-ဘာပြဿနာရှိလဲ">25. Sorting အတွက် AI က ဒီလိုရေးပေးထားတယ်။ ဘာပြဿနာရှိလဲ။</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">sort := r.URL.Query().Get(<span class="hljs-string">"sort"</span>)
+q := <span class="hljs-string">"SELECT * FROM notes ORDER BY "</span> + sort
+</code></pre></div>
+<ul>
+<li>A. SQL injection ဖြစ်နိုင်တယ်။ Input value ကို ခွင့်ပြုထားတဲ့ column တွေပါတဲ့ allow-list ကနေ map လုပ်ရမယ်။</li>
+<li>B. <code>SELECT *</code> က နည်းနည်းနှေးတာကလွဲရင် အဆင်ပြေတယ်။</li>
+<li>C. Sorting ကို SQL မှာမလုပ်ဘဲ Go မှာပဲ လုပ်ရမယ်။</li>
+<li>D. Sorting အတွက် query params သုံးလို့မရဘူး။</li>
+</ul>
+<h3 id="section-f-safe-writes-နဲ့-versioning">Section F. Safe writes နဲ့ Versioning</h3>
+<p>မေးခွန်း 26 မှ 30 အထိ</p>
+<h3 id="26-timeout-ဖြစ်သွားလို့-app-က-post-v1payments-ကို-retry-လုပ်တယ်-user-ကို-ငွေနှစ်ခါ-ဖြတ်မိသွားတယ်-ဘယ်လိုဖြေရှင်းတာ-အကောင်းဆုံးလဲ">26. Timeout ဖြစ်သွားလို့ app က <code>POST /v1/payments</code> ကို retry လုပ်တယ်။ User ကို ငွေနှစ်ခါ ဖြတ်မိသွားတယ်။ ဘယ်လိုဖြေရှင်းတာ အကောင်းဆုံးလဲ။</h3>
+<ul>
+<li>A. Mobile team ကို ဘယ်တော့မှ retry မလုပ်ဖို့ ပြောမယ်။</li>
+<li>B. Timeout ကို ပိုရှည်အောင်ထားမယ်။</li>
+<li>C. User action တစ်ကြိမ်အတွက် တစ်ခါပဲဖန်တီးထားတဲ့ <code>Idempotency-Key</code> ကို မဖြစ်မနေ ပို့ခိုင်းမယ်။ ထပ်လာတဲ့ request တွေအတွက် server က သိမ်းထားပြီးသား result ကို ပြန်ပေးမယ်။</li>
+<li>D. Method ကို <code>PUT</code> ပြောင်းမယ်။</li>
+</ul>
+<h3 id="27-patch-v1me-မှာ-bio-ကို-မပို့ထားဘူး-နဲ့-bio-ကို-empty-string-ပြောင်းချင်တယ်-ဆိုတာ-ဘယ်လိုခွဲမလဲ">27. <code>PATCH /v1/me</code> မှာ “bio ကို မပို့ထားဘူး” နဲ့ “bio ကို empty string ပြောင်းချင်တယ်” ဆိုတာ ဘယ်လိုခွဲမလဲ။</h3>
+<ul>
+<li>A. <code>Bio *string</code> သုံးမယ်။ <code>nil</code> ဆိုရင် မပို့ထားတာလို့ သတ်မှတ်မယ်။</li>
+<li>B. <code>Bio string</code> သုံးပြီး <code>if Bio == ""</code> နဲ့ စစ်မယ်။</li>
+<li>C. <code>omitempty</code> သုံးမယ်။</li>
+<li>D. ခွဲလို့မရဘူး။ <code>PUT</code> ပြောင်းသုံးမယ်။</li>
+</ul>
+<h3 id="28-admin-နှစ်ယောက်က-product-တစ်ခုတည်းကို-တစ်ပြိုင်နက်-edit-လုပ်ကြတယ်-နောက်ဆုံး-save-လုပ်တဲ့အခါ-ပထမတစ်ယောက်ရဲ့-ပြင်ဆင်ချက်တွေကို-မသိလိုက်ဘဲ-overwrite-လုပ်မိတယ်-ဘယ်လိုဖြေရှင်းတာ-အကောင်းဆုံးလဲ">28. Admin နှစ်ယောက်က product တစ်ခုတည်းကို တစ်ပြိုင်နက် edit လုပ်ကြတယ်။ နောက်ဆုံး save လုပ်တဲ့အခါ ပထမတစ်ယောက်ရဲ့ ပြင်ဆင်ချက်တွေကို မသိလိုက်ဘဲ overwrite လုပ်မိတယ်။ ဘယ်လိုဖြေရှင်းတာ အကောင်းဆုံးလဲ။</h3>
+<ul>
+<li>A. Admin တစ်ယောက်ပဲ ခွင့်ပြုမယ်။</li>
+<li>B. Update အောင်မြင်တဲ့အထိ retry လုပ်မယ်။</li>
+<li>C. Go handler ထဲမှာ mutex ထည့်မယ်။</li>
+<li>D. Update လုပ်ချိန်မှာ <code>version</code> ဒါမှမဟုတ် <code>ETag</code> စစ်မယ်။ Data ပြောင်းသွားပြီဆိုရင် <code>409</code>/<code>412</code> ပြန်ပေးပြီး app က reload လုပ်ဖို့ တောင်းဆိုမယ်။</li>
+</ul>
+<h3 id="29-ဘယ်ပြောင်းလဲမှုက-app-version-အဟောင်းတွေအတွက်-breaking-change-ဖြစ်မလဲ">29. ဘယ်ပြောင်းလဲမှုက app version အဟောင်းတွေအတွက် breaking change ဖြစ်မလဲ။</h3>
+<ul>
+<li>A. User response မှာ optional field အသစ် <code>avatar_url</code> ထည့်တာ။</li>
+<li>B. Endpoint အသစ် <code>GET /v1/tags</code> ထည့်တာ။</li>
+<li>C. User response ထဲက <code>name</code> ကို <code>full_name</code> လို့ rename လုပ်တာ။</li>
+<li>D. Optional query param <code>?include_archived=true</code> ထည့်တာ။</li>
+</ul>
+<h3 id="30-ကိုယ့်-app-အတွက်-api-အသစ်တည်ဆောက်ပေးဖို့-ai-ကို-ခိုင်းတော့မယ်-ဘယ်နည်းက-အကောင်းဆုံး-result-ရစေမလဲ">30. ကိုယ့် app အတွက် API အသစ်တည်ဆောက်ပေးဖို့ AI ကို ခိုင်းတော့မယ်။ ဘယ်နည်းက အကောင်းဆုံး result ရစေမလဲ။</h3>
+<ul>
+<li>A. Contract ကို အရင်ရေးမယ်။ OpenAPI မှာ endpoints၊ fields၊ errors တွေ သတ်မှတ်မယ်။ AI ကို ပေးပြီး contract မပြောင်းဖို့ ပြောမယ်။</li>
+<li>B. “Build me a backend for a notes app” လို့ပဲ ပြောပြီး AI လုပ်ပေးလာတာကို လက်ခံမယ်။</li>
+<li>C. Database table တစ်ခုချင်းစီကို endpoint တစ်ခုချင်းစီအဖြစ် ကူးပေးဖို့ ခိုင်းမယ်။</li>
+<li>D. Endpoint တစ်ခုချင်းစီအတွက် framework အသစ်တစ်ခုစီကို AI စိတ်ကြိုက် ရွေးခိုင်းမယ်။</li>
+</ul>
+<h2 id="answer-key-နဲ့-အကြောင်းပြချက်များ">Answer key နဲ့ အကြောင်းပြချက်များ</h2>
+<p><strong>မေးခွန်း 30 လုံး ဖြေပြီးမှ ဒီအပိုင်းကို ဖတ်ပါ။</strong></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>ANS</th>
+<th>အကြောင်းရင်း</th>
+<th>Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>C</td>
+<td>Plural noun၊ version prefix နဲ့ nesting တစ်ဆင့်ကို သုံးထားတယ်။ A မှာ verb ပါတယ်။ B က data ဖတ်ဖို့ <code>POST</code> သုံးထားတယ်။ D က lowercase မဟုတ်သလို plural လည်း မဟုတ်ဘူး။</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>D</td>
+<td><code>GET</code>၊ <code>PUT</code>၊ <code>DELETE</code> တွေကို ထပ်ပို့ရင် intended final state က တူနေတယ်။ <code>POST</code> က ပို့တိုင်း အသစ်ထပ်ဖန်တီးနိုင်တယ်။ <code>PATCH</code> ကတော့ idempotent ဖြစ်ဖို့ အာမခံမထားဘူး။</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>A</td>
+<td><code>GET</code> ဟာ safe ဖြစ်ရမယ်။ Crawler၊ link preview၊ prefetch နဲ့ proxy retry တွေက <code>GET</code> ကို အလိုအလျောက် ပို့နိုင်တယ်။</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>A</td>
+<td>Action sub-resource ကို ရှင်းရှင်းလင်းလင်း သတ်မှတ်ထားတယ်။ B က data ပြောင်းတဲ့အလုပ်ကို <code>GET</code> နဲ့ လုပ်ထားတယ်။ C က “cancel” ဆိုတဲ့ action ကို “delete” ထဲမှာ ထည့်ဖုံးထားလို့ အဓိပ္ပာယ်ရှုပ်စေတယ်။</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>C</td>
+<td>Method က route pattern ရဲ့ အစိတ်အပိုင်းဖြစ်တယ်။ Path ကိုသိပေမယ့် method မကိုက်ရင် Go ရဲ့ mux က <code>Allow</code> header နဲ့အတူ <code>405</code> ပြန်ပေးတယ်။</td>
+<td>2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>B</td>
+<td><code>201 Created</code>၊ အသစ်ဖန်တီးထားတဲ့ object နဲ့ အဲဒီ resource ဆီညွှန်းတဲ့ <code>Location</code> ကို ပြန်ပေးတယ်။ Object ပါပြီးသားဖြစ်လို့ app က နောက်ထပ် <code>GET</code> တစ်ခါ ခေါ်စရာ မလိုတော့ဘူး။</td>
+<td>3</td>
+</tr>
+<tr>
+<td>7</td>
+<td>D</td>
+<td><code>401</code> ဆိုတာ authentication မရှိတာ၊ ဒါမှမဟုတ် မမှန်တော့တာကို ဆိုလိုတယ်။ App က token refresh လုပ်သင့်တယ်၊ မရရင် login ပြန်ဝင်ခိုင်းသင့်တယ်။</td>
+<td>3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>A</td>
+<td><code>403</code> ဆိုတာ user ဘယ်သူလဲ သိပြီးသားပေမယ့် ဒီအလုပ်အတွက် permission မရှိတာကို ဆိုလိုတယ်။ ဒီနေရာမှာ <code>401</code> ပို့ရင် app က user ကို အကြောင်းမဲ့ logout လုပ်မိနိုင်တယ်။</td>
+<td>3</td>
+</tr>
+<tr>
+<td>9</td>
+<td>C</td>
+<td><code>404</code> ပြန်ပေးခြင်းက resource ရှိနေတာကိုပါ မဖော်ပြဘူး။ ဒီ scenario မှာ <code>403</code> ပြန်ပေးရင် resource ရှိတယ်ဆိုတဲ့ အချက်အလက်ကို တစ်ဖက်က ခန့်မှန်းနိုင်တယ်။</td>
+<td>3</td>
+</tr>
+<tr>
+<td>10</td>
+<td>B</td>
+<td>Input ပျက်နေတာက client ဘက်ကအမှားဖြစ်လို့ <code>400</code> သုံးရမယ်။ Alert တွေ အဓိပ္ပာယ်ရှိနေဖို့ <code>5xx</code> ကို server ဘက်က failure တွေအတွက် သုံးသင့်တယ်။</td>
+<td>3</td>
+</tr>
+<tr>
+<td>11</td>
+<td>C</td>
+<td><code>429</code> က ဘာဖြစ်သွားလဲဆိုတာ client ကို တိတိကျကျ ပြောပေးတယ်။ <code>Retry-After</code> က ဘယ်အချိန်မှာ ပြန်ကြိုးစားသင့်လဲဆိုတာ ပြောပေးတယ်။</td>
+<td>3, 8</td>
+</tr>
+<tr>
+<td>12</td>
+<td>C</td>
+<td>Floating-point number က decimal ငွေကြေးပမာဏတွေကို အမြဲ တိတိကျကျ မသိမ်းနိုင်ဘူး။ Integer minor units — USD အတွက် cents — နဲ့ ISO currency code တွဲသုံးတာက ရှင်းလင်းပြီး ပိုစိတ်ချရတယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>13</td>
+<td>D</td>
+<td>UTC ကို <code>Z</code> နဲ့ဖော်ပြထားတဲ့ RFC 3339 format ဖြစ်တယ်။ Time zone မရှုပ်ထွေးဘဲ parse လုပ်ရလွယ်တယ်။ App ဘက်မှာ user ရဲ့ local time ကို ပြောင်းပြမယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>14</td>
+<td>A</td>
+<td>JavaScript ရဲ့ ပုံမှန် <code>Number</code> မှာ integer ကြီးတွေ precision ပျောက်နိုင်တယ်။ String သုံးရင် ID တန်ဖိုးကို ထိန်းထားနိုင်ပြီး နောက်ပိုင်း UUID ပြောင်းသုံးဖို့လည်း လွယ်တယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>15</td>
+<td>B</td>
+<td>DB model ကို client ဆီ တိုက်ရိုက်ပို့လိုက်လို့ password hash ပေါက်ကြားသွားတယ်။ Error ကိုလည်း <code>_</code> နဲ့ လျစ်လျူရှုထားတယ်။ သီးခြား <code>userResponse</code> struct သုံးရမယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>16</td>
+<td>D</td>
+<td>Full model ထဲကို တိုက်ရိုက် decode လုပ်ရင် client က <code>role</code> အပါအဝင် field တွေကို ကိုယ်တိုင်သတ်မှတ်နိုင်တယ်။ ပြင်ခွင့်ရှိတဲ့ field တွေပဲ ပါတဲ့ request struct သုံးရမယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>17</td>
+<td>A</td>
+<td>Nil slice ကို JSON marshal လုပ်ရင် <code>null</code> ဖြစ်တယ်။ <code>make([]Note, 0)</code> သုံးရင် <code>[]</code> ရမယ်။ D မမှန်ဘူး။ List အလွတ်ဖြစ်လည်း list request က အောင်မြင်တာဖြစ်လို့ <code>200</code> ပဲ ဖြစ်တယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>18</td>
+<td>D</td>
+<td>Limit မရှိရင် 2 GB လောက်ကြီးတဲ့ body ကို ပို့ပြီး server က memory အများကြီး သုံးမိအောင် လုပ်နိုင်တယ်။ Attacker ဘက်က လုပ်ရလွယ်ပြီး server ဘက်မှာ ကုန်ကျစရိတ်ကြီးနိုင်တဲ့ attack တစ်မျိုးဖြစ်တယ်။</td>
+<td>4</td>
+</tr>
+<tr>
+<td>19</td>
+<td>B</td>
+<td>Raw error text ထဲမှာ SQL၊ constraint names၊ file paths တွေ ပါနိုင်တယ်။ အသေးစိတ်ကို log ထဲမှာထားပြီး client ကို generic message နဲ့ request ID ပဲ ပြန်ပေးရမယ်။</td>
+<td>5</td>
+</tr>
+<tr>
+<td>20</td>
+<td>C</td>
+<td>Response shape တစ်မျိုးတည်း၊ တည်ငြိမ်တဲ့ code၊ လူဖတ်နိုင်တဲ့ title၊ form အတွက် field errors နဲ့ support လုပ်ဖို့ request ID တို့ ပါတယ်။</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>ANS</th>
+<th>အကြောင်းရင်း</th>
+<th>Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21</td>
+<td>A</td>
+<td>Code က contract ရဲ့ အစိတ်အပိုင်းဖြစ်ပြီး message က လူဖတ်မယ့် စာသားဖြစ်တယ်။ App က code အလိုက် localized message ပြနိုင်တယ်။</td>
+<td>5</td>
+</tr>
+<tr>
+<td>22</td>
+<td>D</td>
+<td>Row အသစ်တွေဝင်လာတာက offset နေရာတွေကို ရွှေ့သွားစေလို့ item တွေ ထပ်တာ၊ ကျန်ခဲ့တာ ဖြစ်နိုင်တယ်။ Offset ကြီးလာရင် DB က row အများကြီးကို ကျော်ဖတ်ရလို့ နှေးတယ်။ Cursor က နောက်ဆုံးဖတ်ထားတဲ့ sort key ကနေ ဆက်ဖတ်နိုင်တယ်။</td>
+<td>6</td>
+</tr>
+<tr>
+<td>23</td>
+<td>B</td>
+<td>Sort key က unique ဖြစ်ရမယ်။ <code>(created_at, id)</code> ကို တွဲသုံးရင် တူညီတဲ့ timestamp ရှိတဲ့ row တွေကိုလည်း သီးခြားစီ ခွဲနိုင်လို့ page အကူးမှာ ကျန်ခဲ့တာကို ရှောင်နိုင်တယ်။</td>
+<td>6</td>
+</tr>
+<tr>
+<td>24</td>
+<td>C</td>
+<td>Client ပို့လာတဲ့ <code>limit</code> ကို အကန့်အသတ်မရှိ မယုံကြည်ရဘူး။ Maximum အထိ clamp လုပ်မလား၊ <code>400</code> နဲ့ reject လုပ်မလား နှစ်နည်းလုံး ရတယ်။ Endpoint တွေမှာ တစ်သမတ်တည်း ဖြစ်ဖို့လိုတယ်။</td>
+<td>6</td>
+</tr>
+<tr>
+<td>25</td>
+<td>A</td>
+<td><code>?sort=id;DROP TABLE notes</code> လို input ပို့လာနိုင်တယ်။ <code>$1</code> placeholder နဲ့ column name ကို တိုက်ရိုက် အစားထိုးလို့မရဘူး။ User value ကို ကြိုသတ်မှတ်ထားတဲ့ column names တွေဆီ map လုပ်ရမယ်။</td>
+<td>6</td>
+</tr>
+<tr>
+<td>26</td>
+<td>C</td>
+<td>Mobile မှာ retry ဖြစ်တာ ပုံမှန်ပါပဲ။ Idempotency key ကို server ဘက်မှာ မှန်မှန်ကန်ကန် ကိုင်တွယ်ထားရင် retry အတွက် ငွေထပ်မဖြတ်ဘဲ ပထမ result ကို ပြန်ပေးနိုင်တယ်။</td>
+<td>7</td>
+</tr>
+<tr>
+<td>27</td>
+<td>A</td>
+<td>Pointer field သုံးရင် မပို့ထားတာက <code>nil</code>၊ <code>""</code> ကိုညွှန်းတဲ့ pointer ဖြစ်ရင် bio ကို ရှင်းချင်တာလို့ ခွဲနိုင်တယ်။ ရိုးရိုး <code>string</code> တစ်ခုတည်းနဲ့ ဒီနှစ်မျိုးကို မခွဲနိုင်ဘူး။ Explicit JSON <code>null</code> အတွက် အောက်က ဖြည့်စွက်ချက်ကို ကြည့်ပါ။</td>
+<td>7</td>
+</tr>
+<tr>
+<td>28</td>
+<td>D</td>
+<td>ဒါကို optimistic concurrency လို့ ခေါ်တယ်။ Mutex သုံးတဲ့ C က server process တစ်ခုအတွင်းပဲ ကာကွယ်နိုင်တယ်။ User က လွန်ခဲ့တဲ့ 5 မိနစ်က ဖတ်ထားတဲ့ data အဟောင်းနဲ့ update လုပ်လာတာကိုလည်း မတားနိုင်ဘူး။</td>
+<td>7</td>
+</tr>
+<tr>
+<td>29</td>
+<td>C</td>
+<td>App အဟောင်းတွေက <code>name</code> ကိုပဲ ဆက်ဖတ်နေမှာဖြစ်လို့ field မတွေ့တော့ဘူး။ ရှိပြီးသား contract ကို မပြောင်းဘဲ optional data ထပ်ထည့်တာက ပုံမှန်အားဖြင့် compatible ဖြစ်တယ်။ Field ကို rename လုပ်တာ၊ ဖြုတ်တာက breaking change ဖြစ်တယ်။</td>
+<td>8</td>
+</tr>
+<tr>
+<td>30</td>
+<td>A</td>
+<td>Contract ကို သတ်မှတ်ဖို့က ကိုယ့်တာဝန်ဖြစ်ပြီး အဲဒီ contract အတိုင်း code ရေးဖို့ AI ကို ခိုင်းနိုင်တယ်။ Spec ရှင်းလင်းရင် endpoints၊ errors နဲ့ response shapes တွေ တစ်သမတ်တည်း ရလာမယ်။</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="ဘာသာပြန်မူအတွက်-ဖြည့်စွက်ရှင်းလင်းချက်">ဘာသာပြန်မူအတွက် ဖြည့်စွက်ရှင်းလင်းချက်</h3>
+<ul>
+<li><strong>Q14 — JavaScript safe integer:</strong> Integer အားလုံးကို အတိအကျ ခွဲခြားနိုင်တဲ့ positive maximum က <code>2^53 - 1</code> ဖြစ်ပါတယ်။ ID ကို number အနေနဲ့တွက်ချက်ဖို့ မလိုတဲ့အခါ string ပို့ခြင်းက ပိုလုံခြုံပါတယ်။</li>
+<li><strong>Q22 — Cursor pagination:</strong> Stable sort key၊ index နဲ့ data ပြောင်းလဲမှုအတွက် ကန့်သတ်ချက်တွေကို Part 6 ရဲ့ ဖြည့်စွက်ရှင်းလင်းချက်မှာ ပြန်ကြည့်ပါ။</li>
+<li><strong>Q25 — SQL placeholder:</strong> <code>$1</code> က value အတွက်ဖြစ်ပြီး column name၊ table name၊ <code>ASC</code>/<code>DESC</code> တို့အတွက် အစားထိုးစရာ မဟုတ်ပါဘူး။ <code>ORDER BY</code> ထဲက column ရွေးချယ်မှုကို server သတ်မှတ်ထားတဲ့ allow-list ကနေ map လုပ်ရပါတယ်။</li>
+<li><strong>Q27 — Absent နဲ့ null:</strong> Go ရဲ့ <code>*string</code> မှာ field မပါလာတာနဲ့ explicit JSON <code>null</code> ပို့လာတာ နှစ်မျိုးလုံးက <code>nil</code> ဖြစ်နိုင်ပါတယ်။ “မပို့ထား”၊ “null လို့ပို့ထား”၊ “value ပို့ထား” ဆိုတဲ့ state သုံးမျိုး ခွဲဖို့လိုရင် presence ကိုပါ မှတ်ထားတဲ့ wrapper ဒါမှမဟုတ် custom unmarshal လိုပါတယ်။</li>
+</ul>
+<p>ကိုးကားချက်: [7] · [8] · [2]</p>
+<h3 id="ကိုယ့်အဖြေကို-အကဲဖြတ်ကြည့်ပါ">ကိုယ့်အဖြေကို အကဲဖြတ်ကြည့်ပါ</h3>
+<ul>
+<li><strong>27 မှ 30 မှန်:</strong> API owner တစ်ယောက်လို စဉ်းစားတတ်နေပြီ။ Day 3 ကို ဆက်သွားနိုင်ပါတယ်။</li>
+<li><strong>21 မှ 26 မှန်:</strong> မမှန်တဲ့ မေးခွန်းတွေရဲ့ <strong>Part</strong> column ကိုကြည့်ပြီး သက်ဆိုင်ရာအပိုင်းတွေ ပြန်ဖတ်ပါ။ ပြီးရင် ဆက်သွားပါ။</li>
+<li><strong>21 အောက်:</strong> မနက်ဖြန်မနက် Part 3၊ 4၊ 7 ကို ပြန်ဖတ်ပြီး quiz ကို ပြန်ဖြေပါ။ ဒီသုံးပိုင်းနဲ့ဆိုင်တဲ့ အမှားတွေက လက်တွေ့ incident တွေ အများကြီး ဖြစ်စေတတ်ပါတယ်။</li>
+</ul>
+<p><strong>15၊ 16၊ 19၊ 25၊ 26</strong> ကို မှန်ခဲ့ရင် လက်တွေ့မှာ ထိခိုက်မှုကြီးစေနိုင်တဲ့ API bug ငါးမျိုးကို review မှာ ဖမ်းနိုင်နေပြီ။ အဲဒါတွေက data leak၊ privilege escalation၊ internal details leak၊ SQL injection နဲ့ double charge တို့ဖြစ်ပါတယ်။</p>
+<p><strong>Privilege escalation</strong></p>
+<p>User တစ်ယောက်က မိမိရသင့်တဲ့ permission ထက် ပိုမြင့်တဲ့ permission ကို ရသွားတာပါ။ ဒီ quiz မှာ <code>{"role":"admin"}</code> ပို့ပြီး ပုံမှန် user က admin ဖြစ်သွားတဲ့ case ကို ဆိုလိုပါတယ်။ Mobile UI မှာ admin button ဖျောက်ထားရုံနဲ့ မကာကွယ်နိုင်လို့ server ဘက်မှာ permission နဲ့ ခွင့်ပြုထားတဲ့ input fields ကို စစ်ရပါတယ်။</p>
+<h3 id="စမ်းလုပ်ကြည့်ရန်-10-မိနစ်">စမ်းလုပ်ကြည့်ရန် — 10 မိနစ်</h3>
+<p>AI ကို အောက်ပါ prompt နဲ့ ခိုင်းကြည့်ပါ။</p>
+<blockquote>
+<p>Design a REST API for a simple notes app with users. Give me the OpenAPI spec.</p>
+</blockquote>
+<p>ပြီးရင် ဒီစာတမ်းထဲက checklist နဲ့ AI အဖြေကို review လုပ်ပါ။ ဘယ်နှချက် လွတ်နေသလဲ ရေတွက်ပါ။ Pagination limits၊ idempotency နဲ့ consistent error shape တို့ကို AI က မထည့်ပေးမိတတ်ပါတယ်။</p>
+<h3 id="နောက်သင်ခန်းစာ-day-3">နောက်သင်ခန်းစာ: Day 3</h3>
+<p><strong>Architecture and project structure:</strong> Handler၊ service၊ repository တို့ကို ဘယ်လိုခွဲမလဲဆိုတာ လေ့လာမယ်။ ဒီနေ့ design လုပ်ထားတဲ့ API ကို feature တွေ ပိုများလာချိန်မှာလည်း နားလည်ရလွယ်ပြီး ပြင်ဆင်ရလွယ်အောင် ထိန်းထားနိုင်ဖို့ ဖြစ်ပါတယ်။</p>
+<h2 id="ကိုးကားချက်များ">ကိုးကားချက်များ</h2>
+<p>အဓိကမူရင်း: <strong>Day2-API-Design.pdf</strong>၊ စာမျက်နှာ 1–28။ မူရင်း lesson sequence၊ code examples နဲ့ quiz/answer key ကို အခြေခံပြီး မြန်မာလို ပြန်ရေးထားပါတယ်။</p>
+<p>အောက်ပါ primary sources တွေက ဖြည့်စွက်ရှင်းလင်းချက်နဲ့ technical correction တွေအတွက် ကိုးကားထားတာဖြစ်ပါတယ်။ Cursor တည်ငြိမ်မှုနဲ့ concurrency အတွက် မှတ်ချက်အချို့က သက်ဆိုင်ရာ behavior ကို အခြေခံပြီး ဆက်လက်ရှင်းပြထားတဲ့ engineering reasoning ဖြစ်ပါတယ်။</p>
+<ol>
+<li><strong>[1] RFC 9110 — HTTP Semantics</strong><br>
+Safe/idempotent methods၊ 202၊ 413၊ 426၊ conditional requests<br>
+<a href="https://www.rfc-editor.org/rfc/rfc9110.html" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc9110.html</a></li>
+<li><strong>[2] Go — encoding/json</strong><br>
+Decoder၊ nil slices၊ pointer နဲ့ JSON null<br>
+<a href="https://pkg.go.dev/encoding/json" target="_blank" rel="noopener noreferrer">https://pkg.go.dev/encoding/json</a></li>
+<li><strong>[3] Go — net/http MaxBytesReader</strong><br>
+Request body limit နဲ့ MaxBytesError<br>
+<a href="https://pkg.go.dev/net/http#MaxBytesReader" target="_blank" rel="noopener noreferrer">https://pkg.go.dev/net/http#MaxBytesReader</a></li>
+<li><strong>[4] RFC 9457 — Problem Details</strong><br>
+Error format နဲ့ extension fields<br>
+<a href="https://www.rfc-editor.org/rfc/rfc9457.html" target="_blank" rel="noopener noreferrer">https://www.rfc-editor.org/rfc/rfc9457.html</a></li>
+<li><strong>[5] Stripe — Idempotent requests</strong><br>
+Retry keys၊ parameters တူညီမှု၊ concurrent requests<br>
+<a href="https://docs.stripe.com/api/idempotent_requests" target="_blank" rel="noopener noreferrer">https://docs.stripe.com/api/idempotent_requests</a></li>
+<li><strong>[6] PostgreSQL — LIMIT and OFFSET</strong><br>
+Unique ordering နဲ့ large OFFSET ကုန်ကျစရိတ်<br>
+<a href="https://www.postgresql.org/docs/current/queries-limit.html" target="_blank" rel="noopener noreferrer">https://www.postgresql.org/docs/current/queries-limit.html</a></li>
+<li><strong>[7] ECMAScript — Number.MAX_SAFE_INTEGER</strong><br>
+2^53 - 1 safe integer boundary<br>
+<a href="https://tc39.es/ecma262/#sec-number.max_safe_integer" target="_blank" rel="noopener noreferrer">https://tc39.es/ecma262/#sec-number.max_safe_integer</a></li>
+<li><strong>[8] PostgreSQL — PREPARE</strong><br>
+SQL parameters က value တွေအတွက် ဖြစ်ခြင်း<br>
+<a href="https://www.postgresql.org/docs/current/sql-prepare.html" target="_blank" rel="noopener noreferrer">https://www.postgresql.org/docs/current/sql-prepare.html</a></li>
+</ol>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Backend Engineer Shortcut","href":"/learn/backend/backend-engineer-shortcut/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/backend-engineer-shortcut/","backLabel":"Backend Engineer Shortcut","lesson":{"label":"Day 2","title":"API Design That Mobile Apps Love to Use","minutes":60,"lang":"mm","html":"$3","headings":[{"id":"မစခင်-သိထားရန်","text":"မစခင် သိထားရန်","depth":2},{"id":"ဒီမြန်မာပြန်မူအကြောင်း","text":"ဒီမြန်မာပြန်မူအကြောင်း","depth":3},{"id":"ဒီသင်ခန်းစာကို-ဘယ်လိုလေ့လာမလဲ","text":"ဒီသင်ခန်းစာကို ဘယ်လိုလေ့လာမလဲ","depth":3},{"id":"မာတိကာ","text":"မာတိကာ","depth":3},{"id":"ai-နဲ့အလုပ်လုပ်တဲ့အခါ-ကိုယ့်တာဝန်","text":"AI နဲ့အလုပ်လုပ်တဲ့အခါ ကိုယ့်တာဝန်","depth":3},{"id":"part-1-api-owner-တစ်ယောက်လို-စဉ်းစားခြင်း","text":"Part 1. API owner တစ်ယောက်လို စဉ်းစားခြင်း","depth":2},{"id":"design-စဉ်းစားပုံ-ပြောင်းစေမယ့်-အချက်-၄-ချက်","text":"Design စဉ်းစားပုံ ပြောင်းစေမယ့် အချက် ၄ ချက်","depth":3},{"id":"ဘယ်-api-style-ကို-ရွေးမလဲ","text":"ဘယ် API style ကို ရွေးမလဲ","depth":3},{"id":"contract-ကို-အရင်-design-လုပ်ပြီးမှ-code-ရေးပါ","text":"Contract ကို အရင် design လုပ်ပြီးမှ code ရေးပါ","depth":3},{"id":"လက်တွေ့အသုံးဝင်တဲ့-prompt-ပုံစံ","text":"လက်တွေ့အသုံးဝင်တဲ့ Prompt ပုံစံ","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-2-resources-urls-နဲ့-http-methods","text":"Part 2. Resources, URLs နဲ့ HTTP methods","depth":2},{"id":"url-ရေးတဲ့အခါ-လိုက်နာရန်","text":"URL ရေးတဲ့အခါ လိုက်နာရန်","depth":3},{"id":"methods-safe-နဲ့-idempotent","text":"Methods: Safe နဲ့ Idempotent","depth":3},{"id":"သတိထားရန်-data-ပြောင်းတဲ့-get","text":"သတိထားရန်: Data ပြောင်းတဲ့ GET","depth":3},{"id":"go-122-မှာ-routing-ရေးပုံ","text":"Go 1.22+ မှာ Routing ရေးပုံ","depth":3},{"id":"mobile-အတွက်-chatty-api-မဖြစ်စေဖို့","text":"Mobile အတွက်: Chatty API မဖြစ်စေဖို့","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-1","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-3-တကယ်အသုံးဝင်တဲ့-status-codes","text":"Part 3. တကယ်အသုံးဝင်တဲ့ Status codes","depth":2},{"id":"status-code-အုပ်စုများ","text":"Status code အုပ်စုများ","depth":3},{"id":"မှတ်ထားသင့်တဲ့-status-codes","text":"မှတ်ထားသင့်တဲ့ Status codes","depth":3},{"id":"မှားသုံးမိတတ်တဲ့-401-နဲ့-403","text":"မှားသုံးမိတတ်တဲ့ 401 နဲ့ 403","depth":3},{"id":"သူများပိုင်တဲ့-data-အတွက်-403-လား-404-လား","text":"သူများပိုင်တဲ့ data အတွက် 403 လား၊ 404 လား","depth":3},{"id":"ai-မှားရေးမိတတ်တဲ့-နေရာများ","text":"AI မှားရေးမိတတ်တဲ့ နေရာများ","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-2","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-4-request-နဲ့-response-shape","text":"Part 4. Request နဲ့ Response shape","depth":2},{"id":"json-rules-၈-ချက်","text":"JSON rules ၈ ချက်","depth":3},{"id":"database-struct-ကို-တိုက်ရိုက်-မပို့ပါနဲ့","text":"Database struct ကို တိုက်ရိုက် မပို့ပါနဲ့","depth":3},{"id":"request-body-ကို-အကန့်အသတ်နဲ့-ဖတ်ပါ","text":"Request body ကို အကန့်အသတ်နဲ့ ဖတ်ပါ","depth":3},{"id":"ထပ်ဆောင်းရှင်းလင်းချက်-ဒီ-decoding-example-ရဲ့-အကန့်အသတ်","text":"ထပ်ဆောင်းရှင်းလင်းချက်: ဒီ decoding example ရဲ့ အကန့်အသတ်","depth":3},{"id":"go-မှာ-json-နဲ့ပတ်သက်ပြီး-မှားတတ်တဲ့နေရာများ","text":"Go မှာ JSON နဲ့ပတ်သက်ပြီး မှားတတ်တဲ့နေရာများ","depth":3},{"id":"mobile-ဘက်မှာလည်း-သုံးဖူးတဲ့-နည်းလမ်း","text":"Mobile ဘက်မှာလည်း သုံးဖူးတဲ့ နည်းလမ်း","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-3","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-5-client-က-အသုံးချနိုင်တဲ့-errors","text":"Part 5. Client က အသုံးချနိုင်တဲ့ Errors","depth":2},{"id":"api-တစ်ခုလုံးမှာ-error-format-တစ်မျိုးတည်း-သုံးပါ","text":"API တစ်ခုလုံးမှာ Error format တစ်မျိုးတည်း သုံးပါ","depth":3},{"id":"helper-တစ်ခုကို-နေရာတိုင်းမှာ-သုံးပါ","text":"Helper တစ်ခုကို နေရာတိုင်းမှာ သုံးပါ","depth":3},{"id":"internal-details-မပေါက်ကြားစေပါနဲ့","text":"Internal details မပေါက်ကြားစေပါနဲ့","depth":3},{"id":"expected-နဲ့-unexpected-errors","text":"Expected နဲ့ Unexpected errors","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-4","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-6-lists-pagination-filtering-sorting","text":"Part 6. Lists: Pagination, Filtering, Sorting","depth":2},{"id":"pagination-လုပ်နည်း-နှစ်မျိုး","text":"Pagination လုပ်နည်း နှစ်မျိုး","depth":3},{"id":"cursor-pagination-အလုပ်လုပ်ပုံ","text":"Cursor pagination အလုပ်လုပ်ပုံ","depth":3},{"id":"ဖြည့်စွက်ရှင်းလင်းချက်-cursor-ရဲ့-ကန့်သတ်ချက်","text":"ဖြည့်စွက်ရှင်းလင်းချက် — cursor ရဲ့ ကန့်သတ်ချက်","depth":3},{"id":"limits-filters-နဲ့-sorting","text":"Limits, Filters နဲ့ Sorting","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-5","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-7-safe-writes-idempotency-patch-conflicts","text":"Part 7. Safe writes: Idempotency, PATCH, Conflicts","depth":2},{"id":"idempotency-keys","text":"Idempotency keys","depth":3},{"id":"မူရင်း-code-အတွက်-အရေးကြီးတဲ့-correction","text":"မူရင်း code အတွက် အရေးကြီးတဲ့ correction","depth":3},{"id":"put-နဲ့-patch","text":"PUT နဲ့ PATCH","depth":3},{"id":"ဖြည့်စွက်ရှင်းလင်းချက်-omitted-နဲ့-null","text":"ဖြည့်စွက်ရှင်းလင်းချက် — omitted နဲ့ null","depth":3},{"id":"lost-updates-လူနှစ်ယောက်-တစ်ပြိုင်တည်း-ပြင်တဲ့အခါ","text":"Lost updates: လူနှစ်ယောက် တစ်ပြိုင်တည်း ပြင်တဲ့အခါ","depth":3},{"id":"ကြာမယ့်အလုပ်အတွက်-202-accepted","text":"ကြာမယ့်အလုပ်အတွက် 202 Accepted","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-6","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"part-8-app-မပျက်အောင်-api-version-ပြောင်းခြင်း","text":"Part 8. App မပျက်အောင် API version ပြောင်းခြင်း","depth":2},{"id":"breaking-change-ဖြစ်သလား","text":"Breaking change ဖြစ်သလား","depth":3},{"id":"the-enum-trap-mobile-ဘက်က-ပြန်ကြည့်ခြင်း","text":"The enum trap — mobile ဘက်က ပြန်ကြည့်ခြင်း","depth":3},{"id":"ဖြည့်စွက်ရှင်းလင်းချက်-additive-change-လည်း-assumptions-ရှိပါတယ်","text":"ဖြည့်စွက်ရှင်းလင်းချက် — additive change လည်း assumptions ရှိပါတယ်","depth":3},{"id":"version-ဘယ်လိုသတ်မှတ်မလဲ","text":"Version ဘယ်လိုသတ်မှတ်မလဲ","depth":3},{"id":"minimum-app-version-ကို-ကြိုစီစဉ်ထားခြင်း","text":"Minimum app version ကို ကြိုစီစဉ်ထားခြင်း","depth":3},{"id":"မူရင်း-status-code-ဥပမာအတွက်-correction","text":"မူရင်း status-code ဥပမာအတွက် correction","depth":3},{"id":"production-api-မှာ-လိုအပ်တဲ့-အခြားအချက်များ","text":"Production API မှာ လိုအပ်တဲ့ အခြားအချက်များ","depth":3},{"id":"review-rules-စစ်ဆေးရန်အချက်များ-7","text":"Review rules — စစ်ဆေးရန်အချက်များ","depth":3},{"id":"api-review-checklist","text":"API review checklist","depth":2},{"id":"design","text":"Design","depth":3},{"id":"responses","text":"Responses","depth":3},{"id":"input","text":"Input","depth":3},{"id":"errors","text":"Errors","depth":3},{"id":"lists","text":"Lists","depth":3},{"id":"writes-and-change","text":"Writes and change","depth":3},{"id":"quiz-api-owner-တစ်ယောက်လို-စဉ်းစားကြည့်ပါ","text":"Quiz: API owner တစ်ယောက်လို စဉ်းစားကြည့်ပါ","depth":2},{"id":"section-a-urls-နဲ့-methods","text":"Section A. URLs နဲ့ Methods","depth":3},{"id":"1-user-42-ရဲ့-orders-list-ကိုယူမယ်-ဆိုရင်-ဘယ်-endpoint-design-က-အကောင်းဆုံးလဲ","text":"1. “User 42 ရဲ့ orders list ကိုယူမယ်” ဆိုရင် ဘယ် endpoint design က အကောင်းဆုံးလဲ။","depth":3},{"id":"2-ဘယ်-method-အုပ်စုက-idempotent-ဖြစ်သလဲ-ဆိုလိုတာက-တူညီတဲ့-request-ကို-retry-လုပ်လည်း-ရည်ရွယ်ထားတဲ့-နောက်ဆုံး-state-က-မပြောင်းတာပါ","text":"2. ဘယ် method အုပ်စုက idempotent ဖြစ်သလဲ။ ဆိုလိုတာက တူညီတဲ့ request ကို retry လုပ်လည်း ရည်ရွယ်ထားတဲ့ နောက်ဆုံး state က မပြောင်းတာပါ။","depth":3},{"id":"3-ai-က-get-v1notesiddelete-လို့ရေးထားတယ်-အဓိကပြဿနာက-ဘာလဲ","text":"3. AI က GET /v1/notes/{id}/delete လို့ရေးထားတယ်။ အဓိကပြဿနာက ဘာလဲ။","depth":3},{"id":"4-cancel-order-feature-လုပ်ဖို့-ဘယ်-design-က-အရှင်းလင်းဆုံးလဲ","text":"4. “Cancel order” feature လုပ်ဖို့ ဘယ် design က အရှင်းလင်းဆုံးလဲ။","depth":3},{"id":"5-go-122-routing-မှာ-အောက်က-route-တစ်ခုပဲ-register-လုပ်ထားပါတယ်-client-က-delete-v1notes5-ပို့လာရင်-ဘာဖြစ်မလဲ","text":"5. Go 1.22+ routing မှာ အောက်က route တစ်ခုပဲ register လုပ်ထားပါတယ်။ Client က DELETE /v1/notes/5 ပို့လာရင် ဘာဖြစ်မလဲ။","depth":3},{"id":"section-b-status-codes","text":"Section B. Status codes","depth":3},{"id":"6-post-v1users-က-user-အသစ်တစ်ယောက်ကို-ဖန်တီးပြီးသွားပြီ-ဘယ်-response-က-အသင့်တော်ဆုံးလဲ","text":"6. POST /v1/users က user အသစ်တစ်ယောက်ကို ဖန်တီးပြီးသွားပြီ။ ဘယ် response က အသင့်တော်ဆုံးလဲ။","depth":3},{"id":"7-user-ရဲ့-access-token-က-expire-ဖြစ်နေပြီ-ဘယ်-status-ကို-သုံးသင့်လဲ","text":"7. User ရဲ့ access token က expire ဖြစ်နေပြီ။ ဘယ် status ကို သုံးသင့်လဲ။","depth":3},{"id":"8-login-ဝင်ထားတဲ့-ပုံမှန်-user-တစ်ယောက်က-admin-only-endpoint-ကို-ခေါ်လိုက်တယ်-ဘယ်-status-ပြန်ပေးသင့်ပြီး-app-က-ဘာလုပ်သင့်လဲ","text":"8. Login ဝင်ထားတဲ့ ပုံမှန် user တစ်ယောက်က admin-only endpoint ကို ခေါ်လိုက်တယ်။ ဘယ် status ပြန်ပေးသင့်ပြီး app က ဘာလုပ်သင့်လဲ။","depth":3},{"id":"9-user-a-က-user-b-ပိုင်တဲ့-v1invoices123-ကို-request-ပို့လာတယ်-senior-developer-အများစုက-ဘာပြန်ပေးမလဲ","text":"9. User A က User B ပိုင်တဲ့ /v1/invoices/123 ကို request ပို့လာတယ်။ Senior developer အများစုက ဘာပြန်ပေးမလဲ။","depth":3},{"id":"10-client-က-title-ဆိုတဲ့-မပြည့်စုံတဲ့-json-ကို-ပို့လာတယ်-ai-ရေးပေးထားတဲ့-handler-က-500-ပြန်ပေးတယ်-ဒါက-ဘာကြောင့်-ပြဿနာဖြစ်တာလဲ","text":"10. Client က {\"title\": ဆိုတဲ့ မပြည့်စုံတဲ့ JSON ကို ပို့လာတယ်။ AI ရေးပေးထားတဲ့ handler က 500 ပြန်ပေးတယ်။ ဒါက ဘာကြောင့် ပြဿနာဖြစ်တာလဲ။","depth":3},{"id":"11-client-တစ်ခုက-သတ်မှတ်ထားတဲ့-limit-ကို-ကျော်ပြီး-တစ်စက္ကန့်မှာ-request-50-ပို့နေတယ်-ဘယ်-response-က-အသင့်တော်ဆုံးလဲ","text":"11. Client တစ်ခုက သတ်မှတ်ထားတဲ့ limit ကို ကျော်ပြီး တစ်စက္ကန့်မှာ request 50 ပို့နေတယ်။ ဘယ် response က အသင့်တော်ဆုံးလဲ။","depth":3},{"id":"section-c-request-နဲ့-response-shape","text":"Section C. Request နဲ့ Response shape","depth":3},{"id":"12-product-price-ကို-json-မှာ-ဘယ်လိုပို့သင့်လဲ","text":"12. Product price ကို JSON မှာ ဘယ်လိုပို့သင့်လဲ။","depth":3},{"id":"13-ဘယ်-time-value-က-ဒီသင်ခန်းစာရဲ့-senior-review-rule-နဲ့-ကိုက်ညီလဲ","text":"13. ဘယ် time value က ဒီသင်ခန်းစာရဲ့ senior review rule နဲ့ ကိုက်ညီလဲ။","depth":3},{"id":"14-database-မှာ-big-integer-သုံးထားရင်တောင်-id-တွေကို-api-မှာ-string-အနေနဲ့-ပို့လေ့ရှိတာ-ဘာကြောင့်လဲ","text":"14. Database မှာ big integer သုံးထားရင်တောင် ID တွေကို API မှာ string အနေနဲ့ ပို့လေ့ရှိတာ ဘာကြောင့်လဲ။","depth":3},{"id":"15-ဒီ-handler-မှာ-အဓိကအန္တရာယ်က-ဘာလဲ","text":"15. ဒီ handler မှာ အဓိကအန္တရာယ်က ဘာလဲ။","depth":3},{"id":"16-အပေါ်က-user-struct-ကိုပဲ-သုံးထားတယ်-ဒီ-edit-profile-handler-ကို-attacker-က-ဘယ်လို-အလွဲသုံးစားလုပ်နိုင်လဲ","text":"16. အပေါ်က User struct ကိုပဲ သုံးထားတယ်။ ဒီ “edit profile” handler ကို attacker က ဘယ်လို အလွဲသုံးစားလုပ်နိုင်လဲ။","depth":3},{"id":"17-note-မရှိတဲ့-user-အတွက်-items-null-ပြန်လာပြီး-android-app-က-crash-ဖြစ်သွားတယ်-go-ဘက်က-အကြောင်းရင်းနဲ့-ဖြေရှင်းနည်းက-ဘာလဲ","text":"17. Note မရှိတဲ့ user အတွက် {\"items\": null} ပြန်လာပြီး Android app က crash ဖြစ်သွားတယ်။ Go ဘက်က အကြောင်းရင်းနဲ့ ဖြေရှင်းနည်းက ဘာလဲ။","depth":3},{"id":"18-request-body-ကို-decode-မလုပ်ခင်-httpmaxbytesreader-ထည့်သုံးရတာ-ဘာကြောင့်လဲ","text":"18. Request body ကို decode မလုပ်ခင် http.MaxBytesReader ထည့်သုံးရတာ ဘာကြောင့်လဲ။","depth":3},{"id":"section-d-errors","text":"Section D. Errors","depth":3},{"id":"19-handler-ထဲက-ဒီတစ်ကြောင်းမှာ-ဘာပြဿနာရှိလဲ","text":"19. Handler ထဲက ဒီတစ်ကြောင်းမှာ ဘာပြဿနာရှိလဲ။","depth":3},{"id":"20-mobile-app-အတွက်-ဘယ်-error-response-က-အသင့်တော်ဆုံးလဲ","text":"20. Mobile app အတွက် ဘယ် error response က အသင့်တော်ဆုံးလဲ။","depth":3},{"id":"21-app-က-error-message-ကို-မကြည့်ဘဲ-error-code-အပေါ်မှာ-switch-လုပ်သင့်တာ-ဘာကြောင့်လဲ","text":"21. App က error message ကို မကြည့်ဘဲ error code အပေါ်မှာ switch လုပ်သင့်တာ ဘာကြောင့်လဲ။","depth":3},{"id":"section-e-lists","text":"Section E. Lists","depth":3},{"id":"22-social-feed-တစ်ခုမှာ-စက္ကန့်တိုင်း-post-အသစ်တွေ-ဝင်နေတယ်-pagination-ကို-page3size20-ဆိုတဲ့-offset-နည်းနဲ့-လုပ်ထားရင်-user-က-ဘာတွေ-သတိထားမိမလဲ","text":"22. Social feed တစ်ခုမှာ စက္ကန့်တိုင်း post အသစ်တွေ ဝင်နေတယ်။ Pagination ကို ?page=3&size=20 ဆိုတဲ့ offset နည်းနဲ့ လုပ်ထားရင် user က ဘာတွေ သတိထားမိမလဲ။","depth":3},{"id":"23-cursor-query-က-order-by-createdat-desc-နဲ့-where-createdat-cursor-နှစ်ခုပဲ-သုံးထားတယ်-ဘာမှားနိုင်လဲ","text":"23. Cursor query က ORDER BY created_at DESC နဲ့ WHERE created_at < $cursor နှစ်ခုပဲ သုံးထားတယ်။ ဘာမှားနိုင်လဲ။","depth":3},{"id":"24-client-က-get-v1noteslimit500000-ကို-ခေါ်လာတယ်-server-က-ဘာလုပ်သင့်လဲ","text":"24. Client က GET /v1/notes?limit=500000 ကို ခေါ်လာတယ်။ Server က ဘာလုပ်သင့်လဲ။","depth":3},{"id":"25-sorting-အတွက်-ai-က-ဒီလိုရေးပေးထားတယ်-ဘာပြဿနာရှိလဲ","text":"25. Sorting အတွက် AI က ဒီလိုရေးပေးထားတယ်။ ဘာပြဿနာရှိလဲ။","depth":3},{"id":"section-f-safe-writes-နဲ့-versioning","text":"Section F. Safe writes နဲ့ Versioning","depth":3},{"id":"26-timeout-ဖြစ်သွားလို့-app-က-post-v1payments-ကို-retry-လုပ်တယ်-user-ကို-ငွေနှစ်ခါ-ဖြတ်မိသွားတယ်-ဘယ်လိုဖြေရှင်းတာ-အကောင်းဆုံးလဲ","text":"26. Timeout ဖြစ်သွားလို့ app က POST /v1/payments ကို retry လုပ်တယ်။ User ကို ငွေနှစ်ခါ ဖြတ်မိသွားတယ်။ ဘယ်လိုဖြေရှင်းတာ အကောင်းဆုံးလဲ။","depth":3},{"id":"27-patch-v1me-မှာ-bio-ကို-မပို့ထားဘူး-နဲ့-bio-ကို-empty-string-ပြောင်းချင်တယ်-ဆိုတာ-ဘယ်လိုခွဲမလဲ","text":"27. PATCH /v1/me မှာ “bio ကို မပို့ထားဘူး” နဲ့ “bio ကို empty string ပြောင်းချင်တယ်” ဆိုတာ ဘယ်လိုခွဲမလဲ။","depth":3},{"id":"28-admin-နှစ်ယောက်က-product-တစ်ခုတည်းကို-တစ်ပြိုင်နက်-edit-လုပ်ကြတယ်-နောက်ဆုံး-save-လုပ်တဲ့အခါ-ပထမတစ်ယောက်ရဲ့-ပြင်ဆင်ချက်တွေကို-မသိလိုက်ဘဲ-overwrite-လုပ်မိတယ်-ဘယ်လိုဖြေရှင်းတာ-အကောင်းဆုံးလဲ","text":"28. Admin နှစ်ယောက်က product တစ်ခုတည်းကို တစ်ပြိုင်နက် edit လုပ်ကြတယ်။ နောက်ဆုံး save လုပ်တဲ့အခါ ပထမတစ်ယောက်ရဲ့ ပြင်ဆင်ချက်တွေကို မသိလိုက်ဘဲ overwrite လုပ်မိတယ်။ ဘယ်လိုဖြေရှင်းတာ အကောင်းဆုံးလဲ။","depth":3},{"id":"29-ဘယ်ပြောင်းလဲမှုက-app-version-အဟောင်းတွေအတွက်-breaking-change-ဖြစ်မလဲ","text":"29. ဘယ်ပြောင်းလဲမှုက app version အဟောင်းတွေအတွက် breaking change ဖြစ်မလဲ။","depth":3},{"id":"30-ကိုယ့်-app-အတွက်-api-အသစ်တည်ဆောက်ပေးဖို့-ai-ကို-ခိုင်းတော့မယ်-ဘယ်နည်းက-အကောင်းဆုံး-result-ရစေမလဲ","text":"30. ကိုယ့် app အတွက် API အသစ်တည်ဆောက်ပေးဖို့ AI ကို ခိုင်းတော့မယ်။ ဘယ်နည်းက အကောင်းဆုံး result ရစေမလဲ။","depth":3},{"id":"answer-key-နဲ့-အကြောင်းပြချက်များ","text":"Answer key နဲ့ အကြောင်းပြချက်များ","depth":2},{"id":"ဘာသာပြန်မူအတွက်-ဖြည့်စွက်ရှင်းလင်းချက်","text":"ဘာသာပြန်မူအတွက် ဖြည့်စွက်ရှင်းလင်းချက်","depth":3},{"id":"ကိုယ့်အဖြေကို-အကဲဖြတ်ကြည့်ပါ","text":"ကိုယ့်အဖြေကို အကဲဖြတ်ကြည့်ပါ","depth":3},{"id":"စမ်းလုပ်ကြည့်ရန်-10-မိနစ်","text":"စမ်းလုပ်ကြည့်ရန် — 10 မိနစ်","depth":3},{"id":"နောက်သင်ခန်းစာ-day-3","text":"နောက်သင်ခန်းစာ: Day 3","depth":3},{"id":"ကိုးကားချက်များ","text":"ကိုးကားချက်များ","depth":2}]},"langs":[{"lang":"en","href":"/learn/backend/backend-engineer-shortcut/day-2/"},{"lang":"mm","href":"/learn/backend/backend-engineer-shortcut/day-2/mm/"}],"lessons":[{"title":"Go Essentials for Reading and Reviewing Code","label":"Day 1","href":"/learn/backend/backend-engineer-shortcut/day-1/mm/","kind":"md","current":false},{"title":"API Design That Mobile Apps Love to Use","label":"Day 2","href":"/learn/backend/backend-engineer-shortcut/day-2/mm/","kind":"md","current":true},{"title":"Go Backend Architecture & Project Structure","label":"Day 3","href":"/learn/backend/backend-engineer-shortcut/day-3/mm/","kind":"md","current":false}],"prev":{"title":"Go Essentials for Reading and Reviewing Code","label":"Day 1","href":"/learn/backend/backend-engineer-shortcut/day-1/mm/","kind":"md","current":false},"next":{"title":"Go Backend Architecture & Project Structure","label":"Day 3","href":"/learn/backend/backend-engineer-shortcut/day-3/mm/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn"}],["$","meta","1",{"name":"description","content":"Mobile app တွေအတွက် ရေရှည်အသုံးဝင်တဲ့ API Design"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/mm/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/"}],["$","link","4",{"rel":"alternate","hrefLang":"my","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/mm/"}],["$","meta","5",{"property":"og:title","content":"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn"}],["$","meta","6",{"property":"og:description","content":"Mobile app တွေအတွက် ရေရှည်အသုံးဝင်တဲ့ API Design"}],["$","meta","7",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/mm/"}],["$","meta","8",{"property":"og:site_name","content":"Learn"}],["$","meta","9",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn"}],["$","meta","16",{"name":"twitter:description","content":"Mobile app တွေအတွက် ရေရှည်အသုံးဝင်တဲ့ API Design"}],["$","meta","17",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","18",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","22",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

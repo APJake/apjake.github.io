@@ -1,0 +1,98 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T22cd,<p>Board မှာ <code>Waiting</code>၊ <code>On the way</code>၊ <code>Done</code> အတွက် counter သုံးခုရှိတယ်ဆိုပါစို့။ အမျိုးအစား သုံးခုပဲ အမြဲရှိလို့ <code>IntArray(3)</code> နဲ့ သိမ်းနိုင်တယ်။ Actual stop list ကတော့ stop အသစ်ဝင်တိုင်း ရှည်လာလို့ <code>ArrayList</code> လို dynamic list တစ်ခု လိုပါတယ်။ နှစ်မျိုးလုံးက index နဲ့ ဖတ်နိုင်ပေမယ့် ပြောင်းလဲခွင့် ကွာပါတယ်။</p>
+<figure><img src="/learn-assets/dsa/data-structures-from-zero-in-kotlin/array-shift.png" alt="Row အစမှာ Stop အသစ် ထည့်လိုက်တဲ့အခါ ArrayList ရဲ့ ရှိပြီးသား slots တွေ ညာဘက်ကို ရွှေ့သွားတာကို ပြထားတယ်။" loading="lazy" decoding="async"><figcaption>Row အစမှာ Stop အသစ် ထည့်လိုက်တဲ့အခါ ArrayList ရဲ့ ရှိပြီးသား slots တွေ ညာဘက်ကို ရွှေ့သွားတာကို ပြထားတယ်။</figcaption></figure>
+<h2 id="fixed-size-နဲ့-mutable-list-ကို-တစ်ခါတည်း-စမ်းမယ်">Fixed size နဲ့ mutable list ကို တစ်ခါတည်း စမ်းမယ်</h2>
+<p>အခန်း ၁ ရဲ့ terminal lab folder မှာ <code>Ch2.kt</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+    <span class="hljs-keyword">val</span> counts = IntArray(<span class="hljs-number">3</span>)
+    counts[<span class="hljs-number">0</span>] += <span class="hljs-number">2</span>
+    counts[<span class="hljs-number">2</span>]++
+    println(counts.joinToString())
+    check(counts.getOrNull(<span class="hljs-number">3</span>) == <span class="hljs-literal">null</span>)
+
+    <span class="hljs-keyword">val</span> stops = arrayListOf(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-030"</span>)
+    check(stops[<span class="hljs-number">1</span>] == <span class="hljs-string">"S-020"</span>)
+    stops[<span class="hljs-number">1</span>] = <span class="hljs-string">"S-025"</span>
+    stops.add(<span class="hljs-string">"S-040"</span>)
+    stops.add(<span class="hljs-number">0</span>, <span class="hljs-string">"S-005"</span>)
+    <span class="hljs-keyword">val</span> removed = stops.removeAt(<span class="hljs-number">2</span>)
+    println(<span class="hljs-string">"removed=<span class="hljs-variable">$removed</span>, rows=<span class="hljs-variable">$stops</span>"</span>)
+    check(stops == listOf(<span class="hljs-string">"S-005"</span>, <span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-030"</span>, <span class="hljs-string">"S-040"</span>))
+
+    <span class="hljs-keyword">val</span> readOnly: List&#x3C;String> = stops
+    <span class="hljs-keyword">val</span> snapshot = stops.toList()
+    stops.add(<span class="hljs-string">"S-050"</span>)
+    check(readOnly.size == <span class="hljs-number">5</span>)
+    check(snapshot.size == <span class="hljs-number">4</span>)
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc Ch2.kt -include-runtime -d ch2.jar
+java -jar ch2.jar
+</code></pre></div>
+<p>Expected output က <code>2, 0, 1</code> နဲ့ <code>removed=S-025, rows=[S-005, S-010, S-030, S-040]</code> ပါ။ <code>IntArray(3)</code> က <code>0</code> မှ <code>2</code> ထိ slots ရှိတယ်။ <code>counts[3]</code> သုံးရင် index bounds error ဖြစ်နိုင်ပါတယ်။ User ဆီက index လက်ခံရင် <code>getOrNull</code> သို့မဟုတ် <code>indices</code> သုံးပြီး safe access လုပ်ပါ။ Integer တန်ဖိုးတွေအတွက် <code>IntArray</code> က Kotlin ရဲ့ primitive array type ပါ။ <code>arrayOf("A", "B")</code> ကတော့ <code>Array&#x3C;String></code> ဖြစ်ပြီး capacity က ဖန်တီးချိန် သတ်မှတ်ပါတယ်။</p>
+<h2 id="operation-ရွေးတဲ့အခါ-cost-ကို-စစ်ပါ">Operation ရွေးတဲ့အခါ cost ကို စစ်ပါ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>Array</th>
+<th>JVM ArrayList</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get(i)</code> သို့ <code>set(i, value)</code></td>
+<td><code>O(1)</code></td>
+<td><code>O(1)</code></td>
+</tr>
+<tr>
+<td>အဆုံးမှာ add</td>
+<td>Fixed size ဖြစ်လို့ ပိုကြီးတဲ့ array သီးသန့် လို</td>
+<td>Amortized <code>O(1)</code></td>
+</tr>
+<tr>
+<td>ရှေ့မှာ insert</td>
+<td>ရှိပြီးသား values တွေ ရွှေ့ရနိုင်</td>
+<td>Worst case <code>O(n)</code></td>
+</tr>
+<tr>
+<td>ရှေ့က item ဖယ်</td>
+<td>ရှိပြီးသား values တွေ ရွှေ့ရနိုင်</td>
+<td>Worst case <code>O(n)</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Amortized</strong> က operations အများကြီးကို ဆက်တိုက်လုပ်တဲ့အခါ ပျမ်းမျှ စရိတ်ကို ဖြန့်တွက်တာပါ။ ArrayList က အတွင်းက storage ပြည့်သွားရင် ပိုကြီးတဲ့ storage အသစ်လုပ်ပြီး values ကူးရတတ်တယ်။ အဲဒီ append တစ်ကြိမ်က <code>O(n)</code> ဖြစ်နိုင်ပေမယ့် append အများစုက လွတ်နေတဲ့ slot ကိုပဲ ဖြည့်ပါတယ်။ ရှေ့မှာ insert လုပ်တာက capacity ရှိနေလည်း ရှိပြီးသား rows ကို ရွှေ့ရနိုင်တာကြောင့် အတူတူ မတွက်ပါဘူး။</p>
+<p><code>val</code> က reference အသစ် ပြန် assign မလုပ်နိုင်ကြောင်း သတ်မှတ်တာပါ။ ArrayList ထဲက elements တွေ ပြင်လို့ရတယ်။ <code>List&#x3C;String></code> reference က <code>add()</code> ကို မဖွင့်ပေးတဲ့ read-only interface ဖြစ်ပေမယ့် မူလ <code>stops</code> ကို တခြား reference ကနေ ပြင်ရင် အဲဒီပြောင်းလဲမှုကို <code>readOnly</code> က မြင်နိုင်ပါတယ်။ <code>toList()</code> ကို ဒီ lab မှာ ကိုယ်ပိုင် snapshot ရဖို့ သုံးထားတယ်။ <code>String</code> တွေက immutable ဖြစ်လို့ တန်ဖိုးတွေထပ်ပြောင်းတာ မရှိပါဘူး။ Mutable object တွေအတွက်တော့ list copy က object အတွင်းတန်ဖိုးတွေကို အလိုအလျောက် deep copy မလုပ်ပါဘူး။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Pending sync job တစ်ခုပြီးတိုင်း <code>ArrayList.removeAt(0)</code> လုပ်တာ ဘာကြောင့် အလုပ်များလာမလဲ။ <strong>အဖြေ။</strong> ပထမ item တစ်ခုဖယ်တိုင်း နောက်က rows တွေ index တစ်နေရာစီ ရွှေ့ရပါတယ်။ အခန်း ၄ မှာ ရှေ့ဖယ်၊ နောက်ထည့်အတွက် <code>ArrayDeque</code> သုံးပါမယ်။</p>
+<p><a href="https://kotlinlang.org/docs/arrays.html" target="_blank" rel="noopener noreferrer">Kotlin Arrays</a> · <a href="https://kotlinlang.org/docs/collections-overview.html" target="_blank" rel="noopener noreferrer">Kotlin collections overview</a> · <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/ArrayList.html" target="_blank" rel="noopener noreferrer">JVM ArrayList cost</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Data Structures from Zero in Kotlin","href":"/learn/dsa/data-structures-from-zero-in-kotlin/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/data-structures-from-zero-in-kotlin/","backLabel":"Data Structures from Zero in Kotlin","lesson":{"label":"Chapter 2","title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"fixed-size-နဲ့-mutable-list-ကို-တစ်ခါတည်း-စမ်းမယ်","text":"Fixed size နဲ့ mutable list ကို တစ်ခါတည်း စမ်းမယ်","depth":2},{"id":"operation-ရွေးတဲ့အခါ-cost-ကို-စစ်ပါ","text":"Operation ရွေးတဲ့အခါ cost ကို စစ်ပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/"}],"lessons":[{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":false},{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":true},{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false},{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false},{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":false}],"prev":{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":false},"next":{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Board မှာ Waiting၊ On the way၊ Done အတွက် counter သုံးခုရှိတယ်ဆိုပါစို့။ အမျိုးအစား သုံးခုပဲ အမြဲရှိလို့ IntArray(3) နဲ့ သိမ်းနိုင်တယ်။ Actual stop list ကတော့ stop အသစ်ဝင်တိုင်း…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","4",{"property":"og:description","content":"Board မှာ Waiting၊ On the way၊ Done အတွက် counter သုံးခုရှိတယ်ဆိုပါစို့။ အမျိုးအစား သုံးခုပဲ အမြဲရှိလို့ IntArray(3) နဲ့ သိမ်းနိုင်တယ်။ Actual stop list ကတော့ stop အသစ်ဝင်တိုင်း…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Board မှာ Waiting၊ On the way၊ Done အတွက် counter သုံးခုရှိတယ်ဆိုပါစို့။ အမျိုးအစား သုံးခုပဲ အမြဲရှိလို့ IntArray(3) နဲ့ သိမ်းနိုင်တယ်။ Actual stop list ကတော့ stop အသစ်ဝင်တိုင်း…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

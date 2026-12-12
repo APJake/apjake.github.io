@@ -1,0 +1,176 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T344d,<p>LeetCode daily, 29 Oct 2026. Hard. Problem: <a href="https://leetcode.com/problems/palindromic-path-queries-in-a-tree/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="1-what-the-problem-asks">1. What the problem asks</h2>
+<p>A tree. Each node has a letter. Two kinds of queries:</p>
+<ul>
+<li><code>update u c</code>: change the letter at node <code>u</code>.</li>
+<li><code>query u v</code>: can the letters on the path <code>u → v</code> be <strong>rearranged</strong> into a palindrome?</li>
+</ul>
+<p><code>n</code> and <code>q</code> are up to <code>5 * 10^4</code>. Walking the path each time is <code>O(n)</code> per query → too slow.</p>
+<h2 id="2-palindrome-check-parity">2. Palindrome check = parity</h2>
+<p>Letters can be rearranged into a palindrome <strong>if at most one letter appears an odd number of times</strong>.</p>
+<p>We only care about odd/even. So use a <strong>26-bit mask</strong>: bit <code>i</code> is <code>1</code> if letter <code>i</code> appears an odd number of times.</p>
+<ul>
+<li>Add a letter = flip its bit = <code>mask xor (1 shl letter)</code>.</li>
+<li>Answer is <code>true</code> if the mask has 0 or 1 bits set: <code>mask and (mask - 1) == 0</code>.</li>
+</ul>
+<h2 id="3-path-mask-with-prefix-xor">3. Path mask with prefix XOR</h2>
+<p>Root the tree at node <code>0</code>. Let <code>pre[v]</code> = XOR of all letter-bits from the root down to <code>v</code>.</p>
+<p>For a path <code>u → v</code> with lowest common ancestor <code>L</code>:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>pre[u] xor pre[v]  = everything on the path, but L cancels out (it is in both)
+path mask          = pre[u] xor pre[v] xor bit(L)
+</code></pre></div>
+<p>Everything above <code>L</code> is also in both, so it cancels. Nice.</p>
+<p>LCA is found with <strong>binary lifting</strong> (<code>up[k][v]</code> = the <code>2^k</code>-th parent). <code>O(log n)</code> per query.</p>
+<h2 id="4-the-hard-part-updates">4. The hard part: updates</h2>
+<p>Changing the letter at <code>u</code> changes <code>pre[]</code> for <strong>every node in u's subtree</strong>. All of them get <code>xor d</code>, where <code>d = oldBit xor newBit</code>.</p>
+<p>Trick: <strong>Euler tour</strong>. Number nodes in DFS order (<code>tin</code>). A subtree is then one <strong>range</strong> <code>[tin[u], tout[u]]</code>.</p>
+<p>So we need: "XOR a range" and "read one point". A <strong>Fenwick tree with XOR</strong> does both in <code>O(log n)</code>:</p>
+<ul>
+<li>range update: <code>add(tin[u], d)</code> and <code>add(tout[u] + 1, d)</code></li>
+<li>point read: prefix XOR up to <code>tin[v]</code></li>
+</ul>
+<p>Current <code>pre[v] = base[v] xor get(tin[v])</code>, where <code>base</code> is the starting value.</p>
+<h2 id="5-steps">5. Steps</h2>
+<ol>
+<li>Build the tree. Iterative DFS from node <code>0</code>: fill <code>tin</code>, <code>tout</code>, <code>depth</code>, parent, <code>base</code>.</li>
+<li>Build the binary lifting table.</li>
+<li>For each query:
+<ul>
+<li><code>update</code>: <code>d = old xor new</code>. Fenwick range-XOR on u's subtree. Save the new letter.</li>
+<li><code>query</code>: <code>mask = pre(u) xor pre(v) xor bit(lca)</code>. Check 0 or 1 bits.</li>
+</ul>
+</li>
+</ol>
+<h2 id="6-complexity">6. Complexity</h2>
+<ul>
+<li>Time: <code>O((n + q) log n)</code>.</li>
+<li>Space: <code>O(n log n)</code> for the lifting table.</li>
+</ul>
+<p>Tested on both examples, 2000 random small trees vs brute force, and a 50,000-node chain (about 40 ms).</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li><strong>"Rearrange into a palindrome"</strong> → only parity matters → bitmask + XOR.</li>
+<li><strong>Path on a tree</strong> → <code>pre[u] xor pre[v] xor lca</code>. Same idea as prefix sums on an array.</li>
+<li><strong>Update a subtree</strong> → Euler tour turns the subtree into a range → Fenwick / segment tree.</li>
+<li>Use an <strong>iterative DFS</strong> when the tree can be a long chain (deep recursion can crash).</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 3841: Palindromic Path Queries in a Tree</span>
+<span class="hljs-comment">// Each char = 1 bit. Path mask = pre[u] ^ pre[v] ^ bit(lca).</span>
+<span class="hljs-comment">// Palindrome possible &#x3C;=> at most one bit set in the path mask.</span>
+<span class="hljs-comment">// Update changes pre[] for a whole subtree -> Euler tour + XOR Fenwick tree.</span>
+<span class="hljs-comment">// Time O((n + q) log n). Space O(n log n).</span>
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">palindromePath</span><span class="hljs-params">(n: <span class="hljs-type">Int</span>, edges: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>, s: <span class="hljs-type">String</span>, queries: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">String</span>>)</span></span>: List&#x3C;<span class="hljs-built_in">Boolean</span>> {
+        <span class="hljs-keyword">val</span> adj = Array(n) { mutableListOf&#x3C;<span class="hljs-built_in">Int</span>>() }
+        <span class="hljs-keyword">for</span> ((a, b) <span class="hljs-keyword">in</span> edges) { adj[a].add(b); adj[b].add(a) }
+
+        <span class="hljs-keyword">val</span> ch = IntArray(n) { <span class="hljs-number">1</span> shl (s[it] - <span class="hljs-string">'a'</span>) }   <span class="hljs-comment">// bit of each node</span>
+        <span class="hljs-keyword">val</span> LOG = <span class="hljs-number">17</span>                                     <span class="hljs-comment">// 2^16 > 5 * 10^4</span>
+        <span class="hljs-keyword">val</span> up = Array(LOG) { IntArray(n) }              <span class="hljs-comment">// up[k][v] = 2^k-th parent</span>
+        <span class="hljs-keyword">val</span> depth = IntArray(n)
+        <span class="hljs-keyword">val</span> base = IntArray(n)                           <span class="hljs-comment">// pre[] at the start</span>
+        <span class="hljs-keyword">val</span> tin = IntArray(n)
+        <span class="hljs-keyword">val</span> tout = IntArray(n)
+
+        <span class="hljs-comment">// Iterative DFS from root 0 (recursion can overflow on a long chain).</span>
+        <span class="hljs-keyword">var</span> timer = <span class="hljs-number">0</span>
+        <span class="hljs-keyword">val</span> stack = IntArray(n)
+        <span class="hljs-keyword">val</span> next = IntArray(n)                           <span class="hljs-comment">// next child index to visit</span>
+        <span class="hljs-keyword">var</span> top = <span class="hljs-number">0</span>
+        stack[top++] = <span class="hljs-number">0</span>
+        base[<span class="hljs-number">0</span>] = ch[<span class="hljs-number">0</span>]
+        tin[<span class="hljs-number">0</span>] = timer++
+        <span class="hljs-keyword">while</span> (top > <span class="hljs-number">0</span>) {
+            <span class="hljs-keyword">val</span> v = stack[top - <span class="hljs-number">1</span>]
+            <span class="hljs-keyword">if</span> (next[v] &#x3C; adj[v].size) {
+                <span class="hljs-keyword">val</span> c = adj[v][next[v]++]
+                <span class="hljs-keyword">if</span> (c == up[<span class="hljs-number">0</span>][v]) <span class="hljs-keyword">continue</span>              <span class="hljs-comment">// skip parent (root's parent is itself)</span>
+                up[<span class="hljs-number">0</span>][c] = v
+                depth[c] = depth[v] + <span class="hljs-number">1</span>
+                base[c] = base[v] xor ch[c]
+                tin[c] = timer++
+                stack[top++] = c
+            } <span class="hljs-keyword">else</span> {
+                tout[v] = timer - <span class="hljs-number">1</span>
+                top--
+            }
+        }
+        <span class="hljs-keyword">for</span> (k <span class="hljs-keyword">in</span> <span class="hljs-number">1</span> until LOG) <span class="hljs-keyword">for</span> (v <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) up[k][v] = up[k - <span class="hljs-number">1</span>][up[k - <span class="hljs-number">1</span>][v]]
+
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">lca</span><span class="hljs-params">(a0: <span class="hljs-type">Int</span>, b0: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+            <span class="hljs-keyword">var</span> a = a0; <span class="hljs-keyword">var</span> b = b0
+            <span class="hljs-keyword">if</span> (depth[a] &#x3C; depth[b]) { <span class="hljs-keyword">val</span> t = a; a = b; b = t }
+            <span class="hljs-keyword">var</span> diff = depth[a] - depth[b]
+            <span class="hljs-keyword">var</span> k = <span class="hljs-number">0</span>
+            <span class="hljs-keyword">while</span> (diff > <span class="hljs-number">0</span>) {
+                <span class="hljs-keyword">if</span> (diff and <span class="hljs-number">1</span> == <span class="hljs-number">1</span>) a = up[k][a]
+                diff = diff shr <span class="hljs-number">1</span>; k++
+            }
+            <span class="hljs-keyword">if</span> (a == b) <span class="hljs-keyword">return</span> a
+            <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> LOG - <span class="hljs-number">1</span> downTo <span class="hljs-number">0</span>) {
+                <span class="hljs-keyword">if</span> (up[j][a] != up[j][b]) { a = up[j][a]; b = up[j][b] }
+            }
+            <span class="hljs-keyword">return</span> up[<span class="hljs-number">0</span>][a]
+        }
+
+        <span class="hljs-comment">// Fenwick tree with XOR: range xor update, point query.</span>
+        <span class="hljs-keyword">val</span> bit = IntArray(n + <span class="hljs-number">2</span>)
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">add</span><span class="hljs-params">(i0: <span class="hljs-type">Int</span>, x: <span class="hljs-type">Int</span>)</span></span> { <span class="hljs-keyword">var</span> i = i0 + <span class="hljs-number">1</span>; <span class="hljs-keyword">while</span> (i &#x3C;= n + <span class="hljs-number">1</span>) { bit[i] = bit[i] xor x; i += i and -i } }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">get</span><span class="hljs-params">(i0: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> { <span class="hljs-keyword">var</span> i = i0 + <span class="hljs-number">1</span>; <span class="hljs-keyword">var</span> r = <span class="hljs-number">0</span>; <span class="hljs-keyword">while</span> (i > <span class="hljs-number">0</span>) { r = r xor bit[i]; i -= i and -i }; <span class="hljs-keyword">return</span> r }
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">pre</span><span class="hljs-params">(v: <span class="hljs-type">Int</span>)</span></span> = base[v] xor <span class="hljs-keyword">get</span>(tin[v])
+
+        <span class="hljs-keyword">val</span> ans = mutableListOf&#x3C;<span class="hljs-built_in">Boolean</span>>()
+        <span class="hljs-keyword">for</span> (q <span class="hljs-keyword">in</span> queries) {
+            <span class="hljs-keyword">val</span> p = q.split(<span class="hljs-string">" "</span>)
+            <span class="hljs-keyword">if</span> (p[<span class="hljs-number">0</span>] == <span class="hljs-string">"update"</span>) {
+                <span class="hljs-keyword">val</span> u = p[<span class="hljs-number">1</span>].toInt()
+                <span class="hljs-keyword">val</span> nb = <span class="hljs-number">1</span> shl (p[<span class="hljs-number">2</span>][<span class="hljs-number">0</span>] - <span class="hljs-string">'a'</span>)
+                <span class="hljs-keyword">val</span> d = ch[u] xor nb
+                <span class="hljs-keyword">if</span> (d != <span class="hljs-number">0</span>) {
+                    ch[u] = nb
+                    add(tin[u], d)          <span class="hljs-comment">// whole subtree of u: [tin, tout]</span>
+                    add(tout[u] + <span class="hljs-number">1</span>, d)
+                }
+            } <span class="hljs-keyword">else</span> {
+                <span class="hljs-keyword">val</span> u = p[<span class="hljs-number">1</span>].toInt()
+                <span class="hljs-keyword">val</span> v = p[<span class="hljs-number">2</span>].toInt()
+                <span class="hljs-keyword">val</span> mask = pre(u) xor pre(v) xor ch[lca(u, v)]
+                ans.add(mask and (mask - <span class="hljs-number">1</span>) == <span class="hljs-number">0</span>)   <span class="hljs-comment">// 0 or 1 bit set</span>
+            }
+        }
+        <span class="hljs-keyword">return</span> ans
+    }
+}
+</code></pre></div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 11","title":"LC 3841: Palindromic Path Queries in a Tree","minutes":2,"lang":"en","html":"$3","headings":[{"id":"1-what-the-problem-asks","text":"1. What the problem asks","depth":2},{"id":"2-palindrome-check-parity","text":"2. Palindrome check = parity","depth":2},{"id":"3-path-mask-with-prefix-xor","text":"3. Path mask with prefix XOR","depth":2},{"id":"4-the-hard-part-updates","text":"4. The hard part: updates","depth":2},{"id":"5-steps","text":"5. Steps","depth":2},{"id":"6-complexity","text":"6. Complexity","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":true},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},"next":{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LC 3841: Palindromic Path Queries in a Tree · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 29 Oct 2026. Hard. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/11-palindromic-path-queries/"}],["$","meta","3",{"property":"og:title","content":"LC 3841: Palindromic Path Queries in a Tree · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 29 Oct 2026. Hard. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/11-palindromic-path-queries/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 3841: Palindromic Path Queries in a Tree · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 29 Oct 2026. Hard. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

@@ -1,0 +1,998 @@
+<!DOCTYPE html><html lang="en" class="display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="stylesheet" href="/_next/static/chunks/41io6m7gftpdv.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/2fq8gpilueoy5.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/3kes1a8upi7th.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/3ihkj4bc4_5fr.js"/><script src="/_next/static/chunks/11jq0c2_zavac.js" async=""></script><script src="/_next/static/chunks/2yc0-qotszwe6.js" async=""></script><script src="/_next/static/chunks/2_4nww4pyj1_y.js" async=""></script><script src="/_next/static/chunks/turbopack-0aafjagwe-w3e.js" async=""></script><script src="/_next/static/chunks/280abr9-vs5lr.js" async="" crossorigin=""></script><script src="/_next/static/chunks/3sjpv0qzbaubz.js" async="" crossorigin=""></script><script src="/_next/static/chunks/016hwra9tq2-n.js" async="" crossorigin=""></script><script src="/_next/static/chunks/3upkzcy6zvdmm.js" async="" crossorigin=""></script><script src="/_next/static/chunks/1wbdrws_fc91n.js" async="" crossorigin=""></script><script src="/_next/static/chunks/2p8_p-7geun95.js" async="" crossorigin=""></script><script src="/_next/static/chunks/2265_pq7qfscm.js" async="" crossorigin=""></script><meta name="theme-color" content="#0b0b0c"/><meta name="color-scheme" content="dark"/><meta name="next-size-adjust" content=""/><title>Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn</title><meta name="description" content="Today&#x27;s goal: you can open any Go file an AI writes and say &quot;this is fine&quot; or &quot;this is wrong, because...&quot;. You will not memorize syntax. You will learn the 20% of Go that shows…"/><link rel="canonical" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/"/><link rel="alternate" hrefLang="en" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/"/><link rel="alternate" hrefLang="my" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/mm/"/><meta property="og:title" content="Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn"/><meta property="og:description" content="Today&#x27;s goal: you can open any Go file an AI writes and say &quot;this is fine&quot; or &quot;this is wrong, because...&quot;. You will not memorize syntax. You will learn the 20% of Go that shows…"/><meta property="og:url" content="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/"/><meta property="og:site_name" content="Learn"/><meta property="og:image" content="https://aungminkhant.me/learn-og.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Learn. A reading library."/><meta property="og:type" content="article"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn"/><meta name="twitter:description" content="Today&#x27;s goal: you can open any Go file an AI writes and say &quot;this is fine&quot; or &quot;this is wrong, because...&quot;. You will not memorize syntax. You will learn the 20% of Go that shows…"/><meta name="twitter:image" content="https://aungminkhant.me/learn-og.png"/><meta name="twitter:image:alt" content="Learn. A reading library."/><meta name="twitter:image:width" content="1200"/><meta name="twitter:image:height" content="630"/><link rel="icon" href="/icon.svg?icon.2hvl3iq0lvl40.svg" sizes="any" type="image/svg+xml"/><script src="/_next/static/chunks/0cz1d0mv5g_q7.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://aungminkhant.me/#person","name":"Aung Min Khant","alternateName":["Jake","AP Jake","APJake","Aung Minn Khant","အောင်မင်းခန့်","ဂျိတ်"],"url":"https://aungminkhant.me","image":"https://aungminkhant.me/portrait.jpg","jobTitle":"Android & Flutter Developer","description":"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.","email":"mailto:apjake.me@gmail.com","nationality":{"@type":"Country","name":"Myanmar"},"homeLocation":{"@type":"Place","name":"Da Nang, Vietnam"},"knowsAbout":["Android","Kotlin","Jetpack Compose","Flutter","Mobile app development"],"sameAs":["https://github.com/apjake","https://linkedin.com/in/apjake","https://t.me/AP_Jake"]}</script><main id="main"><div class="Reader-module__rtc3Ca__page" data-size="0"><header class="Reader-module__rtc3Ca__bar"><div class="Reader-module__rtc3Ca__barIn"><a class="Reader-module__rtc3Ca__iconBtn" aria-label="Back to Backend Engineer Shortcut" href="/learn/backend/backend-engineer-shortcut/">←</a><a class="Reader-module__rtc3Ca__brand" href="/learn/">LEARN</a><span class="Reader-module__rtc3Ca__slash" aria-hidden="true">/</span><div class="Reader-module__rtc3Ca__barText"><span class="monoLabel Reader-module__rtc3Ca__barEyebrow">Backend Engineer Shortcut · Day 1</span><span class="Reader-module__rtc3Ca__barTitle">Go Essentials for Reading and Reviewing Code</span></div><button type="button" class="Reader-module__rtc3Ca__iconBtn Reader-module__rtc3Ca__sizeBtn" aria-label="Text size 1 of 3" title="Text size">Aa</button><button type="button" class="Reader-module__rtc3Ca__iconBtn Reader-module__rtc3Ca__menuBtn" aria-label="Contents" aria-expanded="false">≡</button></div><div class="Reader-module__rtc3Ca__progress" role="progressbar" aria-label="Reading progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i style="width:0%"></i></div></header><div class="shell Reader-module__rtc3Ca__layout"><aside class="Reader-module__rtc3Ca__side"><nav aria-label="Lessons" class="Reader-module__rtc3Ca__navBlock"><p class="monoLabel Reader-module__rtc3Ca__sideHead">Backend Engineer Shortcut</p><ol class="Reader-module__rtc3Ca__lessonList"><li><a class="Reader-module__rtc3Ca__lessonOn" aria-current="page" href="/learn/backend/backend-engineer-shortcut/day-1/"><span class="mono">01</span>Go Essentials for Reading and Reviewing Code</a></li><li><a href="/learn/backend/backend-engineer-shortcut/day-2/"><span class="mono">02</span>API Design That Mobile Apps Love to Use</a></li><li><a href="/learn/backend/backend-engineer-shortcut/day-3/"><span class="mono">03</span>Go Backend Architecture &amp; Project Structure</a></li></ol></nav><nav aria-label="On this page" class="Reader-module__rtc3Ca__navBlock"><p class="monoLabel Reader-module__rtc3Ca__sideHead">On this page</p><ul class="Reader-module__rtc3Ca__headingList"><li><a href="#how-to-use-today" class=" ">How to use today</a></li><li><a href="#part-1-the-go-mindset-coming-from-swift-or-kotlin" class=" ">Part 1. The Go mindset (coming from Swift or Kotlin)</a></li><li><a href="#part-2-how-a-go-project-is-laid-out" class=" ">Part 2. How a Go project is laid out</a></li><li><a href="#part-3-types-structs-methods-pointers-zero-values" class=" ">Part 3. Types: structs, methods, pointers, zero values</a></li><li><a href="#pointers-in-one-minute" class="Reader-module__rtc3Ca__sub ">Pointers in one minute</a></li><li><a href="#zero-values-gos-answer-to-optionals" class="Reader-module__rtc3Ca__sub ">Zero values (Go&#x27;s answer to optionals)</a></li><li><a href="#short-declaration-and-constructors" class="Reader-module__rtc3Ca__sub ">Short declaration and constructors</a></li><li><a href="#part-4-errors-the-most-important-part-of-today" class=" ">Part 4. Errors: the most important part of today</a></li><li><a href="#three-things-to-do-with-an-error" class="Reader-module__rtc3Ca__sub ">Three things to do with an error</a></li><li><a href="#sentinel-errors-and-errorsis" class="Reader-module__rtc3Ca__sub ">Sentinel errors and errors.Is</a></li><li><a href="#panic-is-not-for-normal-errors" class="Reader-module__rtc3Ca__sub ">panic is not for normal errors</a></li><li><a href="#the-bad-patterns-ai-often-writes" class="Reader-module__rtc3Ca__sub ">The bad patterns AI often writes</a></li><li><a href="#part-5-interfaces-small-and-implicit" class=" ">Part 5. Interfaces: small and implicit</a></li><li><a href="#part-6-slices-maps-and-nil-traps" class=" ">Part 6. Slices, maps and nil traps</a></li><li><a href="#slices-gos-arrays" class="Reader-module__rtc3Ca__sub ">Slices (Go&#x27;s arrays)</a></li><li><a href="#maps-gos-dictionaries" class="Reader-module__rtc3Ca__sub ">Maps (Go&#x27;s dictionaries)</a></li><li><a href="#the-big-one-maps-are-not-safe-for-concurrent-use" class="Reader-module__rtc3Ca__sub ">The big one: maps are not safe for concurrent use</a></li><li><a href="#nil-in-json" class="Reader-module__rtc3Ca__sub ">nil in JSON</a></li><li><a href="#part-7-defer-context-and-goroutines-just-enough" class=" ">Part 7. defer, context and goroutines (just enough)</a></li><li><a href="#defer-run-this-when-the-function-returns" class="Reader-module__rtc3Ca__sub ">defer: &quot;run this when the function returns&quot;</a></li><li><a href="#contextcontext-stop-when-nobody-cares-anymore" class="Reader-module__rtc3Ca__sub ">context.Context: &quot;stop when nobody cares anymore&quot;</a></li><li><a href="#goroutines-run-this-at-the-same-time" class="Reader-module__rtc3Ca__sub ">Goroutines: &quot;run this at the same time&quot;</a></li><li><a href="#part-8-let-the-tools-review-first-then-you" class=" ">Part 8. Let the tools review first, then you</a></li><li><a href="#your-day-1-review-checklist" class="Reader-module__rtc3Ca__sub ">Your Day 1 review checklist</a></li><li><a href="#practical-assignment-2-hours" class=" ">Practical assignment (2 hours)</a></li><li><a href="#step-1-build-with-ai-25-min" class="Reader-module__rtc3Ca__sub ">Step 1. Build with AI (25 min)</a></li><li><a href="#step-2-review-your-ais-code-25-min" class="Reader-module__rtc3Ca__sub ">Step 2. Review your AI&#x27;s code (25 min)</a></li><li><a href="#step-3-bug-hunt-no-ai-35-min" class="Reader-module__rtc3Ca__sub ">Step 3. Bug hunt, no AI (35 min)</a></li><li><a href="#step-4-fix-and-prove-it-25-min" class="Reader-module__rtc3Ca__sub ">Step 4. Fix and prove it (25 min)</a></li><li><a href="#step-5-compare-with-an-ai-reviewer-10-min" class="Reader-module__rtc3Ca__sub ">Step 5. Compare with an AI reviewer (10 min)</a></li><li><a href="#done-checklist" class="Reader-module__rtc3Ca__sub ">Done checklist</a></li><li><a href="#answer-key-read-only-after-step-3" class="Reader-module__rtc3Ca__sub ">Answer key (read only after Step 3)</a></li></ul></nav></aside><article class="Reader-module__rtc3Ca__main" aria-labelledby="lesson-title"><header class="Reader-module__rtc3Ca__head"><p class="monoLabel Reader-module__rtc3Ca__kicker">Day 1</p><h1 id="lesson-title" class="display Reader-module__rtc3Ca__title " lang="en">Go Essentials for Reading and Reviewing Code</h1><p class="monoLabel Reader-module__rtc3Ca__meta"><span>16<!-- --> min read</span></p><ul class="Reader-module__rtc3Ca__langs" aria-label="Language"><li><a class="Reader-module__rtc3Ca__lang Reader-module__rtc3Ca__langOn" aria-current="true" aria-label="English" href="/learn/backend/backend-engineer-shortcut/day-1/">EN</a></li><li><a class="Reader-module__rtc3Ca__lang " aria-label="မြန်မာ" href="/learn/backend/backend-engineer-shortcut/day-1/mm/">MM</a></li></ul></header><div class="Reader-module__rtc3Ca__prose " lang="en"><h2 id="how-to-use-today">How to use today</h2>
+<p>Today's goal: you can open any Go file an AI writes and say "this is fine" or "this is wrong, because...". You will not memorize syntax. You will learn the 20% of Go that shows up in 80% of backend code, and the traps that a senior catches in review.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Time</th>
+<th>What you do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading</td>
+<td>60 min</td>
+<td>Parts 1 to 8 below. About 7 minutes per part. Read the code, do not skip it.</td>
+</tr>
+<tr>
+<td>Break</td>
+<td>10 min</td>
+<td>Walk away.</td>
+</tr>
+<tr>
+<td>Practical</td>
+<td>2 hours</td>
+<td>The assignment at the end: build a tiny API with AI, then review a buggy file.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Before you start reading, install Go so you can try things while you read (5 minutes):</p>
+<ol>
+<li>
+<p>Install Go 1.23 or newer from go.dev/dl, or <code>brew install go</code> on a Mac.</p>
+</li>
+<li>
+<p>Run <code>go version</code> in a terminal. You should see <code>go1.23</code> or higher.</p>
+</li>
+<li>
+<p>In VS Code, install the official Go extension. Accept when it asks to install tools (gopls, staticcheck).</p>
+</li>
+<li>
+<p>Bookmark go.dev/play. It runs Go in the browser. Use it to test any small question in 10 seconds.</p>
+</li>
+</ol>
+<p>How I teach: each part ends with Review rule lines. Those are the things I check when I review a junior's PR. Copy them into your own notes. By day 14 they become your review checklist.</p>
+<h2 id="part-1-the-go-mindset-coming-from-swift-or-kotlin">Part 1. The Go mindset (coming from Swift or Kotlin)</h2>
+<p>Go is a small, boring language on purpose. Boring is good on a server: anyone on the team can read anyone's code at 3 a.m. during an outage.</p>
+<p>What feels different from mobile:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>You know (Swift / Kotlin)</th>
+<th>Go does it like this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classes and inheritance</td>
+<td>Structs + methods. No inheritance. You combine small pieces.</td>
+</tr>
+<tr>
+<td>throws / exceptions</td>
+<td>Errors are normal return values. You check them every time.</td>
+</tr>
+<tr>
+<td>Optionals ( String? )</td>
+<td>No optionals. Every type has a "zero value" ( "" , 0 , false , nil ).</td>
+</tr>
+<tr>
+<td>Protocols / interfaces you declare</td>
+<td>Interfaces are satisfied automatically. No implements keyword.</td>
+</tr>
+<tr>
+<td>async/await, coroutines</td>
+<td>Goroutines and channels. Very cheap, very easy to misuse.</td>
+</tr>
+<tr>
+<td>Many ways to do one thing</td>
+<td>Usually one obvious way. gofmt even fixes the formatting for you.</td>
+</tr>
+<tr>
+<td>UI state, one user</td>
+<td>A server handles thousands of users at the same time. Shared data is dangerous.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the big one. On a phone, one person uses your code. On a server, 5,000 requests can run your function at the same moment. Most senior review comments come from that fact.</p>
+<p>What a senior reads first in any Go PR:</p>
+<ol>
+<li>
+<p>Errors. Is every error checked? Does the message say what failed?</p>
+</li>
+<li>
+<p>Shared state. Is any map, slice or variable touched by many requests at once?</p>
+</li>
+<li>
+<p>Resources. Is every opened thing (file, DB rows, HTTP body) closed?</p>
+</li>
+<li>
+<p>Timeouts. Can anything wait forever?</p>
+</li>
+<li>
+<p>Naming and size. Can I understand this function in 30 seconds?</p>
+</li>
+</ol>
+<p>Review rule: when AI code looks clever, ask "what is the boring version?" In Go, the boring version is usually correct.</p>
+<h2 id="part-2-how-a-go-project-is-laid-out">Part 2. How a Go project is laid out</h2>
+<p>A module is your whole project. It has one <code>go.mod</code> file at the root. A package is one folder.</p>
+<p>Every <code>.go</code> file in a folder has the same <code>package</code> name on line 1.</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">// go.mod
+module github.com/jake/notes-api
+go 1.23
+require github.com/google/uuid v1.6.0
+</code></pre></div>
+<p>A typical small service looks like this:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">notes-api/
+  go.mod              &#x3C;- module name + dependencies
+  go.sum              &#x3C;- checksums, never edit by hand
+  cmd/api/main.go     &#x3C;- package main, starts the server
+  internal/note/      &#x3C;- your business code, one folder = one package
+    note.go
+    store.go
+    handler.go
+    handler_test.go   &#x3C;- tests live next to the code
+</code></pre></div>
+<p>Four rules you must know to read any file:</p>
+<ol>
+<li>
+<p><code>package main</code> + <code>func main()</code> is the entry point. Like <code>@main</code> in Swift. There is only one per program.</p>
+</li>
+<li>
+<p>Capital letter = public. <code>CreateNote</code> can be used from other packages. <code>createNote</code> cannot. There are no <code>public</code> or <code>private</code> keywords. This is the most common thing juniors miss.</p>
+</li>
+<li>
+<p><code>internal/</code> folders can only be imported by code inside the same module. Good for hiding things.</p>
+</li>
+<li>
+<p>Imports are full paths. <code>import "github.com/jake/notes-api/internal/note"</code>, then you call <code>note.New()</code>. The last part of the path is the name you use.</p>
+</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">package</span> note
+<span class="hljs-keyword">import</span> (
+    <span class="hljs-string">"errors"</span>          <span class="hljs-comment">// standard library: short names</span>
+    <span class="hljs-string">"time"</span>
+    <span class="hljs-string">"github.com/google/uuid"</span> <span class="hljs-comment">// third party: full URL</span>
+)
+<span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {        <span class="hljs-comment">// public type</span>
+    ID        <span class="hljs-type">string</span>
+    Title     <span class="hljs-type">string</span>
+    createdAt time.Time   <span class="hljs-comment">// private field, other packages cannot see it</span>
+}
+</code></pre></div>
+<p>Useful commands:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>go mod init github.com/you/app</td>
+<td>Creates go.mod. Run once.</td>
+</tr>
+<tr>
+<td>go mod tidy</td>
+<td>Adds missing and removes unused dependencies.</td>
+</tr>
+<tr>
+<td>go run ./cmd/api</td>
+<td>Builds and runs.</td>
+</tr>
+<tr>
+<td>go build ./...</td>
+<td>Compiles everything. ./... means "this folder and all below".</td>
+</tr>
+<tr>
+<td>go test ./...</td>
+<td>Runs all tests.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>A file over ~500 lines, or a package called <code>utils</code>, <code>common</code> or <code>helpers</code>, is a smell. Ask what it really is about.</p>
+</li>
+<li>
+<p>Unused imports and unused variables do not compile in Go. If AI code compiles, at least that is clean.</p>
+</li>
+<li>
+<p>New dependency in <code>go.mod</code>? Ask: does the standard library already do this? It often does (HTTP, JSON, logging with <code>log/slog</code>).</p>
+</li>
+</ul>
+<h2 id="part-3-types-structs-methods-pointers-zero-values">Part 3. Types: structs, methods, pointers, zero values</h2>
+<p>Go has no classes. You make a struct (data) and attach methods (functions) to it.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {
+    ID    <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>     <span class="hljs-comment">// struct tag: the JSON key name</span>
+    Title <span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+    Done  <span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-comment">// Method with a POINTER receiver: it can change the note.</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(n *Note)</span></span> MarkDone() {
+    n.Done = <span class="hljs-literal">true</span>
+}
+<span class="hljs-comment">// Method with a VALUE receiver: it gets a copy, it only reads.</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(n Note)</span></span> IsEmpty() <span class="hljs-type">bool</span> {
+    <span class="hljs-keyword">return</span> n.Title == <span class="hljs-string">""</span>
+}
+</code></pre></div>
+<p>The <code>(n *Note)</code> part is the receiver. Think of it as <code>self</code>.</p>
+<h3 id="pointers-in-one-minute">Pointers in one minute</h3>
+<ul>
+<li>
+<p><code>Note</code> is a value. Passing it to a function copies it (like a Swift <code>struct</code>).</p>
+</li>
+<li>
+<p><code>*Note</code> is a pointer to a note. Passing it shares the same note (like a Swift <code>class</code> reference).</p>
+</li>
+<li>
+<p><code>&#x26;note</code> gives you a pointer. <code>*p</code> follows a pointer.</p>
+</li>
+</ul>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">n := Note{Title: <span class="hljs-string">"buy milk"</span>}
+n.MarkDone()        <span class="hljs-comment">// Go takes &#x26;n for you automatically</span>
+fmt.Println(n.Done) <span class="hljs-comment">// true</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">rename</span><span class="hljs-params">(n Note)</span></span>  { n.Title = <span class="hljs-string">"x"</span> } <span class="hljs-comment">// changes a copy, caller sees nothing</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">rename2</span><span class="hljs-params">(n *Note)</span></span> { n.Title = <span class="hljs-string">"x"</span> } <span class="hljs-comment">// changes the caller's note</span>
+</code></pre></div>
+<p>When to use a pointer receiver: if the method changes the struct, or the struct is big, or it holds a mutex or DB connection. If one method on a type uses a pointer receiver, make all of them pointers. Mixing is a review comment.</p>
+<h3 id="zero-values-gos-answer-to-optionals">Zero values (Go's answer to optionals)</h3>
+<p>Every variable starts at its zero value. Nothing is ever "uninitialized".</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Zero value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>int , float64</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Zero value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>string</td>
+<td>""</td>
+</tr>
+<tr>
+<td>bool</td>
+<td>false</td>
+</tr>
+<tr>
+<td>pointer, slice, map, interface, channel, func</td>
+<td>nil</td>
+</tr>
+<tr>
+<td>struct</td>
+<td>every field at its zero value</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is handy, but it hides bugs. If a JSON request has no <code>"done"</code> field, <code>Done</code> is just <code>false</code>. You cannot tell "missing" from "false". When that matters, use a pointer: <code>Done</code> <code>*bool</code>. Then <code>nil</code> means missing.</p>
+<h3 id="short-declaration-and-constructors">Short declaration and constructors</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> count <span class="hljs-type">int</span>          <span class="hljs-comment">// zero value, 0</span>
+name := <span class="hljs-string">"jake"</span>         <span class="hljs-comment">// := declares AND assigns, type is inferred</span>
+<span class="hljs-comment">// No constructors in Go. The convention is a New function:</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">NewStore</span><span class="hljs-params">()</span></span> *Store {
+    <span class="hljs-keyword">return</span> &#x26;Store{notes: <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note)}
+}
+</code></pre></div>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>A method that should change state but has a value receiver is a silent bug. The change is lost.</p>
+</li>
+<li>
+<p>A struct with a map field built without a <code>New</code> function will panic on first write (Part 6 explains why).</p>
+</li>
+<li>
+<p>PATCH requests: check how the code tells "field not sent" from "field set to zero".</p>
+</li>
+</ul>
+<h2 id="part-4-errors-the-most-important-part-of-today">Part 4. Errors: the most important part of today</h2>
+<p>In Go, a function that can fail returns an <code>error</code> as its last value. You check it right away.</p>
+<p>Every time.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">note, err := store.Get(id)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"get note %s: %w"</span>, id, err)
+}
+<span class="hljs-comment">// only here is it safe to use note</span>
+</code></pre></div>
+<p>You will see <code>if err != nil</code> everywhere. That is normal. Do not try to hide it.</p>
+<h3 id="three-things-to-do-with-an-error">Three things to do with an error</h3>
+<ol>
+<li>
+<p>Return it with context. <code>fmt.Errorf("load user %d: %w", id, err)</code>. The <code>%w</code> wraps the original error so callers can still inspect it. Add what you were doing, not "error occurred".</p>
+</li>
+<li>
+<p>Handle it. For example, "not found" becomes HTTP 404.</p>
+</li>
+<li>
+<p>Log it. Only at the top (usually the HTTP handler). Not at every level, or one failure prints 5 log lines.</p>
+</li>
+</ol>
+<p>The rule: handle it OR return it, never both and never neither.</p>
+<h3 id="sentinel-errors-and-errorsis">Sentinel errors and errors.Is</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> ErrNotFound = errors.New(<span class="hljs-string">"note not found"</span>) <span class="hljs-comment">// package-level, public</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    n, ok := s.notes[id]
+    <span class="hljs-keyword">if</span> !ok {
+        <span class="hljs-keyword">return</span> Note{}, ErrNotFound
+    }
+    <span class="hljs-keyword">return</span> n, <span class="hljs-literal">nil</span>
+}
+<span class="hljs-comment">// In the handler:</span>
+n, err := s.store.Get(id)
+<span class="hljs-keyword">if</span> errors.Is(err, note.ErrNotFound) {   <span class="hljs-comment">// works even after wrapping with %w</span>
+    http.Error(w, <span class="hljs-string">"not found"</span>, http.StatusNotFound)
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    http.Error(w, <span class="hljs-string">"internal error"</span>, http.StatusInternalServerError)
+    <span class="hljs-keyword">return</span>
+}
+</code></pre></div>
+<p>Use <code>errors.Is</code> to compare. Never compare error strings (<code>err.Error() == "not</code> <code>found"</code>). Use <code>errors.As</code> when you need a field from a custom error type.</p>
+<h3 id="panic-is-not-for-normal-errors">panic is not for normal errors</h3>
+<p><code>panic</code> crashes the program, like a Swift <code>fatalError</code>. In a server, use it only for "this can never happen" programmer bugs at startup. A bad request, a missing row, a timeout: these are errors, not panics.</p>
+<h3 id="the-bad-patterns-ai-often-writes">The bad patterns AI often writes</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">result, _ := doThing()          <span class="hljs-comment">// BAD: error thrown away with _</span>
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    log.Println(err)            <span class="hljs-comment">// BAD: logged but not returned,</span>
+}                               <span class="hljs-comment">//      code keeps going with broken data</span>
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err                  <span class="hljs-comment">// WEAK: no context, log says only "EOF"</span>
+}
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    log.Fatal(err)              <span class="hljs-comment">// BAD in a handler: kills the whole server</span>
+}
+http.Error(w, err.Error(), <span class="hljs-number">500</span>) <span class="hljs-comment">// BAD: leaks internal details (SQL, paths) to users</span>
+</code></pre></div>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>Search the diff for <code>_ =</code> and <code>, _ :=</code>. Every ignored error needs a reason.</p>
+</li>
+<li>
+<p>After <code>http.Error(...)</code> there must be a <code>return</code>. Without it the handler keeps running and writes twice.</p>
+</li>
+<li>
+<p>Wrap with <code>%w</code>, not <code>%v</code>, or <code>errors.Is</code> stops working.</p>
+</li>
+</ul>
+<h2 id="part-5-interfaces-small-and-implicit">Part 5. Interfaces: small and implicit</h2>
+<p>An interface is a list of methods. Any type that has those methods satisfies it automatically. No <code>implements</code>, no <code>: Protocol</code>.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Defined where it is USED (the handler), not where it is implemented.</span>
+<span class="hljs-keyword">type</span> NoteStore <span class="hljs-keyword">interface</span> {
+    Get(id <span class="hljs-type">string</span>) (note.Note, <span class="hljs-type">error</span>)
+    Save(n note.Note) <span class="hljs-type">error</span>
+}
+<span class="hljs-comment">// MemoryStore never mentions NoteStore, but it fits, so it works.</span>
+<span class="hljs-keyword">type</span> MemoryStore <span class="hljs-keyword">struct</span> { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(m *MemoryStore)</span></span> Get(id <span class="hljs-type">string</span>) (note.Note, <span class="hljs-type">error</span>) { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(m *MemoryStore)</span></span> Save(n note.Note) <span class="hljs-type">error</span>        { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-keyword">type</span> Handler <span class="hljs-keyword">struct</span> {
+    store NoteStore <span class="hljs-comment">// can be MemoryStore today, PostgresStore tomorrow, a fake in tests</span>
+}
+</code></pre></div>
+<p>Why you care: this is how Go does dependency injection and testing. In tests you pass a tiny fake store. No mocking framework needed.</p>
+<p>The interfaces you will see every day from the standard library:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Interface</th>
+<th>Method</th>
+<th>Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>error</td>
+<td>Error() string</td>
+<td>Anything that describes a failure</td>
+</tr>
+<tr>
+<td>io.Reader</td>
+<td>Read(p []byte) (int, error)</td>
+<td>Something you can read bytes from (file, HTTP body)</td>
+</tr>
+<tr>
+<td>io.Writer</td>
+<td>Write(p []byte) (int, error)</td>
+<td>Something you can write bytes to</td>
+</tr>
+<tr>
+<td>http.Handler</td>
+<td>ServeHTTP(w, r)</td>
+<td>Something that answers HTTP requests</td>
+</tr>
+<tr>
+<td>fmt.Stringer</td>
+<td>String() string</td>
+<td>How a type prints itself</td>
+</tr>
+</tbody>
+</table></div>
+<p>The senior proverb: "Accept interfaces, return structs." Functions take the smallest interface they need, and return the real concrete type.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Good: works with a file, an HTTP body, a test string</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">ParseNotes</span><span class="hljs-params">(r io.Reader)</span></span> ([]Note, <span class="hljs-type">error</span>)
+<span class="hljs-comment">// Too specific: only works with a real file</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">ParseNotes</span><span class="hljs-params">(f *os.File)</span></span> ([]Note, <span class="hljs-type">error</span>)
+</code></pre></div>
+<p><code>any</code> (old name <code>interface{}</code>) means "any type at all". It throws away type safety, like <code>Any</code> in Swift.</p>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>An interface with 1 to 3 methods is normal. One with 10+ methods is usually a mistake.</p>
+</li>
+<li>
+<p>AI likes to create an interface for every struct "for testability". If there is only one implementation and no test fake, delete the interface.</p>
+</li>
+<li>
+<p><code>any</code> in a function signature needs a good reason. Generics or a real type are usually better.</p>
+</li>
+</ul>
+<h2 id="part-6-slices-maps-and-nil-traps">Part 6. Slices, maps and nil traps</h2>
+<h3 id="slices-gos-arrays">Slices (Go's arrays)</h3>
+<p>A slice is a growable list: <code>[]Note</code>. Under the hood it is a small header that points to a shared array.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">notes := []Note{}                 <span class="hljs-comment">// empty, not nil</span>
+notes = <span class="hljs-built_in">append</span>(notes, n)          <span class="hljs-comment">// ALWAYS reassign: append may return a new array</span>
+<span class="hljs-keyword">for</span> i, n := <span class="hljs-keyword">range</span> notes {          <span class="hljs-comment">// i = index, n = a COPY of the item</span>
+    fmt.Println(i, n.Title)
+}
+first2 := notes[<span class="hljs-number">0</span>:<span class="hljs-number">2</span>]               <span class="hljs-comment">// shares memory with notes!</span>
+</code></pre></div>
+<p>Two traps:</p>
+<ol>
+<li>
+<p><code>range</code> gives you a copy. <code>for _, n := range notes { n.Done = true }</code> changes nothing. Use the index: <code>notes[i].Done = true</code>.</p>
+</li>
+<li>
+<p>Sub-slices share memory. Changing <code>first2[0]</code> also changes <code>notes[0]</code>. Surprising if you came from Swift, where arrays copy.</p>
+</li>
+</ol>
+<h3 id="maps-gos-dictionaries">Maps (Go's dictionaries)</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">m := <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note)   <span class="hljs-comment">// must create with make or a literal</span>
+m[<span class="hljs-string">"a"</span>] = n
+n, ok := m[<span class="hljs-string">"b"</span>]              <span class="hljs-comment">// "comma ok": ok is false if the key is missing</span>
+<span class="hljs-keyword">if</span> !ok { <span class="hljs-comment">/* not found */</span> }
+<span class="hljs-built_in">delete</span>(m, <span class="hljs-string">"a"</span>)
+</code></pre></div>
+<p>Three traps:</p>
+<ol>
+<li>A nil map panics on write. <code>var m map[string]Note</code> then <code>m["a"] = n</code> crashes.</li>
+</ol>
+<ul>
+<li>Reading a nil map is fine, which makes the bug sneaky.</li>
+</ul>
+<ol start="2">
+<li>Missing key returns the zero value, not an error. <code>m["nope"]</code> gives an empty <code>Note</code>.</li>
+</ol>
+<ul>
+<li>Always use <code>, ok</code> when "missing" matters.</li>
+</ul>
+<ol start="3">
+<li>Map order is random. Ranging over a map gives a different order each run. If the API response must be sorted, sort it.</li>
+</ol>
+<h3 id="the-big-one-maps-are-not-safe-for-concurrent-use">The big one: maps are not safe for concurrent use</h3>
+<p>Every HTTP request in Go runs in its own goroutine. So a map inside your store is touched by many requests at once. Two writes at the same time = <code>fatal error: concurrent map</code> <code>writes</code> and the whole server dies.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> Store <span class="hljs-keyword">struct</span> {
+    mu    sync.RWMutex          <span class="hljs-comment">// protects notes</span>
+    notes <span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Save(n Note) {
+    s.mu.Lock()
+    <span class="hljs-keyword">defer</span> s.mu.Unlock()
+    s.notes[n.ID] = n
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">bool</span>) {
+    s.mu.RLock()                <span class="hljs-comment">// many readers at once are OK</span>
+    <span class="hljs-keyword">defer</span> s.mu.RUnlock()
+    n, ok := s.notes[id]
+    <span class="hljs-keyword">return</span> n, ok
+}
+</code></pre></div>
+<h3 id="nil-in-json">nil in JSON</h3>
+<p>A nil slice encodes as <code>null</code>. An empty slice encodes as <code>[]</code>. Your mobile client probably wants <code>[]</code>. Start lists with <code>notes := []Note{}</code> or <code>make([]Note, 0)</code>.</p>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>Any map or slice on a struct that lives longer than one request needs a mutex (or another safe design). This is the number one crash in junior Go servers.</p>
+</li>
+<li>
+<p>A struct holding a <code>sync.Mutex</code> must be passed by pointer. Copying it copies the lock, and <code>go vet</code> will warn you.</p>
+</li>
+<li>
+<p>Look for <code>for _, x := range</code> loops that try to change <code>x</code>.</p>
+</li>
+</ul>
+<h2 id="part-7-defer-context-and-goroutines-just-enough">Part 7. defer, context and goroutines (just enough)</h2>
+<p>You will go deep on concurrency later in the plan. Today you only need to recognize these three and spot the obvious mistakes.</p>
+<h3 id="defer-run-this-when-the-function-returns">defer: "run this when the function returns"</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">readConfig</span><span class="hljs-params">(path <span class="hljs-type">string</span>)</span></span> ([]<span class="hljs-type">byte</span>, <span class="hljs-type">error</span>) {
+    f, err := os.Open(path)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">"open config: %w"</span>, err)
+    }
+    <span class="hljs-keyword">defer</span> f.Close()          <span class="hljs-comment">// runs at the end, even on early return</span>
+    <span class="hljs-keyword">return</span> io.ReadAll(f)
+}
+</code></pre></div>
+<p>Pattern: open something, check the error, then <code>defer</code> the close on the next line. Same for <code>mu.Unlock()</code>, <code>rows.Close()</code>, <code>resp.Body.Close()</code>, <code>cancel()</code>.</p>
+<p>Trap: <code>defer</code> inside a loop waits until the function ends, not the loop iteration. Opening 10,000 files in a loop with <code>defer f.Close()</code> keeps all 10,000 open.</p>
+<h3 id="contextcontext-stop-when-nobody-cares-anymore">context.Context: "stop when nobody cares anymore"</h3>
+<p>A <code>context.Context</code> carries a deadline and a cancel signal. When the mobile user closes the app, the request's context is cancelled, and your DB query should stop too.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> GetNote(w http.ResponseWriter, r *http.Request) {
+    ctx := r.Context()                       <span class="hljs-comment">// every request has one</span>
+    n, err := h.store.Get(ctx, r.PathValue(<span class="hljs-string">"id"</span>))
+    <span class="hljs-comment">// ...</span>
+}
+<span class="hljs-comment">// Calling another service: always set a timeout</span>
+ctx, cancel := context.WithTimeout(ctx, <span class="hljs-number">2</span>*time.Second)
+<span class="hljs-keyword">defer</span> cancel()
+</code></pre></div>
+<p>Conventions: <code>ctx</code> is always the first parameter. Never store it in a struct. Pass the request's context down, do not create <code>context.Background()</code> in the middle of a request.</p>
+<h3 id="goroutines-run-this-at-the-same-time">Goroutines: "run this at the same time"</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">go</span> sendEmail(user)  <span class="hljs-comment">// starts in the background, returns immediately</span>
+</code></pre></div>
+<p>Starting one is one word. Stopping one correctly is the hard part. Questions for every <code>go</code> keyword in a PR:</p>
+<ol>
+<li>
+<p>How does it end? If it waits on a channel or network with no timeout, it can leak forever.</p>
+</li>
+<li>
+<p>Who sees its error? Errors inside a goroutine are lost unless sent back somewhere.</p>
+</li>
+<li>
+<p>Does it touch shared data? If yes, it needs a mutex or a channel.</p>
+</li>
+<li>
+<p>Can it panic? A panic in any goroutine crashes the whole server.</p>
+</li>
+</ol>
+<p>Also: <code>http.Get(url)</code> with the default client has no timeout. Use <code>&#x26;http.Client{Timeout:</code> <code>5 * time.Second}</code>.</p>
+<p>Review rules:</p>
+<ul>
+<li>
+<p>Every <code>context.WithTimeout</code> or <code>WithCancel</code> must have <code>defer cancel()</code>.</p>
+</li>
+<li>
+<p>Every <code>go func()</code> in a handler needs answers to the 4 questions above. If the author cannot answer, block the PR.</p>
+</li>
+<li>
+<p>Run tests with <code>go test -race ./...</code>. The race detector finds shared-data bugs for you.</p>
+</li>
+</ul>
+<h2 id="part-8-let-the-tools-review-first-then-you">Part 8. Let the tools review first, then you</h2>
+<p>A senior never spends human attention on what a machine can catch. Run these before you read a single line of AI code:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Catches</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gofmt -l . (or save in VS Code)</td>
+<td>Formatting. Go has one style, no debates.</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>go vet ./...</td>
+<td>Real bugs: copied locks, wrong Printf args, unreachable code</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>staticcheck ./...</td>
+<td>Unused code, deprecated calls, common mistakes</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>go test ./...</td>
+<td>Broken behavior</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>go test -race ./...</td>
+<td>Two goroutines touching the same data</td>
+<td>Always for servers</td>
+</tr>
+</tbody>
+</table></div>
+<p>Install staticcheck once: <code>go install honnef.co/go/tools/cmd/staticcheck@latest</code>.</p>
+<p>A Go test, so you can read one:</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// file: store_test.go, same folder as store.go</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">TestStore_GetMissing</span><span class="hljs-params">(t *testing.T)</span></span> {
+    s := NewStore()
+    _, err := s.Get(<span class="hljs-string">"nope"</span>)
+    <span class="hljs-keyword">if</span> !errors.Is(err, ErrNotFound) {
+        t.Fatalf(<span class="hljs-string">"want ErrNotFound, got %v"</span>, err)
+    }
+}
+</code></pre></div>
+<p>Test names start with <code>Test</code>, take <code>t *testing.T</code>, and live in <code>_test.go</code> files. You will often see table-driven tests: a slice of cases and one loop. That is the Go standard.</p>
+<h3 id="your-day-1-review-checklist">Your Day 1 review checklist</h3>
+<p>This is every review rule from today in one place. Use it in the assignment.</p>
+<ol>
+<li>
+<p>Tools pass: <code>gofmt</code>, <code>go vet</code>, <code>staticcheck</code>, <code>go test -race</code>.</p>
+</li>
+<li>
+<p>No ignored errors (<code>_</code>). Every error is handled or returned with context (<code>%w</code>).</p>
+</li>
+<li>
+<p>Every <code>http.Error</code> is followed by <code>return</code>. No internal error text sent to users.</p>
+</li>
+<li>
+<p>No <code>panic</code> or <code>log.Fatal</code> inside request code.</p>
+</li>
+<li>
+<p>Shared maps and slices are protected by a mutex.</p>
+</li>
+<li>
+<p>Methods that change state use pointer receivers, consistently.</p>
+</li>
+<li>
+<p>Maps are created with <code>make</code> before writes. Map lookups use <code>, ok</code> when missing matters.</p>
+</li>
+<li>
+<p>Everything opened is closed with <code>defer</code> right after the error check.</p>
+</li>
+<li>
+<p>Contexts are passed down, <code>ctx</code> first, with <code>defer cancel()</code> after every timeout.</p>
+</li>
+<li>
+<p>Every <code>go</code> statement has a clear end, error path and data safety.</p>
+</li>
+<li>
+<p>Names: exported only what other packages need. No <code>utils</code> packages.</p>
+</li>
+<li>
+<p>Interfaces are small and exist for a reason.</p>
+</li>
+</ol>
+<p>The mindset: AI writes code fast, but it writes the average code from the internet, including its bugs. Your value as a senior is this checklist, not your typing speed.</p>
+<h2 id="practical-assignment-2-hours">Practical assignment (2 hours)</h2>
+<p>You will do what you will do every day as a senior: let AI write code, then judge it. First you build a tiny notes API with AI. Then you review a file full of bugs that I wrote on purpose, the kind AI and juniors really produce.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Time</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Build with AI</td>
+<td>25 min</td>
+<td>A running notes API</td>
+</tr>
+<tr>
+<td>2. Review your AI's code</td>
+<td>25 min</td>
+<td>REVIEW.md with findings</td>
+</tr>
+<tr>
+<td>3. Bug hunt, no AI</td>
+<td>35 min</td>
+<td>A list of bugs in the file below</td>
+</tr>
+<tr>
+<td>4. Fix and prove it</td>
+<td>25 min</td>
+<td>Fixed file + 2 tests, -race clean</td>
+</tr>
+<tr>
+<td>5. Compare with AI reviewer</td>
+<td>10 min</td>
+<td>5 lessons in your notes</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="step-1-build-with-ai-25-min">Step 1. Build with AI (25 min)</h3>
+<ol>
+<li>
+<p>Make a folder and run <code>go mod init github.com/&#x3C;you>/notes-api</code>.</p>
+</li>
+<li>
+<p>Give your AI tool this prompt:</p>
+</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">Write a small Go 1.23 HTTP API using only the standard library (net/http, 
+encoding/json, log/slog).
+In-memory store for notes {id, title, done}. Endpoints:
+POST /notes, GET /notes, GET /notes/{id}, PATCH /notes/{id}, DELETE 
+/notes/{id}.
+Layout: cmd/api/main.go and internal/note/ (note.go, store.go, handler.go).
+Return JSON. 404 for missing notes, 400 for bad input.
+</code></pre></div>
+<ol start="3">
+<li>
+<p>Run it with <code>go run ./cmd/api</code>.</p>
+</li>
+<li>
+<p>Test it with curl:</p>
+</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">curl -i -X POST localhost:8080/notes -d <span class="hljs-string">'{"title":"buy milk"}'</span>
+curl -i localhost:8080/notes
+curl -i localhost:8080/notes/does-not-exist
+curl -i -X POST localhost:8080/notes -d <span class="hljs-string">'not json'</span>
+</code></pre></div>
+<p>Do not fix anything yet, even if you see problems. Just make it run.</p>
+<h3 id="step-2-review-your-ais-code-25-min">Step 2. Review your AI's code (25 min)</h3>
+<ol>
+<li>
+<p>Run the tools: <code>gofmt -l .</code>, <code>go vet ./...</code>, <code>staticcheck ./...</code>. Write down what they say.</p>
+</li>
+<li>
+<p>Walk the 12-point checklist from Part 8 against every file. One point at a time, not file by file.</p>
+</li>
+<li>
+<p>Create <code>REVIEW.md</code>. For each finding write one line: file:line, what is wrong, why it matters, the fix. Example: <code>store.go:14, map has no mutex, two POSTs at once</code></p>
+</li>
+</ol>
+<ul>
+<li><code>crash the server, add sync.RWMutex.</code></li>
+</ul>
+<ol start="4">
+<li>If you find nothing for a checklist point, write "OK" and why. A reviewer who says</li>
+</ol>
+<ul>
+<li>"looks good" without reasons did not review.</li>
+</ul>
+<h3 id="step-3-bug-hunt-no-ai-35-min">Step 3. Bug hunt, no AI (35 min)</h3>
+<p>Copy the file below into a new folder as <code>main.go</code> (run <code>go mod init bughunt</code> there). It compiles. <code>go vet</code> passes with zero warnings. It still has at least 10 real bugs. That is the lesson: tools catch some things, people catch the rest.</p>
+<p>Find them with only your eyes, the checklist and go.dev/play. No AI. Write each one in <code>REVIEW.md</code> in the same format as Step 2. Find 7 or more and you are doing well for Day 1.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">package</span> main
+
+<span class="hljs-keyword">import</span> (
+	<span class="hljs-string">"encoding/json"</span>
+	<span class="hljs-string">"fmt"</span>
+	<span class="hljs-string">"log"</span>
+	<span class="hljs-string">"net/http"</span>
+	<span class="hljs-string">"strconv"</span>
+)
+
+<span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {
+	ID    <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>
+	Title <span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+	Done  <span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-keyword">type</span> Store <span class="hljs-keyword">struct</span> {
+	notes  <span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note
+	nextID <span class="hljs-type">int</span>
+}
+
+<span class="hljs-keyword">var</span> store = &#x26;Store{}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s Store)</span></span> Save(n Note) Note {
+	s.nextID++
+	n.ID = strconv.Itoa(s.nextID)
+	s.notes[n.ID] = n
+	<span class="hljs-keyword">return</span> n
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) Note {
+	<span class="hljs-keyword">return</span> s.notes[id]
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> List() []Note {
+	<span class="hljs-keyword">var</span> out []Note
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> s.notes {
+		out = <span class="hljs-built_in">append</span>(out, n)
+	}
+	<span class="hljs-keyword">return</span> out
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> CompleteAll() {
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> s.notes {
+		n.Done = <span class="hljs-literal">true</span>
+	}
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">createNote</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	<span class="hljs-keyword">var</span> n Note
+	_ = json.NewDecoder(r.Body).Decode(&#x26;n)
+	<span class="hljs-keyword">if</span> n.Title == <span class="hljs-string">""</span> {
+		http.Error(w, <span class="hljs-string">"title is required"</span>, http.StatusBadRequest)
+	}
+	saved := store.Save(n)
+	<span class="hljs-keyword">go</span> http.Get(<span class="hljs-string">"https://hooks.example.com/note-created?id="</span> + saved.ID)
+	w.WriteHeader(http.StatusCreated)
+	json.NewEncoder(w).Encode(saved)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">getNote</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	n := store.Get(r.PathValue(<span class="hljs-string">"id"</span>))
+	json.NewEncoder(w).Encode(n)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">listNotes</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	json.NewEncoder(w).Encode(store.List())
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">completeAll</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	store.CompleteAll()
+	w.WriteHeader(http.StatusNoContent)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">importNotes</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	<span class="hljs-keyword">var</span> notes []Note
+	<span class="hljs-keyword">if</span> err := json.NewDecoder(r.Body).Decode(&#x26;notes); err != <span class="hljs-literal">nil</span> {
+		log.Fatal(err)
+	}
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> notes {
+		store.Save(n)
+	}
+	fmt.Fprintf(w, <span class="hljs-string">"imported %d notes"</span>, <span class="hljs-built_in">len</span>(notes))
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+	mux := http.NewServeMux()
+	mux.HandleFunc(<span class="hljs-string">"POST /notes"</span>, createNote)
+	mux.HandleFunc(<span class="hljs-string">"GET /notes"</span>, listNotes)
+	mux.HandleFunc(<span class="hljs-string">"GET /notes/{id}"</span>, getNote)
+	mux.HandleFunc(<span class="hljs-string">"POST /notes/complete-all"</span>, completeAll)
+	mux.HandleFunc(<span class="hljs-string">"POST /notes/import"</span>, importNotes)
+	log.Println(<span class="hljs-string">"listening on :8080"</span>)
+	log.Fatal(http.ListenAndServe(<span class="hljs-string">":8080"</span>, mux))
+}
+</code></pre></div>
+<p>Hints, if you are stuck after 20 minutes: look at how the store variable is created and at the method receivers. Look at what happens after <code>http.Error</code>. Count how many requests can touch <code>store.notes</code> at the same time.</p>
+<h3 id="step-4-fix-and-prove-it-25-min">Step 4. Fix and prove it (25 min)</h3>
+<ol>
+<li>
+<p>Fix every bug you found. You may use AI now, but you must read and accept each change yourself.</p>
+</li>
+<li>
+<p>Write two tests in <code>main_test.go</code> using <code>net/http/httptest</code>:</p>
+</li>
+</ol>
+<p>Creating two notes gives two different IDs.</p>
+<p><code>GET /notes/{id}</code> for a missing id returns 404.</p>
+<ol start="3">
+<li>
+<p>Run <code>go vet ./...</code> and <code>go test -race ./...</code>. Both must pass.</p>
+</li>
+<li>
+<p>Bonus: write a test that sends 50 POSTs from 50 goroutines. Run it with <code>-race</code> on the original file and watch it fail. Then on your fixed file and watch it pass.</p>
+</li>
+</ol>
+<h3 id="step-5-compare-with-an-ai-reviewer-10-min">Step 5. Compare with an AI reviewer (10 min)</h3>
+<p>Paste the original buggy file into your AI with: "Review this Go code as a strict senior backend engineer. List every bug with severity." Compare its list with yours and with the answer key below. Write 5 lines in your notes: what you missed, what the AI missed, and one rule you will always check from now on.</p>
+<h3 id="done-checklist">Done checklist</h3>
+<ul>
+<li>
+<p>Go installed, <code>go version</code> shows 1.23+, staticcheck installed</p>
+</li>
+<li>
+<p>Notes API from Step 1 runs and answers all 4 curl commands</p>
+</li>
+<li>
+<p><code>REVIEW.md</code> has findings for all 12 checklist points on your AI's code</p>
+</li>
+<li>
+<p>Found 7+ bugs in the bug hunt file before looking at the answer key</p>
+</li>
+<li>
+<p>Fixed file passes <code>go vet ./...</code> and <code>go test -race ./...</code></p>
+</li>
+<li>
+<p>Two httptest tests written and passing</p>
+</li>
+<li>
+<p>5 lessons written in your notes</p>
+</li>
+<li>
+<p>You can explain, out loud in 1 minute, why a map without a mutex crashes a Go server</p>
+</li>
+</ul>
+<h3 id="answer-key-read-only-after-step-3">Answer key (read only after Step 3)</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Where</th>
+<th>Bug</th>
+<th>Why it matters</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>var store = &#x26;Store{}</td>
+<td>Map never created</td>
+<td>First POST panics with "assignment to entry in nil map"</td>
+<td>&#x26;Store{notes: make(map[string]Note)} via a NewStore()</td>
+</tr>
+<tr>
+<td>2</td>
+<td>func (s Store) Save</td>
+<td>Value receiver</td>
+<td>nextID++ changes a copy, so every note gets ID "1" and overwrites the last one</td>
+<td>func (s *Store) Save</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Store</td>
+<td>No mutex on the map</td>
+<td>Two requests at once: "concurrent map writes", the whole server dies</td>
+<td>Add sync.RWMutex , lock in every method</td>
+</tr>
+<tr>
+<td>4</td>
+<td>createNote</td>
+<td>Decode error ignored with _</td>
+<td>Bad JSON is treated as an empty note</td>
+<td>Check err , return 400</td>
+</tr>
+<tr>
+<td>5</td>
+<td>createNote</td>
+<td>No return after http.Error</td>
+<td>Empty note is still saved and a second response is written</td>
+<td>Add return</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Where</th>
+<th>Bug</th>
+<th>Why it matters</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>go http.Get(...)</td>
+<td>Default client has no timeout, error ignored, body never closed</td>
+<td>Slow webhook leaks goroutines and connections until the server runs out</td>
+<td>Client with Timeout , check error, defer resp.Body.Close()</td>
+</tr>
+<tr>
+<td>7</td>
+<td>getNote</td>
+<td>Missing key returns zero Note</td>
+<td>Client gets 200 with {"id":""} instead of 404</td>
+<td>Use n, ok := s.notes[id] , return ErrNotFound</td>
+</tr>
+<tr>
+<td>8</td>
+<td>List</td>
+<td>var out []Note is nil</td>
+<td>Empty list returns null , mobile JSON parser may crash. Order is also random</td>
+<td>out := make([]Note, 0, len(s.notes)) , then sort</td>
+</tr>
+<tr>
+<td>9</td>
+<td>CompleteAll</td>
+<td>range gives copies</td>
+<td>Nothing is ever marked done</td>
+<td>n.Done = true; s.notes[id] = n</td>
+</tr>
+<tr>
+<td>10</td>
+<td>importNotes</td>
+<td>log.Fatal in a handler</td>
+<td>One bad request shuts down the server for everyone</td>
+<td>Return 400 with http.Error and return</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Encode calls</td>
+<td>Errors ignored, no Content- Type</td>
+<td>Minor: client may not parse as JSON</td>
+<td>Set Content-Type: application/json , log encode errors</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Global store</td>
+<td>Package-level state</td>
+<td>Hard to test, hidden dependency</td>
+<td>Put the store in a Handler struct and inject it</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you found 1, 2, 3, 5 and 10, you already think like a backend reviewer. Those five cause real outages.</p></div><a class="Reader-module__rtc3Ca__nextCard" href="/learn/backend/backend-engineer-shortcut/day-2/"><span><span class="monoLabel Reader-module__rtc3Ca__nextKicker">Next<!-- --> · Day 2</span><span class="display Reader-module__rtc3Ca__nextTitle">API Design That Mobile Apps Love to Use</span></span><span class="Reader-module__rtc3Ca__go" aria-hidden="true">→</span></a><div class="Reader-module__rtc3Ca__footer"><footer data-track-section="learn_footer"><div><hr class="rule"/><div class="Contact-module__OWeMSG__colophonRow"><span class="Contact-module__OWeMSG__wordmark">LEARN</span><span class="monoLabel Contact-module__OWeMSG__colophonMeta">Made after hours by<!-- --> <a class="LifeFooter-module__iD9CtW__signature" data-track="nav_click" data-track-label="Profile" href="/">Jake</a></span><button type="button" class="monoLabel ConsentSettings-module__NOr3dq__button">Analytics settings</button></div></div></footer></div></article><aside class="Reader-module__rtc3Ca__right" aria-hidden="true"><div class="Reader-module__rtc3Ca__pc">0<span>%</span></div><p class="monoLabel Reader-module__rtc3Ca__pcLabel">of this <!-- -->lesson</p><span class="Reader-module__rtc3Ca__pcBar"><i style="width:0%"></i></span><p class="Reader-module__rtc3Ca__pcNote">Saved for this tab only. Close the tab and it starts fresh.</p></aside></div><nav class="Reader-module__rtc3Ca__bottom" aria-label="Lesson"><button type="button" class="Reader-module__rtc3Ca__bottomLink"><small class="monoLabel">Contents</small><span>3 lessons</span></button><span class="mono Reader-module__rtc3Ca__bottomPct">0<!-- -->%</span><a class="Reader-module__rtc3Ca__bottomLink Reader-module__rtc3Ca__bottomRight" href="/learn/backend/backend-engineer-shortcut/day-2/"><small class="monoLabel">Next →</small><span>Day 2</span></a></nav></div></main><!--$--><!--/$--><div class="Grain-module__W5v_EW__grain" aria-hidden="true"></div><script src="/_next/static/chunks/3ihkj4bc4_5fr.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[39756,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"default\"]\n3:I[8821,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/016hwra9tq2-n.js\"],\"default\"]\n4:I[37457,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"default\"]\n5:I[42724,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n6:I[22016,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"\"]\n7:I[59095,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/2p8_p-7geun95.js\"],\"default\"]\n16:I[53348,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/2265_pq7qfscm.js\"],\"default\"]\n:HL[\"/_next/static/chunks/41io6m7gftpdv.css\",\"style\"]\n:HL[\"/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/chunks/2fq8gpilueoy5.css\",\"style\"]\n:HL[\"/_next/static/chunks/3kes1a8upi7th.css\",\"style\"]\n14:X\n0:{\"P\":null,\"c\":[\"\",\"learn\",\"backend\",\"backend-engineer-shortcut\",\"day-1\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"learn\",{\"children\":[[\"path\",\"backend/backend-engineer-shortcut/day-1\",\"c\",[]],{\"children\":[\"__PAGE__\",{},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4624],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/41io6m7gftpdv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable\",\"children\":[\"$\",\"body\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Person\\\",\\\"@id\\\":\\\"https://aungminkhant.me/#person\\\",\\\"name\\\":\\\"Aung Min Khant\\\",\\\"alternateName\\\":[\\\"Jake\\\",\\\"AP Jake\\\",\\\"APJake\\\",\\\"Aung Minn Khant\\\",\\\"အောင်မင်းခန့်\\\",\\\"ဂျိတ်\\\"],\\\"url\\\":\\\"https://aungminkhant.me\\\",\\\"image\\\":\\\"https://aungminkhant.me/portrait.jpg\\\",\\\"jobTitle\\\":\\\"Android \u0026 Flutter Developer\\\",\\\"description\\\":\\\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\\\",\\\"email\\\":\\\"mailto:apjake.me@gmail.com\\\",\\\"nationality\\\":{\\\"@type\\\":\\\"Country\\\",\\\"name\\\":\\\"Myanmar\\\"},\\\"homeLocation\\\":{\\\"@type\\\":\\\"Place\\\",\\\"name\\\":\\\"Da Nang, Vietnam\\\"},\\\"knowsAbout\\\":[\\\"Android\\\",\\\"Kotlin\\\",\\\"Jetpack Compose\\\",\\\"Flutter\\\",\\\"Mobile app development\\\"],\\\"sameAs\\\":[\\\"https://github.com/apjake\\\",\\\"https://linkedin.com/in/apjake\\\",\\\"https://t.me/AP_Jake\\\"]}\"}}],[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$3\",\"errorStyles\":[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],\"errorScripts\":[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/016hwra9tq2-n.js\",\"async\":true}]],\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"$L5\",null,{}],[\"$\",\"main\",null,{\"id\":\"main\",\"children\":[[\"$\",\"section\",null,{\"className\":\"NotFoundView-module__W3lIka__section\",\"aria-labelledby\":\"not-found-heading\",\"children\":[\"$\",\"div\",null,{\"className\":\"shell\",\"children\":[\"$\",\"div\",null,{\"className\":\"NotFoundView-module__W3lIka__head\",\"children\":[[\"$\",\"p\",null,{\"className\":\"monoLabel NotFoundView-module__W3lIka__kicker\",\"children\":\"404\"}],[\"$\",\"h1\",null,{\"id\":\"not-found-heading\",\"className\":\"display NotFoundView-module__W3lIka__title\",\"children\":\"PAGE NOT FOUND\"}],[\"$\",\"p\",null,{\"className\":\"NotFoundView-module__W3lIka__note\",\"children\":\"That page doesn't exist, or it moved. Try the homepage or my work.\"}],[\"$\",\"div\",null,{\"className\":\"NotFoundView-module__W3lIka__actions\",\"children\":[[\"$\",\"$L6\",null,{\"className\":\"NotFoundView-module__W3lIka__primary\",\"href\":\"/\",\"children\":\"Back to home\"}],[\"$\",\"$L6\",null,{\"className\":\"NotFoundView-module__W3lIka__secondary\",\"href\":\"/work/\",\"children\":\"See my work\"}]]}]]}]}]}],[\"$\",\"footer\",null,{\"id\":\"contact\",\"className\":\"Contact-module__OWeMSG__section\",\"aria-labelledby\":\"contact-heading\",\"data-track-section\":\"contact\",\"children\":[[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__glow\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"shell Contact-module__OWeMSG__inner\",\"children\":[[\"$\",\"$L7\",null,{\"children\":[\"$\",\"h2\",null,{\"id\":\"contact-heading\",\"className\":\"Contact-module__OWeMSG__headline\",\"children\":[[\"$\",\"span\",\"LET'S BUILD\",{\"className\":\"Contact-module__OWeMSG__line\",\"children\":\"LET'S BUILD\"}],[\"$\",\"span\",\"SOMETHING.\",{\"className\":\"Contact-module__OWeMSG__line\",\"children\":[\"SOMETHING\",[\"$\",\"a\",null,{\"href\":\"/life/\",\"className\":\"Contact-module__OWeMSG__dot\",\"tabIndex\":-1,\"aria-hidden\":\"true\",\"draggable\":false,\"children\":\".\"}]]}]]}]}],[\"$\",\"$L7\",null,{\"delay\":80,\"children\":[\"$\",\"p\",null,{\"className\":\"Contact-module__OWeMSG__note\",\"children\":\"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email.\"}]}],[\"$\",\"$L7\",null,{\"delay\":160,\"children\":[\"$\",\"ul\",null,{\"className\":\"Contact-module__OWeMSG__channels\",\"children\":[\"$L8\",\"$L9\",\"$La\",\"$Lb\"]}]}],\"$Lc\"]}]]}]]}]],[\"$Ld\"]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$Le\",\"$Lf\",\"$L10\"]}]}]]}],{\"children\":[\"$L11\",{\"children\":[\"$L12\",{\"children\":[\"$L13\",{},null,false,null]},null,false,\"$14\"]},null,false,\"$14\"]},null,false,null],\"$L15\",false]],\"m\":\"$undefined\",\"G\":[\"$16\",[\"$L17\"]],\"S\":true,\"h\":null,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"7VyVa4xzMeDofy0xl4VmX\"}\n18:I[7815,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n19:I[28977,[\"/_next/static/chunks/3sjpv0qzbaubz.js\"],\"default\"]\n1a:I[63104,[\"/_next/static/chunks/3sjpv0qzbaubz.js\"],\"default\"]\n1c:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"OutletBoundary\"]\n1d:\"$Sreact.suspense\"\n1f:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"ViewportBoundary\"]\n21:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"MetadataBoundary\"]\n8:[\"$\",\"li\",\"Email\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"Email\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"mailto:apjake.me@gmail.com\",\"data-track\":\"contact_click\",\"data-track-channel\":\"email\",\"children\":\"apjake.me@gmail.com\"}]]}]\n9:[\"$\",\"li\",\"GitHub\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"GitHub\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://github.com/apjake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"github\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"github.com/apjake\"}]]}]\na:[\"$\",\"li\",\"LinkedIn\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"LinkedIn\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://linkedin.com/in/apjake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"linkedin\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"linkedin.com/in/apjake\"}]]}]\nb:[\"$\",\"li\",\"Telegram\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"Telegram\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://t.me/AP_Jake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"telegram\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"@AP_Jake\"}]]}]\nc:[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__colophon\",\"children\":[[\"$\",\"hr\",null,{\"className\":\"rule\"}],[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__colophonRow\",\"children\":[[\"$\",\"span\",null,{\"className\":\"Contact-module__OWeMSG__wordmark\",\"children\":\"JAKE\"}],[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__colophonMeta\",\"children\":[\"Aung Min Khant\",\" · \",\"Da Nang, Vietnam\"]}],[\"$\",\"$L18\",null,{}]]}]]}]\nd:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\ne:[\"$\",\"div\",null,{\"className\":\"Grain-module__W5v_EW__grain\",\"aria-hidden\":\"true\"}]\nf:[\"$\",\"$L19\",null,{}]\n10:[\"$\",\"$L1a\",null,{}]\n11:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\n12:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\n13:[\"$\",\"$1\",\"c\",{\"children\":[\"$L1b\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/3kes1a8upi7th.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/1wbdrws_fc91n.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L1c\",null,{\"children\":[\"$\",\"$1d\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@1e\"}]}]]}]\n15:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L1f\",null,{\"children\":\"$L20\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L21\",null,{\"children\":[\"$\",\"$1d\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L22\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\n17:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/41io6m7gftpdv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n14:C\n20:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#0b0b0c\"}],[\"$\",\"meta\",\"3\",{\"name\":\"color-scheme\",\"content\":\"dark\"}]]\n"])</script><script>self.__next_f.push([1,"23:I[2798,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n25:I[27201,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"IconMark\"]\n24:Tc01a,\u003ch2 id=\"how-to-use-today\"\u003eHow to use today\u003c/h2\u003e\n\u003cp\u003eToday's goal: you can open any Go file an AI writes and say \"this is fine\" or \"this is wrong, because...\". You will not memorize syntax. You will learn the 20% of Go that shows up in 80% of backend code, and the traps that a senior catches in review.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eBlock\u003c/th\u003e\n\u003cth\u003eTime\u003c/th\u003e\n\u003cth\u003eWhat you do\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eReading\u003c/td\u003e\n\u003ctd\u003e60 min\u003c/td\u003e\n\u003ctd\u003eParts 1 to 8 below. About 7 minutes per part. Read the code, do not skip it.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eBreak\u003c/td\u003e\n\u003ctd\u003e10 min\u003c/td\u003e\n\u003ctd\u003eWalk away.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ePractical\u003c/td\u003e\n\u003ctd\u003e2 hours\u003c/td\u003e\n\u003ctd\u003eThe assignment at the end: build a tiny API with AI, then review a buggy file.\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eBefore you start reading, install Go so you can try things while you read (5 minutes):\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eInstall Go 1.23 or newer from go.dev/dl, or \u003ccode\u003ebrew install go\u003c/code\u003e on a Mac.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eRun \u003ccode\u003ego version\u003c/code\u003e in a terminal. You should see \u003ccode\u003ego1.23\u003c/code\u003e or higher.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eIn VS Code, install the official Go extension. Accept when it asks to install tools (gopls, staticcheck).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eBookmark go.dev/play. It runs Go in the browser. Use it to test any small question in 10 seconds.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eHow I teach: each part ends with Review rule lines. Those are the things I check when I review a junior's PR. Copy them into your own notes. By day 14 they become your review checklist.\u003c/p\u003e\n\u003ch2 id=\"part-1-the-go-mindset-coming-from-swift-or-kotlin\"\u003ePart 1. The Go mindset (coming from Swift or Kotlin)\u003c/h2\u003e\n\u003cp\u003eGo is a small, boring language on purpose. Boring is good on a server: anyone on the team can read anyone's code at 3 a.m. during an outage.\u003c/p\u003e\n\u003cp\u003eWhat feels different from mobile:\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eYou know (Swift / Kotlin)\u003c/th\u003e\n\u003cth\u003eGo does it like this\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eClasses and inheritance\u003c/td\u003e\n\u003ctd\u003eStructs + methods. No inheritance. You combine small pieces.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ethrows / exceptions\u003c/td\u003e\n\u003ctd\u003eErrors are normal return values. You check them every time.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eOptionals ( String? )\u003c/td\u003e\n\u003ctd\u003eNo optionals. Every type has a \"zero value\" ( \"\" , 0 , false , nil ).\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eProtocols / interfaces you declare\u003c/td\u003e\n\u003ctd\u003eInterfaces are satisfied automatically. No implements keyword.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003easync/await, coroutines\u003c/td\u003e\n\u003ctd\u003eGoroutines and channels. Very cheap, very easy to misuse.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eMany ways to do one thing\u003c/td\u003e\n\u003ctd\u003eUsually one obvious way. gofmt even fixes the formatting for you.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eUI state, one user\u003c/td\u003e\n\u003ctd\u003eA server handles thousands of users at the same time. Shared data is dangerous.\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eThe last row is the big one. On a phone, one person uses your code. On a server, 5,000 requests can run your function at the same moment. Most senior review comments come from that fact.\u003c/p\u003e\n\u003cp\u003eWhat a senior reads first in any Go PR:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eErrors. Is every error checked? Does the message say what failed?\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eShared state. Is any map, slice or variable touched by many requests at once?\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eResources. Is every opened thing (file, DB rows, HTTP body) closed?\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eTimeouts. Can anything wait forever?\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNaming and size. Can I understand this function in 30 seconds?\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eReview rule: when AI code looks clever, ask \"what is the boring version?\" In Go, the boring version is usually correct.\u003c/p\u003e\n\u003ch2 id=\"part-2-how-a-go-project-is-laid-out\"\u003ePart 2. How a Go project is laid out\u003c/h2\u003e\n\u003cp\u003eA module is your whole project. It has one \u003ccode\u003ego.mod\u003c/code\u003e file at the root. A package is one folder.\u003c/p\u003e\n\u003cp\u003eEvery \u003ccode\u003e.go\u003c/code\u003e file in a folder has the same \u003ccode\u003epackage\u003c/code\u003e name on line 1.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003etext\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-text\"\u003e// go.mod\nmodule github.com/jake/notes-api\ngo 1.23\nrequire github.com/google/uuid v1.6.0\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eA typical small service looks like this:\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003etext\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-text\"\u003enotes-api/\n  go.mod              \u0026#x3C;- module name + dependencies\n  go.sum              \u0026#x3C;- checksums, never edit by hand\n  cmd/api/main.go     \u0026#x3C;- package main, starts the server\n  internal/note/      \u0026#x3C;- your business code, one folder = one package\n    note.go\n    store.go\n    handler.go\n    handler_test.go   \u0026#x3C;- tests live next to the code\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eFour rules you must know to read any file:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003epackage main\u003c/code\u003e + \u003ccode\u003efunc main()\u003c/code\u003e is the entry point. Like \u003ccode\u003e@main\u003c/code\u003e in Swift. There is only one per program.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCapital letter = public. \u003ccode\u003eCreateNote\u003c/code\u003e can be used from other packages. \u003ccode\u003ecreateNote\u003c/code\u003e cannot. There are no \u003ccode\u003epublic\u003c/code\u003e or \u003ccode\u003eprivate\u003c/code\u003e keywords. This is the most common thing juniors miss.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003einternal/\u003c/code\u003e folders can only be imported by code inside the same module. Good for hiding things.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eImports are full paths. \u003ccode\u003eimport \"github.com/jake/notes-api/internal/note\"\u003c/code\u003e, then you call \u003ccode\u003enote.New()\u003c/code\u003e. The last part of the path is the name you use.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003epackage\u003c/span\u003e note\n\u003cspan class=\"hljs-keyword\"\u003eimport\u003c/span\u003e (\n    \u003cspan class=\"hljs-string\"\u003e\"errors\"\u003c/span\u003e          \u003cspan class=\"hljs-comment\"\u003e// standard library: short names\u003c/span\u003e\n    \u003cspan class=\"hljs-string\"\u003e\"time\"\u003c/span\u003e\n    \u003cspan class=\"hljs-string\"\u003e\"github.com/google/uuid\"\u003c/span\u003e \u003cspan class=\"hljs-comment\"\u003e// third party: full URL\u003c/span\u003e\n)\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Note \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {        \u003cspan class=\"hljs-comment\"\u003e// public type\u003c/span\u003e\n    ID        \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e\n    Title     \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e\n    createdAt time.Time   \u003cspan class=\"hljs-comment\"\u003e// private field, other packages cannot see it\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eUseful commands:\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eCommand\u003c/th\u003e\n\u003cth\u003eWhat it does\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003ego mod init github.com/you/app\u003c/td\u003e\n\u003ctd\u003eCreates go.mod. Run once.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego mod tidy\u003c/td\u003e\n\u003ctd\u003eAdds missing and removes unused dependencies.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego run ./cmd/api\u003c/td\u003e\n\u003ctd\u003eBuilds and runs.\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego build ./...\u003c/td\u003e\n\u003ctd\u003eCompiles everything. ./... means \"this folder and all below\".\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego test ./...\u003c/td\u003e\n\u003ctd\u003eRuns all tests.\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eA file over ~500 lines, or a package called \u003ccode\u003eutils\u003c/code\u003e, \u003ccode\u003ecommon\u003c/code\u003e or \u003ccode\u003ehelpers\u003c/code\u003e, is a smell. Ask what it really is about.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eUnused imports and unused variables do not compile in Go. If AI code compiles, at least that is clean.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNew dependency in \u003ccode\u003ego.mod\u003c/code\u003e? Ask: does the standard library already do this? It often does (HTTP, JSON, logging with \u003ccode\u003elog/slog\u003c/code\u003e).\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-3-types-structs-methods-pointers-zero-values\"\u003ePart 3. Types: structs, methods, pointers, zero values\u003c/h2\u003e\n\u003cp\u003eGo has no classes. You make a struct (data) and attach methods (functions) to it.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Note \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    ID    \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"id\"`\u003c/span\u003e     \u003cspan class=\"hljs-comment\"\u003e// struct tag: the JSON key name\u003c/span\u003e\n    Title \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"title\"`\u003c/span\u003e\n    Done  \u003cspan class=\"hljs-type\"\u003ebool\u003c/span\u003e   \u003cspan class=\"hljs-string\"\u003e`json:\"done\"`\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// Method with a POINTER receiver: it can change the note.\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(n *Note)\u003c/span\u003e\u003c/span\u003e MarkDone() {\n    n.Done = \u003cspan class=\"hljs-literal\"\u003etrue\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// Method with a VALUE receiver: it gets a copy, it only reads.\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(n Note)\u003c/span\u003e\u003c/span\u003e IsEmpty() \u003cspan class=\"hljs-type\"\u003ebool\u003c/span\u003e {\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e n.Title == \u003cspan class=\"hljs-string\"\u003e\"\"\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eThe \u003ccode\u003e(n *Note)\u003c/code\u003e part is the receiver. Think of it as \u003ccode\u003eself\u003c/code\u003e.\u003c/p\u003e\n\u003ch3 id=\"pointers-in-one-minute\"\u003ePointers in one minute\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003eNote\u003c/code\u003e is a value. Passing it to a function copies it (like a Swift \u003ccode\u003estruct\u003c/code\u003e).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003e*Note\u003c/code\u003e is a pointer to a note. Passing it shares the same note (like a Swift \u003ccode\u003eclass\u003c/code\u003e reference).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003e\u0026#x26;note\u003c/code\u003e gives you a pointer. \u003ccode\u003e*p\u003c/code\u003e follows a pointer.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003en := Note{Title: \u003cspan class=\"hljs-string\"\u003e\"buy milk\"\u003c/span\u003e}\nn.MarkDone()        \u003cspan class=\"hljs-comment\"\u003e// Go takes \u0026#x26;n for you automatically\u003c/span\u003e\nfmt.Println(n.Done) \u003cspan class=\"hljs-comment\"\u003e// true\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003erename\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(n Note)\u003c/span\u003e\u003c/span\u003e  { n.Title = \u003cspan class=\"hljs-string\"\u003e\"x\"\u003c/span\u003e } \u003cspan class=\"hljs-comment\"\u003e// changes a copy, caller sees nothing\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003erename2\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(n *Note)\u003c/span\u003e\u003c/span\u003e { n.Title = \u003cspan class=\"hljs-string\"\u003e\"x\"\u003c/span\u003e } \u003cspan class=\"hljs-comment\"\u003e// changes the caller's note\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eWhen to use a pointer receiver: if the method changes the struct, or the struct is big, or it holds a mutex or DB connection. If one method on a type uses a pointer receiver, make all of them pointers. Mixing is a review comment.\u003c/p\u003e\n\u003ch3 id=\"zero-values-gos-answer-to-optionals\"\u003eZero values (Go's answer to optionals)\u003c/h3\u003e\n\u003cp\u003eEvery variable starts at its zero value. Nothing is ever \"uninitialized\".\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eType\u003c/th\u003e\n\u003cth\u003eZero value\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eint , float64\u003c/td\u003e\n\u003ctd\u003e0\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eType\u003c/th\u003e\n\u003cth\u003eZero value\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003estring\u003c/td\u003e\n\u003ctd\u003e\"\"\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ebool\u003c/td\u003e\n\u003ctd\u003efalse\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003epointer, slice, map, interface, channel, func\u003c/td\u003e\n\u003ctd\u003enil\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003estruct\u003c/td\u003e\n\u003ctd\u003eevery field at its zero value\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eThis is handy, but it hides bugs. If a JSON request has no \u003ccode\u003e\"done\"\u003c/code\u003e field, \u003ccode\u003eDone\u003c/code\u003e is just \u003ccode\u003efalse\u003c/code\u003e. You cannot tell \"missing\" from \"false\". When that matters, use a pointer: \u003ccode\u003eDone\u003c/code\u003e \u003ccode\u003e*bool\u003c/code\u003e. Then \u003ccode\u003enil\u003c/code\u003e means missing.\u003c/p\u003e\n\u003ch3 id=\"short-declaration-and-constructors\"\u003eShort declaration and constructors\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e count \u003cspan class=\"hljs-type\"\u003eint\u003c/span\u003e          \u003cspan class=\"hljs-comment\"\u003e// zero value, 0\u003c/span\u003e\nname := \u003cspan class=\"hljs-string\"\u003e\"jake\"\u003c/span\u003e         \u003cspan class=\"hljs-comment\"\u003e// := declares AND assigns, type is inferred\u003c/span\u003e\n\u003cspan class=\"hljs-comment\"\u003e// No constructors in Go. The convention is a New function:\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003eNewStore\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e()\u003c/span\u003e\u003c/span\u003e *Store {\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e \u0026#x26;Store{notes: \u003cspan class=\"hljs-built_in\"\u003emake\u003c/span\u003e(\u003cspan class=\"hljs-keyword\"\u003emap\u003c/span\u003e[\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e]Note)}\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eA method that should change state but has a value receiver is a silent bug. The change is lost.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eA struct with a map field built without a \u003ccode\u003eNew\u003c/code\u003e function will panic on first write (Part 6 explains why).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003ePATCH requests: check how the code tells \"field not sent\" from \"field set to zero\".\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-4-errors-the-most-important-part-of-today\"\u003ePart 4. Errors: the most important part of today\u003c/h2\u003e\n\u003cp\u003eIn Go, a function that can fail returns an \u003ccode\u003eerror\u003c/code\u003e as its last value. You check it right away.\u003c/p\u003e\n\u003cp\u003eEvery time.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003enote, err := store.Get(id)\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e fmt.Errorf(\u003cspan class=\"hljs-string\"\u003e\"get note %s: %w\"\u003c/span\u003e, id, err)\n}\n\u003cspan class=\"hljs-comment\"\u003e// only here is it safe to use note\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eYou will see \u003ccode\u003eif err != nil\u003c/code\u003e everywhere. That is normal. Do not try to hide it.\u003c/p\u003e\n\u003ch3 id=\"three-things-to-do-with-an-error\"\u003eThree things to do with an error\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eReturn it with context. \u003ccode\u003efmt.Errorf(\"load user %d: %w\", id, err)\u003c/code\u003e. The \u003ccode\u003e%w\u003c/code\u003e wraps the original error so callers can still inspect it. Add what you were doing, not \"error occurred\".\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eHandle it. For example, \"not found\" becomes HTTP 404.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eLog it. Only at the top (usually the HTTP handler). Not at every level, or one failure prints 5 log lines.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eThe rule: handle it OR return it, never both and never neither.\u003c/p\u003e\n\u003ch3 id=\"sentinel-errors-and-errorsis\"\u003eSentinel errors and errors.Is\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e ErrNotFound = errors.New(\u003cspan class=\"hljs-string\"\u003e\"note not found\"\u003c/span\u003e) \u003cspan class=\"hljs-comment\"\u003e// package-level, public\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e Get(id \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e) (Note, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e) {\n    n, ok := s.notes[id]\n    \u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e !ok {\n        \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e Note{}, ErrNotFound\n    }\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e n, \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// In the handler:\u003c/span\u003e\nn, err := s.store.Get(id)\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e errors.Is(err, note.ErrNotFound) {   \u003cspan class=\"hljs-comment\"\u003e// works even after wrapping with %w\u003c/span\u003e\n    http.Error(w, \u003cspan class=\"hljs-string\"\u003e\"not found\"\u003c/span\u003e, http.StatusNotFound)\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e\n}\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n    http.Error(w, \u003cspan class=\"hljs-string\"\u003e\"internal error\"\u003c/span\u003e, http.StatusInternalServerError)\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eUse \u003ccode\u003eerrors.Is\u003c/code\u003e to compare. Never compare error strings (\u003ccode\u003eerr.Error() == \"not\u003c/code\u003e \u003ccode\u003efound\"\u003c/code\u003e). Use \u003ccode\u003eerrors.As\u003c/code\u003e when you need a field from a custom error type.\u003c/p\u003e\n\u003ch3 id=\"panic-is-not-for-normal-errors\"\u003epanic is not for normal errors\u003c/h3\u003e\n\u003cp\u003e\u003ccode\u003epanic\u003c/code\u003e crashes the program, like a Swift \u003ccode\u003efatalError\u003c/code\u003e. In a server, use it only for \"this can never happen\" programmer bugs at startup. A bad request, a missing row, a timeout: these are errors, not panics.\u003c/p\u003e\n\u003ch3 id=\"the-bad-patterns-ai-often-writes\"\u003eThe bad patterns AI often writes\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003eresult, _ := doThing()          \u003cspan class=\"hljs-comment\"\u003e// BAD: error thrown away with _\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n    log.Println(err)            \u003cspan class=\"hljs-comment\"\u003e// BAD: logged but not returned,\u003c/span\u003e\n}                               \u003cspan class=\"hljs-comment\"\u003e//      code keeps going with broken data\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e err                  \u003cspan class=\"hljs-comment\"\u003e// WEAK: no context, log says only \"EOF\"\u003c/span\u003e\n}\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n    log.Fatal(err)              \u003cspan class=\"hljs-comment\"\u003e// BAD in a handler: kills the whole server\u003c/span\u003e\n}\nhttp.Error(w, err.Error(), \u003cspan class=\"hljs-number\"\u003e500\u003c/span\u003e) \u003cspan class=\"hljs-comment\"\u003e// BAD: leaks internal details (SQL, paths) to users\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eSearch the diff for \u003ccode\u003e_ =\u003c/code\u003e and \u003ccode\u003e, _ :=\u003c/code\u003e. Every ignored error needs a reason.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eAfter \u003ccode\u003ehttp.Error(...)\u003c/code\u003e there must be a \u003ccode\u003ereturn\u003c/code\u003e. Without it the handler keeps running and writes twice.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eWrap with \u003ccode\u003e%w\u003c/code\u003e, not \u003ccode\u003e%v\u003c/code\u003e, or \u003ccode\u003eerrors.Is\u003c/code\u003e stops working.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-5-interfaces-small-and-implicit\"\u003ePart 5. Interfaces: small and implicit\u003c/h2\u003e\n\u003cp\u003eAn interface is a list of methods. Any type that has those methods satisfies it automatically. No \u003ccode\u003eimplements\u003c/code\u003e, no \u003ccode\u003e: Protocol\u003c/code\u003e.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-comment\"\u003e// Defined where it is USED (the handler), not where it is implemented.\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e NoteStore \u003cspan class=\"hljs-keyword\"\u003einterface\u003c/span\u003e {\n    Get(id \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e) (note.Note, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e)\n    Save(n note.Note) \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// MemoryStore never mentions NoteStore, but it fits, so it works.\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e MemoryStore \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e { \u003cspan class=\"hljs-comment\"\u003e/* ... */\u003c/span\u003e }\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(m *MemoryStore)\u003c/span\u003e\u003c/span\u003e Get(id \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e) (note.Note, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e) { \u003cspan class=\"hljs-comment\"\u003e/* ... */\u003c/span\u003e }\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(m *MemoryStore)\u003c/span\u003e\u003c/span\u003e Save(n note.Note) \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e        { \u003cspan class=\"hljs-comment\"\u003e/* ... */\u003c/span\u003e }\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Handler \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    store NoteStore \u003cspan class=\"hljs-comment\"\u003e// can be MemoryStore today, PostgresStore tomorrow, a fake in tests\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eWhy you care: this is how Go does dependency injection and testing. In tests you pass a tiny fake store. No mocking framework needed.\u003c/p\u003e\n\u003cp\u003eThe interfaces you will see every day from the standard library:\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eInterface\u003c/th\u003e\n\u003cth\u003eMethod\u003c/th\u003e\n\u003cth\u003eMeans\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eerror\u003c/td\u003e\n\u003ctd\u003eError() string\u003c/td\u003e\n\u003ctd\u003eAnything that describes a failure\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eio.Reader\u003c/td\u003e\n\u003ctd\u003eRead(p []byte) (int, error)\u003c/td\u003e\n\u003ctd\u003eSomething you can read bytes from (file, HTTP body)\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eio.Writer\u003c/td\u003e\n\u003ctd\u003eWrite(p []byte) (int, error)\u003c/td\u003e\n\u003ctd\u003eSomething you can write bytes to\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ehttp.Handler\u003c/td\u003e\n\u003ctd\u003eServeHTTP(w, r)\u003c/td\u003e\n\u003ctd\u003eSomething that answers HTTP requests\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003efmt.Stringer\u003c/td\u003e\n\u003ctd\u003eString() string\u003c/td\u003e\n\u003ctd\u003eHow a type prints itself\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eThe senior proverb: \"Accept interfaces, return structs.\" Functions take the smallest interface they need, and return the real concrete type.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-comment\"\u003e// Good: works with a file, an HTTP body, a test string\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003eParseNotes\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(r io.Reader)\u003c/span\u003e\u003c/span\u003e ([]Note, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e)\n\u003cspan class=\"hljs-comment\"\u003e// Too specific: only works with a real file\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003eParseNotes\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(f *os.File)\u003c/span\u003e\u003c/span\u003e ([]Note, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003e\u003ccode\u003eany\u003c/code\u003e (old name \u003ccode\u003einterface{}\u003c/code\u003e) means \"any type at all\". It throws away type safety, like \u003ccode\u003eAny\u003c/code\u003e in Swift.\u003c/p\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eAn interface with 1 to 3 methods is normal. One with 10+ methods is usually a mistake.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eAI likes to create an interface for every struct \"for testability\". If there is only one implementation and no test fake, delete the interface.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003eany\u003c/code\u003e in a function signature needs a good reason. Generics or a real type are usually better.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-6-slices-maps-and-nil-traps\"\u003ePart 6. Slices, maps and nil traps\u003c/h2\u003e\n\u003ch3 id=\"slices-gos-arrays\"\u003eSlices (Go's arrays)\u003c/h3\u003e\n\u003cp\u003eA slice is a growable list: \u003ccode\u003e[]Note\u003c/code\u003e. Under the hood it is a small header that points to a shared array.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003enotes := []Note{}                 \u003cspan class=\"hljs-comment\"\u003e// empty, not nil\u003c/span\u003e\nnotes = \u003cspan class=\"hljs-built_in\"\u003eappend\u003c/span\u003e(notes, n)          \u003cspan class=\"hljs-comment\"\u003e// ALWAYS reassign: append may return a new array\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003efor\u003c/span\u003e i, n := \u003cspan class=\"hljs-keyword\"\u003erange\u003c/span\u003e notes {          \u003cspan class=\"hljs-comment\"\u003e// i = index, n = a COPY of the item\u003c/span\u003e\n    fmt.Println(i, n.Title)\n}\nfirst2 := notes[\u003cspan class=\"hljs-number\"\u003e0\u003c/span\u003e:\u003cspan class=\"hljs-number\"\u003e2\u003c/span\u003e]               \u003cspan class=\"hljs-comment\"\u003e// shares memory with notes!\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eTwo traps:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003erange\u003c/code\u003e gives you a copy. \u003ccode\u003efor _, n := range notes { n.Done = true }\u003c/code\u003e changes nothing. Use the index: \u003ccode\u003enotes[i].Done = true\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eSub-slices share memory. Changing \u003ccode\u003efirst2[0]\u003c/code\u003e also changes \u003ccode\u003enotes[0]\u003c/code\u003e. Surprising if you came from Swift, where arrays copy.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003ch3 id=\"maps-gos-dictionaries\"\u003eMaps (Go's dictionaries)\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003em := \u003cspan class=\"hljs-built_in\"\u003emake\u003c/span\u003e(\u003cspan class=\"hljs-keyword\"\u003emap\u003c/span\u003e[\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e]Note)   \u003cspan class=\"hljs-comment\"\u003e// must create with make or a literal\u003c/span\u003e\nm[\u003cspan class=\"hljs-string\"\u003e\"a\"\u003c/span\u003e] = n\nn, ok := m[\u003cspan class=\"hljs-string\"\u003e\"b\"\u003c/span\u003e]              \u003cspan class=\"hljs-comment\"\u003e// \"comma ok\": ok is false if the key is missing\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e !ok { \u003cspan class=\"hljs-comment\"\u003e/* not found */\u003c/span\u003e }\n\u003cspan class=\"hljs-built_in\"\u003edelete\u003c/span\u003e(m, \u003cspan class=\"hljs-string\"\u003e\"a\"\u003c/span\u003e)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eThree traps:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003eA nil map panics on write. \u003ccode\u003evar m map[string]Note\u003c/code\u003e then \u003ccode\u003em[\"a\"] = n\u003c/code\u003e crashes.\u003c/li\u003e\n\u003c/ol\u003e\n\u003cul\u003e\n\u003cli\u003eReading a nil map is fine, which makes the bug sneaky.\u003c/li\u003e\n\u003c/ul\u003e\n\u003col start=\"2\"\u003e\n\u003cli\u003eMissing key returns the zero value, not an error. \u003ccode\u003em[\"nope\"]\u003c/code\u003e gives an empty \u003ccode\u003eNote\u003c/code\u003e.\u003c/li\u003e\n\u003c/ol\u003e\n\u003cul\u003e\n\u003cli\u003eAlways use \u003ccode\u003e, ok\u003c/code\u003e when \"missing\" matters.\u003c/li\u003e\n\u003c/ul\u003e\n\u003col start=\"3\"\u003e\n\u003cli\u003eMap order is random. Ranging over a map gives a different order each run. If the API response must be sorted, sort it.\u003c/li\u003e\n\u003c/ol\u003e\n\u003ch3 id=\"the-big-one-maps-are-not-safe-for-concurrent-use\"\u003eThe big one: maps are not safe for concurrent use\u003c/h3\u003e\n\u003cp\u003eEvery HTTP request in Go runs in its own goroutine. So a map inside your store is touched by many requests at once. Two writes at the same time = \u003ccode\u003efatal error: concurrent map\u003c/code\u003e \u003ccode\u003ewrites\u003c/code\u003e and the whole server dies.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Store \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    mu    sync.RWMutex          \u003cspan class=\"hljs-comment\"\u003e// protects notes\u003c/span\u003e\n    notes \u003cspan class=\"hljs-keyword\"\u003emap\u003c/span\u003e[\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e]Note\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e Save(n Note) {\n    s.mu.Lock()\n    \u003cspan class=\"hljs-keyword\"\u003edefer\u003c/span\u003e s.mu.Unlock()\n    s.notes[n.ID] = n\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e Get(id \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e) (Note, \u003cspan class=\"hljs-type\"\u003ebool\u003c/span\u003e) {\n    s.mu.RLock()                \u003cspan class=\"hljs-comment\"\u003e// many readers at once are OK\u003c/span\u003e\n    \u003cspan class=\"hljs-keyword\"\u003edefer\u003c/span\u003e s.mu.RUnlock()\n    n, ok := s.notes[id]\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e n, ok\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"nil-in-json\"\u003enil in JSON\u003c/h3\u003e\n\u003cp\u003eA nil slice encodes as \u003ccode\u003enull\u003c/code\u003e. An empty slice encodes as \u003ccode\u003e[]\u003c/code\u003e. Your mobile client probably wants \u003ccode\u003e[]\u003c/code\u003e. Start lists with \u003ccode\u003enotes := []Note{}\u003c/code\u003e or \u003ccode\u003emake([]Note, 0)\u003c/code\u003e.\u003c/p\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eAny map or slice on a struct that lives longer than one request needs a mutex (or another safe design). This is the number one crash in junior Go servers.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eA struct holding a \u003ccode\u003esync.Mutex\u003c/code\u003e must be passed by pointer. Copying it copies the lock, and \u003ccode\u003ego vet\u003c/code\u003e will warn you.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eLook for \u003ccode\u003efor _, x := range\u003c/code\u003e loops that try to change \u003ccode\u003ex\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-7-defer-context-and-goroutines-just-enough\"\u003ePart 7. defer, context and goroutines (just enough)\u003c/h2\u003e\n\u003cp\u003eYou will go deep on concurrency later in the plan. Today you only need to recognize these three and spot the obvious mistakes.\u003c/p\u003e\n\u003ch3 id=\"defer-run-this-when-the-function-returns\"\u003edefer: \"run this when the function returns\"\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003ereadConfig\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(path \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e)\u003c/span\u003e\u003c/span\u003e ([]\u003cspan class=\"hljs-type\"\u003ebyte\u003c/span\u003e, \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e) {\n    f, err := os.Open(path)\n    \u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n        \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e, fmt.Errorf(\u003cspan class=\"hljs-string\"\u003e\"open config: %w\"\u003c/span\u003e, err)\n    }\n    \u003cspan class=\"hljs-keyword\"\u003edefer\u003c/span\u003e f.Close()          \u003cspan class=\"hljs-comment\"\u003e// runs at the end, even on early return\u003c/span\u003e\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e io.ReadAll(f)\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003ePattern: open something, check the error, then \u003ccode\u003edefer\u003c/code\u003e the close on the next line. Same for \u003ccode\u003emu.Unlock()\u003c/code\u003e, \u003ccode\u003erows.Close()\u003c/code\u003e, \u003ccode\u003eresp.Body.Close()\u003c/code\u003e, \u003ccode\u003ecancel()\u003c/code\u003e.\u003c/p\u003e\n\u003cp\u003eTrap: \u003ccode\u003edefer\u003c/code\u003e inside a loop waits until the function ends, not the loop iteration. Opening 10,000 files in a loop with \u003ccode\u003edefer f.Close()\u003c/code\u003e keeps all 10,000 open.\u003c/p\u003e\n\u003ch3 id=\"contextcontext-stop-when-nobody-cares-anymore\"\u003econtext.Context: \"stop when nobody cares anymore\"\u003c/h3\u003e\n\u003cp\u003eA \u003ccode\u003econtext.Context\u003c/code\u003e carries a deadline and a cancel signal. When the mobile user closes the app, the request's context is cancelled, and your DB query should stop too.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(h *Handler)\u003c/span\u003e\u003c/span\u003e GetNote(w http.ResponseWriter, r *http.Request) {\n    ctx := r.Context()                       \u003cspan class=\"hljs-comment\"\u003e// every request has one\u003c/span\u003e\n    n, err := h.store.Get(ctx, r.PathValue(\u003cspan class=\"hljs-string\"\u003e\"id\"\u003c/span\u003e))\n    \u003cspan class=\"hljs-comment\"\u003e// ...\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// Calling another service: always set a timeout\u003c/span\u003e\nctx, cancel := context.WithTimeout(ctx, \u003cspan class=\"hljs-number\"\u003e2\u003c/span\u003e*time.Second)\n\u003cspan class=\"hljs-keyword\"\u003edefer\u003c/span\u003e cancel()\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eConventions: \u003ccode\u003ectx\u003c/code\u003e is always the first parameter. Never store it in a struct. Pass the request's context down, do not create \u003ccode\u003econtext.Background()\u003c/code\u003e in the middle of a request.\u003c/p\u003e\n\u003ch3 id=\"goroutines-run-this-at-the-same-time\"\u003eGoroutines: \"run this at the same time\"\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003ego\u003c/span\u003e sendEmail(user)  \u003cspan class=\"hljs-comment\"\u003e// starts in the background, returns immediately\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eStarting one is one word. Stopping one correctly is the hard part. Questions for every \u003ccode\u003ego\u003c/code\u003e keyword in a PR:\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eHow does it end? If it waits on a channel or network with no timeout, it can leak forever.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eWho sees its error? Errors inside a goroutine are lost unless sent back somewhere.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eDoes it touch shared data? If yes, it needs a mutex or a channel.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCan it panic? A panic in any goroutine crashes the whole server.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eAlso: \u003ccode\u003ehttp.Get(url)\u003c/code\u003e with the default client has no timeout. Use \u003ccode\u003e\u0026#x26;http.Client{Timeout:\u003c/code\u003e \u003ccode\u003e5 * time.Second}\u003c/code\u003e.\u003c/p\u003e\n\u003cp\u003eReview rules:\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eEvery \u003ccode\u003econtext.WithTimeout\u003c/code\u003e or \u003ccode\u003eWithCancel\u003c/code\u003e must have \u003ccode\u003edefer cancel()\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEvery \u003ccode\u003ego func()\u003c/code\u003e in a handler needs answers to the 4 questions above. If the author cannot answer, block the PR.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eRun tests with \u003ccode\u003ego test -race ./...\u003c/code\u003e. The race detector finds shared-data bugs for you.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-8-let-the-tools-review-first-then-you\"\u003ePart 8. Let the tools review first, then you\u003c/h2\u003e\n\u003cp\u003eA senior never spends human attention on what a machine can catch. Run these before you read a single line of AI code:\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eCommand\u003c/th\u003e\n\u003cth\u003eCatches\u003c/th\u003e\n\u003cth\u003eWhen\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003egofmt -l . (or save in VS Code)\u003c/td\u003e\n\u003ctd\u003eFormatting. Go has one style, no debates.\u003c/td\u003e\n\u003ctd\u003eAlways\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego vet ./...\u003c/td\u003e\n\u003ctd\u003eReal bugs: copied locks, wrong Printf args, unreachable code\u003c/td\u003e\n\u003ctd\u003eAlways\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003estaticcheck ./...\u003c/td\u003e\n\u003ctd\u003eUnused code, deprecated calls, common mistakes\u003c/td\u003e\n\u003ctd\u003eAlways\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego test ./...\u003c/td\u003e\n\u003ctd\u003eBroken behavior\u003c/td\u003e\n\u003ctd\u003eAlways\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ego test -race ./...\u003c/td\u003e\n\u003ctd\u003eTwo goroutines touching the same data\u003c/td\u003e\n\u003ctd\u003eAlways for servers\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eInstall staticcheck once: \u003ccode\u003ego install honnef.co/go/tools/cmd/staticcheck@latest\u003c/code\u003e.\u003c/p\u003e\n\u003cp\u003eA Go test, so you can read one:\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-comment\"\u003e// file: store_test.go, same folder as store.go\u003c/span\u003e\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003eTestStore_GetMissing\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(t *testing.T)\u003c/span\u003e\u003c/span\u003e {\n    s := NewStore()\n    _, err := s.Get(\u003cspan class=\"hljs-string\"\u003e\"nope\"\u003c/span\u003e)\n    \u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e !errors.Is(err, ErrNotFound) {\n        t.Fatalf(\u003cspan class=\"hljs-string\"\u003e\"want ErrNotFound, got %v\"\u003c/span\u003e, err)\n    }\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eTest names start with \u003ccode\u003eTest\u003c/code\u003e, take \u003ccode\u003et *testing.T\u003c/code\u003e, and live in \u003ccode\u003e_test.go\u003c/code\u003e files. You will often see table-driven tests: a slice of cases and one loop. That is the Go standard.\u003c/p\u003e\n\u003ch3 id=\"your-day-1-review-checklist\"\u003eYour Day 1 review checklist\u003c/h3\u003e\n\u003cp\u003eThis is every review rule from today in one place. Use it in the assignment.\u003c/p\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eTools pass: \u003ccode\u003egofmt\u003c/code\u003e, \u003ccode\u003ego vet\u003c/code\u003e, \u003ccode\u003estaticcheck\u003c/code\u003e, \u003ccode\u003ego test -race\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNo ignored errors (\u003ccode\u003e_\u003c/code\u003e). Every error is handled or returned with context (\u003ccode\u003e%w\u003c/code\u003e).\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEvery \u003ccode\u003ehttp.Error\u003c/code\u003e is followed by \u003ccode\u003ereturn\u003c/code\u003e. No internal error text sent to users.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNo \u003ccode\u003epanic\u003c/code\u003e or \u003ccode\u003elog.Fatal\u003c/code\u003e inside request code.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eShared maps and slices are protected by a mutex.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eMethods that change state use pointer receivers, consistently.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eMaps are created with \u003ccode\u003emake\u003c/code\u003e before writes. Map lookups use \u003ccode\u003e, ok\u003c/code\u003e when missing matters.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEverything opened is closed with \u003ccode\u003edefer\u003c/code\u003e right after the error check.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eContexts are passed down, \u003ccode\u003ectx\u003c/code\u003e first, with \u003ccode\u003edefer cancel()\u003c/code\u003e after every timeout.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eEvery \u003ccode\u003ego\u003c/code\u003e statement has a clear end, error path and data safety.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNames: exported only what other packages need. No \u003ccode\u003eutils\u003c/code\u003e packages.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eInterfaces are small and exist for a reason.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eThe mindset: AI writes code fast, but it writes the average code from the internet, including its bugs. Your value as a senior is this checklist, not your typing speed.\u003c/p\u003e\n\u003ch2 id=\"practical-assignment-2-hours\"\u003ePractical assignment (2 hours)\u003c/h2\u003e\n\u003cp\u003eYou will do what you will do every day as a senior: let AI write code, then judge it. First you build a tiny notes API with AI. Then you review a file full of bugs that I wrote on purpose, the kind AI and juniors really produce.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eStep\u003c/th\u003e\n\u003cth\u003eTime\u003c/th\u003e\n\u003cth\u003eOutput\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1. Build with AI\u003c/td\u003e\n\u003ctd\u003e25 min\u003c/td\u003e\n\u003ctd\u003eA running notes API\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2. Review your AI's code\u003c/td\u003e\n\u003ctd\u003e25 min\u003c/td\u003e\n\u003ctd\u003eREVIEW.md with findings\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3. Bug hunt, no AI\u003c/td\u003e\n\u003ctd\u003e35 min\u003c/td\u003e\n\u003ctd\u003eA list of bugs in the file below\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4. Fix and prove it\u003c/td\u003e\n\u003ctd\u003e25 min\u003c/td\u003e\n\u003ctd\u003eFixed file + 2 tests, -race clean\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5. Compare with AI reviewer\u003c/td\u003e\n\u003ctd\u003e10 min\u003c/td\u003e\n\u003ctd\u003e5 lessons in your notes\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch3 id=\"step-1-build-with-ai-25-min\"\u003eStep 1. Build with AI (25 min)\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eMake a folder and run \u003ccode\u003ego mod init github.com/\u0026#x3C;you\u003e/notes-api\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eGive your AI tool this prompt:\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003etext\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-text\"\u003eWrite a small Go 1.23 HTTP API using only the standard library (net/http, \nencoding/json, log/slog).\nIn-memory store for notes {id, title, done}. Endpoints:\nPOST /notes, GET /notes, GET /notes/{id}, PATCH /notes/{id}, DELETE \n/notes/{id}.\nLayout: cmd/api/main.go and internal/note/ (note.go, store.go, handler.go).\nReturn JSON. 404 for missing notes, 400 for bad input.\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003col start=\"3\"\u003e\n\u003cli\u003e\n\u003cp\u003eRun it with \u003ccode\u003ego run ./cmd/api\u003c/code\u003e.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eTest it with curl:\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ebash\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-bash\"\u003ecurl -i -X POST localhost:8080/notes -d \u003cspan class=\"hljs-string\"\u003e'{\"title\":\"buy milk\"}'\u003c/span\u003e\ncurl -i localhost:8080/notes\ncurl -i localhost:8080/notes/does-not-exist\ncurl -i -X POST localhost:8080/notes -d \u003cspan class=\"hljs-string\"\u003e'not json'\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eDo not fix anything yet, even if you see problems. Just make it run.\u003c/p\u003e\n\u003ch3 id=\"step-2-review-your-ais-code-25-min\"\u003eStep 2. Review your AI's code (25 min)\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eRun the tools: \u003ccode\u003egofmt -l .\u003c/code\u003e, \u003ccode\u003ego vet ./...\u003c/code\u003e, \u003ccode\u003estaticcheck ./...\u003c/code\u003e. Write down what they say.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eWalk the 12-point checklist from Part 8 against every file. One point at a time, not file by file.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eCreate \u003ccode\u003eREVIEW.md\u003c/code\u003e. For each finding write one line: file:line, what is wrong, why it matters, the fix. Example: \u003ccode\u003estore.go:14, map has no mutex, two POSTs at once\u003c/code\u003e\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cul\u003e\n\u003cli\u003e\u003ccode\u003ecrash the server, add sync.RWMutex.\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003col start=\"4\"\u003e\n\u003cli\u003eIf you find nothing for a checklist point, write \"OK\" and why. A reviewer who says\u003c/li\u003e\n\u003c/ol\u003e\n\u003cul\u003e\n\u003cli\u003e\"looks good\" without reasons did not review.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"step-3-bug-hunt-no-ai-35-min\"\u003eStep 3. Bug hunt, no AI (35 min)\u003c/h3\u003e\n\u003cp\u003eCopy the file below into a new folder as \u003ccode\u003emain.go\u003c/code\u003e (run \u003ccode\u003ego mod init bughunt\u003c/code\u003e there). It compiles. \u003ccode\u003ego vet\u003c/code\u003e passes with zero warnings. It still has at least 10 real bugs. That is the lesson: tools catch some things, people catch the rest.\u003c/p\u003e\n\u003cp\u003eFind them with only your eyes, the checklist and go.dev/play. No AI. Write each one in \u003ccode\u003eREVIEW.md\u003c/code\u003e in the same format as Step 2. Find 7 or more and you are doing well for Day 1.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003epackage\u003c/span\u003e main\n\n\u003cspan class=\"hljs-keyword\"\u003eimport\u003c/span\u003e (\n\t\u003cspan class=\"hljs-string\"\u003e\"encoding/json\"\u003c/span\u003e\n\t\u003cspan class=\"hljs-string\"\u003e\"fmt\"\u003c/span\u003e\n\t\u003cspan class=\"hljs-string\"\u003e\"log\"\u003c/span\u003e\n\t\u003cspan class=\"hljs-string\"\u003e\"net/http\"\u003c/span\u003e\n\t\u003cspan class=\"hljs-string\"\u003e\"strconv\"\u003c/span\u003e\n)\n\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Note \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n\tID    \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"id\"`\u003c/span\u003e\n\tTitle \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"title\"`\u003c/span\u003e\n\tDone  \u003cspan class=\"hljs-type\"\u003ebool\u003c/span\u003e   \u003cspan class=\"hljs-string\"\u003e`json:\"done\"`\u003c/span\u003e\n}\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e Store \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n\tnotes  \u003cspan class=\"hljs-keyword\"\u003emap\u003c/span\u003e[\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e]Note\n\tnextID \u003cspan class=\"hljs-type\"\u003eint\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e store = \u0026#x26;Store{}\n\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s Store)\u003c/span\u003e\u003c/span\u003e Save(n Note) Note {\n\ts.nextID++\n\tn.ID = strconv.Itoa(s.nextID)\n\ts.notes[n.ID] = n\n\t\u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e n\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e Get(id \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e) Note {\n\t\u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e s.notes[id]\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e List() []Note {\n\t\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e out []Note\n\t\u003cspan class=\"hljs-keyword\"\u003efor\u003c/span\u003e _, n := \u003cspan class=\"hljs-keyword\"\u003erange\u003c/span\u003e s.notes {\n\t\tout = \u003cspan class=\"hljs-built_in\"\u003eappend\u003c/span\u003e(out, n)\n\t}\n\t\u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e out\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(s *Store)\u003c/span\u003e\u003c/span\u003e CompleteAll() {\n\t\u003cspan class=\"hljs-keyword\"\u003efor\u003c/span\u003e _, n := \u003cspan class=\"hljs-keyword\"\u003erange\u003c/span\u003e s.notes {\n\t\tn.Done = \u003cspan class=\"hljs-literal\"\u003etrue\u003c/span\u003e\n\t}\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003ecreateNote\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request)\u003c/span\u003e\u003c/span\u003e {\n\t\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e n Note\n\t_ = json.NewDecoder(r.Body).Decode(\u0026#x26;n)\n\t\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e n.Title == \u003cspan class=\"hljs-string\"\u003e\"\"\u003c/span\u003e {\n\t\thttp.Error(w, \u003cspan class=\"hljs-string\"\u003e\"title is required\"\u003c/span\u003e, http.StatusBadRequest)\n\t}\n\tsaved := store.Save(n)\n\t\u003cspan class=\"hljs-keyword\"\u003ego\u003c/span\u003e http.Get(\u003cspan class=\"hljs-string\"\u003e\"https://hooks.example.com/note-created?id=\"\u003c/span\u003e + saved.ID)\n\tw.WriteHeader(http.StatusCreated)\n\tjson.NewEncoder(w).Encode(saved)\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003egetNote\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request)\u003c/span\u003e\u003c/span\u003e {\n\tn := store.Get(r.PathValue(\u003cspan class=\"hljs-string\"\u003e\"id\"\u003c/span\u003e))\n\tjson.NewEncoder(w).Encode(n)\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003elistNotes\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request)\u003c/span\u003e\u003c/span\u003e {\n\tjson.NewEncoder(w).Encode(store.List())\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003ecompleteAll\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request)\u003c/span\u003e\u003c/span\u003e {\n\tstore.CompleteAll()\n\tw.WriteHeader(http.StatusNoContent)\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003eimportNotes\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request)\u003c/span\u003e\u003c/span\u003e {\n\t\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e notes []Note\n\t\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err := json.NewDecoder(r.Body).Decode(\u0026#x26;notes); err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n\t\tlog.Fatal(err)\n\t}\n\t\u003cspan class=\"hljs-keyword\"\u003efor\u003c/span\u003e _, n := \u003cspan class=\"hljs-keyword\"\u003erange\u003c/span\u003e notes {\n\t\tstore.Save(n)\n\t}\n\tfmt.Fprintf(w, \u003cspan class=\"hljs-string\"\u003e\"imported %d notes\"\u003c/span\u003e, \u003cspan class=\"hljs-built_in\"\u003elen\u003c/span\u003e(notes))\n}\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003emain\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e()\u003c/span\u003e\u003c/span\u003e {\n\tmux := http.NewServeMux()\n\tmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"POST /notes\"\u003c/span\u003e, createNote)\n\tmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"GET /notes\"\u003c/span\u003e, listNotes)\n\tmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"GET /notes/{id}\"\u003c/span\u003e, getNote)\n\tmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"POST /notes/complete-all\"\u003c/span\u003e, completeAll)\n\tmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"POST /notes/import\"\u003c/span\u003e, importNotes)\n\tlog.Println(\u003cspan class=\"hljs-string\"\u003e\"listening on :8080\"\u003c/span\u003e)\n\tlog.Fatal(http.ListenAndServe(\u003cspan class=\"hljs-string\"\u003e\":8080\"\u003c/span\u003e, mux))\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eHints, if you are stuck after 20 minutes: look at how the store variable is created and at the method receivers. Look at what happens after \u003ccode\u003ehttp.Error\u003c/code\u003e. Count how many requests can touch \u003ccode\u003estore.notes\u003c/code\u003e at the same time.\u003c/p\u003e\n\u003ch3 id=\"step-4-fix-and-prove-it-25-min\"\u003eStep 4. Fix and prove it (25 min)\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003e\n\u003cp\u003eFix every bug you found. You may use AI now, but you must read and accept each change yourself.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eWrite two tests in \u003ccode\u003emain_test.go\u003c/code\u003e using \u003ccode\u003enet/http/httptest\u003c/code\u003e:\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003cp\u003eCreating two notes gives two different IDs.\u003c/p\u003e\n\u003cp\u003e\u003ccode\u003eGET /notes/{id}\u003c/code\u003e for a missing id returns 404.\u003c/p\u003e\n\u003col start=\"3\"\u003e\n\u003cli\u003e\n\u003cp\u003eRun \u003ccode\u003ego vet ./...\u003c/code\u003e and \u003ccode\u003ego test -race ./...\u003c/code\u003e. Both must pass.\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eBonus: write a test that sends 50 POSTs from 50 goroutines. Run it with \u003ccode\u003e-race\u003c/code\u003e on the original file and watch it fail. Then on your fixed file and watch it pass.\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ol\u003e\n\u003ch3 id=\"step-5-compare-with-an-ai-reviewer-10-min\"\u003eStep 5. Compare with an AI reviewer (10 min)\u003c/h3\u003e\n\u003cp\u003ePaste the original buggy file into your AI with: \"Review this Go code as a strict senior backend engineer. List every bug with severity.\" Compare its list with yours and with the answer key below. Write 5 lines in your notes: what you missed, what the AI missed, and one rule you will always check from now on.\u003c/p\u003e\n\u003ch3 id=\"done-checklist\"\u003eDone checklist\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e\n\u003cp\u003eGo installed, \u003ccode\u003ego version\u003c/code\u003e shows 1.23+, staticcheck installed\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eNotes API from Step 1 runs and answers all 4 curl commands\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e\u003ccode\u003eREVIEW.md\u003c/code\u003e has findings for all 12 checklist points on your AI's code\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eFound 7+ bugs in the bug hunt file before looking at the answer key\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eFixed file passes \u003ccode\u003ego vet ./...\u003c/code\u003e and \u003ccode\u003ego test -race ./...\u003c/code\u003e\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eTwo httptest tests written and passing\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003e5 lessons written in your notes\u003c/p\u003e\n\u003c/li\u003e\n\u003cli\u003e\n\u003cp\u003eYou can explain, out loud in 1 minute, why a map without a mutex crashes a Go server\u003c/p\u003e\n\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"answer-key-read-only-after-step-3\"\u003eAnswer key (read only after Step 3)\u003c/h3\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003e#\u003c/th\u003e\n\u003cth\u003eWhere\u003c/th\u003e\n\u003cth\u003eBug\u003c/th\u003e\n\u003cth\u003eWhy it matters\u003c/th\u003e\n\u003cth\u003eFix\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003evar store = \u0026#x26;Store{}\u003c/td\u003e\n\u003ctd\u003eMap never created\u003c/td\u003e\n\u003ctd\u003eFirst POST panics with \"assignment to entry in nil map\"\u003c/td\u003e\n\u003ctd\u003e\u0026#x26;Store{notes: make(map[string]Note)} via a NewStore()\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003efunc (s Store) Save\u003c/td\u003e\n\u003ctd\u003eValue receiver\u003c/td\u003e\n\u003ctd\u003enextID++ changes a copy, so every note gets ID \"1\" and overwrites the last one\u003c/td\u003e\n\u003ctd\u003efunc (s *Store) Save\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eStore\u003c/td\u003e\n\u003ctd\u003eNo mutex on the map\u003c/td\u003e\n\u003ctd\u003eTwo requests at once: \"concurrent map writes\", the whole server dies\u003c/td\u003e\n\u003ctd\u003eAdd sync.RWMutex , lock in every method\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003ecreateNote\u003c/td\u003e\n\u003ctd\u003eDecode error ignored with _\u003c/td\u003e\n\u003ctd\u003eBad JSON is treated as an empty note\u003c/td\u003e\n\u003ctd\u003eCheck err , return 400\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003ecreateNote\u003c/td\u003e\n\u003ctd\u003eNo return after http.Error\u003c/td\u003e\n\u003ctd\u003eEmpty note is still saved and a second response is written\u003c/td\u003e\n\u003ctd\u003eAdd return\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003e#\u003c/th\u003e\n\u003cth\u003eWhere\u003c/th\u003e\n\u003cth\u003eBug\u003c/th\u003e\n\u003cth\u003eWhy it matters\u003c/th\u003e\n\u003cth\u003eFix\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003ego http.Get(...)\u003c/td\u003e\n\u003ctd\u003eDefault client has no timeout, error ignored, body never closed\u003c/td\u003e\n\u003ctd\u003eSlow webhook leaks goroutines and connections until the server runs out\u003c/td\u003e\n\u003ctd\u003eClient with Timeout , check error, defer resp.Body.Close()\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003egetNote\u003c/td\u003e\n\u003ctd\u003eMissing key returns zero Note\u003c/td\u003e\n\u003ctd\u003eClient gets 200 with {\"id\":\"\"} instead of 404\u003c/td\u003e\n\u003ctd\u003eUse n, ok := s.notes[id] , return ErrNotFound\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eList\u003c/td\u003e\n\u003ctd\u003evar out []Note is nil\u003c/td\u003e\n\u003ctd\u003eEmpty list returns null , mobile JSON parser may crash. Order is also random\u003c/td\u003e\n\u003ctd\u003eout := make([]Note, 0, len(s.notes)) , then sort\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e9\u003c/td\u003e\n\u003ctd\u003eCompleteAll\u003c/td\u003e\n\u003ctd\u003erange gives copies\u003c/td\u003e\n\u003ctd\u003eNothing is ever marked done\u003c/td\u003e\n\u003ctd\u003en.Done = true; s.notes[id] = n\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e10\u003c/td\u003e\n\u003ctd\u003eimportNotes\u003c/td\u003e\n\u003ctd\u003elog.Fatal in a handler\u003c/td\u003e\n\u003ctd\u003eOne bad request shuts down the server for everyone\u003c/td\u003e\n\u003ctd\u003eReturn 400 with http.Error and return\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e11\u003c/td\u003e\n\u003ctd\u003eEncode calls\u003c/td\u003e\n\u003ctd\u003eErrors ignored, no Content- Type\u003c/td\u003e\n\u003ctd\u003eMinor: client may not parse as JSON\u003c/td\u003e\n\u003ctd\u003eSet Content-Type: application/json , log encode errors\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e12\u003c/td\u003e\n\u003ctd\u003eGlobal store\u003c/td\u003e\n\u003ctd\u003ePackage-level state\u003c/td\u003e\n\u003ctd\u003eHard to test, hidden dependency\u003c/td\u003e\n\u003ctd\u003ePut the store in a Handler struct and inject it\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eIf you found 1, 2, 3, 5 and 10, you already think like a backend reviewer. Those five cause real outages.\u003c/p\u003e1b:[\"$\",\"main\",null,{\"id\":\"main\",\"children\":[\"$\",\"$L23\",null,{\"book\":{\"title\":\"Backend Engineer Shortcut\",\"href\":\"/learn/backend/backend-engineer-shortcut/\",\"shelfTitle\":\"Backend\",\"isSeries\":true},\"backHref\":\"/learn/backend/backend-engineer-shortcut/\",\"backLabel\":\"Backend Engineer Shortcut\",\"lesson\":{\"label\":\"Day 1\",\"title\":\"Go Essentials for Reading and Reviewing Code\",\"minutes\":16,\"lang\":\"en\",\"html\":\"$24\",\"headings\":[{\"id\":\"how-to-use-today\",\"text\":\"How to use today\",\"depth\":2},{\"id\":\"part-1-the-go-mindset-coming-from-swift-or-kotlin\",\"text\":\"Part 1. The Go mindset (coming from Swift or Kotlin)\",\"depth\":2},{\"id\":\"part-2-how-a-go-project-is-laid-out\",\"text\":\"Part 2. How a Go project is laid out\",\"depth\":2},{\"id\":\"part-3-types-structs-methods-pointers-zero-values\",\"text\":\"Part 3. Types: structs, methods, pointers, zero values\",\"depth\":2},{\"id\":\"pointers-in-one-minute\",\"text\":\"Pointers in one minute\",\"depth\":3},{\"id\":\"zero-values-gos-answer-to-optionals\",\"text\":\"Zero values (Go's answer to optionals)\",\"depth\":3},{\"id\":\"short-declaration-and-constructors\",\"text\":\"Short declaration and constructors\",\"depth\":3},{\"id\":\"part-4-errors-the-most-important-part-of-today\",\"text\":\"Part 4. Errors: the most important part of today\",\"depth\":2},{\"id\":\"three-things-to-do-with-an-error\",\"text\":\"Three things to do with an error\",\"depth\":3},{\"id\":\"sentinel-errors-and-errorsis\",\"text\":\"Sentinel errors and errors.Is\",\"depth\":3},{\"id\":\"panic-is-not-for-normal-errors\",\"text\":\"panic is not for normal errors\",\"depth\":3},{\"id\":\"the-bad-patterns-ai-often-writes\",\"text\":\"The bad patterns AI often writes\",\"depth\":3},{\"id\":\"part-5-interfaces-small-and-implicit\",\"text\":\"Part 5. Interfaces: small and implicit\",\"depth\":2},{\"id\":\"part-6-slices-maps-and-nil-traps\",\"text\":\"Part 6. Slices, maps and nil traps\",\"depth\":2},{\"id\":\"slices-gos-arrays\",\"text\":\"Slices (Go's arrays)\",\"depth\":3},{\"id\":\"maps-gos-dictionaries\",\"text\":\"Maps (Go's dictionaries)\",\"depth\":3},{\"id\":\"the-big-one-maps-are-not-safe-for-concurrent-use\",\"text\":\"The big one: maps are not safe for concurrent use\",\"depth\":3},{\"id\":\"nil-in-json\",\"text\":\"nil in JSON\",\"depth\":3},{\"id\":\"part-7-defer-context-and-goroutines-just-enough\",\"text\":\"Part 7. defer, context and goroutines (just enough)\",\"depth\":2},{\"id\":\"defer-run-this-when-the-function-returns\",\"text\":\"defer: \\\"run this when the function returns\\\"\",\"depth\":3},{\"id\":\"contextcontext-stop-when-nobody-cares-anymore\",\"text\":\"context.Context: \\\"stop when nobody cares anymore\\\"\",\"depth\":3},{\"id\":\"goroutines-run-this-at-the-same-time\",\"text\":\"Goroutines: \\\"run this at the same time\\\"\",\"depth\":3},{\"id\":\"part-8-let-the-tools-review-first-then-you\",\"text\":\"Part 8. Let the tools review first, then you\",\"depth\":2},{\"id\":\"your-day-1-review-checklist\",\"text\":\"Your Day 1 review checklist\",\"depth\":3},{\"id\":\"practical-assignment-2-hours\",\"text\":\"Practical assignment (2 hours)\",\"depth\":2},{\"id\":\"step-1-build-with-ai-25-min\",\"text\":\"Step 1. Build with AI (25 min)\",\"depth\":3},{\"id\":\"step-2-review-your-ais-code-25-min\",\"text\":\"Step 2. Review your AI's code (25 min)\",\"depth\":3},{\"id\":\"step-3-bug-hunt-no-ai-35-min\",\"text\":\"Step 3. Bug hunt, no AI (35 min)\",\"depth\":3},{\"id\":\"step-4-fix-and-prove-it-25-min\",\"text\":\"Step 4. Fix and prove it (25 min)\",\"depth\":3},{\"id\":\"step-5-compare-with-an-ai-reviewer-10-min\",\"text\":\"Step 5. Compare with an AI reviewer (10 min)\",\"depth\":3},{\"id\":\"done-checklist\",\"text\":\"Done checklist\",\"depth\":3},{\"id\":\"answer-key-read-only-after-step-3\",\"text\":\"Answer key (read only after Step 3)\",\"depth\":3}]},\"langs\":[{\"lang\":\"en\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-1/\"},{\"lang\":\"mm\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-1/mm/\"}],\"lessons\":[{\"title\":\"Go Essentials for Reading and Reviewing Code\",\"label\":\"Day 1\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-1/\",\"kind\":\"md\",\"current\":true},{\"title\":\"API Design That Mobile Apps Love to Use\",\"label\":\"Day 2\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-2/\",\"kind\":\"md\",\"current\":false},{\"title\":\"Go Backend Architecture \u0026 Project Structure\",\"label\":\"Day 3\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-3/\",\"kind\":\"md\",\"current\":false}],\"prev\":\"$undefined\",\"next\":{\"title\":\"API Design That Mobile Apps Love to Use\",\"label\":\"Day 2\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-2/\",\"kind\":\"md\",\"current\":false}}]}]\n1e:null\n22:[[\"$\",\"title\",\"0\",{\"children\":\"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Today's goal: you can open any Go file an AI writes and say \\\"this is fine\\\" or \\\"this is wrong, because...\\\". You will not memorize syntax. You will learn the 20% of Go that shows…\"}],[\"$\",\"link\",\"2\",{\"rel\":\"canonical\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/\"}],[\"$\",\"link\",\"3\",{\"rel\":\"alternate\",\"hrefLang\":\"en\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/\"}],[\"$\",\"link\",\"4\",{\"rel\":\"alternate\",\"hrefLang\":\"my\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/mm/\"}],[\"$\",\"meta\",\"5\",{\"property\":\"og:title\",\"content\":\"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"6\",{\"property\":\"og:description\",\"content\":\"Today's goal: you can open any Go file an AI writes and say \\\"this is fine\\\" or \\\"this is wrong, because...\\\". You will not memorize syntax. You will learn the 20% of Go that shows…\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:url\",\"content\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:site_name\",\"content\":\"Learn\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:image\",\"content\":\"https://aungminkhant.me/learn-og.png\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image:alt\",\"content\":\"Learn. A reading library.\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:type\",\"content\":\"article\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:title\",\"content\":\"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:description\",\"content\":\"Today's goal: you can open any Go file an AI writes and say \\\"this is fine\\\" or \\\"this is wrong, because...\\\". You will not memorize syntax. You will learn the 20% of Go that shows…\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:image\",\"content\":\"https://aungminkhant.me/learn-og.png\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:image:alt\",\"content\":\"Learn. A reading library.\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:image:height\",\"content\":\"630\"}],[\"$\",\"link\",\"21\",{\"rel\":\"icon\",\"href\":\"/icon.svg?icon.2hvl3iq0lvl40.svg\",\"sizes\":\"any\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L25\",\"22\",{}]]\n"])</script></body></html>

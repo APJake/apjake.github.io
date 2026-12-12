@@ -1,0 +1,76 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2359,<p>Driver က <code>S-020</code> parcel barcode ကို scan လုပ်ပြီး စာရင်းထဲ အဲဒီ stop ရှိလား သိချင်တယ်။ Scan တူတာ မတော်တဆ နှစ်ကြိမ် ဝင်လာနိုင်ပါတယ်။ Stop ရဲ့ record ကို ID နဲ့ ရှာဖို့ <code>HashMap</code> သုံးမယ်။ လက်ရှိ batch မှာ scan လုပ်ပြီးသား ID ရှိမရှိ စစ်ဖို့ <code>HashSet</code> သုံးမယ်။ Scan ID တွေ သိမ်းထားတဲ့ set က business record ကို တိုက်ရိုက် မပိုင်ပါဘူး။</p>
+<h2 id="key-နဲ့-value-ကို-သိမ်းမယ်">Key နဲ့ value ကို သိမ်းမယ်</h2>
+<p><strong>Map</strong> က key တစ်ခုနဲ့ value တစ်ခု ချိတ်ထားတဲ့ collection ပါ။ ဥပမာ key <code>S-020</code> နဲ့ <code>Stop("S-020", "Tea Corner")</code> ကို ချိတ်ထားတယ်။ <strong>Set</strong> က တူညီတဲ့ element တစ်ခုစီကို တစ်ခုပဲ သိမ်းတဲ့ collection ပါ။ <code>seen.add(id)</code> က ID အသစ်ဆို <code>true</code>၊ တူတာရှိပြီးသားဆို <code>false</code> ပြန်ပေးလို့ scan validation မှာ အဆင်ပြေပါတယ်။</p>
+<p>Terminal lab folder မှာ <code>Ch3.kt</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">data</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Stop</span>(<span class="hljs-keyword">val</span> id: String, <span class="hljs-keyword">val</span> name: String)
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">ScanBoard</span>(stops: List&#x3C;Stop>) {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> byId = HashMap&#x3C;String, Stop>()
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> seen = HashSet&#x3C;String>()
+
+    <span class="hljs-keyword">init</span> {
+        <span class="hljs-keyword">for</span> (stop <span class="hljs-keyword">in</span> stops) {
+            require(stop.id !<span class="hljs-keyword">in</span> byId) { <span class="hljs-string">"Duplicate stop ID: <span class="hljs-subst">${stop.id}</span>"</span> }
+            byId[stop.id] = stop
+        }
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">scan</span><span class="hljs-params">(id: <span class="hljs-type">String</span>)</span></span>: String {
+        <span class="hljs-keyword">val</span> stop = byId[id] ?: <span class="hljs-keyword">return</span> <span class="hljs-string">"Unknown stop: <span class="hljs-variable">$id</span>"</span>
+        <span class="hljs-keyword">if</span> (!seen.add(id)) <span class="hljs-keyword">return</span> <span class="hljs-string">"Already scanned: <span class="hljs-variable">$id</span>"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"Checked in: <span class="hljs-subst">${stop.name}</span>"</span>
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">checkedInCount</span><span class="hljs-params">()</span></span>: <span class="hljs-built_in">Int</span> = seen.size
+}
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+    <span class="hljs-keyword">val</span> board = ScanBoard(listOf(Stop(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"River Cafe"</span>), Stop(<span class="hljs-string">"S-020"</span>, <span class="hljs-string">"Tea Corner"</span>)))
+    <span class="hljs-keyword">for</span> (id <span class="hljs-keyword">in</span> listOf(<span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-999"</span>)) {
+        println(board.scan(id))
+    }
+    println(<span class="hljs-string">"unique scans=<span class="hljs-subst">${board.checkedInCount()}</span>"</span>)
+    check(board.checkedInCount() == <span class="hljs-number">1</span>)
+    check(ScanBoard(emptyList()).scan(<span class="hljs-string">"S-010"</span>) == <span class="hljs-string">"Unknown stop: S-010"</span>)
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc Ch3.kt -include-runtime -d ch3.jar
+java -jar ch3.jar
+</code></pre></div>
+<p>Expected output က <code>Checked in: Tea Corner</code>၊ <code>Already scanned: S-020</code>၊ <code>Unknown stop: S-999</code>၊ <code>unique scans=1</code> ပါ။ Unknown ID ကို အရင် return လုပ်လို့ <code>seen</code> ထဲ မဝင်ပါဘူး။ <code>Duplicate stop ID</code> exception ရရင် input feed ထဲ key တူနေတာပါ။ ဒီ lab မှာ မတူတဲ့ records နှစ်ခုကို မတော်တဆ overwrite မလုပ်မိအောင် constructor မှာ policy ထည့်ထားတယ်။ တကယ့် app က update endpoint ပေးရင် record edit နဲ့ duplicate registration ကို သီးသန့် သတ်မှတ်ပါ။</p>
+<h2 id="hash-lookup-က-ဘယ်လို-မြန်သလဲ">Hash lookup က ဘယ်လို မြန်သလဲ</h2>
+<p><strong>Hash</strong> က key ကနေ တွက်ထုတ်တဲ့ နံပါတ်ပါ။ HashMap က နံပါတ်ကို သုံးပြီး ရှာရမယ့် bucket (storage အပိုင်း) ကို ရွေးနိုင်တယ်။ Key နှစ်ခု hash တူတာကို <strong>collision</strong> လို့ ခေါ်ပါတယ်။ Collision ရှိလည်း အဲဒီ entries ကို equality နဲ့ ထပ်ခွဲစစ်လို့ key မတူရင် record နှစ်ခု သိမ်းနိုင်တယ်။ String IDs လို အရွယ်အစား အကန့်အသတ်ရှိတဲ့ keys နဲ့ hash ကောင်းကောင်း ဖြန့်ထားရင် lookup / insert က ပုံမှန်အားဖြင့် <code>O(1)</code> လို့ ခန့်မှန်းနိုင်တယ်။ Collision များတာနဲ့ table resize လုပ်တာက operation တစ်ကြိမ်စီရဲ့ စရိတ်ကို ပြောင်းစေနိုင်ပါတယ်။</p>
+<p><code>HashMap</code> နဲ့ <code>HashSet</code> ရဲ့ iteration order ကို မမှီခိုပါနဲ့။ UI အတွက် သိမ်းခဲ့တဲ့ အစဉ်လိုအပ်ရင် array list သို့ <code>LinkedHashMap</code> လို insertion order ပေးတဲ့ structure ကို သုံးနိုင်တယ်။ Key အစဉ်အတိုင်း ပြချင်ရင် explicit sort သို့ Chapter 5 က sorted index ကို စဉ်းစားပါ။ Custom object ကို key သုံးရင် သူ့ <code>equals</code> / <code>hashCode</code> ထဲ သုံးတဲ့ fields တွေ key ထည့်ပြီးနောက် မပြောင်းသင့်ပါဘူး။ ဒီ lab က <code>String</code> ID သုံးလို့ အဲဒီ ပြဿနာကို ရှောင်နိုင်ပါတယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>seen</code> ကို <code>ArrayList</code> ပြောင်းပြီး ID ရှိ/မရှိ စစ်ရင် ဘာကွာမလဲ။ <strong>အဖြေ။</strong> List <code>contains</code> က အဆုံးထိ လှည့်စစ်ရနိုင်လို့ worst-case <code>O(n)</code> ဖြစ်တယ်။ Order က အရေးမကြီးပြီး membership စစ်တာ များရင် HashSet နဲ့ ပိုကိုက်ပါတယ်။</p>
+<p><a href="https://kotlinlang.org/docs/collections-overview.html" target="_blank" rel="noopener noreferrer">Kotlin collections overview</a> · <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/HashMap.html" target="_blank" rel="noopener noreferrer">JVM HashMap behavior</a> · <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/HashSet.html" target="_blank" rel="noopener noreferrer">JVM HashSet behavior</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Data Structures from Zero in Kotlin","href":"/learn/dsa/data-structures-from-zero-in-kotlin/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/data-structures-from-zero-in-kotlin/","backLabel":"Data Structures from Zero in Kotlin","lesson":{"label":"Chapter 3","title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"key-နဲ့-value-ကို-သိမ်းမယ်","text":"Key နဲ့ value ကို သိမ်းမယ်","depth":2},{"id":"hash-lookup-က-ဘယ်လို-မြန်သလဲ","text":"Hash lookup က ဘယ်လို မြန်သလဲ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/"}],"lessons":[{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":false},{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false},{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":true},{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false},{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":false}],"prev":{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false},"next":{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Driver က S-020 parcel barcode ကို scan လုပ်ပြီး စာရင်းထဲ အဲဒီ stop ရှိလား သိချင်တယ်။ Scan တူတာ မတော်တဆ နှစ်ကြိမ် ဝင်လာနိုင်ပါတယ်။ Stop ရဲ့ record ကို ID နဲ့ ရှာဖို့ HashMap သုံး…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/"}],["$","meta","3",{"property":"og:title","content":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","4",{"property":"og:description","content":"Driver က S-020 parcel barcode ကို scan လုပ်ပြီး စာရင်းထဲ အဲဒီ stop ရှိလား သိချင်တယ်။ Scan တူတာ မတော်တဆ နှစ်ကြိမ် ဝင်လာနိုင်ပါတယ်။ Stop ရဲ့ record ကို ID နဲ့ ရှာဖို့ HashMap သုံး…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Driver က S-020 parcel barcode ကို scan လုပ်ပြီး စာရင်းထဲ အဲဒီ stop ရှိလား သိချင်တယ်။ Scan တူတာ မတော်တဆ နှစ်ကြိမ် ဝင်လာနိုင်ပါတယ်။ Stop ရဲ့ record ကို ID နဲ့ ရှာဖို့ HashMap သုံး…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

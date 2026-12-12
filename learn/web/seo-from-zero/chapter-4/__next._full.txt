@@ -1,0 +1,420 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-4",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-4","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+24:T8a65,<h2 id="technical-seo-ဆိုတာ">Technical SEO ဆိုတာ</h2>
+<p>Content ဘယ်လောက်ကောင်းကောင်း Google က <strong>ဖတ်လို့မရရင်</strong>၊ <strong>ဘယ်ဟာ အဓိကလဲ မသိရင်</strong>၊ ဒါမှမဟုတ် page က <strong>နှေးလွန်းရင်</strong> ranking မရပါဘူး။ Technical SEO ဆိုတာ site ရဲ့ "ပိုက်လိုင်း" တွေကို ပြင်တာပါ။</p>
+<p>ဒီအခန်းမှာ ပြောမယ့်အရာများ:</p>
+<ol>
+<li><code>robots.txt</code> — ဘယ်နေရာ ဖတ်ခွင့်ရှိလဲ</li>
+<li><code>sitemap.xml</code> — page စာရင်း</li>
+<li><code>noindex</code> — index မလုပ်ပါနဲ့</li>
+<li>Canonical — ဘယ် URL က အဓိကလဲ</li>
+<li>Redirect နဲ့ status code</li>
+<li>hreflang — ဘာသာစကား version များ</li>
+<li>HTTPS နဲ့ mobile</li>
+<li>Core Web Vitals — အမြန်နှုန်း</li>
+<li>JavaScript site များ</li>
+</ol>
+<h2 id="၁-robotstxt">၁။ robots.txt</h2>
+<p><code>robots.txt</code> က site ရဲ့ root (<code>https://example.com/robots.txt</code>) မှာ ရှိတဲ့ text file ပါ။ Crawler တွေကို <strong>ဘယ် path ကို ဖတ်ခွင့်ရှိလဲ</strong> ပြောပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text"># ဘယ် crawler မဆို
+User-agent: *
+# admin နဲ့ ဈေးဝယ်ခြင်း page တွေ မဖတ်ပါနဲ့
+Disallow: /admin/
+Disallow: /cart/
+# ကျန်တာအကုန် ဖတ်လို့ရတယ်
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
+</code></pre></div>
+<h3 id="အရေးကြီးတဲ့-နားလည်မှု">အရေးကြီးတဲ့ နားလည်မှု</h3>
+<div class="callout callout-caution" role="note"><p class="callout-title">caution</p>
+<p><code>robots.txt</code> က <strong>crawl</strong> ကို တားတာပါ။ <strong>Index</strong> ကို မတားပါဘူး။ <code>Disallow</code> လုပ်ထားတဲ့ page ကို တခြား site က link ချိတ်ထားရင် Google က page ကို မဖတ်ဘဲ URL ကို index ထဲ ထည့်နိုင်ပါတယ် ("No information is available for this page" ဆိုပြီး ပေါ်တတ်ပါတယ်)။ Page ကို Google ထဲ လုံးဝ မပေါ်စေချင်ရင် <code>noindex</code> ကို သုံးပါ (အောက်မှာ ကြည့်ပါ)။</p>
+</div>
+<ul>
+<li><code>robots.txt</code> က <strong>လုံခြုံရေး မဟုတ်ပါဘူး</strong>။ File က public ဖြစ်လို့ ဘယ်သူမဆို ဖတ်လို့ရပါတယ်။ လျှို့ဝှက်ချင်တဲ့ path ကို ဒီမှာ ရေးလိုက်ရင် "ဒီမှာ လျှို့ဝှက်ချက်ရှိတယ်" လို့ ကြေညာလိုက်သလို ဖြစ်ပါတယ်။ Password နဲ့ ကာကွယ်ပါ။</li>
+<li>CSS, JavaScript file တွေကို <code>Disallow</code> မလုပ်ပါနဲ့။ Google က page ကို render လုပ်ဖို့ လိုပါတယ်။</li>
+<li><strong>ဥပမာ:</strong> <code>https://en.wikipedia.org/robots.txt</code> ကို ဖွင့်ကြည့်ပါ။ Site ကြီးတွေက crawler တစ်ခုချင်းအတွက် (ပြဿနာပေးတဲ့ bot တွေကို ပိတ်ဖို့) စည်းမျဉ်း အမျိုးမျိုး ရေးထားတာ တွေ့ရပါမယ်။</li>
+</ul>
+<h3 id="ai-crawler-များ">AI crawler များ</h3>
+<p>AI ကုမ္ပဏီတွေရဲ့ crawler တွေကို <code>robots.txt</code> နဲ့ ခွင့်ပြု/ပိတ် လုပ်လို့ရပါတယ်။ ဥပမာ <code>Google-Extended</code> က Google ရဲ့ AI model training အတွက် သီးသန့် user agent ပါ။ ဒါကို ပိတ်တာက Google Search ranking ကို မထိခိုက်ပါဘူး။</p>
+<h2 id="၂-sitemapxml">၂။ sitemap.xml</h2>
+<p><strong>Sitemap</strong> က site ထဲက index လုပ်စေချင်တဲ့ URL စာရင်းပါ။</p>
+<div class="code-block"><div class="code-bar"><span>xml</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-xml"><span class="hljs-meta">&#x3C;?xml version=<span class="hljs-string">"1.0"</span> encoding=<span class="hljs-string">"UTF-8"</span>?></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">urlset</span> <span class="hljs-attr">xmlns</span>=<span class="hljs-string">"http://www.sitemaps.org/schemas/sitemap/0.9"</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">url</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">loc</span>></span>https://example.com/<span class="hljs-tag">&#x3C;/<span class="hljs-name">loc</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">lastmod</span>></span>2026-12-01<span class="hljs-tag">&#x3C;/<span class="hljs-name">lastmod</span>></span>
+  <span class="hljs-tag">&#x3C;/<span class="hljs-name">url</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">url</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">loc</span>></span>https://example.com/recipes/mohinga/<span class="hljs-tag">&#x3C;/<span class="hljs-name">loc</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">lastmod</span>></span>2026-11-20<span class="hljs-tag">&#x3C;/<span class="hljs-name">lastmod</span>></span>
+  <span class="hljs-tag">&#x3C;/<span class="hljs-name">url</span>></span>
+<span class="hljs-tag">&#x3C;/<span class="hljs-name">urlset</span>></span>
+</code></pre></div>
+<h3 id="စည်းမျဉ်းများ">စည်းမျဉ်းများ</h3>
+<ul>
+<li><strong>Canonical URL တွေပဲ</strong> ထည့်ပါ။ Redirect ဖြစ်တဲ့ URL၊ <code>noindex</code> page၊ 404 page တွေ မထည့်ပါနဲ့။</li>
+<li><strong>Absolute URL</strong> (<code>https://...</code> အပြည့်) သုံးပါ။</li>
+<li>File တစ်ခုမှာ URL <strong>၅၀,၀၀၀</strong> နဲ့ <strong>50 MB</strong> အထိ ထည့်လို့ရပါတယ်။ ပိုများရင် sitemap အများကြီး ခွဲပြီး <strong>sitemap index</strong> file နဲ့ စုပါ။</li>
+<li><strong><code>lastmod</code></strong> ကို တကယ် content ပြောင်းတဲ့ ရက်စွဲပဲ ထည့်ပါ။ Google က <code>lastmod</code> မှန်မမှန် စစ်ပြီး အမြဲမမှန်ရင် လျစ်လျူရှုပါတယ်။</li>
+<li><code>&#x3C;priority></code> နဲ့ <code>&#x3C;changefreq></code> ကို Google က <strong>လျစ်လျူရှု</strong>ပါတယ်။ ထည့်လည်း အကျိုးမရှိ၊ မထည့်လည်း ပြဿနာမရှိပါဘူး။</li>
+<li><code>robots.txt</code> ထဲမှာ <code>Sitemap:</code> line ထည့်ပြီး Search Console မှာ submit လုပ်ပါ (အခန်း ၈)။</li>
+</ul>
+<h3 id="sitemap-ကို-အလိုအလျောက်-ထုတ်ပါ">Sitemap ကို အလိုအလျောက် ထုတ်ပါ</h3>
+<p>Sitemap ကို လက်နဲ့ ရေးရင် page အသစ်ထည့်တိုင်း မေ့တတ်ပါတယ်။ ခေတ်မီ framework အများစုမှာ build လုပ်တိုင်း sitemap ကို အလိုအလျောက် ထုတ်ပေးတဲ့ နည်း ရှိပါတယ်။</p>
+<ul>
+<li><strong>WordPress:</strong> Version 5.5 ကစပြီး <code>/wp-sitemap.xml</code> ကို built-in ထုတ်ပေးပါတယ်။</li>
+<li><strong>Next.js:</strong> <code>app/sitemap.ts</code> file ထဲမှာ URL စာရင်းကို return ပြန်ရင် <code>/sitemap.xml</code> ကို ထုတ်ပေးပါတယ်။</li>
+<li><strong>Hugo, Jekyll, Astro, Docusaurus</strong> စတဲ့ static site generator တွေမှာလည်း built-in ဒါမှမဟုတ် plugin ရှိပါတယ်။</li>
+</ul>
+<p>Page စာရင်းကို route တွေ ဆောက်တဲ့ data တစ်ခုတည်းကနေ ယူပါ။ ဒါမှ page အသစ်ထည့်ရင် sitemap ထဲမှာ အလိုလို ပါလာပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>ts</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-ts"><span class="hljs-comment">// Next.js app/sitemap.ts ရဲ့ ဥပမာ (example.com)</span>
+<span class="hljs-keyword">import</span> <span class="hljs-keyword">type</span> { <span class="hljs-title class_">MetadataRoute</span> } <span class="hljs-keyword">from</span> <span class="hljs-string">"next"</span>;
+<span class="hljs-keyword">import</span> { getAllRecipes } <span class="hljs-keyword">from</span> <span class="hljs-string">"@/lib/recipes"</span>;
+
+<span class="hljs-keyword">export</span> <span class="hljs-keyword">default</span> <span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">sitemap</span>(<span class="hljs-params"></span>): <span class="hljs-title class_">Promise</span>&#x3C;<span class="hljs-title class_">MetadataRoute</span>.<span class="hljs-property">Sitemap</span>> {
+  <span class="hljs-keyword">const</span> recipes = <span class="hljs-keyword">await</span> <span class="hljs-title function_">getAllRecipes</span>();
+  <span class="hljs-keyword">return</span> [
+    { <span class="hljs-attr">url</span>: <span class="hljs-string">"https://example.com/"</span>, <span class="hljs-attr">lastModified</span>: <span class="hljs-keyword">new</span> <span class="hljs-title class_">Date</span>() },
+    ...recipes.<span class="hljs-title function_">map</span>(<span class="hljs-function">(<span class="hljs-params">r</span>) =></span> ({
+      <span class="hljs-attr">url</span>: <span class="hljs-string">`https://example.com/recipes/<span class="hljs-subst">${r.slug}</span>/`</span>,
+      <span class="hljs-attr">lastModified</span>: r.<span class="hljs-property">updatedAt</span>,
+    })),
+  ];
+}
+</code></pre></div>
+<div class="callout callout-note" role="note"><p class="callout-title">note</p>
+<p>Sitemap ပြောင်းတိုင်း Search Console မှာ ပြန် submit လုပ်ဖို့ မလိုပါဘူး။ URL တူနေသရွေ့ Google က အချိန်အခါအလိုက် ပြန်ဖတ်ပါတယ်။ Google ရဲ့ "sitemap ping" ဆိုတဲ့ နည်းဟောင်းကိုလည်း 2023 မှာ ရပ်လိုက်ပါပြီ။</p>
+</div>
+<h2 id="၃-noindex">၃။ noindex</h2>
+<p>Page ကို Google ရလဒ်ထဲ <strong>မပေါ်စေချင်ရင်</strong>:</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"robots"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"noindex"</span>></span>
+</code></pre></div>
+<p>ဒါမှမဟုတ် HTML မဟုတ်တဲ့ file (PDF စသည်) အတွက် HTTP header နဲ့:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">X-Robots-Tag: noindex
+</code></pre></div>
+<p>သုံးသင့်တဲ့ နေရာတွေ: login page, search result page (site ထဲက), ကျေးဇူးတင်ကြောင်း page ("Thank you for your order"), test page, admin page။</p>
+<div class="callout callout-warning" role="note"><p class="callout-title">warning</p>
+<p><code>noindex</code> page ကို <code>robots.txt</code> မှာ <code>Disallow</code> <strong>မလုပ်ပါနဲ့</strong>။ Google က page ကို ဖတ်ခွင့်မရရင် <code>noindex</code> tag ကို မမြင်ရလို့ URL က index ထဲ ကျန်နေနိုင်ပါတယ်။</p>
+</div>
+<p><strong>Robots meta ရဲ့ တခြား value များ:</strong></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>အဓိပ္ပာယ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>noindex</code></td>
+<td>ရလဒ်ထဲ မထည့်ပါနဲ့</td>
+</tr>
+<tr>
+<td><code>nofollow</code></td>
+<td>ဒီ page ထဲက link တွေကို မလိုက်ပါနဲ့</td>
+</tr>
+<tr>
+<td><code>nosnippet</code></td>
+<td>Snippet (စာတို) မပြပါနဲ့။ AI Overviews မှာလည်း content ကို မသုံးတော့ပါဘူး</td>
+</tr>
+<tr>
+<td><code>max-snippet:50</code></td>
+<td>Snippet ကို စာလုံး ၅၀ အထိပဲ ပြပါ</td>
+</tr>
+<tr>
+<td><code>max-image-preview:large</code></td>
+<td>ပုံ preview ကြီးကြီး ပြလို့ရတယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="၄-canonical">၄။ Canonical</h2>
+<p>URL <strong>မတူပေမဲ့ content တူတဲ့</strong> page တွေ အမြဲ ဖြစ်တတ်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">https://example.com/recipes/mohinga/
+https://example.com/recipes/mohinga          ← "/" မပါ
+https://www.example.com/recipes/mohinga/     ← www ပါ
+http://example.com/recipes/mohinga/          ← http
+https://example.com/recipes/mohinga/?utm_source=facebook   ← tracking
+</code></pre></div>
+<p>Google အတွက် ဒါတွေက page ၅ ခု ဖြစ်နေပါတယ်။ <strong>Canonical</strong> tag က "အဓိက version က ဒါပါ" လို့ ပြောပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"canonical"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/recipes/mohinga/"</span>></span>
+</code></pre></div>
+<ul>
+<li>Page တိုင်းမှာ ကိုယ့်ကိုယ်ကိုယ် ညွှန်းတဲ့ (<strong>self-referencing</strong>) canonical ထည့်တာ ကောင်းပါတယ်။</li>
+<li>Absolute URL သုံးပါ။</li>
+<li>Canonical က <strong>အကြံပြုချက်</strong> ပါ၊ အမိန့် မဟုတ်ပါဘူး။ Google က internal link, sitemap, redirect တွေနဲ့ ကိုက်မကိုက် ကြည့်ပြီး ဆုံးဖြတ်ပါတယ်။ ဒါကြောင့် signal အားလုံး တစ်ညီတည်း ဖြစ်အောင် လုပ်ပါ (internal link တွေကလည်း canonical URL ကို ချိတ်၊ sitemap မှာလည်း canonical URL)။</li>
+</ul>
+<p><strong>Real-world ဥပမာ:</strong> Online shop တွေမှာ product တစ်ခုကို category အမျိုးမျိုးကနေ ရောက်လို့ရပါတယ်။ <code>/shoes/running/model-x/</code> နဲ့ <code>/sale/model-x/</code> လိုမျိုးပါ။ Canonical နဲ့ တစ်ခုကို အဓိကထားပြီး ကျန်တာက အဲဒီကို ညွှန်းပါတယ်။</p>
+<h2 id="၅-redirect-နဲ့-status-code">၅။ Redirect နဲ့ status code</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>အဓိပ္ပာယ်</th>
+<th>SEO မှာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>200</code></td>
+<td>OK</td>
+<td>ပုံမှန်</td>
+</tr>
+<tr>
+<td><code>301</code></td>
+<td>အပြီးတိုင် ပြောင်းသွားပြီ</td>
+<td>Ranking signal တွေကို URL အသစ်ဆီ လွှဲပေးတယ်။ URL ပြောင်းရင် ဒါကို သုံးပါ</td>
+</tr>
+<tr>
+<td><code>302</code> / <code>307</code></td>
+<td>ယာယီ ပြောင်းထားတယ်</td>
+<td>URL ဟောင်းကို index ထဲမှာ ဆက်ထားတယ်</td>
+</tr>
+<tr>
+<td><code>404</code></td>
+<td>မရှိဘူး</td>
+<td>ပုံမှန်ပါ၊ ပြဿနာ မဟုတ်ဘူး။ Page ကို ဖျက်ရင် 404 ပြန်တာ မှန်ပါတယ်</td>
+</tr>
+<tr>
+<td><code>410</code></td>
+<td>အပြီးတိုင် ဖျက်လိုက်ပြီ</td>
+<td>404 ထက် နည်းနည်း ပိုမြန်မြန် index ထဲကနေ ဖယ်တယ်</td>
+</tr>
+<tr>
+<td><code>500</code>, <code>503</code></td>
+<td>Server error</td>
+<td>ခဏခဏ ဖြစ်ရင် Google က crawl လုပ်တာ လျှော့တယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="static-site-github-pages-စသည်-မှာ-redirect">Static site (GitHub Pages စသည်) မှာ redirect</h3>
+<p>Server ကို ကိုယ်တိုင် မထိန်းနိုင်တဲ့ static hosting တွေမှာ <code>301</code> မထုတ်နိုင်တတ်ပါဘူး။ အဲဒီအခါ page ဟောင်းမှာ:</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">meta</span> <span class="hljs-attr">http-equiv</span>=<span class="hljs-string">"refresh"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"0; url=https://example.com/new-page/"</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"canonical"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/new-page/"</span>></span>
+</code></pre></div>
+<p>Google က 0 စက္ကန့် meta refresh ကို 301 လိုမျိုး နားလည်ပါတယ်။</p>
+<h3 id="soft-404">Soft 404</h3>
+<p>Page မရှိဘဲ "ရှာမတွေ့ပါ" လို့ ပြပေမဲ့ status code က <code>200</code> ပြန်နေတာကို <strong>soft 404</strong> လို့ ခေါ်ပါတယ်။ Search Console က သတိပေးပါလိမ့်မယ်။ မရှိတဲ့ page ဆို <code>404</code> ပြန်ပါ။</p>
+<h2 id="၆-hreflang-ဘာသာစကား-version-များ">၆။ hreflang: ဘာသာစကား version များ</h2>
+<p>Page တစ်ခုကို မြန်မာ၊ အင်္ဂလိပ်၊ ထိုင်း စတဲ့ ဘာသာ အမျိုးမျိုးနဲ့ ရေးထားရင် <strong>hreflang</strong> က Google ကို "ဒါတွေက ဘာသာပြန်တွေပါ၊ ရှာတဲ့သူရဲ့ ဘာသာနဲ့ ကိုက်တာကို ပြပါ" လို့ ပြောပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-comment">&#x3C;!-- page ၃ ခုလုံးမှာ ဒီ block အတူတူ ထည့်ရမယ် --></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"alternate"</span> <span class="hljs-attr">hreflang</span>=<span class="hljs-string">"en"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/recipes/mohinga/"</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"alternate"</span> <span class="hljs-attr">hreflang</span>=<span class="hljs-string">"my"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/my/recipes/mohinga/"</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"alternate"</span> <span class="hljs-attr">hreflang</span>=<span class="hljs-string">"th"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/th/recipes/mohinga/"</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">"alternate"</span> <span class="hljs-attr">hreflang</span>=<span class="hljs-string">"x-default"</span> <span class="hljs-attr">href</span>=<span class="hljs-string">"https://example.com/recipes/mohinga/"</span>></span>
+</code></pre></div>
+<ul>
+<li><strong>မြန်မာဘာသာ code က <code>my</code></strong> ပါ (ISO 639-1)။ <code>mm</code> က နိုင်ငံ code (ပြီးတော့ အဟောင်း) ဖြစ်လို့ မှားတတ်ပါတယ်။ နိုင်ငံပါ ထည့်ချင်ရင် <code>my-MM</code>။</li>
+<li>Page တိုင်းက <strong>ကိုယ့်ကိုယ်ကိုယ် အပါအဝင်</strong> version အားလုံးကို ညွှန်းရပါမယ်။ A က B ကို ညွှန်းပြီး B က A ကို ပြန်မညွှန်းရင် Google က လျစ်လျူရှုပါတယ်။</li>
+<li><code>x-default</code> က ဘာသာ မကိုက်တဲ့သူအတွက် default page ပါ။</li>
+<li>Sitemap ထဲမှာလည်း <code>xhtml:link</code> နဲ့ ထည့်လို့ရပါတယ်။</li>
+<li>ဘာသာ version တစ်ခုချင်းမှာ ကိုယ်ပိုင် canonical (ကိုယ့် URL ကိုယ်) ရှိရပါမယ်။ မြန်မာ page ရဲ့ canonical ကို အင်္ဂလိပ် page ညွှန်းထားရင် မြန်မာ page က index မဝင်ပါဘူး။</li>
+</ul>
+<p><strong>Real-world ဥပမာ:</strong> Wikipedia မှာ ဘာသာ တစ်ခုချင်းက subdomain သီးသန့် (<code>en.wikipedia.org</code>, <code>my.wikipedia.org</code>) ပါ။ Article တစ်ခုရဲ့ ဘာသာ version တွေကို "Languages" menu နဲ့ ချိတ်ထားပါတယ်။ မြန်မာ Wikipedia က <code>my</code> ကို သုံးတာ သတိပြုပါ။</p>
+<h2 id="၇-https-နဲ့-mobile">၇။ HTTPS နဲ့ mobile</h2>
+<ul>
+<li><strong>HTTPS</strong> က Google ranking signal တစ်ခုပါ။ Browser တွေကလည်း HTTP site ကို "Not secure" လို့ ပြပါတယ်။ Let's Encrypt, Cloudflare, GitHub Pages, Netlify, Vercel စတာတွေက HTTPS ကို အခမဲ့ ပေးပါတယ်။</li>
+<li><strong>Mobile-first indexing:</strong> Google က site တွေကို <strong>phone version</strong> နဲ့ ကြည့်ပြီး index လုပ်ပါတယ်။ Phone မှာ content ပျောက်နေရင် Google အတွက်လည်း ပျောက်နေတာပါပဲ။</li>
+<li><code>&#x3C;meta name="viewport" content="width=device-width, initial-scale=1"></code> ထည့်ပါ။</li>
+<li>စာလုံး ဖတ်ရလောက်အောင် ကြီးရမယ်၊ ခလုတ်တွေ လက်နဲ့ နှိပ်ရလွယ်ရမယ်၊ ဘေးတိုက် scroll မလိုရဘူး။</li>
+</ul>
+<p>မြန်မာနိုင်ငံမှာ internet သုံးသူ အများစုက phone နဲ့ သုံးကြတာမို့ ဒါက အထူး အရေးကြီးပါတယ်။</p>
+<h2 id="၈-core-web-vitals-အမြန်နှုန်းနဲ့-အသုံးပြုရလွယ်မှု">၈။ Core Web Vitals: အမြန်နှုန်းနဲ့ အသုံးပြုရလွယ်မှု</h2>
+<p>Google က user experience ကို တိုင်းတာတဲ့ metric ၃ ခုကို <strong>Core Web Vitals</strong> လို့ ခေါ်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>တိုင်းတာတာ</th>
+<th>ကောင်း</th>
+<th>ပြင်ရမယ်</th>
+<th>ညံ့တယ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LCP</strong> (Largest Contentful Paint)</td>
+<td>အဓိက content (ပုံကြီး၊ ခေါင်းစဉ်) ပေါ်လာဖို့ ကြာချိန်</td>
+<td>≤ 2.5 s</td>
+<td>≤ 4 s</td>
+<td>> 4 s</td>
+</tr>
+<tr>
+<td><strong>INP</strong> (Interaction to Next Paint)</td>
+<td>နှိပ်လိုက်ရင် page တုံ့ပြန်ဖို့ ကြာချိန်</td>
+<td>≤ 200 ms</td>
+<td>≤ 500 ms</td>
+<td>> 500 ms</td>
+</tr>
+<tr>
+<td><strong>CLS</strong> (Cumulative Layout Shift)</td>
+<td>Load ဖြစ်နေတုန်း layout ခုန်တာ</td>
+<td>≤ 0.1</td>
+<td>≤ 0.25</td>
+<td>> 0.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>INP က 2024 မတ်လမှာ FID (First Input Delay) ကို အစားထိုးခဲ့ပါတယ်။ Google က user တွေရဲ့ <strong>75%</strong> က "ကောင်း" အဆင့်မှာ ရှိရင် page ကို pass ဖြစ်တယ်လို့ သတ်မှတ်ပါတယ်။</p>
+<h3 id="ဘယ်လို-ပြင်မလဲ">ဘယ်လို ပြင်မလဲ</h3>
+<p><strong>LCP ပြင်ရန်:</strong></p>
+<ul>
+<li>ပုံတွေကို ချုံ့ပါ (WebP/AVIF)၊ မှန်ကန်တဲ့ အရွယ်အစားနဲ့ ပေးပါ။</li>
+<li>အဓိက ပုံကို <code>loading="lazy"</code> <strong>မထားပါနဲ့</strong>၊ <code>fetchpriority="high"</code> ထားပါ။</li>
+<li>CDN သုံးပါ၊ server response မြန်အောင် လုပ်ပါ။</li>
+</ul>
+<p><strong>INP ပြင်ရန်:</strong></p>
+<ul>
+<li>JavaScript အလေးကြီးတွေကို လျှော့ပါ၊ အလုပ်ရှည်တွေကို ခွဲလုပ်ပါ။</li>
+<li>Third-party script (ကြော်ငြာ၊ chat widget, tracker) တွေ နည်းအောင် ထားပါ။</li>
+</ul>
+<p><strong>CLS ပြင်ရန်:</strong></p>
+<ul>
+<li>ပုံ၊ video, ကြော်ငြာ နေရာတွေမှာ <code>width</code>/<code>height</code> ဒါမှမဟုတ် <code>aspect-ratio</code> ထားပါ။</li>
+<li>Font load ဖြစ်တဲ့အခါ စာ မခုန်အောင် <code>font-display: swap</code> နဲ့ fallback font အရွယ် ညှိပါ။</li>
+<li>Content အပေါ်မှာ banner ရုတ်တရက် မထိုးထည့်ပါနဲ့။</li>
+</ul>
+<h3 id="တိုင်းတာတဲ့-tool-များ">တိုင်းတာတဲ့ tool များ</h3>
+<ul>
+<li><strong>PageSpeed Insights</strong> (<code>pagespeed.web.dev</code>) — URL ထည့်ရုံပဲ။ User အစစ် data (field data) နဲ့ lab data နှစ်ခုလုံး ပြပါတယ်။</li>
+<li><strong>Chrome DevTools → Lighthouse</strong> tab</li>
+<li><strong>Search Console → Core Web Vitals</strong> report — site တစ်ခုလုံးအတွက်</li>
+</ul>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Core Web Vitals က ranking signal တစ်ခု ဖြစ်ပေမဲ့ <strong>content ထက် အရေးမကြီးပါဘူး</strong>။ အဖြေကောင်းပေးတဲ့ နှေးတဲ့ page က အဖြေမကောင်းတဲ့ မြန်တဲ့ page ကို နိုင်တတ်ပါတယ်။ ဒါပေမဲ့ content ချင်း တူရင် မြန်တဲ့ဘက်က နိုင်ပါတယ်။ ပြီးတော့ နှေးတဲ့ site ကနေ user တွေ ထွက်ပြေးကြပါတယ်။</p>
+</div>
+<h2 id="၉-javascript-site-များ">၉။ JavaScript site များ</h2>
+<p>React, Vue, Angular လို framework တွေနဲ့ ဆောက်တဲ့ site တွေအတွက်:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rendering ပုံစံ</th>
+<th>Google အတွက်</th>
+<th>ဥပမာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Client-side rendering (CSR)</strong></td>
+<td>HTML က အလွတ်နီးပါး၊ JS run မှ content ပေါ်တယ်။ အန္တရာယ် အများဆုံး</td>
+<td>Create React App, Vite SPA</td>
+</tr>
+<tr>
+<td><strong>Server-side rendering (SSR)</strong></td>
+<td>Request တိုင်း server က HTML အပြည့် ပို့တယ်</td>
+<td>Next.js, Nuxt, Remix</td>
+</tr>
+<tr>
+<td><strong>Static site generation (SSG)</strong></td>
+<td>Build လုပ်တုန်း HTML အပြည့် ထုတ်ထားတယ်။ အမြန်ဆုံး၊ အလုံခြုံဆုံး</td>
+<td>Astro, Hugo, Next.js static export</td>
+</tr>
+</tbody>
+</table></div>
+<p>SEO အတွက် <strong>SSR ဒါမှမဟုတ် SSG</strong> ကို ရွေးပါ။ စစ်ဆေးနည်း: browser မှာ page ကို right-click → <strong>View Page Source</strong> (DevTools မဟုတ်)။ အဓိက content နဲ့ link တွေ HTML ထဲမှာ မြင်ရရင် အဆင်ပြေပါတယ်။</p>
+<p><strong>Link တွေကို <code>&#x3C;a href></code> နဲ့ ရေးပါ။</strong> Googlebot က <code>&#x3C;a href="/menu/"></code> ကိုပဲ link အဖြစ် လိုက်ပါတယ်။ <code>&#x3C;div onclick="goTo('/menu')"></code> ကို မလိုက်ပါဘူး။</p>
+<h2 id="အနှစ်ချုပ်">အနှစ်ချုပ်</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>အလုပ်</th>
+<th>သတိ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>robots.txt</code></td>
+<td>Crawl ကို ခွင့်ပြု/တား</td>
+<td>Index ကို မတားဘူး၊ လုံခြုံရေး မဟုတ်ဘူး</td>
+</tr>
+<tr>
+<td><code>sitemap.xml</code></td>
+<td>URL စာရင်း ပေး</td>
+<td>Canonical URL တွေပဲ၊ အလိုအလျောက် ထုတ်ပါ</td>
+</tr>
+<tr>
+<td><code>noindex</code></td>
+<td>Index ကို တား</td>
+<td>Robots.txt နဲ့ မပိတ်ပါနဲ့</td>
+</tr>
+<tr>
+<td>Canonical</td>
+<td>အဓိက URL ကို ညွှန်း</td>
+<td>Signal အားလုံး တစ်ညီတည်း ဖြစ်ပါစေ</td>
+</tr>
+<tr>
+<td><code>301</code></td>
+<td>URL ပြောင်း</td>
+<td>ယာယီဆို 302</td>
+</tr>
+<tr>
+<td>hreflang</td>
+<td>ဘာသာ version ချိတ်</td>
+<td>မြန်မာက <code>my</code>၊ အပြန်အလှန် ညွှန်းရမယ်</td>
+</tr>
+<tr>
+<td>Core Web Vitals</td>
+<td>မြန်နှုန်း</td>
+<td>LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="လေ့ကျင့်ခန်း">လေ့ကျင့်ခန်း</h2>
+<ol>
+<li><code>https://www.python.org/robots.txt</code> နဲ့ <code>https://en.wikipedia.org/robots.txt</code> ကို နှိုင်းယှဉ်ပါ။ ဘာကြောင့် ကွာနေတာလဲ။</li>
+<li>ကြိုက်တဲ့ site တစ်ခုကို PageSpeed Insights မှာ စစ်ပါ။ LCP, INP, CLS ဘယ်လောက်လဲ။ Phone နဲ့ desktop ဘာကွာလဲ။</li>
+<li>ကြိုက်တဲ့ article page တစ်ခုမှာ View Page Source ဖွင့်ပြီး <code>canonical</code>၊ <code>hreflang</code>၊ <code>robots</code> ကို ရှာကြည့်ပါ။</li>
+</ol>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener noreferrer">Introduction to robots.txt</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener noreferrer">Build and submit a sitemap</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" target="_blank" rel="noopener noreferrer">Block indexing with noindex</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener noreferrer">Consolidate duplicate URLs</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" target="_blank" rel="noopener noreferrer">Localized versions of your page (hreflang)</a> — Google Search Central</li>
+<li><a href="https://web.dev/articles/defining-core-web-vitals-thresholds" target="_blank" rel="noopener noreferrer">Core Web Vitals thresholds</a> — web.dev</li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" target="_blank" rel="noopener noreferrer">JavaScript SEO basics</a> — Google Search Central</li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 4","title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","minutes":10,"lang":"mm","html":"$24","headings":[{"id":"technical-seo-ဆိုတာ","text":"Technical SEO ဆိုတာ","depth":2},{"id":"၁-robotstxt","text":"၁။ robots.txt","depth":2},{"id":"အရေးကြီးတဲ့-နားလည်မှု","text":"အရေးကြီးတဲ့ နားလည်မှု","depth":3},{"id":"ai-crawler-များ","text":"AI crawler များ","depth":3},{"id":"၂-sitemapxml","text":"၂။ sitemap.xml","depth":2},{"id":"စည်းမျဉ်းများ","text":"စည်းမျဉ်းများ","depth":3},{"id":"sitemap-ကို-အလိုအလျောက်-ထုတ်ပါ","text":"Sitemap ကို အလိုအလျောက် ထုတ်ပါ","depth":3},{"id":"၃-noindex","text":"၃။ noindex","depth":2},{"id":"၄-canonical","text":"၄။ Canonical","depth":2},{"id":"၅-redirect-နဲ့-status-code","text":"၅။ Redirect နဲ့ status code","depth":2},{"id":"static-site-github-pages-စသည်-မှာ-redirect","text":"Static site (GitHub Pages စသည်) မှာ redirect","depth":3},{"id":"soft-404","text":"Soft 404","depth":3},{"id":"၆-hreflang-ဘာသာစကား-version-များ","text":"၆။ hreflang: ဘာသာစကား version များ","depth":2},{"id":"၇-https-နဲ့-mobile","text":"၇။ HTTPS နဲ့ mobile","depth":2},{"id":"၈-core-web-vitals-အမြန်နှုန်းနဲ့-အသုံးပြုရလွယ်မှု","text":"၈။ Core Web Vitals: အမြန်နှုန်းနဲ့ အသုံးပြုရလွယ်မှု","depth":2},{"id":"ဘယ်လို-ပြင်မလဲ","text":"ဘယ်လို ပြင်မလဲ","depth":3},{"id":"တိုင်းတာတဲ့-tool-များ","text":"တိုင်းတာတဲ့ tool များ","depth":3},{"id":"၉-javascript-site-များ","text":"၉။ JavaScript site များ","depth":2},{"id":"အနှစ်ချုပ်","text":"အနှစ်ချုပ်","depth":2},{"id":"လေ့ကျင့်ခန်း","text":"လေ့ကျင့်ခန်း","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-4/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":true},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},"next":{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false}}]}]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"Content ဘယ်လောက်ကောင်းကောင်း Google က ဖတ်လို့မရရင်၊ ဘယ်ဟာ အဓိကလဲ မသိရင်၊ ဒါမှမဟုတ် page က နှေးလွန်းရင် ranking မရပါဘူး။ Technical SEO ဆိုတာ site ရဲ့ \"ပိုက်လိုင်း\" တွေကို ပြင်တာပါ။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"Content ဘယ်လောက်ကောင်းကောင်း Google က ဖတ်လို့မရရင်၊ ဘယ်ဟာ အဓိကလဲ မသိရင်၊ ဒါမှမဟုတ် page က နှေးလွန်းရင် ranking မရပါဘူး။ Technical SEO ဆိုတာ site ရဲ့ \"ပိုက်လိုင်း\" တွေကို ပြင်တာပါ။"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Content ဘယ်လောက်ကောင်းကောင်း Google က ဖတ်လို့မရရင်၊ ဘယ်ဟာ အဓိကလဲ မသိရင်၊ ဒါမှမဟုတ် page က နှေးလွန်းရင် ranking မရပါဘူး။ Technical SEO ဆိုတာ site ရဲ့ \"ပိုက်လိုင်း\" တွေကို ပြင်တာပါ။"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

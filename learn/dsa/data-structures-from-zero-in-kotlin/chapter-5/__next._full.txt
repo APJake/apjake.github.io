@@ -1,0 +1,178 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+13:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+11:X
+0:{"P":null,"c":["","learn","dsa","data-structures-from-zero-in-kotlin","chapter-5",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/data-structures-from-zero-in-kotlin/chapter-5","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":"$L8"}],"$L9"]}]]}]]}]],["$La"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Lb","$Lc","$Ld"]}]}]]}],{"children":["$Le",{"children":["$Lf",{"children":["$L10",{},null,false,null]},null,false,"$11"]},null,false,"$11"]},null,false,null],"$L12",false]],"m":"$undefined","G":["$13",["$L14"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+15:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+16:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+17:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+19:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+1e:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":[["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}],["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}],["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}],["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]]}]
+9:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L15",null,{}]]}]]}]
+a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+b:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+c:["$","$L16",null,{}]
+d:["$","$L17",null,{}]
+e:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+f:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+10:["$","$1","c",{"children":["$L18",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}]
+12:["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","div",null,{"hidden":true,"children":["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L1f"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+14:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:C
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+20:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+21:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1b:null
+1f:[["$","title","0",{"children":"၅။ Binary Search Tree နဲ့ Delivery Board Project · Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Board ထဲ stop သုံးခုကို S-020၊ S-040၊ S-010 အစဉ်နဲ့ register လုပ်လိုက်တယ်။ UI မှာတော့ S-010 က အပေါ်ဆုံး ပေါ်စေချင်တယ်။ Map က ID နဲ့ detail ကို ရှာပေးပြီး Binary Search Tree က ID…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"၅။ Binary Search Tree နဲ့ Delivery Board Project · Data Structures from Zero in Kotlin · Learn"}],["$","meta","4",{"property":"og:description","content":"Board ထဲ stop သုံးခုကို S-020၊ S-040၊ S-010 အစဉ်နဲ့ register လုပ်လိုက်တယ်။ UI မှာတော့ S-010 က အပေါ်ဆုံး ပေါ်စေချင်တယ်။ Map က ID နဲ့ detail ကို ရှာပေးပြီး Binary Search Tree က ID…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၅။ Binary Search Tree နဲ့ Delivery Board Project · Data Structures from Zero in Kotlin · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Board ထဲ stop သုံးခုကို S-020၊ S-040၊ S-010 အစဉ်နဲ့ register လုပ်လိုက်တယ်။ UI မှာတော့ S-010 က အပေါ်ဆုံး ပေါ်စေချင်တယ်။ Map က ID နဲ့ detail ကို ရှာပေးပြီး Binary Search Tree က ID…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","20",{}]]
+22:T4929,<p>Board ထဲ stop သုံးခုကို <code>S-020</code>၊ <code>S-040</code>၊ <code>S-010</code> အစဉ်နဲ့ register လုပ်လိုက်တယ်။ UI မှာတော့ <code>S-010</code> က အပေါ်ဆုံး ပေါ်စေချင်တယ်။ Map က ID နဲ့ detail ကို ရှာပေးပြီး <strong>Binary Search Tree</strong> က ID အစဉ်ကို ဖတ်ပေးနိုင်ပါတယ်။ Project မှာ အဲဒီနှစ်ခုနဲ့ sync queue ကို တွဲသုံးမယ်။</p>
+<figure><img src="/learn-assets/dsa/data-structures-from-zero-in-kotlin/ordered-tree.png" alt="Binary search tree မှာ S-020 ရဲ့ ဘယ်ဘက်မှာ S-010၊ ညာဘက်မှာ S-040 ရှိတယ်။ In-order traversal က S-010၊ S-020၊ S-040 အစဉ်နဲ့ ဖတ်တယ်။" loading="lazy" decoding="async"><figcaption>Binary search tree မှာ S-020 ရဲ့ ဘယ်ဘက်မှာ S-010၊ ညာဘက်မှာ S-040 ရှိတယ်။ In-order traversal က S-010၊ S-020၊ S-040 အစဉ်နဲ့ ဖတ်တယ်။</figcaption></figure>
+<h2 id="root-ကနေ-ဘယ်ကို-ဆင်းမလဲ">Root ကနေ ဘယ်ကို ဆင်းမလဲ</h2>
+<p><strong>Root</strong> က အပေါ်ဆုံး <strong>node</strong> ပါ။ Node ဆိုတာ key နဲ့ နောက်ဆက်တဲ့ children ကို သိမ်းတဲ့ အပိုင်းပါ။ Binary Search Tree မှာ node တစ်ခုစီရဲ့ ဘယ် subtree ထဲ keys အားလုံးက သူ့ key ထက် ငယ်ပြီး ညာ subtree ထဲ keys အားလုံးက ကြီးရမယ်။ ဒီ lab မှာ key တူတာကို ထပ်မထည့်ပါဘူး။ IDs ကို အလျားတူတဲ့ <code>S-001</code> ပုံစံ သုံးထားလို့ string နှိုင်းယှဉ်တဲ့အစဉ်က ID နံပါတ်အစဉ်နဲ့ ကိုက်ပါတယ်။ <code>S-2</code> နဲ့ <code>S-10</code> လို mixed widths ဖြစ်လာရင် ID format သို့ comparator ကို သီးသန့် ဆုံးဖြတ်ပါ။</p>
+<p><strong>In-order traversal</strong> က node တစ်ခုမှာ <code>left → current → right</code> အစဉ် ဖြတ်ဖတ်တာပါ။ ဘယ်ဘက်မှာ အငယ်တွေရှိလို့ sorted result ရမယ်။ <strong>Height</strong> က root ကနေ အောက်ဆုံးထိ ဆင်းရနိုင်တဲ့ အရှည်ကို ဖော်ပြတယ်။ Lookup / insert အတွက် node တစ်ခုစီမှာ ဘယ် သို့မဟုတ် ညာ တစ်ဖက်ပဲ ဆင်းလို့ စရိတ်က height အလိုက် <code>O(h)</code> ပါ။ အကိုင်းနှစ်ဖက် ညီမျှသလို ကြီးလာရင် height က <code>O(log n)</code> ဖြစ်နိုင်တယ်။ Sorted IDs ကို တစ်ဖက်တည်း ဆက်ထည့်မိရင် ဒီရိုးရိုး tree က height <code>O(n)</code> ဖြစ်နိုင်ပါတယ်။</p>
+<h2 id="ch5kt-ထဲ-board-တည်ဆောက်ပါ"><code>Ch5.kt</code> ထဲ Board တည်ဆောက်ပါ</h2>
+<p>Terminal lab folder မှာ <code>Ch5.kt</code> ဖန်တီးပါ။ <code>StopIndex</code> က sorted IDs အတွက်၊ <code>DispatchBoard</code> က records နဲ့ pending jobs ကို ထိန်းဖို့ပါ။ Dashboard က Stop တစ်ခုစီကို Map မှာ ဖတ်ပြီး tree ထဲ ID ပဲ သိမ်းထားပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">data</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Stop</span>(<span class="hljs-keyword">val</span> id: String, <span class="hljs-keyword">val</span> name: String)
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">StopIndex</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Node</span>(<span class="hljs-keyword">val</span> key: String) {
+        <span class="hljs-keyword">var</span> left: Node? = <span class="hljs-literal">null</span>
+        <span class="hljs-keyword">var</span> right: Node? = <span class="hljs-literal">null</span>
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">var</span> root: Node? = <span class="hljs-literal">null</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">add</span><span class="hljs-params">(key: <span class="hljs-type">String</span>)</span></span> {
+        root = insert(root, key)
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">insert</span><span class="hljs-params">(node: <span class="hljs-type">Node</span>?, key: <span class="hljs-type">String</span>)</span></span>: Node {
+        <span class="hljs-keyword">if</span> (node == <span class="hljs-literal">null</span>) <span class="hljs-keyword">return</span> Node(key)
+        <span class="hljs-keyword">when</span> {
+            key &#x3C; node.key -> node.left = insert(node.left, key)
+            key > node.key -> node.right = insert(node.right, key)
+        }
+        <span class="hljs-keyword">return</span> node
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">contains</span><span class="hljs-params">(key: <span class="hljs-type">String</span>)</span></span>: <span class="hljs-built_in">Boolean</span> {
+        <span class="hljs-keyword">var</span> current = root
+        <span class="hljs-keyword">while</span> (current != <span class="hljs-literal">null</span>) {
+            current = <span class="hljs-keyword">when</span> {
+                key &#x3C; current.key -> current.left
+                key > current.key -> current.right
+                <span class="hljs-keyword">else</span> -> <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>
+            }
+        }
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">sortedKeys</span><span class="hljs-params">()</span></span>: List&#x3C;String> {
+        <span class="hljs-keyword">val</span> keys = mutableListOf&#x3C;String>()
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">visit</span><span class="hljs-params">(node: <span class="hljs-type">Node</span>?)</span></span> {
+            <span class="hljs-keyword">if</span> (node == <span class="hljs-literal">null</span>) <span class="hljs-keyword">return</span>
+            visit(node.left)
+            keys.add(node.key)
+            visit(node.right)
+        }
+        visit(root)
+        <span class="hljs-keyword">return</span> keys
+    }
+}
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DispatchBoard</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> byId = HashMap&#x3C;String, Stop>()
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> index = StopIndex()
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> pending = ArrayDeque&#x3C;String>()
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> pendingIds = HashSet&#x3C;String>()
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">register</span><span class="hljs-params">(stop: <span class="hljs-type">Stop</span>)</span></span>: <span class="hljs-built_in">Boolean</span> {
+        <span class="hljs-keyword">if</span> (stop.id <span class="hljs-keyword">in</span> byId) <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>
+        byId[stop.id] = stop
+        index.add(stop.id)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">details</span><span class="hljs-params">(id: <span class="hljs-type">String</span>)</span></span>: Stop? = byId[id]
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">sortedStops</span><span class="hljs-params">()</span></span>: List&#x3C;Stop> = index.sortedKeys().map { byId.getValue(it) }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">enqueue</span><span class="hljs-params">(id: <span class="hljs-type">String</span>)</span></span>: <span class="hljs-built_in">Boolean</span> {
+        <span class="hljs-keyword">if</span> (id !<span class="hljs-keyword">in</span> byId || !pendingIds.add(id)) <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>
+        pending.addLast(id)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">takeNextJob</span><span class="hljs-params">()</span></span>: String? {
+        <span class="hljs-keyword">val</span> id = pending.removeFirstOrNull() ?: <span class="hljs-keyword">return</span> <span class="hljs-literal">null</span>
+        pendingIds.remove(id)
+        <span class="hljs-keyword">return</span> id
+    }
+}
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+    <span class="hljs-keyword">val</span> index = StopIndex()
+    check(!index.contains(<span class="hljs-string">"S-030"</span>))
+    listOf(<span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-040"</span>, <span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-030"</span>, <span class="hljs-string">"S-030"</span>).forEach(index::add)
+    check(index.contains(<span class="hljs-string">"S-030"</span>))
+    check(!index.contains(<span class="hljs-string">"S-999"</span>))
+    check(index.sortedKeys() == listOf(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-030"</span>, <span class="hljs-string">"S-040"</span>))
+
+    <span class="hljs-keyword">val</span> board = DispatchBoard()
+    check(board.sortedStops().isEmpty())
+    check(board.takeNextJob() == <span class="hljs-literal">null</span>)
+    check(board.register(Stop(<span class="hljs-string">"S-020"</span>, <span class="hljs-string">"Tea Corner"</span>)))
+    check(board.register(Stop(<span class="hljs-string">"S-040"</span>, <span class="hljs-string">"Station Kiosk"</span>)))
+    check(board.register(Stop(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"River Cafe"</span>)))
+    check(!board.register(Stop(<span class="hljs-string">"S-020"</span>, <span class="hljs-string">"Duplicate"</span>)))
+    check(board.details(<span class="hljs-string">"S-020"</span>)?.name == <span class="hljs-string">"Tea Corner"</span>)
+    check(board.details(<span class="hljs-string">"S-999"</span>) == <span class="hljs-literal">null</span>)
+
+    <span class="hljs-keyword">val</span> sorted = board.sortedStops().map { it.id }
+    check(sorted == listOf(<span class="hljs-string">"S-010"</span>, <span class="hljs-string">"S-020"</span>, <span class="hljs-string">"S-040"</span>))
+    println(<span class="hljs-string">"Display -> <span class="hljs-variable">$sorted</span>"</span>)
+
+    check(!board.enqueue(<span class="hljs-string">"S-999"</span>))
+    check(board.enqueue(<span class="hljs-string">"S-040"</span>))
+    check(board.enqueue(<span class="hljs-string">"S-010"</span>))
+    check(!board.enqueue(<span class="hljs-string">"S-040"</span>))
+    <span class="hljs-keyword">val</span> first = board.takeNextJob()
+    <span class="hljs-keyword">val</span> second = board.takeNextJob()
+    check(first == <span class="hljs-string">"S-040"</span> &#x26;&#x26; second == <span class="hljs-string">"S-010"</span>)
+    check(board.takeNextJob() == <span class="hljs-literal">null</span>)
+    println(<span class="hljs-string">"Sync -> <span class="hljs-variable">$first</span>, <span class="hljs-variable">$second</span>"</span>)
+    check(board.enqueue(<span class="hljs-string">"S-040"</span>))
+    check(board.takeNextJob() == <span class="hljs-string">"S-040"</span>)
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc Ch5.kt -include-runtime -d ch5.jar
+java -jar ch5.jar
+</code></pre></div>
+<p>Expected output က <code>Display -> [S-010, S-020, S-040]</code> နဲ့ <code>Sync -> S-040, S-010</code> ပါ။ Register order၊ display order နဲ့ queue order မတူပါဘူး။ Queue က enqueue လုပ်ခဲ့တဲ့ အစဉ်ကို ဆက်ထိန်းထားပြီး sort က view အတွက် IDs ကိုပဲ ပြောင်းစီပေးပါတယ်။ <code>pendingIds</code> ထဲ job ID ကို ဖယ်ထားလို့ dequeue ပြီးသား ID ကို နောက်တစ်ကြိမ် ပြန် enqueue လုပ်လို့ရပါတယ်။</p>
+<p><code>contains("S-030")</code> စမ်းတဲ့ သီးသန့် index မှာ လမ်းကြောင်းက <code>S-020</code> → ညာဘက် <code>S-040</code> → ဘယ်ဘက် <code>S-030</code> ပါ။ <code>S-999</code> ကို ရှာရင် <code>S-040</code> ရဲ့ ညာဘက် <code>null</code> ရောက်လို့ မရှိကြောင်း သိနိုင်တယ်။ <code>DispatchBoard.details()</code> ကတော့ sorted order မလိုတဲ့ lookup ဖြစ်လို့ Map ကိုပဲ သုံးပါတယ်။</p>
+<h2 id="မှားလွယ်တဲ့-အချက်နဲ့-နောက်ဆုံး-စစ်ဆေးမှု">မှားလွယ်တဲ့ အချက်နဲ့ နောက်ဆုံး စစ်ဆေးမှု</h2>
+<p><code>getValue(it)</code> က index ထဲရှိ ID တစ်ခုအတွက် Map မှာ record ရှိမယ်လို့ ယူဆထားပါတယ်။ <code>register</code> က Map နဲ့ tree ကို တစ်ခါတည်း update လုပ်ပြီး delete operation မဖွင့်ထားတာကြောင့် ဒီ lab မှာ assumption ကို ထိန်းနိုင်ပါတယ်။ <code>NoSuchElementException</code> ရရင် <code>index.add</code> နဲ့ <code>byId[...]</code> updates နှစ်ခုကို တစ်နေရာတည်းကနေ လုပ်ထားလား စစ်ပါ။ Multiple threads နဲ့ store ပြင်မယ်ဆို coordination လိုပါတယ်။ ဒီ lab ကို thread တစ်ခုတည်း run ပါ။</p>
+<p>In-order traversal က node အားလုံး တစ်ကြိမ်စီ ဖတ်လို့ <code>O(n)</code> time ပါ။ Output list က <code>O(n)</code> space ယူပြီး recursive call stack က height အလိုက် <code>O(h)</code> ယူတယ်။ <code>insert</code> နဲ့ <code>visit</code> တို့က recursive ဖြစ်လို့ ရှည်လွန်းတဲ့ tree အတွက် call stack ပြည့်နိုင်တယ်။ Production app မှာ sort လုပ်ရမယ့် အကြိမ်ရေ၊ data အရွယ်အစားနဲ့ လွယ်ကူမှုကို ကြည့်ပြီး list sort၊ balanced tree collection သို့ database ordering ရွေးနိုင်ပါတယ်။</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Empty board မှာ sorted list အလွတ်နဲ့ <code>takeNextJob()</code> က <code>null</code> ရတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Unknown ID ကို details မှာ <code>null</code> ရပြီး enqueue လက်မခံဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Duplicate stop ရဲ့ မူလ record မပျောက်ဘူး။ Pending job duplicates မတိုးဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>S-030</code> ကို နောက်မှ register လုပ်ရင် display မှာ <code>S-020</code> နဲ့ <code>S-040</code> ကြား ပေါ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>S-040</code> ကို အရင် enqueue လုပ်ထားရင် display အောက်ဆုံးမှာ ရှိနေလည်း queue က အရင်ထုတ်တယ်။</li>
+</ul>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> IDs အများစုက အစဉ်လိုက် ဝင်နေတယ်ဆို ဒီ BST ရဲ့ insert စရိတ် ဘယ်လို တိုးမလဲ။ <strong>အဖြေ။</strong> အကိုင်းတစ်ဖက်ပဲ ရှည်လာပြီး အောက်ဆုံးထိ ဆင်းရလို့ တစ်ကြိမ်အတွက် <code>O(n)</code> ဖြစ်နိုင်တယ်။ Map ထဲ အားလုံးသိမ်းပြီး display လိုချိန်မှ sorted list ထုတ်တာက တချို့ workload တွေမှာ ပိုရိုးရှင်းပါတယ်။</p>
+<p><a href="https://xlinux.nist.gov/dads/HTML/binarySearchTree.html" target="_blank" rel="noopener noreferrer">NIST Binary Search Tree</a> · <a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/TreeMap.html" target="_blank" rel="noopener noreferrer">Java TreeMap and logarithmic operations</a></p>18:["$","main",null,{"id":"main","children":["$","$L21",null,{"book":{"title":"Data Structures from Zero in Kotlin","href":"/learn/dsa/data-structures-from-zero-in-kotlin/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/data-structures-from-zero-in-kotlin/","backLabel":"Data Structures from Zero in Kotlin","lesson":{"label":"Chapter 5","title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","minutes":4,"lang":"mm","html":"$22","headings":[{"id":"root-ကနေ-ဘယ်ကို-ဆင်းမလဲ","text":"Root ကနေ ဘယ်ကို ဆင်းမလဲ","depth":2},{"id":"ch5kt-ထဲ-board-တည်ဆောက်ပါ","text":"Ch5.kt ထဲ Board တည်ဆောက်ပါ","depth":2},{"id":"မှားလွယ်တဲ့-အချက်နဲ့-နောက်ဆုံး-စစ်ဆေးမှု","text":"မှားလွယ်တဲ့ အချက်နဲ့ နောက်ဆုံး စစ်ဆေးမှု","depth":2}]},"langs":[{"lang":"mm","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/"}],"lessons":[{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":false},{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false},{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false},{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false},{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":true}],"prev":{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":false},"next":"$undefined"}]}]

@@ -1,0 +1,188 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T5a23,<p>A-101 ရဲ့ status ကို မနက် ၈ နာရီမှာ နောက်ဆုံး fetch လုပ်ထားတယ်။ ညနေမှာ network ပြတ်နေတယ်ဆိုပါစို့။ User ကို Shipped လို့ပြတာက အဆင်ပြေပေမဲ့ ညနေအထိ status မပြောင်းဘူးလို့ မဆိုနိုင်ပါဘူး။ ဒီ chapter မှာ app ကို တကယ်ပိတ်ပြီး ပြန်ဖွင့်ကြည့်မယ်။ မနက်က cache ကို ပြန်ရမရ၊ cache မရှိတဲ့ device မှာ error ကို မှန်မှန်ပြမပြနဲ့ Retry အပြုအမူကို စစ်မယ်။</p>
+<h2 id="device-lab-cache-ရှိတဲ့အခါ">Device lab — cache ရှိတဲ့အခါ</h2>
+<p>Project root မှာ emulator သို့မဟုတ် phone ချိတ်ပြီး run ပါ။ Chrome သုံးလို့ရပေမဲ့ browser storage ရဲ့ origin/profile တူဖို့လိုလို့ ပထမဆုံး native device တစ်ခုနဲ့ စမ်းတာ ပိုလွယ်မယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter devices
+flutter run
+</code></pre></div>
+<ol>
+<li>Order နှစ်ခု ပေါ်လာတဲ့အထိ စောင့်ပါ။ Cache write warning မပေါ်ရဘူး။</li>
+<li>Delivered only နှိပ်ပြီး Paper filters တစ်ခုပဲ ရှိတာ စစ်ပါ။ Add draft မှာ Tea bags ထည့်ပါ။ Refresh orders နှိပ်ပြီး draft မပျောက်တာ စစ်ပါ။</li>
+<li>App process ကို အပြည့်အဝ stop လုပ်ပါ။ Hot reload သို့မဟုတ် hot restart တစ်ခုတည်းနဲ့ မစမ်းပါနဲ့။ Terminal ထဲက run ကို quit လုပ်ပြီး app data မဖျက်ဘဲ တူညီတဲ့ app id နဲ့ device မှာ အောက်က command နဲ့ ပြန်ဖွင့်ပါ။</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter run --dart-define=DEMO_OFFLINE=<span class="hljs-literal">true</span>
+</code></pre></div>
+<p>မျှော်လင့်ထားတဲ့ example output (တကယ်ရိုက်ထားတဲ့ screenshot မဟုတ်ပါ) က ဒီလိုပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">Orders                         [Refresh]
+Cached · Remote unavailable
+Last fetched: 2026-01-01 08:00:00.000
+[Delivered only]
+Coffee beans
+A-101 · Shipped
+Paper filters
+A-102 · Delivered
+[Add draft]
+</code></pre></div>
+<p>DateTime တန်ဖိုးက အမှန်တကယ် ပထမ fetch လုပ်တဲ့အချိန်နဲ့ timezone ပေါ်မူတည်ပါတယ်။ Example ထဲက time အတိုင်း အတိအကျ ဖြစ်စရာမလိုဘူး။ Tea bags က ပျောက်သွားသင့်ပါတယ်။ Drafts Notifier ကို disk ထဲ မရေးထားဘဲ session state အဖြစ်သာ ရွေးထားလို့ပါ။ Remote rows ကတော့ last successful snapshot အဖြစ် PreferencesOrderCache ထဲ ရေးထားခဲ့လို့ ပြန်ပေါ်နိုင်တယ်။ Cached label မြင်ရင် order အဟောင်းဖြစ်နိုင်ကြောင်း user သိနိုင်တယ်။</p>
+<p>DEMO_OFFLINE flag ကြောင့် MockClient က 503 ပြန်ပေးတာဖြစ်ပါတယ်။ တကယ့် airplane mode စမ်းတာ မဟုတ်ပါဘူး။ Flag true ဖြစ်နေသရွေ့ Refresh နှိပ်လည်း 503 ပဲ ရမယ်။ Cache ရှိလို့ cached list ပြန်မြင်ရမယ်။ Fresh data ပြန်ရဖို့ process ကို stop လုပ်ပြီး <code>flutter run</code> (flag မပါ) နဲ့ ပြန်ဖွင့်ပါ။ ဒီအခါ Cached label ပျောက်ပြီး last snapshot အသစ်ရေးသင့်တယ်။</p>
+<h2 id="cold-start-cache-မရှိတဲ့အခါ">Cold start — cache မရှိတဲ့အခါ</h2>
+<p>Test device မှာပဲ စမ်းပါ။ အခြား app data မဖျက်ပါနဲ့။ Order Tracker က fictional project ဖြစ်ကြောင်း သေချာစစ်ပြီး device settings ထဲက အဲဒီ demo app ရဲ့ storage ကို clear လုပ်ပါ (သို့) အသစ်ဖန်တီးထားတဲ့ emulator သုံးပါ။ Chrome မှာ demo origin ရဲ့ local storage သီးသန့် ရှင်းနိုင်ပါတယ်။ App ကို offline flag နဲ့ ပြန် run ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter run --dart-define=DEMO_OFFLINE=<span class="hljs-literal">true</span>
+</code></pre></div>
+<p>ဒီတစ်ခါ <code>Could not load orders</code> နဲ့ Retry ပဲ မြင်သင့်တယ်။ Cache မရှိတာကို <code>No orders to show.</code> လို့ မပြသင့်ဘူး။ Retry က flag true နေသရွေ့ ပြန် error ဖြစ်မယ်။ App ကို stop လုပ်ပြီး online demo run ပြန်လုပ်ရင် rows နှစ်ခု ရသင့်တယ်။ Device cache မျှော်လင့်သလို မရရင် app id တူမတူ၊ storage clear လုပ်မိသလား၊ cache warning ပေါ်ခဲ့လား၊ plugin ပြောင်းပြီး full rebuild လုပ်ထားလားကို စစ်ပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>စမ်းသပ်မှု</th>
+<th>အရင် data</th>
+<th>Expected UI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First launch, success</td>
+<td>none</td>
+<td>Fresh two rows</td>
+</tr>
+<tr>
+<td>Filter</td>
+<td>two rows</td>
+<td>Paper filters only</td>
+</tr>
+<tr>
+<td>Add draft + refresh</td>
+<td>fresh rows</td>
+<td>Tea bags + refreshed rows</td>
+</tr>
+<tr>
+<td>Process restart, simulated 503</td>
+<td>saved snapshot</td>
+<td>Cached label + two remote rows; no draft</td>
+</tr>
+<tr>
+<td>Cold start, simulated 503</td>
+<td>no cache</td>
+<td>Error + Retry</td>
+</tr>
+<tr>
+<td>Recovery</td>
+<td>any</td>
+<td>Fresh rows, no Cached label</td>
+</tr>
+</tbody>
+</table></div>
+<p>Run လုပ်ရင်း ဖုန်းပေါ် UI လက်ရှိ state ကို network data အခြေအနေနဲ့ တိုက်စစ်ပါ။ Screenshot ရိုက်မှတ်တမ်းထားချင်ရင် actual device UI ကိုသာ ရိုက်ပါ။ ဒီ guide ထဲက diagram တွေက flow illustration တွေဖြစ်ပြီး actual UI screenshot မဟုတ်ပါဘူး။</p>
+<h2 id="cache-policy-ကို-production-requirement-အလိုက်-ရွေးချယ်မယ်">Cache policy ကို production requirement အလိုက် ရွေးချယ်မယ်</h2>
+<p>တကယ့် order app တစ်ခုမှာ user စာရင်းကြည့်တာ မြန်ဖို့ အရေးကြီးနိုင်သလို order status မှန်ဖို့လည်း အရေးကြီးနိုင်ပါတယ်။ Network-first ကို သုံးထားလို့ cache ရှိရင်တောင် HTTP attempt ပြီးသည်အထိ စောင့်ရတယ်။ Network timeout 5 seconds ဖြစ်နေတုန်း စာရင်းမပေါ်ဘူး။ Cache-first နဲ့ stale-while-revalidate ကို ပြောင်းရင် ဘာတွေကွာမလဲ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Policy</th>
+<th>User အရင်မြင်တာ</th>
+<th>Tradeoff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network-first (ဒီ lab)</td>
+<td>Remote result; ပျက်ရင် cache</td>
+<td>Freshness ပိုဦးစားပေး၊ offline မှာ စောင့်ရနိုင်</td>
+</tr>
+<tr>
+<td>Cache-first</td>
+<td>Cache ရှိလျှင် ချက်ချင်းပြ</td>
+<td>Cache သက်တမ်းမစစ်လျှင် အဟောင်းကြာနိုင်</td>
+</tr>
+<tr>
+<td>Stale-while-revalidate</td>
+<td>Cached rows + refresh progress၊ ပြီးရင် fresh rows</td>
+<td>UX ပိုမြန်၊ multi-stage state နဲ့ concurrency ပိုရှုပ်</td>
+</tr>
+<tr>
+<td>Online-only</td>
+<td>Network result သာ</td>
+<td>Critical operation အတွက် သင့်နိုင်၊ offline မှာ အသုံးမရ</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cache policy မှာ TTL (time to live) ဆိုတာ data ကို fresh လို့ ယူဆမယ့် အချိန်ကာလ သတ်မှတ်ချက်ပါ။ ဥပမာ order snapshot ကို 10 minutes ကျော်ရင် stale badge ပြမယ်ဆိုတဲ့ product requirement ရှိနိုင်တယ်။ TTL ကျော်တာနဲ့ cache ကို မဖြစ်မနေ ဖျက်ရမယ် မဟုတ်ဘူး။ Stale data ကို label နဲ့ ပြဖို့၊ မပြဖို့ဆိုတာ data အမျိုးအစားနဲ့ အန္တရာယ်ပေါ်မူတည်တယ်။ ဒီ lab က cached result ရလာတိုင်း stale ဖြစ်နိုင်ကြောင်း label ပြထားပြီး TTL ဖြင့် cutoff မလုပ်သေးပါဘူး။</p>
+<p>Network interface ရှိတာနဲ့ API endpoint ရောက်နိုင်ပြီလို့ မဆိုလိုဘူး။ Wi-Fi ချိတ်ထားပေမဲ့ DNS၊ captive portal၊ server failure ဖြစ်နိုင်တယ်။ DNS က domain name ကို network address ဆီ ရှာပေးတဲ့စနစ်ပါ။ ဒါကြောင့် connectivity status ကို hint အဖြစ် သုံးနိုင်ပေမဲ့ real request outcome ကိုလည်း ကိုင်တွယ်ရမယ်။ Lab မှာ HTTP error၊ timeout နဲ့ malformed response ကို repository မှာ handle လုပ်ထားတာ ဒီအတွက်ပါ။</p>
+<p>Production မှာ 401/403 က network failure နဲ့ မတူပါဘူး။ Session expire ဖြစ်တာ သို့မဟုတ် access မရှိတော့တာ ဖြစ်နိုင်တယ်။ ဒီ demo ရဲ့ all non-200 fallback ကို production authentication rule အဖြစ် မကူးပါနဲ့။ Auth failure ကို သီးခြားခွဲ၊ login/logout စီမံ၊ user account အလိုက် cache key/database scope ခွဲပြီး sign-out အချိန် sensitive cache ရှင်းဖို့လိုပါတယ်။ Cached list ကို ပြလို့ရတာနဲ့ server action လုပ်ခွင့်ရှိတယ်လို့ မယူဆရပါဘူး။</p>
+<h2 id="offline-write-က-ဘာကြောင့်-ပိုခက်သလဲ">Offline write က ဘာကြောင့် ပိုခက်သလဲ</h2>
+<p>ဒီ app မှာ Add draft က session-only item ဖြစ်ပြီး server ကို request မပို့ပါဘူး။ User က offline မှာ တကယ် order တင်နိုင်ရမယ်ဆိုတဲ့ requirement အသစ်ရလာရင် ဒီ Notifier state သာနဲ့ မလုံလောက်တော့ပါဘူး။ App ပိတ်သွားလည်း pending order ကို မပျောက်အောင် transaction ပါတဲ့ local storage ထဲရေးဖို့လိုမယ်။ Sync job က online ပြန်ဖြစ်ချိန် server ဆီပို့မယ်။ Request timeout ဖြစ်သွားပေမဲ့ server က လက်ခံပြီးသား ဖြစ်နိုင်တာကြောင့် retry ပို့တိုင်း order နှစ်ခါဖန်တီးမိခြင်း မဖြစ်စေရန် idempotency key လိုလာမယ်။ Idempotency ဆိုတာ တူညီတဲ့ operation ကို ထပ်လုပ်လျှင်လည်း ရလဒ်အကျိုးသက်ရောက်မှုကို တစ်ကြိမ်စာသာ ဖြစ်စေတဲ့ contract ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">Local draft -> durable pending record -> sync request
+                                  |        |
+                                  |        +-> confirmed -> server id
+                                  +----------> retry / conflict / failure
+</code></pre></div>
+<p>Server က reject လုပ်ရင် user ကို ဘယ် error ပြမလဲ၊ local draft ဘယ်မှာ ကျန်မလဲ၊ status ဘယ်လိုပြမလဲဆိုတာပါ product requirement လိုတယ်။ SQLite/Drift လို database၊ durable queue၊ server-side constraints နဲ့ retry/backoff လိုအပ်နိုင်တယ်။ ဒီ lesson ထဲမှာ အဲဒီ feature ကို အပြီးရေးထားတယ်လို့ မဆိုလိုပါဘူး။ လက်ရှိ UI draft behavior နဲ့ read cache ကိုပဲ ခိုင်ခိုင်မာမာ သိပြီးမှ roadmap ရဲ့ PostgreSQL၊ Docker နဲ့ backend guides တွေမှာ server implementation ဆက်လုပ်မယ်။</p>
+<h2 id="final-hands-on-project-cache-age-badge">Final hands-on project — cache age badge</h2>
+<p>လက်ရှိ cached data banner မှာ last fetched time တင် မဟုတ်ဘဲ အသက်အရွယ်ပါ ပြချင်တယ်။ Requirement: Cache အသက် 10 minutes ပြည့်လျှင် <code>Stale: 10+ min</code> label ထပ်ပြ၊ fresh result မှာတော့ label မပြပါနဲ့။ Order data ကို invalidate ထပ်လုပ်စရာ မလိုဘူး။ UI အတွက် derived value တစ်ခု ဖြစ်ပါတယ်။</p>
+<p>ပထမဆုံး pure function တစ်ခု ရေးပါ။ <code>lib/features/orders/presentation/cache_age.dart</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">bool isStale(DateTime fetchedAt, DateTime now) {
+  final age = now.difference(fetchedAt);
+  return age >= const Duration(minutes: 10);
+}
+</code></pre></div>
+<p>ပြီးရင် <code>order_list_screen.dart</code> ရဲ့ imports မှာ <code>import 'cache_age.dart';</code> ထည့်ပါ။ <code>data: (snapshot) {</code> အောက်မှာ <code>final stale = snapshot.isCached &#x26;&#x26; isStale(snapshot.data.fetchedAt, DateTime.now());</code> ထည့်ပါ။ Column children ထဲ Cached banner အောက်မှာ <code>if (stale) const Text('Stale: 10+ min'),</code> ထည့်ပါ။ DateTime.now က build အချိန်မှာပဲ တွက်တာကြောင့် app ကို ထားပြီး 10 minutes ပြည့်သွားတာနဲ့ အလိုအလျောက် rebuild ဖြစ်မယ်လို့ မဆိုလိုပါဘူး။ Live clock လိုရင် timer lifecycle ကို သီးခြား ထိန်းရမယ်။ ဒီ exercise က cached snapshot ပြသချိန် စစ်တာကိုပဲ ရည်ရွယ်ပါတယ်။</p>
+<p><code>test/cache_age_test.dart</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">import 'package:flutter_test/flutter_test.dart';
+import 'package:order_tracker/features/orders/presentation/cache_age.dart';
+
+void main() {
+  test('ten-minute threshold is inclusive', () {
+    final start = DateTime.utc(2026, 1, 1, 8);
+    expect(isStale(start, start.add(const Duration(minutes: 9))), isFalse);
+    expect(isStale(start, start.add(const Duration(minutes: 10))), isTrue);
+    expect(isStale(start, start.add(const Duration(minutes: 11))), isTrue);
+  });
+}
+</code></pre></div>
+<p>Clock ရဲ့အချိန်က နောက်ပြန်ပြောင်းသွားရင် age negative ဖြစ်နိုင်ပါတယ်။ ဒီ pure function မှာ negative ကို stale မဟုတ်ဘူးလို့ သတ်မှတ်ထားတယ်။ Real server data အတွက် clock skew နဲ့ server timestamp အပေါ် ထပ်စဉ်းစားရမယ်။ Exercise ပြီးရင် <code>dart format lib test</code>၊ <code>flutter analyze</code> နဲ့ <code>flutter test</code> ကို ပြန် run ပါ။ Chapter 4 ရဲ့ 14 tests နဲ့ exercise test 1 ခု စုစုပေါင်း 15 tests ဖြစ်သင့်တယ်။ Test count တခြားဖြစ်ရင် ကိုယ်ထည့်ထားတဲ့ tests အရေအတွက်ကို စစ်ပါ။</p>
+<h2 id="နောက်ဆုံး-စစ်ဆေးစာရင်း">နောက်ဆုံး စစ်ဆေးစာရင်း</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Basics က order list၊ details၊ filter နဲ့ form မပျက်ဘဲ အလုပ်လုပ်သည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Presentation က HTTP response parsing နဲ့ cache plugin ကို မခေါ်ဘဲ provider ကိုသုံးသည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> FutureProvider က loading/data/error ကို ထိန်းသည်။ Manual Retry တစ်ကြိမ်က request တစ်ကြိမ်စတင်သည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Filter နဲ့ draft update တို့က network request မဖြစ်စေပါ။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Fresh success၊ empty success၊ no cache failure၊ cached fallback နဲ့ cache write failure တို့ကို ခွဲထားသည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> App process ပိတ်ပြီး offline demo ပြန်ဖွင့်လျှင် cached timestamp မပြောင်းပါ။ Session draft ပျောက်သည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Repository၊ provider၊ widget tests အားလုံး run လုပ်ပြီး result မှတ်ထားသည်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Cache age exercise စမ်းပြီး architecture decision တစ်ခုချင်းစီကို ကိုယ့်စကားဖြင့် ရှင်းပြနိုင်သည်။</li>
+</ul>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> (၁) Network-first နဲ့ stale-while-revalidate ဘယ်လိုကွာလဲ။ (၂) App restart ပြီး draft ပျောက်တာ bug လား။ (၃) HTTP 403 ဖြစ်ရင် ယခင် user's cache ကို အမြဲပြသင့်လား။ (၄) Cache TTL ပြည့်တာနဲ့ storage ကို မဖြစ်မနေ ဖျက်ရမလား။</p>
+<p><strong>အဖြေ။</strong> (၁) Network-first က network outcome ကို အရင်စောင့်တယ်၊ stale-while-revalidate က cache ကို အရင်ပြပြီး refresh လုပ်တယ်။ (၂) ဒီ demo requirement အရ မဟုတ်၊ session-only ဖြစ်တယ်။ Durable draft လိုရင် requirement နဲ့ storage ပြောင်းရမယ်။ (၃) မပြသင့်၊ authorization နဲ့ account-scoped cache policy လိုတယ်။ (၄) မလိုအပ်၊ stale data ကို label နဲ့ ပြနိုင်မပြနိုင် product က ဆုံးဖြတ်ရမယ်။</p>
+<div class="callout callout-note" role="note"><p class="callout-title">note</p>
+<p>ဒီ guide ရဲ့ commands၊ SDK/dependency API နဲ့ file structure ကို official references နဲ့ စစ်ပြီး examples ကို code review လုပ်ထားပါတယ်။ Flutter/Dart SDK နှင့် emulator မရှိသော စာရေးသည့် environment မှာ flutter analyze၊ flutter test သို့မဟုတ် device lab ကို အမှန်တကယ် run မထားနိုင်ပါ။ အထက်က outputs နဲ့ counts တွေက expected results ဖြစ်ပါတယ်။ ကိုယ့် project မှာ run လုပ်ပြီး actual output ကို မှတ်တမ်းတင်ပါ။</p>
+</div>
+<p>ဖတ်ရန်: <a href="https://docs.flutter.dev/app-architecture/design-patterns/offline-first" target="_blank" rel="noopener noreferrer">Flutter offline-first support</a> · <a href="https://docs.flutter.dev/app-architecture/guide" target="_blank" rel="noopener noreferrer">Flutter architecture</a> · <a href="https://pub.dev/packages/shared_preferences" target="_blank" rel="noopener noreferrer">shared_preferences storage limitations</a> · <a href="https://docs.flutter.dev/testing/overview" target="_blank" rel="noopener noreferrer">Flutter testing</a>.</p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","href":"/learn/mobile/flutter-intermediate/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-intermediate/","backLabel":"Flutter Intermediate — Riverpod နှင့် Offline Order Tracker","lesson":{"label":"Chapter 5","title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","minutes":9,"lang":"mm","html":"$3","headings":[{"id":"device-lab-cache-ရှိတဲ့အခါ","text":"Device lab — cache ရှိတဲ့အခါ","depth":2},{"id":"cold-start-cache-မရှိတဲ့အခါ","text":"Cold start — cache မရှိတဲ့အခါ","depth":2},{"id":"cache-policy-ကို-production-requirement-အလိုက်-ရွေးချယ်မယ်","text":"Cache policy ကို production requirement အလိုက် ရွေးချယ်မယ်","depth":2},{"id":"offline-write-က-ဘာကြောင့်-ပိုခက်သလဲ","text":"Offline write က ဘာကြောင့် ပိုခက်သလဲ","depth":2},{"id":"final-hands-on-project-cache-age-badge","text":"Final hands-on project — cache age badge","depth":2},{"id":"နောက်ဆုံး-စစ်ဆေးစာရင်း","text":"နောက်ဆုံး စစ်ဆေးစာရင်း","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-intermediate/chapter-5/"}],"lessons":[{"title":"၁။ Feature Architecture နှင့် Refactor အစီအစဉ်","label":"Chapter 1","href":"/learn/mobile/flutter-intermediate/chapter-1/","kind":"md","current":false},{"title":"၂။ Repository၊ HTTP နှင့် Persistent Cache","label":"Chapter 2","href":"/learn/mobile/flutter-intermediate/chapter-2/","kind":"md","current":false},{"title":"၃။ Riverpod Providers၊ State Ownership နှင့် UI Refactor","label":"Chapter 3","href":"/learn/mobile/flutter-intermediate/chapter-3/","kind":"md","current":false},{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":false},{"title":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project","label":"Chapter 5","href":"/learn/mobile/flutter-intermediate/chapter-5/","kind":"md","current":true}],"prev":{"title":"၄။ Repository၊ Provider နှင့် Widget Tests","label":"Chapter 4","href":"/learn/mobile/flutter-intermediate/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","1",{"name":"description","content":"A-101 ရဲ့ status ကို မနက် ၈ နာရီမှာ နောက်ဆုံး fetch လုပ်ထားတယ်။ ညနေမှာ network ပြတ်နေတယ်ဆိုပါစို့။ User ကို Shipped လို့ပြတာက အဆင်ပြေပေမဲ့ ညနေအထိ status မပြောင်းဘူးလို့ မဆိုနိုင…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","4",{"property":"og:description","content":"A-101 ရဲ့ status ကို မနက် ၈ နာရီမှာ နောက်ဆုံး fetch လုပ်ထားတယ်။ ညနေမှာ network ပြတ်နေတယ်ဆိုပါစို့။ User ကို Shipped လို့ပြတာက အဆင်ပြေပေမဲ့ ညနေအထိ status မပြောင်းဘူးလို့ မဆိုနိုင…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-intermediate/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၅။ Offline Lab၊ Production Tradeoffs နှင့် Final Project · Flutter Intermediate — Riverpod နှင့် Offline Order Tracker · Learn"}],["$","meta","14",{"name":"twitter:description","content":"A-101 ရဲ့ status ကို မနက် ၈ နာရီမှာ နောက်ဆုံး fetch လုပ်ထားတယ်။ ညနေမှာ network ပြတ်နေတယ်ဆိုပါစို့။ User ကို Shipped လို့ပြတာက အဆင်ပြေပေမဲ့ ညနေအထိ status မပြောင်းဘူးလို့ မဆိုနိုင…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

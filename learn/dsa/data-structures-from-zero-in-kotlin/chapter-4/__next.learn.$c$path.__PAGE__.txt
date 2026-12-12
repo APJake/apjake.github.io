@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T21d4,<p>Delivery Board ပေါ်မှာ driver က <code>S-010</code> ပြီးမှ <code>S-020</code> status ကို ပြင်လိုက်တယ်။ Undo တစ်ကြိမ်လုပ်ရင် နောက်ဆုံးပြင်ခဲ့တဲ့ <code>S-020</code> ကို အရင်ပြန်ပြောင်းရမယ်။ Sync jobs ကတော့ အစောဆုံး စာရင်းသွင်းခဲ့တဲ့ <code>S-010</code> ကို အရင်ယူချင်တယ်။ တူတဲ့ IDs တွေကို အသုံးပြုထားပေမယ့် ထုတ်ယူဖို့ အစဉ်နှစ်မျိုး ရှိပါတယ်။</p>
+<figure><img src="/learn-assets/dsa/data-structures-from-zero-in-kotlin/stack-and-queue.png" alt="တူညီတဲ့ Stop နှစ်ခုထဲ Stack က နောက်ဆုံးထည့်တဲ့ S-020 ကို အရင်ထုတ်ပြီး Queue က အရင်ထည့်တဲ့ S-010 ကို အရင်ထုတ်တယ်။" loading="lazy" decoding="async"><figcaption>တူညီတဲ့ Stop နှစ်ခုထဲ Stack က နောက်ဆုံးထည့်တဲ့ S-020 ကို အရင်ထုတ်ပြီး Queue က အရင်ထည့်တဲ့ S-010 ကို အရင်ထုတ်တယ်။</figcaption></figure>
+<h2 id="lifo-နဲ့-fifo-ကို-လက်တွေ့ကြည့်မယ်">LIFO နဲ့ FIFO ကို လက်တွေ့ကြည့်မယ်</h2>
+<p><strong>Stack</strong> က နောက်ဆုံးထည့်တာကို အရင်ထုတ်တဲ့ <strong>LIFO</strong> (last in, first out) structure ပါ။ <strong>Queue</strong> က အရင်ထည့်တာကို အရင်ထုတ်တဲ့ <strong>FIFO</strong> (first in, first out) structure ပါ။ Kotlin ရဲ့ <code>ArrayDeque</code> ကို နှစ်မျိုးလုံး တည်ဆောက်ဖို့ သုံးနိုင်တယ်။ Deque က အစနဲ့ အဆုံး နှစ်ဖက်လုံးကနေ ထည့်နိုင်၊ ဖယ်နိုင်တဲ့ collection ပါ။ ဒီနမူနာမှာ stack အတွက် နောက်ထည့်/နောက်ဖယ်၊ queue အတွက် နောက်ထည့်/ရှေ့ဖယ် သုံးထားတယ်။</p>
+<p>Terminal lab folder မှာ <code>Ch4.kt</code> ဖန်တီးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">data</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">Edit</span>(<span class="hljs-keyword">val</span> id: String, <span class="hljs-keyword">val</span> before: String)
+
+<span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+    <span class="hljs-keyword">val</span> statuses = mutableMapOf(<span class="hljs-string">"S-010"</span> to <span class="hljs-string">"Waiting"</span>, <span class="hljs-string">"S-020"</span> to <span class="hljs-string">"Waiting"</span>)
+    <span class="hljs-keyword">val</span> edits = ArrayDeque&#x3C;Edit>()
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">markDone</span><span class="hljs-params">(id: <span class="hljs-type">String</span>)</span></span> {
+        <span class="hljs-keyword">val</span> old = statuses.getValue(id)
+        edits.addLast(Edit(id, old))
+        statuses[id] = <span class="hljs-string">"Done"</span>
+    }
+
+    markDone(<span class="hljs-string">"S-010"</span>)
+    markDone(<span class="hljs-string">"S-020"</span>)
+    <span class="hljs-keyword">val</span> latest = edits.removeLastOrNull()
+    <span class="hljs-keyword">if</span> (latest != <span class="hljs-literal">null</span>) statuses[latest.id] = latest.before
+    println(<span class="hljs-string">"Undo -> <span class="hljs-subst">${latest?.id}</span>, statuses=<span class="hljs-variable">$statuses</span>"</span>)
+    check(statuses[<span class="hljs-string">"S-010"</span>] == <span class="hljs-string">"Done"</span>)
+    check(statuses[<span class="hljs-string">"S-020"</span>] == <span class="hljs-string">"Waiting"</span>)
+
+    <span class="hljs-keyword">val</span> jobs = ArrayDeque&#x3C;String>()
+    jobs.addLast(<span class="hljs-string">"S-010"</span>)
+    jobs.addLast(<span class="hljs-string">"S-020"</span>)
+    check(jobs.firstOrNull() == <span class="hljs-string">"S-010"</span>)
+    <span class="hljs-keyword">val</span> first = jobs.removeFirstOrNull()
+    <span class="hljs-keyword">val</span> second = jobs.removeFirstOrNull()
+    println(<span class="hljs-string">"Sync -> <span class="hljs-variable">$first</span>, <span class="hljs-variable">$second</span>"</span>)
+    check(first == <span class="hljs-string">"S-010"</span> &#x26;&#x26; second == <span class="hljs-string">"S-020"</span>)
+    check(jobs.removeFirstOrNull() == <span class="hljs-literal">null</span>)
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">kotlinc Ch4.kt -include-runtime -d ch4.jar
+java -jar ch4.jar
+</code></pre></div>
+<p>Expected output က <code>Undo -> S-020</code> နဲ့ <code>Sync -> S-010, S-020</code> ပါ။ Undo ပြီး <code>S-010</code> က <code>Done</code> ဆက်ရှိပြီး <code>S-020</code> က <code>Waiting</code> ပြန်ဖြစ်ပါတယ်။ <code>firstOrNull()</code> က ရှေ့ဆုံး item ကို ကြည့်ပေးပြီး မဖယ်ပါဘူး။ <code>removeFirstOrNull()</code> က ရှေ့ဆုံး item ကို ယူပြီး ဖယ်ပေးတယ်။ Queue အလွတ်မှာ <code>null</code> ရလို့ UI က <code>No jobs to sync</code> ပြနိုင်ပါတယ်။</p>
+<p><code>ArrayDeque</code> က storage ကြီးအောင် resize လုပ်ရတတ်လို့ end insert ကို amortized <code>O(1)</code> လို့ တွက်ပါတယ်။ ပုံမှန် front/back remove က ရှိသမျှ entries အားလုံးကို ရွှေ့ဖို့ မလိုပါဘူး။ ဒါကြောင့် FIFO ကို <code>ArrayList.removeAt(0)</code> နဲ့ ထပ်ခါထပ်ခါ လုပ်တာထက် ရည်ရွယ်ချက်နဲ့ ပိုကိုက်ပါတယ်။ Index အလယ်မှာ insert လုပ်မယ့် app အတွက်တော့ deque ရွေးလိုက်တာနဲ့ အလယ် insert စရိတ် ပျောက်မသွားပါဘူး။</p>
+<p>ဒီ lab မှာ job ID ထုတ်တာနဲ့ sync လုပ်မယ့် အစဉ်ကိုပဲ စစ်ပါတယ်။ Request fail တတ်တဲ့ app မှာ queue item ကို server အတည်ပြုပြီးမှ ဖယ်တာ၊ retry လုပ်တာနဲ့ app restart အပြီး ကျန်ဖို့ disk ထဲ သိမ်းတာတွေကို ထပ်ဒီဇိုင်း လုပ်ရပါမယ်။ Undo stack ကလည်း user edit အဟောင်းနဲ့ အသစ် ပြန်ချိတ်နိုင်ဖို့ လိုတဲ့ data ကို သိမ်းဖို့ တာဝန်ရှိပါတယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>addLast()</code> နှစ်ကြိမ်ပြီး sync ကို <code>removeLastOrNull()</code> နဲ့ ရေးလိုက်ရင် ဘာဖြစ်မလဲ။ <strong>အဖြေ။</strong> <code>S-020</code> အရင်ထွက်ပြီး FIFO အစဉ် ပျက်သွားမယ်။ ထည့်တဲ့ operation တူလည်း ဖယ်တဲ့ဘက်က behavior ကို ဆုံးဖြတ်ပါတယ်။</p>
+<p><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-array-deque/" target="_blank" rel="noopener noreferrer">Kotlin ArrayDeque</a> · <a href="https://kotlinlang.org/docs/collections-overview.html" target="_blank" rel="noopener noreferrer">Kotlin collections overview</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Data Structures from Zero in Kotlin","href":"/learn/dsa/data-structures-from-zero-in-kotlin/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/data-structures-from-zero-in-kotlin/","backLabel":"Data Structures from Zero in Kotlin","lesson":{"label":"Chapter 4","title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"lifo-နဲ့-fifo-ကို-လက်တွေ့ကြည့်မယ်","text":"LIFO နဲ့ FIFO ကို လက်တွေ့ကြည့်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/"}],"lessons":[{"title":"၁။ Big-O နဲ့ Data Structure ရွေးချယ်ရတဲ့ အကြောင်း","label":"Chapter 1","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-1/","kind":"md","current":false},{"title":"၂။ Arrays၊ ArrayList နဲ့ Row နေရာရွှေ့ရတဲ့ စရိတ်","label":"Chapter 2","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-2/","kind":"md","current":false},{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false},{"title":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ်","label":"Chapter 4","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/","kind":"md","current":true},{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":false}],"prev":{"title":"၃။ HashMap နဲ့ HashSet သုံးပြီး ID ဖြင့် ရှာမယ်","label":"Chapter 3","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-3/","kind":"md","current":false},"next":{"title":"၅။ Binary Search Tree နဲ့ Delivery Board Project","label":"Chapter 5","href":"/learn/dsa/data-structures-from-zero-in-kotlin/chapter-5/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","1",{"name":"description","content":"Delivery Board ပေါ်မှာ driver က S-010 ပြီးမှ S-020 status ကို ပြင်လိုက်တယ်။ Undo တစ်ကြိမ်လုပ်ရင် နောက်ဆုံးပြင်ခဲ့တဲ့ S-020 ကို အရင်ပြန်ပြောင်းရမယ်။ Sync jobs ကတော့ အစောဆုံး စာရင…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","4",{"property":"og:description","content":"Delivery Board ပေါ်မှာ driver က S-010 ပြီးမှ S-020 status ကို ပြင်လိုက်တယ်။ Undo တစ်ကြိမ်လုပ်ရင် နောက်ဆုံးပြင်ခဲ့တဲ့ S-020 ကို အရင်ပြန်ပြောင်းရမယ်။ Sync jobs ကတော့ အစောဆုံး စာရင…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/data-structures-from-zero-in-kotlin/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၄။ Stack နဲ့ Queue ကို ArrayDeque ဖြင့် ဆောက်မယ် · Data Structures from Zero in Kotlin · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Delivery Board ပေါ်မှာ driver က S-010 ပြီးမှ S-020 status ကို ပြင်လိုက်တယ်။ Undo တစ်ကြိမ်လုပ်ရင် နောက်ဆုံးပြင်ခဲ့တဲ့ S-020 ကို အရင်ပြန်ပြောင်းရမယ်။ Sync jobs ကတော့ အစောဆုံး စာရင…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

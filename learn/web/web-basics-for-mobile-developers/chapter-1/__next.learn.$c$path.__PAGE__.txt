@@ -1,0 +1,110 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T3050,<p>Mobile app ထဲမှာ <code>A-101 · Coffee beans · Shipped</code> လို့ မြင်ရတဲ့ order ကို browser မှာလည်း ဖတ်လို့ရစေချင်တယ်ဆိုပါစို့။ ပထမဆုံး page မှာ heading တစ်ခု၊ action button တစ်ခု နဲ့ order list တစ်ခု ပါမယ်။ နောက်အခန်းတွေမှာ screen အကျယ်လိုက် layout ပြောင်းမယ်။ နောက်ဆုံးမှာ sample API က data ကို ယူပြီး loading၊ အမှားနဲ့ empty result တို့ကို ပြပါမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>ရလဒ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>Semantic HTML နဲ့ page ဖွင့်နိုင်မယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>CSS နဲ့ phone/desktop အကျယ်နှစ်မျိုး စမ်းမယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>JavaScript event နဲ့ DOM ကို update လုပ်မယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Local HTTP API က JSON ဖတ်ပြီး loading၊ success၊ error ခွဲမယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>Filter ထည့်ပြီး responsive layout နဲ့ API flow စစ်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="folder-ဖန်တီးပါ">Folder ဖန်တီးပါ</h2>
+<p>Text editor၊ modern browser နဲ့ terminal လိုပါတယ်။ အခန်း ၁–၃ မှာ static files ကို local server နဲ့ ပေးဖို့ Python 3 သုံးမယ်။ အခန်း ၄ မှာ API ပါတဲ့ server အတွက် Node.js 22 သို့ နောက်ပိုင်း version လိုပါတယ်။ ပထမအခန်းမှာ Python နဲ့ browser ရှိရင် စလို့ရပါပြီ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">python3 --version
+<span class="hljs-built_in">mkdir</span> order-tracker-web
+<span class="hljs-built_in">cd</span> order-tracker-web
+</code></pre></div>
+<p><code>order-tracker-web/</code> ထဲ <code>index.html</code> နာမည်နဲ့ သိမ်းပါ။ Browser က ဒီ document ကို ဖတ်ပြီး headings၊ paragraphs၊ lists နဲ့ buttons အဖြစ် တည်ဆောက်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-meta">&#x3C;!doctype <span class="hljs-keyword">html</span>></span>
+<span class="hljs-tag">&#x3C;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">"en"</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">head</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">"utf-8"</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">"viewport"</span> <span class="hljs-attr">content</span>=<span class="hljs-string">"width=device-width, initial-scale=1"</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">title</span>></span>Order Tracker<span class="hljs-tag">&#x3C;/<span class="hljs-name">title</span>></span>
+  <span class="hljs-tag">&#x3C;/<span class="hljs-name">head</span>></span>
+  <span class="hljs-tag">&#x3C;<span class="hljs-name">body</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">header</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"page-header"</span>></span>
+      <span class="hljs-tag">&#x3C;<span class="hljs-name">h1</span>></span>Order Tracker<span class="hljs-tag">&#x3C;/<span class="hljs-name">h1</span>></span>
+      <span class="hljs-tag">&#x3C;<span class="hljs-name">p</span>></span>Check the latest status of your orders.<span class="hljs-tag">&#x3C;/<span class="hljs-name">p</span>></span>
+    <span class="hljs-tag">&#x3C;/<span class="hljs-name">header</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">main</span>></span>
+      <span class="hljs-tag">&#x3C;<span class="hljs-name">section</span> <span class="hljs-attr">aria-labelledby</span>=<span class="hljs-string">"orders-title"</span>></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">h2</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"orders-title"</span>></span>Recent orders<span class="hljs-tag">&#x3C;/<span class="hljs-name">h2</span>></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">div</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"controls"</span>></span>
+          <span class="hljs-tag">&#x3C;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"reload"</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"button"</span>></span>Reload orders<span class="hljs-tag">&#x3C;/<span class="hljs-name">button</span>></span>
+        <span class="hljs-tag">&#x3C;/<span class="hljs-name">div</span>></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">p</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"status"</span> <span class="hljs-attr">role</span>=<span class="hljs-string">"status"</span>></span>Showing a sample order.<span class="hljs-tag">&#x3C;/<span class="hljs-name">p</span>></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">ul</span> <span class="hljs-attr">id</span>=<span class="hljs-string">"orders"</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"order-grid"</span>></span>
+          <span class="hljs-tag">&#x3C;<span class="hljs-name">li</span> <span class="hljs-attr">class</span>=<span class="hljs-string">"order-card"</span>></span>
+            <span class="hljs-tag">&#x3C;<span class="hljs-name">h3</span>></span>Coffee beans<span class="hljs-tag">&#x3C;/<span class="hljs-name">h3</span>></span>
+            <span class="hljs-tag">&#x3C;<span class="hljs-name">p</span>></span>A-101 · Shipped<span class="hljs-tag">&#x3C;/<span class="hljs-name">p</span>></span>
+          <span class="hljs-tag">&#x3C;/<span class="hljs-name">li</span>></span>
+        <span class="hljs-tag">&#x3C;/<span class="hljs-name">ul</span>></span>
+      <span class="hljs-tag">&#x3C;/<span class="hljs-name">section</span>></span>
+    <span class="hljs-tag">&#x3C;/<span class="hljs-name">main</span>></span>
+  <span class="hljs-tag">&#x3C;/<span class="hljs-name">body</span>></span>
+<span class="hljs-tag">&#x3C;/<span class="hljs-name">html</span>></span>
+</code></pre></div>
+<h2 id="browser-မှာ-ဖွင့်ပါ">Browser မှာ ဖွင့်ပါ</h2>
+<p><code>index.html</code> ရှိတဲ့ project root မှာ အောက်က command ကို run ပါ။ Terminal window ကို ဖွင့်ထားပြီး browser မှာ <code>http://127.0.0.1:8000/</code> သွားပါ။ <code>127.0.0.1</code> က သင့် computer ကိုယ်တိုင်ပါ။ <code>8000</code> က local server ရဲ့ port ပါ။ <code>Order Tracker</code> heading၊ <code>Reload orders</code> button နဲ့ sample order တစ်ခု မြင်ရမယ်။ Button ကို နှိပ်တဲ့ behavior ကို အခန်း ၃ မှာ ရေးပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">python3 -m http.server 8000 --<span class="hljs-built_in">bind</span> 127.0.0.1
+</code></pre></div>
+<p><code>Address already in use</code> ဆို <code>8001</code> လို port အလွတ်ကို command နဲ့ browser URL နှစ်ခုလုံးမှာ ပြောင်းသုံးပါ။ Directory listing သို့ <code>404</code> ပေါ်ရင် terminal ရဲ့ working directory ထဲ <code>index.html</code> ရှိလား စစ်ပါ။ <code>Ctrl+C</code> နဲ့ server ကို ရပ်နိုင်တယ်။ Windows မှာ <code>python3</code> မတွေ့ရင် Python installation ပေါ်မူတည်ပြီး <code>py -3</code> သို့ <code>python</code> သုံးနိုင်ပါတယ်။</p>
+<h2 id="html-က-ဘာကို-ပြောပေးသလဲ">HTML က ဘာကို ပြောပေးသလဲ</h2>
+<p><strong>Element</strong> က <code>&#x3C;h1>Order Tracker&#x3C;/h1></code> လို page အစိတ်အပိုင်းပါ။ <strong>Attribute</strong> က <code>id="orders"</code> လို element အတွက် ထပ်ပေးတဲ့ configuration ပါ။ <code>main</code> က page ရဲ့ အဓိက content ကို သတ်မှတ်တယ်။ <code>h1</code> → <code>h2</code> → <code>h3</code> က ခေါင်းစဉ် အဆင့်တွေပါ။ <code>ul</code> နဲ့ <code>li</code> ကြောင့် order cards တွေက list တစ်ခုရဲ့ items ဖြစ်ကြောင်း browser ကို ပြောပေးတယ်။ ဒီလို အဓိပ္ပါယ်ပါတဲ့ markup ကို <strong>semantic HTML</strong> လို့ ခေါ်ပါတယ်။</p>
+<p>Flutter မှာ <code>Column</code> ထဲ children ထည့်သလို HTML မှာ element တစ်ခုထဲ နောက် elements တွေ ထည့်နိုင်တယ်။ Browser က nested elements တွေကို အဆင့်လိုက် သိမ်းထားတဲ့ tree ကို <strong>DOM</strong> (Document Object Model) လို့ခေါ်ပါတယ်။ အခန်း ၃ မှာ <code>id="orders"</code> နဲ့ list ကို DOM ထဲက ရှာပြီး update လုပ်ပါမယ်။ <code>class="order-grid"</code> ကတော့ CSS တပ်ဖို့ အခန်း ၂ မှာ အသုံးဝင်တယ်။ <code>id</code> တစ်ခုကို document ထဲမှာ တစ်နေရာပဲ ထားပါ။ <code>class</code> တူတာကို cards အများကြီးမှာ သုံးလို့ရပါတယ်။</p>
+<p><code>&#x3C;button></code> က mouse အပြင် keyboard ဖြင့်ပါ focus လုပ်ပြီး ဖွင့်လို့ရပါတယ်။ Browser မှာ <code>Tab</code> နှိပ်ပြီး button ဆီ focus ရောက်တာ စမ်းပါ။ <code>role="status"</code> က အဲဒီ paragraph စာသား အပြောင်းအလဲကို screen reader သိနိုင်စေတယ်။ <code>lang="en"</code> က ဒီ lab page ရဲ့ UI စာသား English ဖြစ်လို့ သတ်မှတ်ထားတာပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Order နှစ်ခု ထပ်ထည့်ရင် <code>&#x3C;h1></code> ထပ်ထည့်ရမလား။ <strong>အဖြေ။</strong> <code>ul</code> ထဲ <code>li</code> နှစ်ခု ထပ်ထည့်ပါ။ Page heading က <code>Order Tracker</code> အဖြစ် တစ်ခုပဲ ရှိပြီး order title တွေကို <code>h3</code> သုံးထားပါတယ်။</p>
+<p><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content" target="_blank" rel="noopener noreferrer">MDN HTML structuring content</a> · <a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Roles/status_role" target="_blank" rel="noopener noreferrer">Status role</a> · <a href="https://docs.python.org/3/library/http.server.html" target="_blank" rel="noopener noreferrer">Python http.server</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Basics for Mobile Developers","href":"/learn/web/web-basics-for-mobile-developers/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/web-basics-for-mobile-developers/","backLabel":"Web Basics for Mobile Developers","lesson":{"label":"Chapter 1","title":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ်","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"folder-ဖန်တီးပါ","text":"Folder ဖန်တီးပါ","depth":2},{"id":"browser-မှာ-ဖွင့်ပါ","text":"Browser မှာ ဖွင့်ပါ","depth":2},{"id":"html-က-ဘာကို-ပြောပေးသလဲ","text":"HTML က ဘာကို ပြောပေးသလဲ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/web-basics-for-mobile-developers/chapter-1/"}],"lessons":[{"title":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ်","label":"Chapter 1","href":"/learn/web/web-basics-for-mobile-developers/chapter-1/","kind":"md","current":true},{"title":"၂။ CSS နဲ့ Phone၊ Desktop အကျယ်အလိုက် Layout ချိန်မယ်","label":"Chapter 2","href":"/learn/web/web-basics-for-mobile-developers/chapter-2/","kind":"md","current":false},{"title":"၃။ JavaScript Event ကနေ Order List ကို Update လုပ်မယ်","label":"Chapter 3","href":"/learn/web/web-basics-for-mobile-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ်","label":"Chapter 4","href":"/learn/web/web-basics-for-mobile-developers/chapter-4/","kind":"md","current":false},{"title":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ်","label":"Chapter 5","href":"/learn/web/web-basics-for-mobile-developers/chapter-5/","kind":"md","current":false}],"next":{"title":"၂။ CSS နဲ့ Phone၊ Desktop အကျယ်အလိုက် Layout ချိန်မယ်","label":"Chapter 2","href":"/learn/web/web-basics-for-mobile-developers/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","1",{"name":"description","content":"Mobile app ထဲမှာ A-101 · Coffee beans · Shipped လို့ မြင်ရတဲ့ order ကို browser မှာလည်း ဖတ်လို့ရစေချင်တယ်ဆိုပါစို့။ ပထမဆုံး page မှာ heading တစ်ခု၊ action button တစ်ခု နဲ့ order…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"Mobile app ထဲမှာ A-101 · Coffee beans · Shipped လို့ မြင်ရတဲ့ order ကို browser မှာလည်း ဖတ်လို့ရစေချင်တယ်ဆိုပါစို့။ ပထမဆုံး page မှာ heading တစ်ခု၊ action button တစ်ခု နဲ့ order…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Mobile app ထဲမှာ A-101 · Coffee beans · Shipped လို့ မြင်ရတဲ့ order ကို browser မှာလည်း ဖတ်လို့ရစေချင်တယ်ဆိုပါစို့။ ပထမဆုံး page မှာ heading တစ်ခု၊ action button တစ်ခု နဲ့ order…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

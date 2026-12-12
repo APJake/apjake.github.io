@@ -1,0 +1,91 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2a6d,<p><code>Draft: 2</code> လို့ ပြထားတဲ့ Home screen ပေါ်မှာ emulator ကို လှည့်လိုက်တယ်ဆိုပါစို့။ UI အသစ် ပြန်ဆောက်ရပေမယ့် နဂို draft count ကို ပြန်ပြချင်တယ်။ ဒီဖြစ်ရပ်မှာ Android က Activity instance အဟောင်းကို ဖယ်ပြီး အသစ်တစ်ခု ဖန်တီးနိုင်ပါတယ်။ Lab app က callbacks ကို log ထုတ်ပြီး count ကို saved state ထဲ ခေတ္တ ထည့်ထားလို့ ဘယ်အဆင့်မှာ ပြန်ရလဲ စစ်နိုင်ပါတယ်။</p>
+<h2 id="logs-ဖတ်ဖို့-ပြင်ပါ">Logs ဖတ်ဖို့ ပြင်ပါ</h2>
+<p>အခန်း ၂ က app ကို emulator သို့ device မှာ Run ထားပြီး laptop terminal မှာ အောက်က command run ပါ။ Android Studio ရဲ့ <code>Logcat</code> ထဲမှာလည်း tag ကို <code>SystemLab</code> နဲ့ filter လုပ်နိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">adb logcat -v brief -s <span class="hljs-string">'SystemLab:D'</span> <span class="hljs-string">'*:S'</span>
+</code></pre></div>
+<p>Output ထဲ <code>pid=</code> က process၊ <code>task=</code> က လက်ရှိ task၊ <code>instance=</code> က Activity object တစ်ခုစီကို စမ်းသပ်ရလွယ်ဖို့ log လုပ်ထားတဲ့ ID ပါ။ <code>instance</code> ကို production record ID အဖြစ် မသုံးသင့်ပါဘူး။ အဟောင်းနဲ့ အသစ် ခွဲဖတ်ဖို့ပဲ သုံးထားတာပါ။ ဥပမာ output တစ်ကြောင်းက အောက်ကလို ဖြစ်ပါတယ်။ နံပါတ်တွေက device အလိုက် ကွာမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">MainActivity onCreate restored=false pid=4102 task=43 instance=7c4e
+</code></pre></div>
+<h2 id="callback-ကို-ui-အခြေအနေနဲ့-တွဲပါ">Callback ကို UI အခြေအနေနဲ့ တွဲပါ</h2>
+<figure><img src="/learn-assets/mobile/android-system/lifecycle.png" alt="Activity instance အသစ်က onCreate၊ onStart၊ onResume ကို ဖြတ်တယ်။ နောက်ကွယ်ရောက်ရင် onPause နဲ့ onStop၊ instance အဟောင်းပြန်လာရင် onRestart ကို တွေ့နိုင်တယ်။" loading="lazy" decoding="async"><figcaption>Activity instance အသစ်က onCreate၊ onStart၊ onResume ကို ဖြတ်တယ်။ နောက်ကွယ်ရောက်ရင် onPause နဲ့ onStop၊ instance အဟောင်းပြန်လာရင် onRestart ကို တွေ့နိုင်တယ်။</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Callback</th>
+<th>ဘယ်အချိန် ကြည့်ရမလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>onCreate</code></td>
+<td>Activity object အသစ် ဖန်တီးချိန်။ UI ဆောက်ပြီး saved state ရှိလျှင် ဖတ်နိုင်တယ်</td>
+</tr>
+<tr>
+<td><code>onStart</code> / <code>onStop</code></td>
+<td>UI မြင်နိုင်လာချိန် / အပြည့်အဝ မမြင်ရတော့ချိန်</td>
+</tr>
+<tr>
+<td><code>onResume</code> / <code>onPause</code></td>
+<td>Activity က resumed state ဝင်ချိန် / အဲဒီ state ကနေ ထွက်ချိန်။ <code>onPause</code> ဖြစ်လည်း multi-window လို အခြေအနေမှာ UI မြင်နေနိုင်တယ်</td>
+</tr>
+<tr>
+<td><code>onRestart</code></td>
+<td><code>onStop</code> ရောက်ထားတဲ့ Activity instance တူတူကို ပြန်စတင်တော့မယ့်အချိန်</td>
+</tr>
+<tr>
+<td><code>onDestroy</code></td>
+<td>Instance ကို Android ဖျက်တဲ့ callback။ Process ကို system က ရပ်လိုက်ရင် callback ရဖို့ အာမခံမရှိ</td>
+</tr>
+<tr>
+<td><code>onSaveInstanceState</code></td>
+<td>UI အခြေအနေအသေးစားကို system ဆီ မှတ်ပေးခွင့်ရတဲ့ callback။ Persistent storage အဖြစ် သုံးစရာ မဟုတ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Activity အဟောင်းနဲ့ အသစ်ရဲ့ logs တွေ တစ်ခါတလေ အလှည့်ကျ ပေါ်တတ်ပါတယ်။ <code>onSaveInstanceState</code> ကို အမြဲခေါ်တယ်လို့ မယူဆပါနဲ့။ Android version၊ target SDK၊ screen အခြေအနေနဲ့ app ကို ဘယ်လို ထွက်လဲပေါ် မူတည်တယ်။ Lab ရဲ့ expected signals ကို တစ် line ချင်း အစဉ်တိတိကျကျ မစစ်ဘဲ တူညီတဲ့ <code>instance</code> ရဲ့ state ကို ဆက်စပ်ဖတ်ပါ။</p>
+<h2 id="lab-home-back-rotation-နဲ့-သီးသန့်-စမ်းပါ">Lab — Home၊ Back၊ rotation နဲ့ သီးသန့် စမ်းပါ</h2>
+<ol>
+<li><code>Add draft</code> နှစ်ကြိမ်နှိပ်ပြီး <strong>Home</strong> သွားပါ။ Log မှာ ပုံမှန်အားဖြင့် <code>onPause</code> နဲ့ <code>onStop</code> တွေ့မယ်။ Recents ကနေ ချက်ချင်း ပြန်ဝင်ပါ။ Process နဲ့ instance ကျန်နေရင် <code>onRestart</code>၊ <code>onStart</code>၊ <code>onResume</code> ကနေ ပြန်လာပြီး Draft 2 ရှိမယ်။</li>
+<li><code>Open details</code> → <strong>Back</strong> လုပ်ပါ။ Details instance က အပေါ်ဆုံး Activity အဖြစ် ပိတ်သွားပြီး Home ပြန်ပေါ်မယ်။ Home instance ကျန်နေရင် Draft 2 ကို ဆက်ပြမယ်။</li>
+<li>Home Activity ပေါ်မှာ emulator ရဲ့ Rotate control သုံးပါ။ Lab က orientation change ကို ကိုယ်တိုင် intercept မလုပ်တာကြောင့် <code>onCreate restored=true</code> ပါတဲ့ instance အသစ် တွေ့သင့်တယ်။ Process ဆက်ရှိရင် PID တူနိုင်ပါတယ်။ Draft count ကို <code>Bundle</code> ထဲက ပြန်ယူလို့ <code>2</code> ပေါ်သင့်တယ်။</li>
+</ol>
+<p>Rotate control နှိပ်ပြီး screen မလှည့်ရင် emulator ရဲ့ Auto-rotate setting နဲ့ display orientation ကို စစ်ပါ။ Log မပေါ်ရင် <code>adb devices</code> မှာ <code>device</code> ဖြစ်လား၊ package နာမည်နဲ့ Logcat tag မှန်လား သေချာကြည့်ပါ။ အစမ်းအတွင်း PID ပြောင်းသွားခဲ့ရင် log ရဲ့ process နံပါတ်နဲ့ စမ်းသပ်ချက် အစ/အဆုံးကို ပြန်ခွဲပါ။</p>
+<p>Rotation အခြေအနေကို ခွဲဖတ်ဖို့ အောက်က <strong>ဥပမာ output</strong> ကို ကြည့်ပါ။ လိုတဲ့ lines သုံးကြောင်းပဲ ရွေးပြထားပါတယ်။ <code>onSaveInstanceState</code> ရဲ့ <code>instance=7c4e</code> က Activity အဟောင်းပါ။ <code>onCreate</code> ရဲ့ <code>instance=934b</code> က အသစ်ပါ။ <code>pid=4102</code> တူနေတာက ဒီဥပမာမှာ screen ပြန်ဆောက်တာကို process တစ်ခုတည်းက လုပ်နေတယ်ဆိုတာ ပြပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">MainActivity onSaveInstanceState pid=4102 task=43 instance=7c4e
+MainActivity onCreate restored=true pid=4102 task=43 instance=934b
+MainActivity onResume pid=4102 task=43 instance=934b
+</code></pre></div>
+<p>ဒီ pattern ကို feature ရေးတဲ့အခါ သုံးနိုင်ပါတယ်။ ဥပမာ rotation နဲ့ network call ထပ်ထွက်လာတာကို တွေ့ရင် request ကို <code>onCreate</code> ထဲ အမြဲပြန်စနေလား၊ ထိန်းထားနိုင်တဲ့ <code>ViewModel</code> မှာ data ရှိပြီးသားလား စစ်ပါ။ <code>onStop</code> အပြီး screen ပြန်ပေါ်လာမယ့်အခါ အချိန်ကြာနေတဲ့ data ကို refresh လုပ်ဖို့ လိုနိုင်ပါတယ်။ Callback တစ်ခု ရွေးတဲ့အခါ UI ဘယ်ချိန် မြင်ရမလဲနဲ့ data ဘယ်ချိန် အသစ်လိုလဲကို သီးသန့် စဉ်းစားပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Rotation အပြီး <code>onDestroy</code> နဲ့ <code>onCreate</code> တွေ့ရင် app process သေလား။ <strong>အဖြေ။</strong> Activity instance ပြောင်းတာကို ပြပါတယ်။ PID ဆက်တူနေရင် Activity recreation ကို process death နဲ့ ခွဲနိုင်တယ်။</p>
+<p><a href="https://developer.android.com/guide/components/activities/activity-lifecycle" target="_blank" rel="noopener noreferrer">Activity lifecycle</a> · <a href="https://developer.android.com/topic/libraries/architecture/saving-states" target="_blank" rel="noopener noreferrer">Save UI states</a> · <a href="https://developer.android.com/tools/logcat" target="_blank" rel="noopener noreferrer">Logcat command-line tool</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","href":"/learn/mobile/android-system/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/android-system/","backLabel":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","lesson":{"label":"Chapter 3","title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","minutes":4,"lang":"mm","html":"$3","headings":[{"id":"logs-ဖတ်ဖို့-ပြင်ပါ","text":"Logs ဖတ်ဖို့ ပြင်ပါ","depth":2},{"id":"callback-ကို-ui-အခြေအနေနဲ့-တွဲပါ","text":"Callback ကို UI အခြေအနေနဲ့ တွဲပါ","depth":2},{"id":"lab-home-back-rotation-နဲ့-သီးသန့်-စမ်းပါ","text":"Lab — Home၊ Back၊ rotation နဲ့ သီးသန့် စမ်းပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/android-system/chapter-3/"}],"lessons":[{"title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","label":"Chapter 1","href":"/learn/mobile/android-system/chapter-1/","kind":"md","current":false},{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":false},{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":true},{"title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","label":"Chapter 4","href":"/learn/mobile/android-system/chapter-4/","kind":"md","current":false},{"title":"၅။ Process Death Lab နဲ့ UI State ပြန်တည်ဆောက်မယ်","label":"Chapter 5","href":"/learn/mobile/android-system/chapter-5/","kind":"md","current":false}],"prev":{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":false},"next":{"title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","label":"Chapter 4","href":"/learn/mobile/android-system/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","1",{"name":"description","content":"Draft: 2 လို့ ပြထားတဲ့ Home screen ပေါ်မှာ emulator ကို လှည့်လိုက်တယ်ဆိုပါစို့။ UI အသစ် ပြန်ဆောက်ရပေမယ့် နဂို draft count ကို ပြန်ပြချင်တယ်။ ဒီဖြစ်ရပ်မှာ Android က Activity inst…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/android-system/chapter-3/"}],["$","meta","3",{"property":"og:title","content":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","4",{"property":"og:description","content":"Draft: 2 လို့ ပြထားတဲ့ Home screen ပေါ်မှာ emulator ကို လှည့်လိုက်တယ်ဆိုပါစို့။ UI အသစ် ပြန်ဆောက်ရပေမယ့် နဂို draft count ကို ပြန်ပြချင်တယ်။ ဒီဖြစ်ရပ်မှာ Android က Activity inst…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/android-system/chapter-3/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Draft: 2 လို့ ပြထားတဲ့ Home screen ပေါ်မှာ emulator ကို လှည့်လိုက်တယ်ဆိုပါစို့။ UI အသစ် ပြန်ဆောက်ရပေမယ့် နဂို draft count ကို ပြန်ပြချင်တယ်။ ဒီဖြစ်ရပ်မှာ Android က Activity inst…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

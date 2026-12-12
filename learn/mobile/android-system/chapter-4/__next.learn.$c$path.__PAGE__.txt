@@ -1,0 +1,84 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T23e4,<p><code>Home</code> → <code>Open details</code> → <code>Open another detail</code> ကို နှိပ်ကြည့်ပါ။ UI မှာ <code>Details</code> screen နှစ်ခုလုံး ပုံစံတူတယ်။ ဒါပေမယ့် ပထမတစ်ခုက <code>Sample delivery note</code>၊ ဒုတိယတစ်ခုက <code>Second detail</code> ကို ပြမယ်။ Back တစ်ချက်နှိပ်ရင် ပထမ Details ဆီ ပြန်သွားတာက Activity class တူပေမယ့် instance နှစ်ခုကို Android က stack ထဲ သီးခြား ထည့်ထားလို့ပါ။</p>
+<figure><img src="/learn-assets/mobile/android-system/back-stack.png" alt="Task ထဲမှာ Home၊ ပထမ Details နဲ့ ဒုတိယ Details တို့ စီထားတယ်။ Back လုပ်ရင် အပေါ်ဆုံး instance ကို ဖယ်ပြီး အရင် Details ပြန်ပေါ်တယ်။" loading="lazy" decoding="async"><figcaption>Task ထဲမှာ Home၊ ပထမ Details နဲ့ ဒုတိယ Details တို့ စီထားတယ်။ Back လုပ်ရင် အပေါ်ဆုံး instance ကို ဖယ်ပြီး အရင် Details ပြန်ပေါ်တယ်။</figcaption></figure>
+<h2 id="activity-class-instance-နဲ့-task-id-ကို-ခွဲဖတ်ပါ">Activity class၊ instance နဲ့ task ID ကို ခွဲဖတ်ပါ</h2>
+<p><strong>Class</strong> ဆိုတာ Kotlin မှာ screen ဘယ်လို အလုပ်လုပ်မလဲ သတ်မှတ်ထားတဲ့ code ပါ။ <strong>Instance</strong> ဆိုတာ အဲဒီ class ကနေ ဖန်တီးထားတဲ့ object တစ်ခုပါ။ <code>Open another detail</code> က <code>DetailsActivity</code> class တူတူကို <code>Intent</code> အသစ်နဲ့ ဖွင့်ပါတယ်။ Lab မှာ manifest <code>launchMode</code> မထည့်ထားလို့ <code>standard</code> behavior ကို သုံးပြီး သာမန် launch တစ်ကြိမ်စီမှာ instance အသစ် ရနိုင်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Action</th>
+<th>ပေါ်နေတဲ့ screen</th>
+<th>Log မှာ စစ်ရန်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Launcher မှာ <code>SystemLab</code> ဖွင့်</td>
+<td><code>Home</code></td>
+<td><code>MainActivity</code> task ID မှတ်ပါ</td>
+</tr>
+<tr>
+<td><code>Open details</code></td>
+<td>ပထမ <code>Details</code></td>
+<td><code>DetailsActivity</code>၊ task တူ၊ instance အသစ်</td>
+</tr>
+<tr>
+<td><code>Open another detail</code></td>
+<td>ဒုတိယ <code>Details</code></td>
+<td><code>DetailsActivity</code>၊ task တူ၊ instance အသစ်</td>
+</tr>
+<tr>
+<td><code>Close details</code> သို့ Back</td>
+<td>ပထမ <code>Details</code></td>
+<td>အရင် instance ပြန်ရောက်တာ စစ်ပါ</td>
+</tr>
+<tr>
+<td>Back ထပ်နှိပ်</td>
+<td><code>Home</code></td>
+<td>Action အစမှာ မှတ်ထားတဲ့ <code>MainActivity</code> instance ပြန်ပေါ်နိုင်တယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>finish()</code> က လက်ရှိ Activity ကို ပိတ်ဖို့ Android ကို တောင်းဆိုတယ်။ ဒါကြောင့် <code>Close details</code> က အပေါ်ဆုံး Details ကို ဖြုတ်ပေးတယ်။ <strong>Home</strong> ခလုတ်က task ကို နောက်ကွယ်ပို့တာပါ။ Recents ကနေ ပြန်ဝင်ရင် ပုံမှန်အားဖြင့် အပေါ်ဆုံး Activity ကို ပြန်မြင်ရတယ်။ Task ထိန်းထားနိုင်လည်း RAM လိုလာရင် process ကို Android က ရပ်နိုင်ပါတယ်။</p>
+<p>အောက်က <strong>ဥပမာ output</strong> မှာ နှစ်ခုလုံး <code>DetailsActivity</code> ပါ။ <code>instance=1b</code> က ပထမ note၊ <code>instance=2c</code> က ဒုတိယ note ဖြစ်ပါတယ်။ Back ပြီး <code>instance=1b</code> ပြန် resumed ဖြစ်တာက UI တူတဲ့ screen နှစ်ခုကို log ထဲ ခွဲပြထားခြင်းပါ။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">DetailsActivity onCreate restored=false pid=4102 task=43 instance=1b
+DetailsActivity onCreate restored=false pid=4102 task=43 instance=2c
+DetailsActivity onResume pid=4102 task=43 instance=1b
+</code></pre></div>
+<p>Task ID ကို GUI screen ရဲ့ ID အဖြစ် မသုံးပါနဲ့။ Task တစ်ခုက Home ကနေ share chooser လို system UI အထိ user flow နဲ့ ဆက်စပ်နိုင်ပါတယ်။ App အတွင်း router သုံးတဲ့အခါ Activity တစ်ခုထဲမှာ screens အများကြီး ပြောင်းနေနိုင်လို့ router ရဲ့ route stack ကို Activity task stack နဲ့ သီးသန့် စစ်ပါ။ ဥပမာ Flutter route ပြောင်းတာက Android Activity အသစ် တက်သွားတယ်လို့ အမြဲ မဆိုနိုင်ပါဘူး။ ဒီ lab က Activity နှစ်ခု ရည်ရွယ်ဖွင့်ထားလို့ log မှာ platform-level task behavior ကို မြင်နိုင်ပါတယ်။</p>
+<h2 id="launcher-root-မှာ-back-က-ဘာလုပ်လဲ">Launcher root မှာ Back က ဘာလုပ်လဲ</h2>
+<p>Android 12 နဲ့ နောက်ပိုင်းမှာ သာမန် root launcher Activity ပေါ် Back နှိပ်ရင် task ကို နောက်ကွယ် ရွှေ့ပေးပါတယ်။ အပေါ်က Details နှစ်ခုလို non-root Activity ကို Back နဲ့ ပိတ်တဲ့ ရလဒ်က မတူပါဘူး။ အဟောင်း Android versions မှာ root launcher Activity ကို finish လုပ်နိုင်ပါတယ်။ Custom Back handling၊ deep link နဲ့ launch flags ပါတဲ့ app တွေမှာ ကိုယ်တွေ့ flow ကို သီးခြား စမ်းပါ။</p>
+<h2 id="တူညီတဲ့-details-ကို-ထပ်မတင်ချင်ရင်">တူညီတဲ့ Details ကို ထပ်မတင်ချင်ရင်</h2>
+<p>သာမန် app မှာ duplicate screen တစ်ခု ပေါ်တိုင်း launch flags ပြောင်းစရာ မလိုပါဘူး။ Design တစ်ခုက <code>Details</code> ကို အပေါ်ဆုံးမှာ ရှိပြီးသားဖြစ်ရင် instance တူတူ ထပ်သုံးချင်တယ်ဆို <code>singleTop</code> behavior ကို စဉ်းစားနိုင်တယ်။ <code>singleTop</code> က matching Activity <strong>အပေါ်ဆုံးမှာ ရှိမှ</strong> reuse လုပ်ပြီး <code>onNewIntent()</code> နဲ့ Intent အသစ် ပေးပါတယ်။ Matching Activity က stack အောက်ပိုင်းမှာပဲ ရှိရင် <code>singleTop</code> တစ်ခုတည်းနဲ့ reuse မဖြစ်ပါဘူး။ Reuse လုပ်တဲ့ app မှာ incoming extras ကို <code>onNewIntent()</code> မှာ ဖတ်ပြီး UI state ကို update လုပ်ဖို့ လိုပါတယ်။ ဒီ lab မှာ duplicate instance ကို မျက်မြင် စမ်းဖို့ <code>standard</code> ထားပါတယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> Details နှစ်ခုရဲ့ <code>task=</code> တူပြီး <code>instance=</code> မတူတာ ဘာကို ပြလဲ။ <strong>အဖြေ။</strong> Activity objects နှစ်ခုက task တစ်ခုထဲမှာ ရှိနေပါတယ်။ ခုမြင်နေတဲ့ Details ပိတ်ရင် stack ထဲက အရင် Details ကို ပြန်မြင်နိုင်တယ်။</p>
+<p><a href="https://developer.android.com/guide/components/activities/tasks-and-back-stack" target="_blank" rel="noopener noreferrer">Tasks and the back stack</a> · <a href="https://developer.android.com/about/versions/12/behavior-changes-all#back-press" target="_blank" rel="noopener noreferrer">Android 12 root launcher Back behavior</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","href":"/learn/mobile/android-system/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/android-system/","backLabel":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","lesson":{"label":"Chapter 4","title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"activity-class-instance-နဲ့-task-id-ကို-ခွဲဖတ်ပါ","text":"Activity class၊ instance နဲ့ task ID ကို ခွဲဖတ်ပါ","depth":2},{"id":"launcher-root-မှာ-back-က-ဘာလုပ်လဲ","text":"Launcher root မှာ Back က ဘာလုပ်လဲ","depth":2},{"id":"တူညီတဲ့-details-ကို-ထပ်မတင်ချင်ရင်","text":"တူညီတဲ့ Details ကို ထပ်မတင်ချင်ရင်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/android-system/chapter-4/"}],"lessons":[{"title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","label":"Chapter 1","href":"/learn/mobile/android-system/chapter-1/","kind":"md","current":false},{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":false},{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":false},{"title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","label":"Chapter 4","href":"/learn/mobile/android-system/chapter-4/","kind":"md","current":true},{"title":"၅။ Process Death Lab နဲ့ UI State ပြန်တည်ဆောက်မယ်","label":"Chapter 5","href":"/learn/mobile/android-system/chapter-5/","kind":"md","current":false}],"prev":{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":false},"next":{"title":"၅။ Process Death Lab နဲ့ UI State ပြန်တည်ဆောက်မယ်","label":"Chapter 5","href":"/learn/mobile/android-system/chapter-5/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၄။ Task၊ Back Stack နဲ့ Activity Instances · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","1",{"name":"description","content":"Home → Open details → Open another detail ကို နှိပ်ကြည့်ပါ။ UI မှာ Details screen နှစ်ခုလုံး ပုံစံတူတယ်။ ဒါပေမယ့် ပထမတစ်ခုက Sample delivery note၊ ဒုတိယတစ်ခုက Second detail ကို ပ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/android-system/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"၄။ Task၊ Back Stack နဲ့ Activity Instances · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","4",{"property":"og:description","content":"Home → Open details → Open another detail ကို နှိပ်ကြည့်ပါ။ UI မှာ Details screen နှစ်ခုလုံး ပုံစံတူတယ်။ ဒါပေမယ့် ပထမတစ်ခုက Sample delivery note၊ ဒုတိယတစ်ခုက Second detail ကို ပ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/android-system/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၄။ Task၊ Back Stack နဲ့ Activity Instances · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Home → Open details → Open another detail ကို နှိပ်ကြည့်ပါ။ UI မှာ Details screen နှစ်ခုလုံး ပုံစံတူတယ်။ ဒါပေမယ့် ပထမတစ်ခုက Sample delivery note၊ ဒုတိယတစ်ခုက Second detail ကို ပ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

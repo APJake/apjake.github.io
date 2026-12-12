@@ -1,0 +1,860 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","backend","backend-engineer-shortcut","day-1","mm",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","backend/backend-engineer-shortcut/day-1/mm","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T107c1,<h2 id="ဒီနေ့-ဘယ်လိုလေ့လာမလဲ">ဒီနေ့ ဘယ်လိုလေ့လာမလဲ</h2>
+<p><strong>ရည်မှန်းချက်:</strong> AI ရေးပေးတဲ့ Go file တစ်ခုကို ဖွင့်ကြည့်ပြီး “ဒီ code မှန်တယ်” ဒါမှမဟုတ် “ဒီ code မှားတယ်၊ ဘာကြောင့်လဲဆိုတော့…” လို့ ရှင်းပြနိုင်ရမယ်။ Syntax အားလုံးကို အလွတ်ကျက်ဖို့ မလိုပါဘူး။ Backend code ရဲ့ 80% မှာ တွေ့ရတဲ့ Go အခြေခံ 20% နဲ့ senior တစ်ယောက် review လုပ်တဲ့အခါ သတိထားတဲ့ bug တွေကို လေ့လာပါမယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Time</th>
+<th>လုပ်ရန်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading</td>
+<td>60 min</td>
+<td>Parts 1–8 ကို တစ်ပိုင်း 7 မိနစ်ခန့် ဖတ်ပါ။ Code မကျော်ပါနဲ့။</td>
+</tr>
+<tr>
+<td>Break</td>
+<td>10 min</td>
+<td>ခဏအနားယူပါ။</td>
+</tr>
+<tr>
+<td>Practical</td>
+<td>2 hours</td>
+<td>AI နဲ့ API တစ်ခုဆောက်ပြီး bug ပါတဲ့ file ကို review လုပ်ပါ။</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="မစခင်-go-install-လုပ်ရန်-5-min">မစခင် Go install လုပ်ရန် (5 min)</h3>
+<ol>
+<li>Go 1.23 သို့မဟုတ် ပိုသစ်တဲ့ version ကို <a href="https://go.dev/dl/" target="_blank" rel="noopener noreferrer">go.dev/dl</a> မှာ install လုပ်ပါ။ Mac မှာ <code>brew install go</code> သုံးလို့ရပါတယ်။</li>
+<li>Terminal မှာ <code>go version</code> run ပါ။ <code>go1.23</code> သို့မဟုတ် ပိုသစ်တာ ပြရပါမယ်။</li>
+<li>VS Code မှာ official Go extension install လုပ်ပြီး <code>gopls</code>, <code>staticcheck</code> tools တွေ install လုပ်ဖို့ တောင်းလာရင် လက်ခံပါ။</li>
+<li><a href="https://go.dev/play/" target="_blank" rel="noopener noreferrer">go.dev/play</a> ကို bookmark လုပ်ထားပါ။ Go code အသေးစားတွေ browser မှာ စမ်းလို့ရပါတယ်။</li>
+</ol>
+<p>တစ်ပိုင်းစီရဲ့ နောက်ဆုံးမှာ Review rules ပါမယ်။ Senior တစ်ယောက် PR review လုပ်ရင် စစ်တဲ့အချက်တွေဖြစ်ပါတယ်။ ကိုယ့် notes ထဲမှာ မှတ်ထားပါ။ Day 14 ရောက်ရင် ကိုယ့် review checklist ဖြစ်လာမယ်။</p>
+<blockquote>
+<p><strong>ဘာသာပြန်မူအကြောင်း:</strong> Technical terms နဲ့ code ကို English အတိုင်း ထိန်းထားပါတယ်။ Backend နဲ့ Go သီးသန့် concept တွေအတွက် ဖြည့်စွက်ရှင်းလင်းချက်တွေကို သီးခြားထည့်ထားပါတယ်။ Code examples ဟာ မူရင်းသင်ခန်းစာက examples တွေဖြစ်ပြီး တချို့ဟာ standalone program အပြည့်အစုံ မဟုတ်ပါဘူး။</p>
+</blockquote>
+<h2 id="part-1-the-go-mindset">Part 1 — The Go mindset</h2>
+<p>Go ကို ရည်ရွယ်ချက်ရှိရှိ ရိုးရှင်းအောင် ဖန်တီးထားပါတယ်။ Server အတွက် ရိုးရှင်းမှုက ကောင်းပါတယ်။ ညသန်းခေါင် outage ဖြစ်ရင် team member တစ်ယောက်ရဲ့ code ကို အခြားတစ်ယောက်ကလည်း မြန်မြန်နားလည်နိုင်ဖို့ လိုပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Mobile development မှာ သိထားတာ</th>
+<th>Go မှာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Classes နှင့် inheritance</td>
+<td>Structs + methods; inheritance မရှိ၊ သေးငယ်တဲ့ component တွေ ပေါင်းစပ်တယ်။</td>
+</tr>
+<tr>
+<td>throws / exceptions</td>
+<td>Error ကို return value အဖြစ် ပြန်တယ်၊ တစ်ကြိမ်စီ စစ်ရမယ်။</td>
+</tr>
+<tr>
+<td>Optionals (<code>String?</code>)</td>
+<td>Type တစ်ခုစီမှာ zero value (<code>""</code>, <code>0</code>, <code>false</code>, <code>nil</code>) ရှိတယ်။</td>
+</tr>
+<tr>
+<td>Protocols / interfaces</td>
+<td>သတ်မှတ်ထားတဲ့ methods တွေရှိရင် interface ကို အလိုအလျောက် satisfy လုပ်တယ်၊ <code>implements</code> မလိုပါဘူး။</td>
+</tr>
+<tr>
+<td>async/await, coroutines</td>
+<td>Goroutines နဲ့ channels သုံးတယ်။ ပေါ့ပါးပေမယ့် မှားသုံးလွယ်တယ်။</td>
+</tr>
+<tr>
+<td>အလုပ်တစ်ခုကို နည်းအမျိုးမျိုးဖြင့် ရေးနိုင်ခြင်း</td>
+<td>ပုံမှန်အားဖြင့် ရိုးရှင်းတဲ့နည်းတစ်ခုရှိတယ်။ <code>gofmt</code> က formatting လုပ်ပေးတယ်။</td>
+</tr>
+<tr>
+<td>UI state; user တစ်ယောက်</td>
+<td>Server က user ထောင်နဲ့ချီရဲ့ request တွေကို တစ်ချိန်တည်း handle လုပ်တယ်။ Shared data ကို ဂရုစိုက်ရမယ်။</td>
+</tr>
+</tbody>
+</table></div>
+<p>နောက်ဆုံးအချက်က အရေးကြီးဆုံးပါ။ ဖုန်းတစ်လုံးမှာ user တစ်ယောက်က code ကိုသုံးပေမယ့် server မှာ request 5,000 က function တစ်ခုတည်းကို တစ်ချိန်တည်း run နေနိုင်ပါတယ်။ Senior review comments အများစုက ဒီအချက်ကနေ ဖြစ်လာပါတယ်။</p>
+<p><strong>Shared state:</strong> Request အများကြီးက access လုပ်တဲ့ data တစ်ခုတည်း။ ဥပမာ server ရဲ့ memory ထဲက notes map ကို user အများကြီး တစ်ပြိုင်တည်း ဖတ်/ရေးနိုင်တာမျိုးပါ။</p>
+<h3 id="senior-တစ်ယောက်-go-pr-မှာ-အရင်စစ်တာ">Senior တစ်ယောက် Go PR မှာ အရင်စစ်တာ</h3>
+<ol>
+<li>Errors — Error တိုင်း စစ်သလား၊ ဘာလုပ်ရင်း fail ဖြစ်တာလဲ ရှင်းလား။</li>
+<li>Shared state — Map, slice, variable တစ်ခုကို request အများကြီးက တစ်ပြိုင်တည်း သုံးနေသလား။</li>
+<li>Resources — ဖွင့်ထားတဲ့ file, DB rows, HTTP body အားလုံး ပိတ်သလား။</li>
+<li>Timeouts — အဆုံးမရှိ စောင့်နေရနိုင်သလား။</li>
+<li>Naming and size — Function တစ်ခုကို စက္ကန့် 30 အတွင်း နားလည်နိုင်သလား။</li>
+</ol>
+<p><strong>Review rule:</strong> AI ရေးထားတာ အရမ်း clever ဖြစ်နေရင် ရိုးရှင်းတဲ့ version ဘာလဲ မေးပါ။ Go မှာ ရိုးရှင်းတဲ့ပုံစံက ပုံမှန်အားဖြင့် ပိုကောင်းပါတယ်။</p>
+<h2 id="part-2-how-a-go-project-is-laid-out">Part 2 — How a Go project is laid out</h2>
+<p>Module ဆိုတာ project တစ်ခုလုံးရဲ့ dependency နဲ့ import identity ကို သတ်မှတ်တဲ့ unit ပါ။ Root မှာ <code>go.mod</code> ရှိပါတယ်။ Package ဆိုတာ ပုံမှန်အားဖြင့် folder တစ်ခုဖြစ်ပြီး <code>.go</code> files တွေမှာ package name တူပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">// go.mod
+module github.com/jake/notes-api
+go 1.23
+require github.com/google/uuid v1.6.0
+</code></pre></div>
+<p>Small service တစ်ခုရဲ့ structure:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">notes-api/
+  go.mod              &#x3C;- module name + dependencies
+  go.sum              &#x3C;- checksums, never edit by hand
+  cmd/api/main.go     &#x3C;- package main, starts the server
+  internal/note/      &#x3C;- your business code, one folder = one package
+    note.go
+    store.go
+    handler.go
+    handler_test.go   &#x3C;- tests live next to the code
+</code></pre></div>
+<h3 id="go-file-တစ်ခုဖတ်ဖို့-သိရမယ့်-rules-လေးခု">Go file တစ်ခုဖတ်ဖို့ သိရမယ့် rules လေးခု</h3>
+<ol>
+<li><code>package main</code> နဲ့ <code>func main()</code> က entry point ဖြစ်ပါတယ်။ Flutter ရဲ့ <code>main()</code> လိုပါပဲ။</li>
+<li>Capital letter နဲ့ စရင် exported ဖြစ်တယ်။ <code>CreateNote</code> ကို တခြား package က သုံးလို့ရတယ်။ <code>createNote</code> ကို သုံးလို့မရပါဘူး။ <code>public</code> / <code>private</code> keyword မရှိပါဘူး။</li>
+<li><code>internal/</code> folder က import လုပ်နိုင်တဲ့ scope ကို ကန့်သတ်ပေးတယ်။ Application အတွင်းသုံးတဲ့ implementation တွေ ဖုံးထားနိုင်တယ်။</li>
+<li>Import မှာ full path သုံးတယ်။ <code>import "github.com/jake/notes-api/internal/note"</code> ပြီးရင် <code>note.New()</code> လို့ခေါ်တယ်။</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">package</span> note
+<span class="hljs-keyword">import</span> (
+    <span class="hljs-string">"errors"</span>          <span class="hljs-comment">// standard library: short names</span>
+    <span class="hljs-string">"time"</span>
+    <span class="hljs-string">"github.com/google/uuid"</span> <span class="hljs-comment">// third party: full URL</span>
+)
+<span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {        <span class="hljs-comment">// public type</span>
+    ID        <span class="hljs-type">string</span>
+    Title     <span class="hljs-type">string</span>
+    createdAt time.Time   <span class="hljs-comment">// private field, other packages cannot see it</span>
+}
+</code></pre></div>
+<h3 id="useful-commands">Useful commands</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>ဘာလုပ်တာလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>go mod init github.com/you/app</code></td>
+<td><code>go.mod</code> ဖန်တီးတယ်။ တစ်ကြိမ်လုပ်ရုံပါ။</td>
+</tr>
+<tr>
+<td><code>go mod tidy</code></td>
+<td>လိုတဲ့ dependencies ထည့်ပြီး မသုံးတာ ဖယ်တယ်။</td>
+</tr>
+<tr>
+<td><code>go run ./cmd/api</code></td>
+<td>Build လုပ်ပြီး server run တယ်။</td>
+</tr>
+<tr>
+<td><code>go build ./...</code></td>
+<td>လက်ရှိ folder နဲ့ subpackages အားလုံး compile လုပ်တယ်။</td>
+</tr>
+<tr>
+<td><code>go test ./...</code></td>
+<td>Tests အားလုံး run တယ်။</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="review-rules">Review rules</h3>
+<ul>
+<li>File က လိုတာထက် အရမ်းရှည် (ဥပမာ 500 lines ကျော်) တာ၊ <code>utils</code>, <code>common</code>, <code>helpers</code> လို အမည်တွေက responsibility မရှင်းတာ ဖြစ်နိုင်ပါတယ်။</li>
+<li>Unused imports နဲ့ unused local variables ရှိရင် Go compile မဖြစ်ပါဘူး။</li>
+<li>Dependency အသစ်တစ်ခုထည့်ရင် standard library က လုပ်ပေးနိုင်ပြီးသားလား မေးပါ။ HTTP, JSON, <code>log/slog</code> စတာတွေ ပါပြီးသားပါ။</li>
+</ul>
+<h2 id="part-3-types-structs-methods-pointers-zero-values">Part 3 — Types: structs, methods, pointers, zero values</h2>
+<p>Go မှာ class မရှိပါဘူး။ Data အတွက် struct ဆောက်ပြီး behavior အတွက် method တွေ ချိတ်ဆက်တယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {
+    ID    <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>     <span class="hljs-comment">// struct tag: the JSON key name</span>
+    Title <span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+    Done  <span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-comment">// Method with a POINTER receiver: it can change the note.</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(n *Note)</span></span> MarkDone() {
+    n.Done = <span class="hljs-literal">true</span>
+}
+<span class="hljs-comment">// Method with a VALUE receiver: it gets a copy, it only reads.</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(n Note)</span></span> IsEmpty() <span class="hljs-type">bool</span> {
+    <span class="hljs-keyword">return</span> n.Title == <span class="hljs-string">""</span>
+}
+</code></pre></div>
+<p><code>(n *Note)</code> က receiver ဖြစ်ပါတယ်။ Dart မှာ method ထဲက <code>this</code> သဘောနဲ့ ဆင်တူပါတယ်။</p>
+<h3 id="pointers-in-one-minute">Pointers in one minute</h3>
+<ul>
+<li><code>Note</code> က value ဖြစ်တယ်။ Function ကို pass လုပ်ရင် value copy ရတယ်။</li>
+<li><code>*Note</code> က Note ကို ညွှန်းထားတဲ့ pointer ဖြစ်ပြီး အဲဒီ Note ကို ပြောင်းနိုင်တယ်။</li>
+<li><code>&#x26;note</code> က address/pointer ရယူတယ်။ <code>*p</code> က pointer ညွှန်းထားတဲ့ value ကို access လုပ်တယ်။</li>
+</ul>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">n := Note{Title: <span class="hljs-string">"buy milk"</span>}
+n.MarkDone()        <span class="hljs-comment">// Go takes &#x26;n for you automatically</span>
+fmt.Println(n.Done) <span class="hljs-comment">// true</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">rename</span><span class="hljs-params">(n Note)</span></span>  { n.Title = <span class="hljs-string">"x"</span> } <span class="hljs-comment">// changes a copy, caller sees nothing</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">rename2</span><span class="hljs-params">(n *Note)</span></span> { n.Title = <span class="hljs-string">"x"</span> } <span class="hljs-comment">// changes the caller's note</span>
+</code></pre></div>
+<p>Struct ကို ပြောင်းရမယ်၊ အရွယ်အစားကြီးတယ်၊ mutex သို့မဟုတ် DB connection ကို ကိုင်ထားတယ်ဆိုရင် pointer receiver သုံးပါ။ Type တစ်ခုမှာ receiver ပုံစံတွေကို မလိုအပ်ဘဲ မရောသင့်ပါဘူး။</p>
+<h3 id="zero-values">Zero values</h3>
+<p>Variable တစ်ခုစီမှာ zero value ရှိပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Zero value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>int</code>, <code>float64</code></td>
+<td><code>0</code></td>
+</tr>
+<tr>
+<td><code>string</code></td>
+<td><code>""</code></td>
+</tr>
+<tr>
+<td><code>bool</code></td>
+<td><code>false</code></td>
+</tr>
+<tr>
+<td>pointer, slice, map, interface, channel, func</td>
+<td><code>nil</code></td>
+</tr>
+<tr>
+<td>struct</td>
+<td>Field တစ်ခုစီရဲ့ zero value</td>
+</tr>
+</tbody>
+</table></div>
+<p>JSON request မှာ <code>done</code> field မပို့ရင်လည်း plain <code>bool</code> က false ဖြစ်နေမယ်။ <code>false</code> ပို့တာနဲ့ မပို့တာ ကွဲချင်ရင် <code>Done *bool</code> သုံးနိုင်တယ်။ <code>nil</code> ဆို မပို့ထားတာလို့ ယူဆနိုင်ပါတယ် (explicit JSON null ကို ခွဲချင်ရင် ထပ်မံကိုင်တွယ်ရမယ်)။</p>
+<h3 id="short-declaration-and-constructors">Short declaration and constructors</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> count <span class="hljs-type">int</span>          <span class="hljs-comment">// zero value, 0</span>
+name := <span class="hljs-string">"jake"</span>         <span class="hljs-comment">// := declares AND assigns, type is inferred</span>
+<span class="hljs-comment">// No constructors in Go. The convention is a New function:</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">NewStore</span><span class="hljs-params">()</span></span> *Store {
+    <span class="hljs-keyword">return</span> &#x26;Store{notes: <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note)}
+}
+</code></pre></div>
+<p><code>:=</code> က variable declare လုပ်ရင်း value assign လုပ်တယ်။ Type ကို infer လုပ်ပေးတယ်။ Go မှာ constructor keyword မရှိလို့ <code>NewStore()</code> လို function ကို convention အဖြစ် သုံးပါတယ်။</p>
+<h3 id="review-rules-1">Review rules</h3>
+<ul>
+<li>State ပြောင်းရမယ့် method က value receiver သုံးနေရင် caller ရဲ့ value မပြောင်းနိုင်တဲ့ bug ဖြစ်နိုင်ပါတယ်။</li>
+<li>Map field ပါတဲ့ struct မှာ map ကို initialize မလုပ်ဘဲ write လုပ်ရင် panic ဖြစ်နိုင်ပါတယ်။</li>
+<li>PATCH မှာ field မပို့တာနဲ့ zero value ပို့တာကို ဘယ်လိုခွဲထားလဲ စစ်ပါ။</li>
+</ul>
+<h2 id="part-4-errors-the-most-important-part-of-today">Part 4 — Errors: the most important part of today</h2>
+<p>Fail ဖြစ်နိုင်တဲ့ Go function က အများအားဖြင့် နောက်ဆုံး return value အဖြစ် <code>error</code> ပြန်ပါတယ်။ ချက်ချင်းစစ်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">note, err := store.Get(id)
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"get note %s: %w"</span>, id, err)
+}
+<span class="hljs-comment">// only here is it safe to use note</span>
+</code></pre></div>
+<p><code>if err != nil</code> ကို နေရာတော်တော်များများမှာ တွေ့ရတာ ပုံမှန်ပါပဲ။ ဖုံးကွယ်ဖို့ မကြိုးစားပါနဲ့။</p>
+<h3 id="error-တစ်ခုကို-ဘယ်လိုကိုင်တွယ်မလဲ">Error တစ်ခုကို ဘယ်လိုကိုင်တွယ်မလဲ</h3>
+<ol>
+<li>Context ထည့်ပြီး return လုပ်ပါ။ <code>fmt.Errorf("load user %d: %w", id, err)</code> လိုမျိုး <code>%w</code> က မူရင်း error ကို wrap လုပ်ပေးပါတယ်။</li>
+<li>Handle လုပ်ပါ။ ဥပမာ not found ကို HTTP 404 ပြောင်းတယ်။</li>
+<li>လိုအပ်ရင် အပေါ်ဆုံး boundary (ဥပမာ HTTP handler) မှာ log လုပ်ပါ။ Layer တိုင်း log ထပ်မလုပ်ပါနဲ့။</li>
+</ol>
+<p>Error ကို handle လုပ်မလား၊ caller ဆီ return လုပ်မလား ရှင်းရှင်းလင်းလင်း ဆုံးဖြတ်ပါ။ Error ကို မသိချင်ယောင် မဆောင်ပါနဲ့။</p>
+<h3 id="sentinel-errors-and-errorsis">Sentinel errors and errors.Is</h3>
+<p><strong>Sentinel error:</strong> <code>ErrNotFound</code> လို package မှာ သတ်မှတ်ထားပြီး caller က အမှားအမျိုးအစားကို သိနိုင်တဲ့ error value ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> ErrNotFound = errors.New(<span class="hljs-string">"note not found"</span>) <span class="hljs-comment">// package-level, public</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">error</span>) {
+    n, ok := s.notes[id]
+    <span class="hljs-keyword">if</span> !ok {
+        <span class="hljs-keyword">return</span> Note{}, ErrNotFound
+    }
+    <span class="hljs-keyword">return</span> n, <span class="hljs-literal">nil</span>
+}
+<span class="hljs-comment">// In the handler:</span>
+n, err := s.store.Get(id)
+<span class="hljs-keyword">if</span> errors.Is(err, note.ErrNotFound) {   <span class="hljs-comment">// works even after wrapping with %w</span>
+    http.Error(w, <span class="hljs-string">"not found"</span>, http.StatusNotFound)
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    http.Error(w, <span class="hljs-string">"internal error"</span>, http.StatusInternalServerError)
+    <span class="hljs-keyword">return</span>
+}
+</code></pre></div>
+<p>Error string တူမတူ compare မလုပ်ဘဲ <code>errors.Is</code> သုံးပါ။ Custom error type က field တွေကို ထုတ်သုံးချင်ရင် <code>errors.As</code> သုံးပါ။ <code>%w</code> နဲ့ wrap လုပ်ထားတဲ့ error ကိုလည်း <code>errors.Is</code> နဲ့ စစ်နိုင်ပါတယ်။</p>
+<h3 id="panic-is-not-for-normal-errors">panic is not for normal errors</h3>
+<p><code>panic</code> က ပုံမှန် execution ကို ရပ်တန့်စေတယ်။ Recover မလုပ်ထားရင် program ရပ်သွားနိုင်ပါတယ်။ Bad request, missing row, timeout တွေက ပုံမှန်ကိုင်တွယ်ရမယ့် errors ဖြစ်လို့ panic မသုံးပါနဲ့။</p>
+<h3 id="ai-ရေးတတ်တဲ့-bad-patterns">AI ရေးတတ်တဲ့ bad patterns</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">result, _ := doThing()          <span class="hljs-comment">// BAD: error thrown away with _</span>
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    log.Println(err)            <span class="hljs-comment">// BAD: logged but not returned,</span>
+}                               <span class="hljs-comment">//      code keeps going with broken data</span>
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    <span class="hljs-keyword">return</span> err                  <span class="hljs-comment">// WEAK: no context, log says only "EOF"</span>
+}
+<span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+    log.Fatal(err)              <span class="hljs-comment">// BAD in a handler: kills the whole server</span>
+}
+http.Error(w, err.Error(), <span class="hljs-number">500</span>) <span class="hljs-comment">// BAD: leaks internal details (SQL, paths) to users</span>
+</code></pre></div>
+<h3 id="review-rules-2">Review rules</h3>
+<ul>
+<li>Diff ထဲမှာ <code>, _ :=</code> နဲ့ <code>_ =</code> ရှာပါ။ Error ကို ignore လုပ်ထားတာတိုင်းမှာ အကြောင်းရင်းရှိရမယ်။</li>
+<li><code>http.Error(...)</code> ရေးပြီး failure path မှာ ချက်ချင်း return လုပ်ရမယ်။ မဟုတ်ရင် code ဆက် run ပြီး response နှစ်ခါရေးနိုင်တယ်။</li>
+<li>Error identity ထိန်းထားဖို့ <code>%w</code> သုံးပါ။ <code>%v</code> နဲ့ format လုပ်တာ wrap မဟုတ်ပါဘူး။</li>
+</ul>
+<h2 id="part-5-interfaces-small-and-implicit">Part 5 — Interfaces: small and implicit</h2>
+<p>Interface ဆိုတာ လိုအပ်တဲ့ method signatures တွေ သတ်မှတ်ထားတာပါ။ Type တစ်ခုမှာ methods အားလုံး ရှိရင် <code>implements</code> မရေးဘဲ interface ကို satisfy လုပ်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Defined where it is USED (the handler), not where it is implemented.</span>
+<span class="hljs-keyword">type</span> NoteStore <span class="hljs-keyword">interface</span> {
+    Get(id <span class="hljs-type">string</span>) (note.Note, <span class="hljs-type">error</span>)
+    Save(n note.Note) <span class="hljs-type">error</span>
+}
+<span class="hljs-comment">// MemoryStore never mentions NoteStore, but it fits, so it works.</span>
+<span class="hljs-keyword">type</span> MemoryStore <span class="hljs-keyword">struct</span> { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(m *MemoryStore)</span></span> Get(id <span class="hljs-type">string</span>) (note.Note, <span class="hljs-type">error</span>) { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(m *MemoryStore)</span></span> Save(n note.Note) <span class="hljs-type">error</span>        { <span class="hljs-comment">/* ... */</span> }
+<span class="hljs-keyword">type</span> Handler <span class="hljs-keyword">struct</span> {
+    store NoteStore <span class="hljs-comment">// can be MemoryStore today, PostgresStore tomorrow, a fake in tests</span>
+}
+</code></pre></div>
+<p>ဒါက Go မှာ dependency injection နဲ့ testing လုပ်တဲ့ပုံစံပါ။ Handler က concrete MemoryStore ကို တိုက်ရိုက်မမှီခိုဘဲ <code>NoteStore</code> interface ကိုသုံးတယ်။ Test မှာ fake store လဲထည့်နိုင်တယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Interface</th>
+<th>Method</th>
+<th>ဘာအတွက်လဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>error</code></td>
+<td><code>Error() string</code></td>
+<td>Failure ကိုဖော်ပြတဲ့ value</td>
+</tr>
+<tr>
+<td><code>io.Reader</code></td>
+<td><code>Read(p []byte) (int, error)</code></td>
+<td>File, HTTP body စတဲ့ byte ဖတ်နိုင်တဲ့ source</td>
+</tr>
+<tr>
+<td><code>io.Writer</code></td>
+<td><code>Write(p []byte) (int, error)</code></td>
+<td>Bytes ရေးနိုင်တဲ့ destination</td>
+</tr>
+<tr>
+<td><code>http.Handler</code></td>
+<td><code>ServeHTTP(w, r)</code></td>
+<td>HTTP request ကို handle လုပ်နိုင်တာ</td>
+</tr>
+<tr>
+<td><code>fmt.Stringer</code></td>
+<td><code>String() string</code></td>
+<td>Type ကို string အဖြစ် ဖော်ပြပုံ</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Consumer-owned interface:</strong> Interface ကို implementation လုပ်တဲ့ package ထက် အဲဒီ behavior ကို လိုအပ်တဲ့ caller အနီးမှာ သတ်မှတ်တာပါ။ Caller က အမှန်တကယ်လိုတဲ့ methods တွေပဲ ထည့်နိုင်ပါတယ်။</p>
+<p>“Accept interfaces, return structs.” ဆိုတဲ့ Go convention က function input အတွက် လိုအပ်သလောက် interface သေးသေးလေး ယူပြီး concrete type ပြန်ပေးဖို့ ဆိုလိုပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// Good: works with a file, an HTTP body, a test string</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">ParseNotes</span><span class="hljs-params">(r io.Reader)</span></span> ([]Note, <span class="hljs-type">error</span>)
+<span class="hljs-comment">// Too specific: only works with a real file</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">ParseNotes</span><span class="hljs-params">(f *os.File)</span></span> ([]Note, <span class="hljs-type">error</span>)
+</code></pre></div>
+<p><code>any</code> (အရင် <code>interface{}</code>) က type မရွေးလက်ခံတယ်။ Dart <code>dynamic</code> လို type-specific operations ကို အလိုအလျောက် မရဘဲ type စစ်ဖို့ လိုတတ်ပါတယ်။</p>
+<h3 id="review-rules-3">Review rules</h3>
+<ul>
+<li>Methods 1–3 ခုပါတဲ့ interface က ပုံမှန်ပါ။ 10 ခုကျော်ဆို responsibility များနေသလား စစ်ပါ။</li>
+<li>Struct တိုင်းအတွက် အကြောင်းမရှိဘဲ interface ဆောက်စရာမလိုပါဘူး။</li>
+<li><code>any</code> သုံးရတဲ့ အကြောင်းရင်းရှိရမယ်။ Concrete type သို့မဟုတ် generics က ပိုသင့်တော်နိုင်ပါတယ်။</li>
+</ul>
+<h2 id="part-6-slices-maps-and-nil-traps">Part 6 — Slices, maps and nil traps</h2>
+<h3 id="slices">Slices</h3>
+<p>Slice ဆိုတာ grow လုပ်နိုင်တဲ့ list ပါ။ Internally shared backing array ကို ညွှန်းနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">notes := []Note{}                 <span class="hljs-comment">// empty, not nil</span>
+notes = <span class="hljs-built_in">append</span>(notes, n)          <span class="hljs-comment">// ALWAYS reassign: append may return a new array</span>
+<span class="hljs-keyword">for</span> i, n := <span class="hljs-keyword">range</span> notes {          <span class="hljs-comment">// i = index, n = a COPY of the item</span>
+    fmt.Println(i, n.Title)
+}
+first2 := notes[<span class="hljs-number">0</span>:<span class="hljs-number">2</span>]               <span class="hljs-comment">// shares memory with notes!</span>
+</code></pre></div>
+<ul>
+<li><code>append</code> က backing array အသစ် return လုပ်နိုင်တာကြောင့် ရလဒ်ကို ပြန် assign လုပ်ပါ။</li>
+<li><code>for _, n := range notes</code> ထဲက <code>n</code> က element value copy ဖြစ်ပါတယ်။ <code>n.Done = true</code> နဲ့ မူရင်း slice element မပြောင်းပါဘူး။ <code>notes[i].Done = true</code> သုံးပါ။</li>
+<li>Sub-slice တွေက backing array တူနိုင်လို့ <code>first2[0]</code> ကို ပြောင်းရင် <code>notes[0]</code> ပါ ပြောင်းနိုင်ပါတယ်။</li>
+</ul>
+<h3 id="maps">Maps</h3>
+<p>Map က key-value collection ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">m := <span class="hljs-built_in">make</span>(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note)   <span class="hljs-comment">// must create with make or a literal</span>
+m[<span class="hljs-string">"a"</span>] = n
+n, ok := m[<span class="hljs-string">"b"</span>]              <span class="hljs-comment">// "comma ok": ok is false if the key is missing</span>
+<span class="hljs-keyword">if</span> !ok { <span class="hljs-comment">/* not found */</span> }
+<span class="hljs-built_in">delete</span>(m, <span class="hljs-string">"a"</span>)
+</code></pre></div>
+<ol>
+<li>Nil map ကို ဖတ်လို့ရပေမယ့် write လုပ်ရင် panic ဖြစ်တယ်။ <code>make</code> သို့မဟုတ် literal နဲ့ initialize လုပ်ပါ။</li>
+<li>မရှိတဲ့ key ကို ဖတ်ရင် zero value ရတယ်။ Missing ကို ခွဲချင်ရင် <code>n, ok := m[id]</code> သုံးပါ။</li>
+<li>Map iteration order ကို အားမကိုးပါနဲ့။ API list မှာ order လိုရင် sort လုပ်ပါ။</li>
+</ol>
+<h3 id="concurrent-access-to-maps">Concurrent access to maps</h3>
+<p>HTTP requests အများကြီး goroutines အဖြစ် တစ်ပြိုင်တည်း run နိုင်ပါတယ်။ Store မှာ map တစ်ခု share လုပ်ထားပြီး concurrent reads/writes ကို မထိန်းရင် data race သို့မဟုတ် fatal concurrent map error ဖြစ်နိုင်ပါတယ်။</p>
+<p><strong>Mutex:</strong> Shared data ကို တစ်ချိန်တည်း မလုံခြုံစွာ ပြောင်းမိတာ ကာကွယ်တဲ့ lock ပါ။ <code>RWMutex</code> က readers အများကြီးကို ခွင့်ပြုနိုင်ပေမယ့် writer ရှိချိန်မှာ exclusive access ရစေပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> Store <span class="hljs-keyword">struct</span> {
+    mu    sync.RWMutex          <span class="hljs-comment">// protects notes</span>
+    notes <span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Save(n Note) {
+    s.mu.Lock()
+    <span class="hljs-keyword">defer</span> s.mu.Unlock()
+    s.notes[n.ID] = n
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) (Note, <span class="hljs-type">bool</span>) {
+    s.mu.RLock()                <span class="hljs-comment">// many readers at once are OK</span>
+    <span class="hljs-keyword">defer</span> s.mu.RUnlock()
+    n, ok := s.notes[id]
+    <span class="hljs-keyword">return</span> n, ok
+}
+</code></pre></div>
+<h3 id="nil-in-json">nil in JSON</h3>
+<p>Nil slice ကို JSON encode လုပ်ရင် <code>null</code> ဖြစ်တယ်။ Initialized empty slice ကို encode လုပ်ရင် <code>[]</code> ဖြစ်တယ်။ Mobile decoder အတွက် <code>notes := []Note{}</code> သို့မဟုတ် <code>make([]Note, 0)</code> သုံးပါ။</p>
+<h3 id="review-rules-4">Review rules</h3>
+<ul>
+<li>Request အများကြီးက ပြောင်းနိုင်တဲ့ shared map/slice တိုင်းမှာ mutex သို့မဟုတ် safe concurrency design ရှိရမယ်။</li>
+<li><code>sync.Mutex</code> ပါတဲ့ struct ကို copy မလုပ်ပါနဲ့။ Pointer နဲ့ pass လုပ်ပါ။</li>
+<li>Range loop မှာ copy ကို ပြောင်းပြီး မူရင်း data ပြောင်းမယ်လို့ ထင်ထားတာ ရှာပါ။</li>
+</ul>
+<h2 id="part-7-defer-context-and-goroutines">Part 7 — defer, context and goroutines</h2>
+<h3 id="defer-function-return-ဖြစ်ချိန်မှာ-run-မယ့်-code">defer — Function return ဖြစ်ချိန်မှာ run မယ့် code</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">readConfig</span><span class="hljs-params">(path <span class="hljs-type">string</span>)</span></span> ([]<span class="hljs-type">byte</span>, <span class="hljs-type">error</span>) {
+    f, err := os.Open(path)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>, fmt.Errorf(<span class="hljs-string">"open config: %w"</span>, err)
+    }
+    <span class="hljs-keyword">defer</span> f.Close()          <span class="hljs-comment">// runs at the end, even on early return</span>
+    <span class="hljs-keyword">return</span> io.ReadAll(f)
+}
+</code></pre></div>
+<p>Resource ဖွင့်ပါ၊ error စစ်ပါ၊ ပိတ်ဖို့ <code>defer</code> ခေါ်ပါ။ <code>mu.Unlock()</code>, <code>rows.Close()</code>, <code>resp.Body.Close()</code>, <code>cancel()</code> တွေမှာလည်း ဒီ pattern သုံးတယ်။</p>
+<p>Loop အတွင်း <code>defer</code> လုပ်ရင် iteration အဆုံးမှာ run တာ မဟုတ်ပါဘူး။ Function တစ်ခုလုံး return ဖြစ်မှ run တာကြောင့် file 10,000 ဖွင့်ထားမိနိုင်ပါတယ်။</p>
+<h3 id="contextcontext-request-က-အလုပ်ဆက်မလိုတော့ရင်-ရပ်နိုင်ဖို့">context.Context — Request က အလုပ်ဆက်မလိုတော့ရင် ရပ်နိုင်ဖို့</h3>
+<p>Context က cancellation signal နဲ့ deadline ကို သယ်ပေးတယ်။ Client connection ပြတ်သွားတာ သို့မဟုတ် deadline ပြည့်တာကြောင့် request cancel ဖြစ်လာရင် context-aware DB query လည်း ရပ်နိုင်သင့်တယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> GetNote(w http.ResponseWriter, r *http.Request) {
+    ctx := r.Context()                       <span class="hljs-comment">// every request has one</span>
+    n, err := h.store.Get(ctx, r.PathValue(<span class="hljs-string">"id"</span>))
+    <span class="hljs-comment">// ...</span>
+}
+<span class="hljs-comment">// Calling another service: always set a timeout</span>
+ctx, cancel := context.WithTimeout(ctx, <span class="hljs-number">2</span>*time.Second)
+<span class="hljs-keyword">defer</span> cancel()
+</code></pre></div>
+<p><strong>Deadline:</strong> အလုပ်တစ်ခု အပြီးလုပ်ဖို့ သတ်မှတ်ထားတဲ့ နောက်ဆုံးအချိန်။ <strong>Cancellation:</strong> အလုပ်ကို ဆက်မလုပ်တော့ဖို့ signal ပို့တာပါ။ Context ကို pass လုပ်ရုံနဲ့ arbitrary code အားလုံး အလိုအလျောက် မရပ်ပါဘူး။ Called function က cancellation ကို honor လုပ်ရပါတယ်။</p>
+<p><code>ctx</code> ကို ပုံမှန်အားဖြင့် first parameter ထားပါ။ Struct ထဲ request context မသိမ်းပါနဲ့။ Request အလယ်မှာ <code>context.Background()</code> အသစ်ဆောက်ပြီး cancellation မဖြတ်ပစ်ပါနဲ့။</p>
+<h3 id="goroutines-concurrent-execution">Goroutines — Concurrent execution</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">go</span> sendEmail(user)  <span class="hljs-comment">// starts in the background, returns immediately</span>
+</code></pre></div>
+<p>Goroutine စဖို့ <code>go</code> keyword တစ်ခုပဲလိုပေမယ့် ဘယ်လိုအဆုံးသတ်မလဲက ခက်ပါတယ်။</p>
+<p>PR မှာ <code>go</code> keyword တွေ့တိုင်း မေးရန်:</p>
+<ol>
+<li>ဘယ်အချိန် အဆုံးသတ်မလဲ။ Timeout မရှိတဲ့ network/channel wait က goroutine leak ဖြစ်နိုင်တယ်။</li>
+<li>Error ကို ဘယ်သူသိမလဲ။ Goroutine ထဲက error ကို caller ဆီ ပို့ဖို့ နည်းလမ်းလိုတယ်။</li>
+<li>Shared data သုံးသလား။ Mutex, channel သို့မဟုတ် safe design လိုနိုင်တယ်။</li>
+<li>Panic ဖြစ်နိုင်သလား။ Unrecovered panic က program ကို ရပ်စေနိုင်တယ်။</li>
+</ol>
+<p><strong>Goroutine leak:</strong> မပြီးဆုံးနိုင်တော့တဲ့ goroutine က memory/resource တွေ ဆက်ကိုင်ထားတာပါ။</p>
+<p>Default <code>http.Get(url)</code> client မှာ overall timeout မသတ်မှတ်ထားပါဘူး။ <code>&#x26;http.Client{Timeout: 5 * time.Second}</code> လို timeout ပါတဲ့ client သုံးပါ။</p>
+<h3 id="review-rules-5">Review rules</h3>
+<ul>
+<li><code>context.WithTimeout</code> သို့မဟုတ် <code>WithCancel</code> နောက်မှာ သင့်တော်တဲ့ <code>cancel()</code> cleanup ရှိပါစေ (ဥပမာ <code>defer cancel()</code>)။</li>
+<li>Handler ထဲက goroutine တိုင်းအတွက် အပေါ်က မေးခွန်းလေးခု ဖြေနိုင်ရမယ်။</li>
+<li><code>go test -race ./...</code> run လုပ်ပါ။ Race detector က စမ်းသပ်မှုမှာ တကယ်ဖြစ်လာတဲ့ shared-memory race တွေကို ရှာပေးတယ်။</li>
+</ul>
+<h2 id="part-8-let-the-tools-review-first-then-you">Part 8 — Let the tools review first, then you</h2>
+<p>Machine က ရှာပေးနိုင်တာကို အရင်ရှာခိုင်းပါ။ ပြီးမှ ကိုယ်တိုင် behavior review လုပ်ပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>ဘာရှာပေးလဲ</th>
+<th>ဘယ်အချိန်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gofmt -l .</code></td>
+<td>Formatting</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><code>go vet ./...</code></td>
+<td>Copied locks, wrong Printf args, suspicious code</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><code>staticcheck ./...</code></td>
+<td>Unused code, deprecated calls, common mistakes</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><code>go test ./...</code></td>
+<td>Test failures</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><code>go test -race ./...</code></td>
+<td>Data races</td>
+<td>Servers မှာ အမြဲစစ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Staticcheck install: <code>go install honnef.co/go/tools/cmd/staticcheck@latest</code>.</p>
+<h3 id="go-test-example">Go test example</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// file: store_test.go, same folder as store.go</span>
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">TestStore_GetMissing</span><span class="hljs-params">(t *testing.T)</span></span> {
+    s := NewStore()
+    _, err := s.Get(<span class="hljs-string">"nope"</span>)
+    <span class="hljs-keyword">if</span> !errors.Is(err, ErrNotFound) {
+        t.Fatalf(<span class="hljs-string">"want ErrNotFound, got %v"</span>, err)
+    }
+}
+</code></pre></div>
+<p>Test name က <code>Test</code> နဲ့စပြီး <code>t *testing.T</code> လက်ခံတယ်။ <code>_test.go</code> file မှာ ရေးတယ်။ Table-driven test ဆိုတာ test cases list တစ်ခုကို loop ပတ်ပြီး တစ်ခုချင်း စမ်းတဲ့ pattern ပါ။</p>
+<h2 id="day-1-review-checklist">Day 1 review checklist</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> <code>gofmt</code>, <code>go vet</code>, <code>staticcheck</code>, <code>go test -race</code> pass ဖြစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Error တိုင်း handle သို့မဟုတ် context နဲ့ wrap/return လုပ်တယ်။ Ignore လုပ်ရင် အကြောင်းပြချက်ရှိတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>http.Error</code> နောက်မှာ return ရှိတယ်။ Internal error text မပေါက်ကြားဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Request code ထဲ <code>panic</code> သို့မဟုတ် <code>log.Fatal</code> မသုံးဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Shared maps/slices ကို concurrency-safe design နဲ့ ကာကွယ်ထားတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> State ပြောင်းရမယ့် methods မှာ pointer receivers သုံးတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Map write မတိုင်ခင် initialize လုပ်တယ်။ Missing key အတွက် <code>, ok</code> စစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> ဖွင့်ထားတဲ့ resources တွေကို close လုပ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Context ကို အောက် layers တွေဆီ pass လုပ်ပြီး timeout cancellation cleanup ရှိတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Goroutine တိုင်းမှာ အဆုံးသတ်မယ့်နည်း၊ error path နဲ့ data safety ရှိတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> လိုအပ်တဲ့ names တွေပဲ export လုပ်တယ်။ Vague <code>utils</code> package မဆောက်ဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Interfaces သေးငယ်ပြီး သုံးရတဲ့အကြောင်းရင်းရှိတယ်။</li>
+</ul>
+<p>AI က code မြန်မြန်ရေးပေးနိုင်ပေမယ့် common bugs တွေလည်း ပါလာနိုင်ပါတယ်။ Senior reviewer တစ်ယောက်ရဲ့ value က typing speed တစ်ခုတည်း မဟုတ်ဘဲ code ကို သေချာဆုံးဖြတ်နိုင်တာပါ။</p>
+<h2 id="practical-assignment-2-hours">Practical assignment — 2 hours</h2>
+<p>AI နဲ့ tiny Notes API ဆောက်ပြီး ပြန် review လုပ်ပါ။ ပြီးရင် ရည်ရွယ်ချက်ရှိရှိ bug ထည့်ထားတဲ့ file ကို ကိုယ်တိုင်ရှာပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Time</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Build with AI</td>
+<td>25 min</td>
+<td>Running notes API</td>
+</tr>
+<tr>
+<td>2. Review AI code</td>
+<td>25 min</td>
+<td><code>REVIEW.md</code> findings</td>
+</tr>
+<tr>
+<td>3. Bug hunt, no AI</td>
+<td>35 min</td>
+<td>Bug list</td>
+</tr>
+<tr>
+<td>4. Fix and prove</td>
+<td>25 min</td>
+<td>Fixed file + 2 tests, race clean</td>
+</tr>
+<tr>
+<td>5. Compare AI review</td>
+<td>10 min</td>
+<td>Lessons 5 ခု</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="step-1-build-with-ai-25-min">Step 1 — Build with AI (25 min)</h3>
+<ol>
+<li>Folder တစ်ခုဆောက်ပြီး <code>go mod init github.com/&#x3C;you>/notes-api</code> run ပါ။</li>
+<li>AI ကို မူရင်း prompt ပေးပါ။</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">Write a small Go 1.23 HTTP API using only the standard library (net/http, 
+encoding/json, log/slog).
+In-memory store for notes {id, title, done}. Endpoints:
+POST /notes, GET /notes, GET /notes/{id}, PATCH /notes/{id}, DELETE 
+/notes/{id}.
+Layout: cmd/api/main.go and internal/note/ (note.go, store.go, handler.go).
+Return JSON. 404 for missing notes, 400 for bad input.
+</code></pre></div>
+<ol start="3">
+<li><code>go run ./cmd/api</code> နဲ့ run ပါ။</li>
+<li>curl နဲ့ စမ်းပါ။</li>
+</ol>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">curl -i -X POST localhost:8080/notes -d <span class="hljs-string">'{"title":"buy milk"}'</span>
+curl -i localhost:8080/notes
+curl -i localhost:8080/notes/does-not-exist
+curl -i -X POST localhost:8080/notes -d <span class="hljs-string">'not json'</span>
+</code></pre></div>
+<p>လောလောဆယ် bug တွေ့လည်း မပြင်သေးဘဲ run လို့ရအောင် အရင်လုပ်ပါ။</p>
+<h3 id="step-2-review-your-ais-code-25-min">Step 2 — Review your AI's code (25 min)</h3>
+<ol>
+<li><code>gofmt -l .</code>, <code>go vet ./...</code>, <code>staticcheck ./...</code> run ပြီး output မှတ်ပါ။</li>
+<li>Checklist 12 ချက်ကို file တစ်ခုချင်းမဟုတ်ဘဲ rule တစ်ခုချင်းစီနဲ့ project တစ်ခုလုံးမှာ စစ်ပါ။</li>
+<li><code>REVIEW.md</code> ထဲမှာ <code>file:line</code>, ဘာမှားလဲ၊ ဘာကြောင့်အရေးကြီးလဲ၊ ဘယ်လိုပြင်မလဲ ရေးပါ။ ဥပမာ <code>store.go:14</code> — map မှာ mutex မရှိ၊ concurrent POST နှစ်ခု server crash ဖြစ်စေနိုင်၊ <code>sync.RWMutex</code> ထည့်ရန်။</li>
+<li>ပြဿနာမတွေ့တဲ့ checklist point မှာလည်း ဘာကြောင့် OK လဲ ရေးပါ။</li>
+</ol>
+<h3 id="step-3-bug-hunt-without-ai-35-min">Step 3 — Bug hunt without AI (35 min)</h3>
+<p>အောက်က code ကို folder အသစ်ထဲ <code>main.go</code> အဖြစ် copy လုပ်ပါ။ <code>go mod init bughunt</code> run ပါ။ မူရင်း lesson မှာ ဒီ code က compile လုပ်နိုင်ပေမယ့် အနည်းဆုံး bug 10 ခုရှိတယ်လို့ ဖော်ပြထားပါတယ်။ Tools pass ဖြစ်ရုံနဲ့ correctness သက်သေမပြနိုင်ပါဘူး။</p>
+<p>Checklist နဲ့ Go Playground သုံးပြီး AI မသုံးဘဲ bug ရှာပါ။ <code>REVIEW.md</code> မှာ Step 2 ပုံစံနဲ့ ရေးပါ။ Answer key မကြည့်ခင် 7 ခု သို့မဟုတ် ပိုရှာနိုင်ရင် ကောင်းပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">package</span> main
+
+<span class="hljs-keyword">import</span> (
+	<span class="hljs-string">"encoding/json"</span>
+	<span class="hljs-string">"fmt"</span>
+	<span class="hljs-string">"log"</span>
+	<span class="hljs-string">"net/http"</span>
+	<span class="hljs-string">"strconv"</span>
+)
+
+<span class="hljs-keyword">type</span> Note <span class="hljs-keyword">struct</span> {
+	ID    <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>
+	Title <span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+	Done  <span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-keyword">type</span> Store <span class="hljs-keyword">struct</span> {
+	notes  <span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]Note
+	nextID <span class="hljs-type">int</span>
+}
+
+<span class="hljs-keyword">var</span> store = &#x26;Store{}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s Store)</span></span> Save(n Note) Note {
+	s.nextID++
+	n.ID = strconv.Itoa(s.nextID)
+	s.notes[n.ID] = n
+	<span class="hljs-keyword">return</span> n
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> Get(id <span class="hljs-type">string</span>) Note {
+	<span class="hljs-keyword">return</span> s.notes[id]
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> List() []Note {
+	<span class="hljs-keyword">var</span> out []Note
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> s.notes {
+		out = <span class="hljs-built_in">append</span>(out, n)
+	}
+	<span class="hljs-keyword">return</span> out
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *Store)</span></span> CompleteAll() {
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> s.notes {
+		n.Done = <span class="hljs-literal">true</span>
+	}
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">createNote</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	<span class="hljs-keyword">var</span> n Note
+	_ = json.NewDecoder(r.Body).Decode(&#x26;n)
+	<span class="hljs-keyword">if</span> n.Title == <span class="hljs-string">""</span> {
+		http.Error(w, <span class="hljs-string">"title is required"</span>, http.StatusBadRequest)
+	}
+	saved := store.Save(n)
+	<span class="hljs-keyword">go</span> http.Get(<span class="hljs-string">"https://hooks.example.com/note-created?id="</span> + saved.ID)
+	w.WriteHeader(http.StatusCreated)
+	json.NewEncoder(w).Encode(saved)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">getNote</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	n := store.Get(r.PathValue(<span class="hljs-string">"id"</span>))
+	json.NewEncoder(w).Encode(n)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">listNotes</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	json.NewEncoder(w).Encode(store.List())
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">completeAll</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	store.CompleteAll()
+	w.WriteHeader(http.StatusNoContent)
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">importNotes</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request)</span></span> {
+	<span class="hljs-keyword">var</span> notes []Note
+	<span class="hljs-keyword">if</span> err := json.NewDecoder(r.Body).Decode(&#x26;notes); err != <span class="hljs-literal">nil</span> {
+		log.Fatal(err)
+	}
+	<span class="hljs-keyword">for</span> _, n := <span class="hljs-keyword">range</span> notes {
+		store.Save(n)
+	}
+	fmt.Fprintf(w, <span class="hljs-string">"imported %d notes"</span>, <span class="hljs-built_in">len</span>(notes))
+}
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">main</span><span class="hljs-params">()</span></span> {
+	mux := http.NewServeMux()
+	mux.HandleFunc(<span class="hljs-string">"POST /notes"</span>, createNote)
+	mux.HandleFunc(<span class="hljs-string">"GET /notes"</span>, listNotes)
+	mux.HandleFunc(<span class="hljs-string">"GET /notes/{id}"</span>, getNote)
+	mux.HandleFunc(<span class="hljs-string">"POST /notes/complete-all"</span>, completeAll)
+	mux.HandleFunc(<span class="hljs-string">"POST /notes/import"</span>, importNotes)
+	log.Println(<span class="hljs-string">"listening on :8080"</span>)
+	log.Fatal(http.ListenAndServe(<span class="hljs-string">":8080"</span>, mux))
+}
+</code></pre></div>
+<p><strong>Hint (20 min ကြာမှကြည့်ရန်):</strong> Store initialize လုပ်ပုံ၊ method receiver တွေ၊ <code>http.Error</code> နောက်က control flow နဲ့ request အများကြီး <code>store.notes</code> ကို access လုပ်နိုင်ပုံကို စစ်ပါ။</p>
+<h3 id="step-4-fix-and-prove-it-25-min">Step 4 — Fix and prove it (25 min)</h3>
+<ol>
+<li>တွေ့ထားတဲ့ bug အားလုံး ပြင်ပါ။ AI သုံးနိုင်ပေမယ့် change တစ်ခုစီကို နားလည်ပြီးမှ လက်ခံပါ။</li>
+<li><code>main_test.go</code> မှာ <code>net/http/httptest</code> သုံးပြီး test နှစ်ခုရေးပါ။
+<ul>
+<li>Note နှစ်ခု create လုပ်ရင် ID နှစ်ခု မတူရမယ်။</li>
+<li>မရှိတဲ့ note ကို GET လုပ်ရင် 404 ရရမယ်။</li>
+</ul>
+</li>
+<li><code>go vet ./...</code> နဲ့ <code>go test -race ./...</code> run ပါ။</li>
+<li>Bonus — Goroutines 50 ခုက POST 50 ခု ပို့တဲ့ test ရေးပြီး မူရင်း version နဲ့ fixed version ကို race detector နဲ့ စမ်းပါ။</li>
+</ol>
+<h3 id="step-5-compare-with-an-ai-reviewer-10-min">Step 5 — Compare with an AI reviewer (10 min)</h3>
+<p>မူရင်း buggy file ကို AI ဆီပို့ပြီး “Review this Go code as a strict senior backend engineer. List every bug with severity.” လို့ မေးပါ။ ကိုယ်ရှာထားတာ၊ AI ရှာထားတာနဲ့ answer key တိုက်စစ်ပါ။ ကိုယ်လွတ်သွားတာ၊ AI လွတ်သွားတာ၊ နောက်ကစပြီး အမြဲစစ်မယ့် rule စတဲ့ lessons 5 ကြောင်းရေးပါ။</p>
+<h3 id="done-checklist">Done checklist</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Go 1.23+ နဲ့ staticcheck install ပြီးပြီ။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Notes API run ပြီး curl 4 ခု စမ်းပြီးပြီ။</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>REVIEW.md</code> မှာ checklist 12 ချက်အတွက် findings ရှိတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Answer key မကြည့်ခင် bug 7 ခုအထက် ရှာနိုင်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Fixed file က <code>go vet ./...</code> နဲ့ <code>go test -race ./...</code> pass ဖြစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> httptest tests နှစ်ခုရေးပြီး pass ဖြစ်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Lessons 5 ခု မှတ်ထားတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Mutex မရှိတဲ့ shared map က Go server ကို ဘာကြောင့် crash ဖြစ်စေနိုင်လဲ တစ်မိနစ်အတွင်း ရှင်းပြနိုင်တယ်။</li>
+</ul>
+<h2 id="answer-key-step-3-ပြီးမှဖတ်ရန်">Answer key — Step 3 ပြီးမှဖတ်ရန်</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Where</th>
+<th>Bug</th>
+<th>ဘာကြောင့်အရေးကြီးလဲ</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>var store = &#x26;Store{}</code></td>
+<td>Map မဆောက်ထား</td>
+<td>ပထမ POST မှာ nil map write panic ဖြစ်တယ်</td>
+<td><code>NewStore()</code> မှာ <code>make(map[string]Note)</code></td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>func (s Store) Save</code></td>
+<td>Value receiver</td>
+<td><code>nextID++</code> က copy ကိုပဲ ပြောင်းလို့ ID ထပ်နိုင်</td>
+<td><code>func (s *Store) Save</code></td>
+</tr>
+<tr>
+<td>3</td>
+<td>Store</td>
+<td>Map မှာ mutex မရှိ</td>
+<td>Concurrent access က race / fatal error ဖြစ်နိုင်</td>
+<td><code>sync.RWMutex</code> ထည့်ပြီး reads/writes အားလုံး protect လုပ်</td>
+</tr>
+<tr>
+<td>4</td>
+<td>createNote</td>
+<td>Decode error ignore</td>
+<td>Bad JSON ကို empty note လို သဘောထားမိ</td>
+<td>Error စစ်၊ 400 ပြန်</td>
+</tr>
+<tr>
+<td>5</td>
+<td>createNote</td>
+<td><code>http.Error</code> နောက် return မရှိ</td>
+<td>Invalid note save ပြီး response ထပ်ရေးနိုင်</td>
+<td>return ထည့်</td>
+</tr>
+<tr>
+<td>6</td>
+<td><code>go http.Get(...)</code></td>
+<td>Default client timeout မရှိ၊ error ignore၊ body မပိတ်</td>
+<td>Slow webhook ကြောင့် goroutine/connection leak ဖြစ်နိုင်</td>
+<td>Timeout ပါတဲ့ client၊ error စစ်၊ <code>defer resp.Body.Close()</code></td>
+</tr>
+<tr>
+<td>7</td>
+<td>getNote</td>
+<td>Missing key ကို zero value ပြန်</td>
+<td>404 မဟုတ်ဘဲ ID အလွတ်နဲ့ 200 ရတယ်</td>
+<td><code>n, ok</code> စစ်ပြီး <code>ErrNotFound</code> return</td>
+</tr>
+<tr>
+<td>8</td>
+<td>List</td>
+<td>Nil slice၊ map order မတည်ငြိမ်</td>
+<td><code>null</code> ပြန်တာ mobile decoder ပြဿနာ ဖြစ်နိုင်</td>
+<td><code>make([]Note, 0, len(s.notes))</code> နဲ့ sort</td>
+</tr>
+<tr>
+<td>9</td>
+<td>CompleteAll</td>
+<td>range value copy</td>
+<td>Note တစ်ခုမှ done မဖြစ်</td>
+<td><code>n.Done = true; s.notes[id] = n</code></td>
+</tr>
+<tr>
+<td>10</td>
+<td>importNotes</td>
+<td>Handler ထဲ <code>log.Fatal</code></td>
+<td>Bad request တစ်ခုကြောင့် server တစ်ခုလုံး ရပ်နိုင်</td>
+<td>400 နဲ့ return</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Encode calls</td>
+<td>Error ignore၊ Content-Type မသတ်မှတ်</td>
+<td>Client JSON parse မလုပ်နိုင်တာ ဖြစ်နိုင်</td>
+<td><code>Content-Type: application/json</code>; encode errors log လုပ်</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Global store</td>
+<td>Package-level hidden state</td>
+<td>Test လုပ်ရခက်၊ dependency ဖုံးနေ</td>
+<td>Handler struct ထဲ store inject လုပ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Bug 1, 2, 3, 5 နဲ့ 10 ကို ရှာနိုင်ရင် outage ဖြစ်စေနိုင်တဲ့ အရေးကြီးတဲ့ပြဿနာတွေကို ဖမ်းနိုင်ပြီ ဖြစ်ပါတယ်။</p>
+<p><strong>Next: Day 2 — API Design That Mobile Apps Love to Use.</strong></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Backend Engineer Shortcut","href":"/learn/backend/backend-engineer-shortcut/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/backend-engineer-shortcut/","backLabel":"Backend Engineer Shortcut","lesson":{"label":"Day 1","title":"Go Essentials for Reading and Reviewing Code","minutes":19,"lang":"mm","html":"$24","headings":[{"id":"ဒီနေ့-ဘယ်လိုလေ့လာမလဲ","text":"ဒီနေ့ ဘယ်လိုလေ့လာမလဲ","depth":2},{"id":"မစခင်-go-install-လုပ်ရန်-5-min","text":"မစခင် Go install လုပ်ရန် (5 min)","depth":3},{"id":"part-1-the-go-mindset","text":"Part 1 — The Go mindset","depth":2},{"id":"senior-တစ်ယောက်-go-pr-မှာ-အရင်စစ်တာ","text":"Senior တစ်ယောက် Go PR မှာ အရင်စစ်တာ","depth":3},{"id":"part-2-how-a-go-project-is-laid-out","text":"Part 2 — How a Go project is laid out","depth":2},{"id":"go-file-တစ်ခုဖတ်ဖို့-သိရမယ့်-rules-လေးခု","text":"Go file တစ်ခုဖတ်ဖို့ သိရမယ့် rules လေးခု","depth":3},{"id":"useful-commands","text":"Useful commands","depth":3},{"id":"review-rules","text":"Review rules","depth":3},{"id":"part-3-types-structs-methods-pointers-zero-values","text":"Part 3 — Types: structs, methods, pointers, zero values","depth":2},{"id":"pointers-in-one-minute","text":"Pointers in one minute","depth":3},{"id":"zero-values","text":"Zero values","depth":3},{"id":"short-declaration-and-constructors","text":"Short declaration and constructors","depth":3},{"id":"review-rules-1","text":"Review rules","depth":3},{"id":"part-4-errors-the-most-important-part-of-today","text":"Part 4 — Errors: the most important part of today","depth":2},{"id":"error-တစ်ခုကို-ဘယ်လိုကိုင်တွယ်မလဲ","text":"Error တစ်ခုကို ဘယ်လိုကိုင်တွယ်မလဲ","depth":3},{"id":"sentinel-errors-and-errorsis","text":"Sentinel errors and errors.Is","depth":3},{"id":"panic-is-not-for-normal-errors","text":"panic is not for normal errors","depth":3},{"id":"ai-ရေးတတ်တဲ့-bad-patterns","text":"AI ရေးတတ်တဲ့ bad patterns","depth":3},{"id":"review-rules-2","text":"Review rules","depth":3},{"id":"part-5-interfaces-small-and-implicit","text":"Part 5 — Interfaces: small and implicit","depth":2},{"id":"review-rules-3","text":"Review rules","depth":3},{"id":"part-6-slices-maps-and-nil-traps","text":"Part 6 — Slices, maps and nil traps","depth":2},{"id":"slices","text":"Slices","depth":3},{"id":"maps","text":"Maps","depth":3},{"id":"concurrent-access-to-maps","text":"Concurrent access to maps","depth":3},{"id":"nil-in-json","text":"nil in JSON","depth":3},{"id":"review-rules-4","text":"Review rules","depth":3},{"id":"part-7-defer-context-and-goroutines","text":"Part 7 — defer, context and goroutines","depth":2},{"id":"defer-function-return-ဖြစ်ချိန်မှာ-run-မယ့်-code","text":"defer — Function return ဖြစ်ချိန်မှာ run မယ့် code","depth":3},{"id":"contextcontext-request-က-အလုပ်ဆက်မလိုတော့ရင်-ရပ်နိုင်ဖို့","text":"context.Context — Request က အလုပ်ဆက်မလိုတော့ရင် ရပ်နိုင်ဖို့","depth":3},{"id":"goroutines-concurrent-execution","text":"Goroutines — Concurrent execution","depth":3},{"id":"review-rules-5","text":"Review rules","depth":3},{"id":"part-8-let-the-tools-review-first-then-you","text":"Part 8 — Let the tools review first, then you","depth":2},{"id":"go-test-example","text":"Go test example","depth":3},{"id":"day-1-review-checklist","text":"Day 1 review checklist","depth":2},{"id":"practical-assignment-2-hours","text":"Practical assignment — 2 hours","depth":2},{"id":"step-1-build-with-ai-25-min","text":"Step 1 — Build with AI (25 min)","depth":3},{"id":"step-2-review-your-ais-code-25-min","text":"Step 2 — Review your AI's code (25 min)","depth":3},{"id":"step-3-bug-hunt-without-ai-35-min","text":"Step 3 — Bug hunt without AI (35 min)","depth":3},{"id":"step-4-fix-and-prove-it-25-min","text":"Step 4 — Fix and prove it (25 min)","depth":3},{"id":"step-5-compare-with-an-ai-reviewer-10-min","text":"Step 5 — Compare with an AI reviewer (10 min)","depth":3},{"id":"done-checklist","text":"Done checklist","depth":3},{"id":"answer-key-step-3-ပြီးမှဖတ်ရန်","text":"Answer key — Step 3 ပြီးမှဖတ်ရန်","depth":2}]},"langs":[{"lang":"en","href":"/learn/backend/backend-engineer-shortcut/day-1/"},{"lang":"mm","href":"/learn/backend/backend-engineer-shortcut/day-1/mm/"}],"lessons":[{"title":"Go Essentials for Reading and Reviewing Code","label":"Day 1","href":"/learn/backend/backend-engineer-shortcut/day-1/mm/","kind":"md","current":true},{"title":"API Design That Mobile Apps Love to Use","label":"Day 2","href":"/learn/backend/backend-engineer-shortcut/day-2/mm/","kind":"md","current":false},{"title":"Go Backend Architecture & Project Structure","label":"Day 3","href":"/learn/backend/backend-engineer-shortcut/day-3/mm/","kind":"md","current":false}],"prev":"$undefined","next":{"title":"API Design That Mobile Apps Love to Use","label":"Day 2","href":"/learn/backend/backend-engineer-shortcut/day-2/mm/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn"}],["$","meta","1",{"name":"description","content":"တစ်ပိုင်းစီရဲ့ နောက်ဆုံးမှာ Review rules ပါမယ်။ Senior တစ်ယောက် PR review လုပ်ရင် စစ်တဲ့အချက်တွေဖြစ်ပါတယ်။ ကိုယ့် notes ထဲမှာ မှတ်ထားပါ။ Day 14 ရောက်ရင် ကိုယ့် review checklist…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/mm/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/"}],["$","link","4",{"rel":"alternate","hrefLang":"my","href":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/mm/"}],["$","meta","5",{"property":"og:title","content":"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn"}],["$","meta","6",{"property":"og:description","content":"တစ်ပိုင်းစီရဲ့ နောက်ဆုံးမှာ Review rules ပါမယ်။ Senior တစ်ယောက် PR review လုပ်ရင် စစ်တဲ့အချက်တွေဖြစ်ပါတယ်။ ကိုယ့် notes ထဲမှာ မှတ်ထားပါ။ Day 14 ရောက်ရင် ကိုယ့် review checklist…"}],["$","meta","7",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-1/mm/"}],["$","meta","8",{"property":"og:site_name","content":"Learn"}],["$","meta","9",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","13",{"property":"og:type","content":"article"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Go Essentials for Reading and Reviewing Code · Backend Engineer Shortcut · Learn"}],["$","meta","16",{"name":"twitter:description","content":"တစ်ပိုင်းစီရဲ့ နောက်ဆုံးမှာ Review rules ပါမယ်။ Senior တစ်ယောက် PR review လုပ်ရင် စစ်တဲ့အချက်တွေဖြစ်ပါတယ်။ ကိုယ့် notes ထဲမှာ မှတ်ထားပါ။ Day 14 ရောက်ရင် ကိုယ့် review checklist…"}],["$","meta","17",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","18",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","19",{"name":"twitter:image:width","content":"1200"}],["$","meta","20",{"name":"twitter:image:height","content":"630"}],["$","link","21",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","22",{}]]

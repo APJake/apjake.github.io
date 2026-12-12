@@ -1,0 +1,196 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-9",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-9","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"Checklist နဲ့ အထင်လွဲမှုများ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"အခန်း ၁–၈ မှာ သင်ခဲ့တာတွေကို လက်တွေ့ သုံးလို့ရတဲ့ checklist အဖြစ် စုထားပါတယ်။ ပြီးတော့ SEO အကြောင်း အဖြစ်များတဲ့ အထင်လွဲမှုတွေ ကို ရှင်းပြပါမယ်။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-9/"}],["$","meta","3",{"property":"og:title","content":"Checklist နဲ့ အထင်လွဲမှုများ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"အခန်း ၁–၈ မှာ သင်ခဲ့တာတွေကို လက်တွေ့ သုံးလို့ရတဲ့ checklist အဖြစ် စုထားပါတယ်။ ပြီးတော့ SEO အကြောင်း အဖြစ်များတဲ့ အထင်လွဲမှုတွေ ကို ရှင်းပြပါမယ်။"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-9/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Checklist နဲ့ အထင်လွဲမှုများ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"အခန်း ၁–၈ မှာ သင်ခဲ့တာတွေကို လက်တွေ့ သုံးလို့ရတဲ့ checklist အဖြစ် စုထားပါတယ်။ ပြီးတော့ SEO အကြောင်း အဖြစ်များတဲ့ အထင်လွဲမှုတွေ ကို ရှင်းပြပါမယ်။"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:T4bd1,<h2 id="ဒီအခန်းမှာ">ဒီအခန်းမှာ</h2>
+<p>အခန်း ၁–၈ မှာ သင်ခဲ့တာတွေကို <strong>လက်တွေ့ သုံးလို့ရတဲ့ checklist</strong> အဖြစ် စုထားပါတယ်။ ပြီးတော့ SEO အကြောင်း အဖြစ်များတဲ့ <strong>အထင်လွဲမှုတွေ</strong> ကို ရှင်းပြပါမယ်။</p>
+<h2 id="site-အသစ်-launch-checklist">Site အသစ် launch checklist</h2>
+<h3 id="technical-အခန်း-၄">Technical (အခန်း ၄)</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> HTTPS၊ <code>http</code> → <code>https</code> redirect</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>www</code> / <code>www</code> မပါ — တစ်ခုတည်းကို ရွေးပြီး ကျန်တာကို 301 redirect</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>robots.txt</code> ရှိတယ်၊ <code>Sitemap:</code> line ပါတယ်၊ အရေးကြီး page တွေ မပိတ်ထားဘူး</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>sitemap.xml</code> ကို build/deploy တိုင်း <strong>အလိုအလျောက်</strong> ထုတ်တယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Sitemap ထဲမှာ canonical URL တွေပဲ ပါတယ် (redirect, noindex, 404 မပါ)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Page တိုင်းမှာ self-referencing canonical</li>
+<li class="task-list-item"><input type="checkbox" disabled> Staging ကနေ ကျန်ခဲ့တဲ့ <code>noindex</code> မရှိဘူး</li>
+<li class="task-list-item"><input type="checkbox" disabled> မရှိတဲ့ page က <code>404</code> status ပြန်တယ် (soft 404 မဟုတ်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> ဘာသာ version တွေ ရှိရင် hreflang (မြန်မာ = <code>my</code>) အပြန်အလှန်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Phone မှာ ဖတ်ရလွယ်တယ်၊ viewport meta ပါတယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> PageSpeed Insights: LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1</li>
+<li class="task-list-item"><input type="checkbox" disabled> အဓိက content က HTML ထဲမှာ ပါတယ် (View Page Source နဲ့ စစ်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Link တွေက <code>&#x3C;a href></code> နဲ့</li>
+</ul>
+<h3 id="on-page-အခန်း-၂-၃">On-page (အခန်း ၂၊ ၃)</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Page တိုင်းမှာ မတူတဲ့ <code>&#x3C;title></code> (topic ရှေ့၊ brand နောက်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Page တိုင်းမှာ မတူတဲ့ meta description</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>&#x3C;h1></code> တစ်ခု၊ heading အဆင့် မှန်</li>
+<li class="task-list-item"><input type="checkbox" disabled> URL တိုတို၊ စာလုံးသေး၊ hyphen</li>
+<li class="task-list-item"><input type="checkbox" disabled> ပုံတိုင်းမှာ alt text ဒါမှမဟုတ် <code>alt=""</code>၊ width/height၊ ချုံ့ထား</li>
+<li class="task-list-item"><input type="checkbox" disabled> Internal link တွေ၊ orphan page မရှိ</li>
+<li class="task-list-item"><input type="checkbox" disabled> <code>&#x3C;html lang></code> မှန် (မြန်မာဆို <code>my</code>)၊ UTF-8၊ Myanmar Unicode</li>
+<li class="task-list-item"><input type="checkbox" disabled> Open Graph + share ပုံ (1200 × 630)</li>
+</ul>
+<h3 id="structured-data-အခန်း-၅">Structured data (အခန်း ၅)</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Homepage မှာ <code>Organization</code> ဒါမှမဟုတ် <code>Person</code> + <code>sameAs</code> + <code>alternateName</code></li>
+<li class="task-list-item"><input type="checkbox" disabled> Homepage မှာ <code>WebSite</code></li>
+<li class="task-list-item"><input type="checkbox" disabled> Content type နဲ့ ကိုက်တဲ့ schema (Article, Product, Recipe, Event...)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Rich Results Test နဲ့ Schema Markup Validator မှာ error မရှိ</li>
+<li class="task-list-item"><input type="checkbox" disabled> Page ပေါ်မှာ မမြင်ရတဲ့/မမှန်တဲ့ data မထည့်ထား</li>
+</ul>
+<h3 id="content-အခန်း-၆">Content (အခန်း ၆)</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Page တိုင်းက intent တစ်ခုကို ပြည့်ပြည့်စုံစုံ ဖြေတယ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> ဘယ်သူ ရေးလဲ၊ About page၊ ဆက်သွယ်ရန်</li>
+<li class="task-list-item"><input type="checkbox" disabled> ရက်စွဲ၊ ကိုးကားချက်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Keyword stuffing, hidden text မရှိ</li>
+</ul>
+<h3 id="setup-အခန်း-၇-၈">Setup (အခန်း ၇၊ ၈)</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Search Console (Domain property) verify ပြီး</li>
+<li class="task-list-item"><input type="checkbox" disabled> Sitemap submit ပြီး</li>
+<li class="task-list-item"><input type="checkbox" disabled> Bing Webmaster Tools</li>
+<li class="task-list-item"><input type="checkbox" disabled> Analytics</li>
+<li class="task-list-item"><input type="checkbox" disabled> Social profile တွေမှာ website link၊ နာမည် တစ်ညီတည်း</li>
+<li class="task-list-item"><input type="checkbox" disabled> ဆိုင်/လုပ်ငန်းဆို Google Business Profile, NAP တစ်ညီတည်း</li>
+</ul>
+<h2 id="page-အသစ်-publish-checklist">Page အသစ် publish checklist</h2>
+<p>Site ရှိပြီးသားမှာ page အသစ် တစ်ခု ထည့်တိုင်း:</p>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Keyword/intent ကို ရွေးပြီး တခြား page နဲ့ မထပ်ဘူး (cannibalization မဖြစ်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Title, description, h1, URL</li>
+<li class="task-list-item"><input type="checkbox" disabled> ပုံ alt text</li>
+<li class="task-list-item"><input type="checkbox" disabled> Site ထဲက သက်ဆိုင်တဲ့ page <strong>၂–၃ ခု</strong> ကနေ ဒီ page ကို link ချိတ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Structured data (လိုရင်)</li>
+<li class="task-list-item"><input type="checkbox" disabled> Sitemap ထဲ ပါလား (အလိုအလျောက်ဆို စစ်ရုံပဲ)</li>
+<li class="task-list-item"><input type="checkbox" disabled> အရေးကြီးရင် URL Inspection → Request indexing</li>
+</ul>
+<h2 id="လစဉ်-စစ်ဆေးရန်">လစဉ် စစ်ဆေးရန်</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Search Console → Performance: clicks/impressions အပြောင်းအလဲ၊ CTR နည်းတဲ့ page</li>
+<li class="task-list-item"><input type="checkbox" disabled> Page indexing: index ဝင်သင့်ပြီး မဝင်တဲ့ page</li>
+<li class="task-list-item"><input type="checkbox" disabled> Core Web Vitals: "Poor" URL အသစ်</li>
+<li class="task-list-item"><input type="checkbox" disabled> Manual actions / Security issues: ဘာမှ မရှိဘူးလား</li>
+<li class="task-list-item"><input type="checkbox" disabled> ဟောင်းသွားတဲ့ content ကို update</li>
+</ul>
+<h2 id="အထင်လွဲမှုများ">အထင်လွဲမှုများ</h2>
+<h3 id="-meta-namekeywords-ထည့်ရမယ်">❌ "<code>&#x3C;meta name="keywords"></code> ထည့်ရမယ်"</h3>
+<p>Google က <code>meta keywords</code> tag ကို <strong>2009 ကတည်းက</strong> ranking မှာ မသုံးတော့ကြောင်း တရားဝင် ကြေညာခဲ့ပါတယ်။ ထည့်ထားလည်း အကျိုးမရှိပါဘူး။ ပြိုင်ဘက်တွေကို ကိုယ့် keyword strategy ပြပေးလိုက်သလိုပဲ ဖြစ်ပါတယ်။</p>
+<h3 id="-sitemap-ကို-နေ့တိုင်း-ပြန်-submit-လုပ်ရမယ်">❌ "Sitemap ကို နေ့တိုင်း ပြန် submit လုပ်ရမယ်"</h3>
+<p>တစ်ခါ submit လုပ်ရုံပါပဲ။ URL တူနေသရွေ့ Google က အလိုလို ပြန်ဖတ်ပါတယ်။ ပြန်နှိပ်လည်း ပိုမြန်မလာပါဘူး။</p>
+<h3 id="-request-indexing-ကို-ခဏခဏ-နှိပ်ရင်-ပိုမြန်တယ်">❌ "Request indexing ကို ခဏခဏ နှိပ်ရင် ပိုမြန်တယ်"</h3>
+<p>မမြန်ပါဘူး။ တစ်ကြိမ် တောင်းဆိုရုံနဲ့ queue ထဲ ရောက်ပါပြီ။ ကန့်သတ်ချက်လည်း ရှိပါတယ်။</p>
+<h3 id="-page-မှာ-keyword-ကို-၂၃-ပါရမယ်-keyword-density">❌ "Page မှာ keyword ကို ၂–၃% ပါရမယ် (keyword density)"</h3>
+<p>Google က keyword density ကို ranking factor အဖြစ် မသုံးပါဘူး။ ခေတ်မီ search engine တွေက စကားလုံးတွေ ရေတွက်တာ မဟုတ်ဘဲ <strong>အဓိပ္ပာယ်ကို နားလည်</strong>ပါတယ်။ သဘာဝကျကျ ရေးပါ။</p>
+<h3 id="-စာလုံး-၂၀၀၀-ကျော်မှ-rank-ရမယ်">❌ "စာလုံး ၂၀၀၀ ကျော်မှ rank ရမယ်"</h3>
+<p>Word count က ranking factor မဟုတ်ပါဘူး။ "ရန်ကုန် အချိန် ဘယ်နှနာရီလဲ" ဆိုတဲ့ မေးခွန်းကို စာလုံး ၂၀၀၀ နဲ့ ဖြေရင် ပိုဆိုးပါတယ်။ <strong>မေးခွန်းကို ဖြေဖို့ လိုသလောက်</strong> ရေးပါ။</p>
+<h3 id="-domain-နာမည်ထဲ-keyword-ပါရမယ်-best-tea-shop-yangoncom">❌ "Domain နာမည်ထဲ keyword ပါရမယ်" (<code>best-tea-shop-yangon.com</code>)</h3>
+<p>Exact-match domain ရဲ့ အားသာချက်ကို Google က 2012 မှာ လျှော့ချခဲ့ပါတယ်။ မှတ်မိလွယ်တဲ့ <strong>brand နာမည်</strong> က ပိုကောင်းပါတယ်။ Wikipedia, Python, MDN — ဘယ်ဟာမှ keyword domain မဟုတ်ပါဘူး။</p>
+<h3 id="-structured-data-ထည့်ရင်-ranking-တက်မယ်">❌ "Structured data ထည့်ရင် ranking တက်မယ်"</h3>
+<p>Structured data က <strong>rich result</strong> ရဖို့ ကူညီပြီး Google ကို content နားလည်စေပါတယ်။ Ranking ကို တိုက်ရိုက် မမြှင့်ပါဘူး။ (အခန်း ၅)</p>
+<h3 id="-backlink-များလေ-ကောင်းလေ">❌ "Backlink များလေ ကောင်းလေ"</h3>
+<p>Link ၁၀၀၀ ဝယ်တာထက် ယုံကြည်ရတဲ့ site <strong>တစ်ခု</strong> က သဘာဝကျကျ ညွှန်းတာ ပိုတန်ဖိုးရှိပါတယ်။ Link ဝယ်တာက spam ပါ။ (အခန်း ၇)</p>
+<h3 id="-facebook-like-များရင်-google-ranking-တက်မယ်">❌ "Facebook like များရင် Google ranking တက်မယ်"</h3>
+<p>Social signal က Google ရဲ့ တိုက်ရိုက် ranking factor မဟုတ်ပါဘူး။ ဒါပေမဲ့ content ကို ဖြန့်ဝေပေးလို့ link ရလာစေနိုင်ပါတယ်။</p>
+<h3 id="-google-ads-ပေးရင်-organic-ranking-တက်မယ်">❌ "Google Ads ပေးရင် organic ranking တက်မယ်"</h3>
+<p>Google Ads နဲ့ organic ranking က <strong>လုံးဝ သီးခြား</strong> system ပါ။ Ads ပေးတာက organic ranking ကို မထိခိုက်ပါဘူး။</p>
+<h3 id="-ai-ရလဒ်တွေအတွက်-seo-အသစ်-geoaeo-လုပ်ရမယ်">❌ "AI ရလဒ်တွေအတွက် SEO အသစ် (GEO/AEO) လုပ်ရမယ်"</h3>
+<p>Google ရဲ့ လမ်းညွှန်ချက်အရ AI Overviews / AI Mode မှာ ပေါ်ဖို့ <strong>ထူးခြားတဲ့ optimization မလိုပါဘူး</strong>။ အခြေခံ SEO ကောင်းကောင်းနဲ့ အရည်အသွေးကောင်းတဲ့ content က AI ရလဒ်တွေအတွက်လည်း အလုပ်ဖြစ်ပါတယ်။ "AI အတွက် အထူး file" ဆိုပြီး ရောင်းတဲ့ ဝန်ဆောင်မှုတွေကို သတိထားပါ။</p>
+<h3 id="-seo-က-တစ်ခါလုပ်ရင်-ပြီးပြီ">❌ "SEO က တစ်ခါလုပ်ရင် ပြီးပြီ"</h3>
+<p>Content ဟောင်းသွားတယ်၊ ပြိုင်ဘက် အသစ်တွေ လာတယ်၊ Google update လုပ်တယ်၊ site မှာ bug အသစ်တွေ ဖြစ်တယ်။ SEO က <strong>ဥယျာဉ်စိုက်တာ</strong> နဲ့ တူပါတယ်။ ပုံမှန် ရေလောင်း၊ ပေါင်းနုတ်ရပါတယ်။</p>
+<h3 id="-seo-agency-က-google-1-ကို-အာမခံတယ်">❌ "SEO agency က Google #1 ကို အာမခံတယ်"</h3>
+<p>Google ကိုယ်တိုင်က <strong>ဘယ်သူ့ကိုမှ ranking အာမခံမပေးပါဘူး</strong>။ ဒီလို အာမခံချက် ပေးတဲ့သူတွေက spam နည်းလမ်း (link ဝယ်တာ စသည်) သုံးတတ်ပြီး site ကို ပြစ်ဒဏ် ခံရစေနိုင်ပါတယ်။ Google ရဲ့ <a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener noreferrer">"Do you need an SEO?"</a> page မှာ ရှောင်ရမယ့် သတိပေးချက်တွေ ဖတ်ကြည့်ပါ။</p>
+<h2 id="နောက်ထပ်-လေ့လာရန်">နောက်ထပ် လေ့လာရန်</h2>
+<p>ဒီ series ပြီးသွားရင် ဆက်လေ့လာဖို့:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>ဘာလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://developers.google.com/search">Google Search Central</a></td>
+<td>Google ရဲ့ တရားဝင် documentation, blog။ အမှန်ကန်ဆုံး source</td>
+</tr>
+<tr>
+<td><a href="https://www.youtube.com/@GoogleSearchCentral">Google Search Central YouTube</a></td>
+<td>Google ဝန်ထမ်းတွေရဲ့ video ရှင်းပြချက်</td>
+</tr>
+<tr>
+<td><a href="https://web.dev/">web.dev</a></td>
+<td>Performance, Core Web Vitals, accessibility</td>
+</tr>
+<tr>
+<td><a href="https://schema.org/">schema.org</a></td>
+<td>Structured data vocabulary အပြည့်အစုံ</td>
+</tr>
+<tr>
+<td><a href="https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a">Bing Webmaster Guidelines</a></td>
+<td>Bing ရဲ့ လမ်းညွှန်ချက်</td>
+</tr>
+<tr>
+<td><a href="https://developer.mozilla.org/">MDN Web Docs</a></td>
+<td>HTML, meta tag တွေရဲ့ reference</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="နောက်ဆုံး-အကြံပြုချက်">နောက်ဆုံး အကြံပြုချက်</h2>
+<p>SEO ကို ရှုပ်ထွေးစေတဲ့ အကြံဉာဏ်တွေ အများကြီး ရှိပေမဲ့ အနှစ်ချုပ်က ရိုးရှင်းပါတယ်။</p>
+<ol>
+<li><strong>လူတွေ ရှာနေတဲ့ မေးခွန်းကို</strong> (အခန်း ၂)</li>
+<li><strong>အကောင်းဆုံး ဖြေပေးတဲ့ content ရေးပါ</strong> (အခန်း ၆)</li>
+<li><strong>Google ဖတ်လို့ရ၊ နားလည်လို့ရအောင် လုပ်ပါ</strong> (အခန်း ၃၊ ၄၊ ၅)</li>
+<li><strong>တိုင်းတာပြီး တဖြည်းဖြည်း ပြင်ပါ</strong> (အခန်း ၈)</li>
+</ol>
+<p>Google ရဲ့ ရည်ရွယ်ချက်နဲ့ ကိုယ့်ရည်ရွယ်ချက် တစ်ထပ်တည်း ဖြစ်တဲ့အခါ ("ရှာတဲ့သူကို ကူညီဖို့") SEO က အလိုလို ကောင်းလာပါတယ်။</p>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag" target="_blank" rel="noopener noreferrer">Google does not use the keywords meta tag in web ranking (2009)</a> — Google Search Central Blog</li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/do-i-need-seo" target="_blank" rel="noopener noreferrer">Do you need an SEO?</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">SEO Starter Guide</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide#things-we-believe-you-shouldnt-focus-on" target="_blank" rel="noopener noreferrer">Search Engine Optimization (SEO) Starter Guide — myths</a> — Google Search Central</li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 9","title":"Checklist နဲ့ အထင်လွဲမှုများ","minutes":6,"lang":"mm","html":"$25","headings":[{"id":"ဒီအခန်းမှာ","text":"ဒီအခန်းမှာ","depth":2},{"id":"site-အသစ်-launch-checklist","text":"Site အသစ် launch checklist","depth":2},{"id":"technical-အခန်း-၄","text":"Technical (အခန်း ၄)","depth":3},{"id":"on-page-အခန်း-၂-၃","text":"On-page (အခန်း ၂၊ ၃)","depth":3},{"id":"structured-data-အခန်း-၅","text":"Structured data (အခန်း ၅)","depth":3},{"id":"content-အခန်း-၆","text":"Content (အခန်း ၆)","depth":3},{"id":"setup-အခန်း-၇-၈","text":"Setup (အခန်း ၇၊ ၈)","depth":3},{"id":"page-အသစ်-publish-checklist","text":"Page အသစ် publish checklist","depth":2},{"id":"လစဉ်-စစ်ဆေးရန်","text":"လစဉ် စစ်ဆေးရန်","depth":2},{"id":"အထင်လွဲမှုများ","text":"အထင်လွဲမှုများ","depth":2},{"id":"-meta-namekeywords-ထည့်ရမယ်","text":"❌ \"<meta name=\"keywords\"> ထည့်ရမယ်\"","depth":3},{"id":"-sitemap-ကို-နေ့တိုင်း-ပြန်-submit-လုပ်ရမယ်","text":"❌ \"Sitemap ကို နေ့တိုင်း ပြန် submit လုပ်ရမယ်\"","depth":3},{"id":"-request-indexing-ကို-ခဏခဏ-နှိပ်ရင်-ပိုမြန်တယ်","text":"❌ \"Request indexing ကို ခဏခဏ နှိပ်ရင် ပိုမြန်တယ်\"","depth":3},{"id":"-page-မှာ-keyword-ကို-၂၃-ပါရမယ်-keyword-density","text":"❌ \"Page မှာ keyword ကို ၂–၃% ပါရမယ် (keyword density)\"","depth":3},{"id":"-စာလုံး-၂၀၀၀-ကျော်မှ-rank-ရမယ်","text":"❌ \"စာလုံး ၂၀၀၀ ကျော်မှ rank ရမယ်\"","depth":3},{"id":"-domain-နာမည်ထဲ-keyword-ပါရမယ်-best-tea-shop-yangoncom","text":"❌ \"Domain နာမည်ထဲ keyword ပါရမယ်\" (best-tea-shop-yangon.com)","depth":3},{"id":"-structured-data-ထည့်ရင်-ranking-တက်မယ်","text":"❌ \"Structured data ထည့်ရင် ranking တက်မယ်\"","depth":3},{"id":"-backlink-များလေ-ကောင်းလေ","text":"❌ \"Backlink များလေ ကောင်းလေ\"","depth":3},{"id":"-facebook-like-များရင်-google-ranking-တက်မယ်","text":"❌ \"Facebook like များရင် Google ranking တက်မယ်\"","depth":3},{"id":"-google-ads-ပေးရင်-organic-ranking-တက်မယ်","text":"❌ \"Google Ads ပေးရင် organic ranking တက်မယ်\"","depth":3},{"id":"-ai-ရလဒ်တွေအတွက်-seo-အသစ်-geoaeo-လုပ်ရမယ်","text":"❌ \"AI ရလဒ်တွေအတွက် SEO အသစ် (GEO/AEO) လုပ်ရမယ်\"","depth":3},{"id":"-seo-က-တစ်ခါလုပ်ရင်-ပြီးပြီ","text":"❌ \"SEO က တစ်ခါလုပ်ရင် ပြီးပြီ\"","depth":3},{"id":"-seo-agency-က-google-1-ကို-အာမခံတယ်","text":"❌ \"SEO agency က Google #1 ကို အာမခံတယ်\"","depth":3},{"id":"နောက်ထပ်-လေ့လာရန်","text":"နောက်ထပ် လေ့လာရန်","depth":2},{"id":"နောက်ဆုံး-အကြံပြုချက်","text":"နောက်ဆုံး အကြံပြုချက်","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-9/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":true}],"prev":{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},"next":"$undefined"}]}]

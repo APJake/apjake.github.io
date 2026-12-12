@@ -1,0 +1,109 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T15f0,<p>An Easy problem that sorting solves fast. But it hides two ideas you will use in many Medium problems: <strong>lower bound</strong> and <strong>"position = how many are smaller"</strong>.</p>
+<h2 id="1-idea-one-lower-bound">1. Idea one: lower bound</h2>
+<p>In a <strong>sorted</strong> array, <strong>lower bound of x</strong> = the first index whose value is <strong>≥ x</strong>.</p>
+<p>Sorted <code>[1, 3, 3, 3, 7, 9]</code>, x = 3:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>value:  1  3  3  3  7  9
+index:  0  1  2  3  4  5
+           ^^^^^^^
+</code></pre></div>
+<ul>
+<li>lowerBound(3) = <strong>1</strong> (first 3)</li>
+<li>lowerBound(4) = <strong>4</strong> (first value ≥ 4 is 7)</li>
+</ul>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>All copies of x sit in [lowerBound(x), lowerBound(x + 1)).</strong> For integers, "first index ≥ x + 1" is just past the last x.</p>
+</div>
+<p>If x is missing, both are the same index, so the range is empty. No special case needed.</p>
+<h2 id="2-kotlin-template">2. Kotlin template</h2>
+<p>Learn this one version and use it everywhere. It never loops forever.</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">lowerBound</span><span class="hljs-params">(a: <span class="hljs-type">IntArray</span>, x: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+    <span class="hljs-keyword">var</span> lo = <span class="hljs-number">0</span>
+    <span class="hljs-keyword">var</span> hi = a.size          <span class="hljs-comment">// answer is in [lo, hi]; a.size means "none"</span>
+    <span class="hljs-keyword">while</span> (lo &#x3C; hi) {
+        <span class="hljs-keyword">val</span> mid = lo + (hi - lo) / <span class="hljs-number">2</span>
+        <span class="hljs-keyword">if</span> (a[mid] &#x3C; x) lo = mid + <span class="hljs-number">1</span>   <span class="hljs-comment">// mid is too small, answer is right of it</span>
+        <span class="hljs-keyword">else</span> hi = mid                  <span class="hljs-comment">// mid could be the answer, keep it</span>
+    }
+    <span class="hljs-keyword">return</span> lo
+}
+</code></pre></div>
+<p>Time: <strong>O(log n)</strong>. Rule to remember: <code>&#x3C;</code> goes to <code>lo = mid + 1</code>, else <code>hi = mid</code>.</p>
+<p>Kotlin also has <code>a.binarySearch(x)</code>, but with duplicates it returns <strong>any</strong> matching index, not the first. That's why people write their own.</p>
+<h2 id="3-idea-two-you-may-not-need-to-sort">3. Idea two: you may not need to sort</h2>
+<p>Think about one number in the final sorted array. What decides its index?</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Index after sorting = how many numbers are smaller</strong> (plus how many equal ones come before it).</p>
+</div>
+<p>Example: in <code>[8, 1, 5, 1]</code>, two numbers are smaller than 5. So after sorting, 5 lands at index 2. Check: <code>[1, 1, 5, 8]</code>.</p>
+<p>Counting is one loop, <strong>O(n)</strong>. Sorting is <strong>O(n log n)</strong>. This trick shows up in problems like "How Many Numbers Are Smaller Than the Current Number" (LC 1365).</p>
+<h2 id="4-three-ways-compared">4. Three ways, compared</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Way</th>
+<th>Time</th>
+<th>When to use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sort, then scan</td>
+<td>O(n log n)</td>
+<td>Fine for an Easy. Simplest.</td>
+</tr>
+<tr>
+<td>Sort, then two lower bounds</td>
+<td>O(n log n)</td>
+<td>Array is <strong>already sorted</strong>: then it's only O(log n).</td>
+</tr>
+<tr>
+<td>Count only</td>
+<td>O(n)</td>
+<td>You just need positions, not the sorted array.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="5-practice-problem">5. Practice problem</h2>
+<p><strong><a href="https://leetcode.com/problems/find-target-indices-after-sorting-array/" target="_blank" rel="noopener noreferrer">Find Target Indices After Sorting Array</a></strong> (LC 2089, Easy).</p>
+<p>Sort <code>nums</code>. Return every index where the value equals <code>target</code>, in increasing order.</p>
+<p><strong>Your challenge:</strong> solve it twice. First with sort + lower bound. Then again in O(n) with no sorting at all.</p>
+<ol>
+<li>For the binary search way: the answer is a range of indices. Which two lower bounds give its two ends? See section 1.</li>
+<li>For the O(n) way: you don't need the sorted array. You only need two numbers from one pass over <code>nums</code>.</li>
+<li><strong>Big hint:</strong> count how many values are smaller than target, and how many are equal. Section 3 tells you where the first target lands. The rest follow right after it.</li>
+</ol>
+<p><strong>Level up:</strong> <a href="https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/" target="_blank" rel="noopener noreferrer">Find First and Last Position of Element in Sorted Array</a> (LC 34, Medium). The array is already sorted and you must be O(log n). The template from section 2 does almost all the work.</p>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Remember: lower bound = first index ≥ x. Index after sorting = how many are smaller.</p>
+</div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 6","title":"Where Does It Land? Lower Bound","minutes":2,"lang":"en","html":"$3","headings":[{"id":"1-idea-one-lower-bound","text":"1. Idea one: lower bound","depth":2},{"id":"2-kotlin-template","text":"2. Kotlin template","depth":2},{"id":"3-idea-two-you-may-not-need-to-sort","text":"3. Idea two: you may not need to sort","depth":2},{"id":"4-three-ways-compared","text":"4. Three ways, compared","depth":2},{"id":"5-practice-problem","text":"5. Practice problem","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/06-lower-bound/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":true},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},"next":{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Where Does It Land? Lower Bound · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"An Easy problem that sorting solves fast. But it hides two ideas you will use in many Medium problems: lower bound and \"position = how many are smaller\"."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/06-lower-bound/"}],["$","meta","3",{"property":"og:title","content":"Where Does It Land? Lower Bound · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"An Easy problem that sorting solves fast. But it hides two ideas you will use in many Medium problems: lower bound and \"position = how many are smaller\"."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/06-lower-bound/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Where Does It Land? Lower Bound · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"An Easy problem that sorting solves fast. But it hides two ideas you will use in many Medium problems: lower bound and \"position = how many are smaller\"."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

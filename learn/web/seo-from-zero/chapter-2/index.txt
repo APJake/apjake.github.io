@@ -1,0 +1,246 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-2",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-2","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"Keyword နဲ့ Search Intent · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"ဥပမာ ရန်ကုန်မှာ ကွန်ပျူတာ ပြင်တဲ့ဆိုင် ဖွင့်ထားတယ် ဆိုပါစို့။ ဆိုင်ရှင်က \"IT Solutions Provider\" လို့ ခေါ်ချင်ပေမဲ့ customer တွေက \"laptop ပြင်တဲ့ဆိုင် လှိုင်\", \"laptop screen လဲ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"Keyword နဲ့ Search Intent · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"ဥပမာ ရန်ကုန်မှာ ကွန်ပျူတာ ပြင်တဲ့ဆိုင် ဖွင့်ထားတယ် ဆိုပါစို့။ ဆိုင်ရှင်က \"IT Solutions Provider\" လို့ ခေါ်ချင်ပေမဲ့ customer တွေက \"laptop ပြင်တဲ့ဆိုင် လှိုင်\", \"laptop screen လဲ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Keyword နဲ့ Search Intent · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"ဥပမာ ရန်ကုန်မှာ ကွန်ပျူတာ ပြင်တဲ့ဆိုင် ဖွင့်ထားတယ် ဆိုပါစို့။ ဆိုင်ရှင်က \"IT Solutions Provider\" လို့ ခေါ်ချင်ပေမဲ့ customer တွေက \"laptop ပြင်တဲ့ဆိုင် လှိုင်\", \"laptop screen လဲ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:T48cc,<h2 id="keyword-ဆိုတာ">Keyword ဆိုတာ</h2>
+<p><strong>Keyword</strong> ဆိုတာ လူတွေ search box ထဲမှာ ရိုက်တဲ့ စကားလုံး ဒါမှမဟုတ် စကားစု (search query) ပါ။ SEO မှာ keyword ကို "ကိုယ်ထည့်ချင်တဲ့ စကားလုံး" လို့ မစဉ်းစားဘဲ <strong>"ကိုယ့် page ကို ရှာမယ့်သူတွေ တကယ် ရိုက်မယ့် စကားလုံး"</strong> လို့ စဉ်းစားရပါမယ်။</p>
+<p>ဥပမာ ရန်ကုန်မှာ ကွန်ပျူတာ ပြင်တဲ့ဆိုင် ဖွင့်ထားတယ် ဆိုပါစို့။ ဆိုင်ရှင်က "IT Solutions Provider" လို့ ခေါ်ချင်ပေမဲ့ customer တွေက "laptop ပြင်တဲ့ဆိုင် လှိုင်", "laptop screen လဲ ဈေး" လို့ ရှာကြပါတယ်။ Customer ရဲ့ စကားနဲ့ ရေးတာက SEO ရဲ့ ပထမ စည်းမျဉ်းပါ။</p>
+<h2 id="search-intent-ဘာကြောင့်-ရှာတာလဲ">Search Intent: ဘာကြောင့် ရှာတာလဲ</h2>
+<p>စကားလုံးတူပေမဲ့ ရည်ရွယ်ချက် မတူနိုင်ပါဘူး။ Google က ရှာတဲ့သူရဲ့ <strong>ရည်ရွယ်ချက် (intent)</strong> ကို ခန့်မှန်းပြီး ရလဒ် ပြပါတယ်။ Intent ၄ မျိုး ရှိပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Intent</th>
+<th>ရှာတဲ့သူ လိုချင်တာ</th>
+<th>ဥပမာ query</th>
+<th>သင့်တော်တဲ့ page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Informational</strong></td>
+<td>သိချင်တယ်</td>
+<td>"SEO ဆိုတာ ဘာလဲ", "မုန့်ဟင်းခါး ချက်နည်း"</td>
+<td>ဆောင်းပါး၊ guide၊ tutorial</td>
+</tr>
+<tr>
+<td><strong>Navigational</strong></td>
+<td>Site တစ်ခုကို သွားချင်တယ်</td>
+<td>"python.org", "Wikipedia"</td>
+<td>Homepage၊ login page</td>
+</tr>
+<tr>
+<td><strong>Commercial</strong></td>
+<td>မဝယ်ခင် နှိုင်းယှဉ်ချင်တယ်</td>
+<td>"ဘယ် laptop ကောင်းလဲ 2026"</td>
+<td>Review၊ နှိုင်းယှဉ်ချက်</td>
+</tr>
+<tr>
+<td><strong>Transactional</strong></td>
+<td>ဝယ်ချင်/လုပ်ချင်တယ်</td>
+<td>"iPhone ဝယ် ရန်ကုန်", "Python download"</td>
+<td>Product page၊ download page</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Intent နဲ့ မကိုက်တဲ့ page က rank မရပါဘူး။</strong> "မုန့်ဟင်းခါး ချက်နည်း" လို့ ရှာတဲ့သူကို ဆိုင်ရဲ့ menu page ပြလို့ မရပါဘူး။ သူက ချက်နည်း လိုချင်တာပါ။</p>
+<h3 id="intent-ကို-ဘယ်လို-သိမလဲ">Intent ကို ဘယ်လို သိမလဲ</h3>
+<p>အလွယ်ဆုံးနည်းက <strong>Google မှာ ကိုယ်တိုင် ရှာကြည့်တာပါ။</strong> ပထမ စာမျက်နှာမှာ ဘယ်လို page မျိုးတွေ ပေါ်နေလဲ ကြည့်ပါ။</p>
+<ul>
+<li>Wikipedia နဲ့ ဆောင်းပါးတွေ အများကြီး → informational</li>
+<li>Online shop တွေ → transactional</li>
+<li>"Top 10", "vs" ဆောင်းပါးတွေ → commercial</li>
+</ul>
+<p>Google က လူသန်းချီရဲ့ အပြုအမူကနေ intent ကို လေ့လာပြီးသားပါ။ ပထမ စာမျက်နှာက သင့်ကို အဖြေ ပြောနေပါတယ်။</p>
+<h2 id="keyword-အမျိုးအစားများ">Keyword အမျိုးအစားများ</h2>
+<h3 id="head-keyword-နဲ့-long-tail-keyword">Head keyword နဲ့ Long-tail keyword</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Head (short)</th>
+<th>Long-tail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ဥပမာ</td>
+<td>"laptop"</td>
+<td>"laptop battery အမြန်ကုန်တာ ဘယ်လိုပြင်မလဲ"</td>
+</tr>
+<tr>
+<td>ရှာတဲ့လူ</td>
+<td>အများကြီး</td>
+<td>နည်းတယ်</td>
+</tr>
+<tr>
+<td>ပြိုင်ဘက်</td>
+<td>အရမ်းများတယ်</td>
+<td>နည်းတယ်</td>
+</tr>
+<tr>
+<td>Intent</td>
+<td>မရှင်းဘူး</td>
+<td>အရမ်းရှင်းတယ်</td>
+</tr>
+<tr>
+<td>Site အသစ်အတွက်</td>
+<td>ခက်တယ်</td>
+<td>ရနိုင်တယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Site အသစ်တွေ၊ site အသေးတွေအတွက် <strong>long-tail keyword က အခွင့်အရေး</strong> ပါ။ "laptop" ဆိုတဲ့ စကားလုံးမှာ ကုမ္ပဏီကြီးတွေနဲ့ ပြိုင်လို့ မနိုင်ပေမဲ့ "Dell laptop keyboard အလုပ်မလုပ် ဖြေရှင်းနည်း" ဆိုရင် အဖြေကောင်းရေးထားတဲ့ blog တစ်ခုက ထိပ်ရောက်နိုင်ပါတယ်။</p>
+<h3 id="brand-keyword">Brand keyword</h3>
+<p>Brand keyword ဆိုတာ နာမည်တစ်ခုကို တိုက်ရိုက် ရှာတာပါ။ "python.org", "MDN array map" လိုမျိုးပေါ့။ ကိုယ့် brand နာမည်နဲ့ ရှာတဲ့သူကို ကိုယ့် site ပေါ်အောင် လုပ်တာက အလွယ်ဆုံးနဲ့ အရေးအကြီးဆုံးပါ။ ဒါကို အခန်း ၇ မှာ ဆက်ပြောပါမယ်။</p>
+<p><strong>ဥပမာ:</strong> MDN Web Docs ရဲ့ page title တွေကို ကြည့်ပါ။ <code>Array.prototype.map() - JavaScript | MDN</code> လိုမျိုး ပုံစံပါ။ Developer တွေက "map mdn" လို့ brand ပါအောင် ရှာကြတာကို သိလို့ brand ကို title အဆုံးမှာ ထည့်ထားတာပါ။</p>
+<h2 id="မြန်မာဘာသာ-search-ရဲ့-ထူးခြားချက်များ">မြန်မာဘာသာ search ရဲ့ ထူးခြားချက်များ</h2>
+<p>မြန်မာလို content ရေးရင် တခြားဘာသာစကားတွေမှာ မရှိတဲ့ ပြဿနာတွေ ရှိပါတယ်။</p>
+<h3 id="၁-unicode-နဲ့-zawgyi">၁။ Unicode နဲ့ Zawgyi</h3>
+<p>မြန်မာစာမှာ encoding နှစ်မျိုး သုံးခဲ့ကြပါတယ်။ <strong>Unicode</strong> (နိုင်ငံတကာ စံ) နဲ့ <strong>Zawgyi</strong> (စံမဟုတ်တဲ့ font)။ Screen ပေါ်မှာ တူတူပဲ မြင်ရပေမဲ့ computer အတွက် လုံးဝ မတူတဲ့ စာလုံးတွေပါ။</p>
+<ul>
+<li>Myanmar Unicode ကို သုံးပါ။ ၂၀၁၉ မှာ နိုင်ငံတော်အဆင့် Unicode ပြောင်းပြီးနောက် phone အသစ် အများစုက Unicode ပါ။</li>
+<li>Zawgyi နဲ့ ရေးထားတဲ့ page ကို Google က မြန်မာစာ မှန်မှန်ကန်ကန် နားမလည်နိုင်ပါဘူး။ Unicode နဲ့ ရှာတဲ့သူ အတွက် မပေါ်တတ်ပါဘူး။</li>
+<li>HTML မှာ <code>&#x3C;html lang="my"></code> နဲ့ UTF-8 (<code>&#x3C;meta charset="utf-8"></code>) ကို ကြေညာပါ။</li>
+</ul>
+<h3 id="၂-မြန်မာ-အင်္ဂလိပ်-ရောရေးတာ">၂။ မြန်မာ-အင်္ဂလိပ် ရောရေးတာ</h3>
+<p>မြန်မာလူတွေ search လုပ်ရင် ဘာသာစကား ရောရိုက်တတ်ကြပါတယ်။</p>
+<ul>
+<li>"Python သင်ခန်းစာ"</li>
+<li>"laptop ပြင်ဆိုင်"</li>
+<li>"phone screen လဲ ဈေး"</li>
+<li>"how to make mohinga" (အင်္ဂလိပ်လုံးလုံး)</li>
+<li>"mote hin gar" (အင်္ဂလိပ်စာလုံးနဲ့ မြန်မာအသံ)</li>
+</ul>
+<p>ဒါကြောင့် နည်းပညာ စကားလုံးတွေ (Python, laptop, SEO) ကို <strong>အင်္ဂလိပ်လိုပဲ ထားရေးတာ</strong> က search နဲ့ ကိုက်တတ်ပါတယ်။ လူတွေ ရိုက်တဲ့ပုံစံအတိုင်း ရေးပါ။ "ပိုက်သွန်" လို့ အသံထွက် ပြန်မရေးပါနဲ့။</p>
+<h3 id="၃-စာလုံးပေါင်း-အမျိုးမျိုး">၃။ စာလုံးပေါင်း အမျိုးမျိုး</h3>
+<p>နာမည်တွေ၊ နေရာတွေကို ရောမစာလုံးနဲ့ ရေးတဲ့အခါ ပုံစံ အမျိုးမျိုး ရှိပါတယ်။ "Mandalay", "Mandalé"၊ "Bagan", "Pagan"၊ "Mohinga", "Mont Hin Gar"။ အဓိက ပုံစံကို title မှာ သုံးပြီး တခြားပုံစံကို စာထဲမှာ သဘာဝကျကျ တစ်ခါလောက် ထည့်ပေးနိုင်ပါတယ်။</p>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>Google က synonym (အဓိပ္ပာယ်တူ စကားလုံး) တွေကို အတော်လေး နားလည်ပါတယ်။ ပုံစံ အမျိုးမျိုးကို အတင်း ထပ်ခါထပ်ခါ ထည့်ဖို့ မလိုပါဘူး။ တစ်ခါလောက် သဘာဝကျကျ ဖော်ပြတာနဲ့ လုံလောက်ပါတယ်။</p>
+</div>
+<h2 id="keyword-research-ဘယ်လိုလုပ်မလဲ">Keyword research ဘယ်လိုလုပ်မလဲ</h2>
+<p>အခမဲ့ tool တွေနဲ့ စလို့ရပါတယ်။</p>
+<ol>
+<li><strong>Google autocomplete:</strong> Search box မှာ စကားလုံး တစ်ဝက် ရိုက်ပြီး Google အကြံပြုတာကို ကြည့်ပါ။ လူအများ ရှာတဲ့ ပုံစံတွေပါ။</li>
+<li><strong>"People also ask":</strong> ရလဒ်ထဲမှာ ပေါ်တဲ့ မေးခွန်းတွေ။ သင့် page မှာ ဖြေပေးသင့်တဲ့ မေးခွန်းတွေပါ။</li>
+<li><strong>"Related searches":</strong> စာမျက်နှာ အောက်ဆုံးက ဆက်စပ်ရှာဖွေမှုတွေ။</li>
+<li><strong>Google Search Console:</strong> Site ရှိပြီးရင် လူတွေ ဘယ်စကားလုံးနဲ့ သင့် site ကို ရှာတွေ့နေလဲ အတိအကျ ပြပါတယ်။ (အခန်း ၈) ဒါက အတန်ဖိုးအရှိဆုံး data ပါ။</li>
+<li><strong>Google Trends:</strong> စကားလုံး နှစ်ခုကို နှိုင်းယှဉ်ပြီး ဘယ်ဟာ ပိုရှာကြလဲ၊ ဘယ်ရာသီမှာ ရှာကြလဲ ကြည့်လို့ရပါတယ်။ ဥပမာ "သင်္ကြန်" က ဧပြီမှာ တက်ပါတယ်။</li>
+<li><strong>Google Keyword Planner:</strong> Google Ads account နဲ့ အခမဲ့ သုံးလို့ရပြီး ရှာဖွေမှု ပမာဏ ခန့်မှန်းချက် ပေးပါတယ်။ မြန်မာ keyword တွေအတွက် data နည်းတတ်ပါတယ်။</li>
+</ol>
+<h3 id="keyword-map-လုပ်ပါ">Keyword map လုပ်ပါ</h3>
+<p>Page တစ်ခုချင်းစီကို <strong>အဓိက topic တစ်ခု</strong> ပေးပါ။ Page နှစ်ခုက keyword တစ်ခုတည်းအတွက် ပြိုင်နေရင် (ဒါကို <strong>keyword cannibalization</strong> လို့ ခေါ်တယ်) Google က ဘယ်ဟာ ပြရမလဲ မသိဖြစ်ပြီး နှစ်ခုလုံး အားနည်းသွားတတ်ပါတယ်။</p>
+<p>ရန်ကုန်က စိတ်ကူးယဉ် လက်ဖက်ရည်ဆိုင် "ရွှေလက်ဖက်ရည်" အတွက် keyword map:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>URL</th>
+<th>အဓိက keyword</th>
+<th>Intent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Homepage</td>
+<td><code>/</code></td>
+<td>ရွှေလက်ဖက်ရည် (brand)</td>
+<td>Navigational</td>
+</tr>
+<tr>
+<td>Menu</td>
+<td><code>/menu/</code></td>
+<td>ဗိုလ်တထောင် လက်ဖက်ရည်ဆိုင် menu</td>
+<td>Commercial</td>
+</tr>
+<tr>
+<td>လမ်းညွှန်</td>
+<td><code>/visit/</code></td>
+<td>ရွှေလက်ဖက်ရည် ဘယ်မှာလဲ၊ ဖွင့်ချိန်</td>
+<td>Navigational</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td><code>/blog/laphet-yay-history/</code></td>
+<td>မြန်မာ လက်ဖက်ရည် သမိုင်း</td>
+<td>Informational</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td><code>/blog/how-to-order/</code></td>
+<td>လက်ဖက်ရည် ပေါ့ကျ ချိုစိမ့် ဘာကွာလဲ</td>
+<td>Informational</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="keyword-stuffing-မလုပ်ရ">Keyword stuffing: မလုပ်ရ</h2>
+<p><strong>Keyword stuffing</strong> ဆိုတာ keyword ကို အကြိမ်ကြိမ် အတင်းထည့်တာပါ။ Google ရဲ့ spam policy မှာ တိုက်ရိုက် တားမြစ်ထားပါတယ်။</p>
+<p>❌ မကောင်းတဲ့ ဥပမာ:</p>
+<blockquote>
+<p>ရန်ကုန် လက်ဖက်ရည်ဆိုင်။ ရန်ကုန်မှာ အကောင်းဆုံး လက်ဖက်ရည်ဆိုင်။ လက်ဖက်ရည်ဆိုင် ရန်ကုန်ကို ရှာနေရင် ရန်ကုန် လက်ဖက်ရည်ဆိုင် ရွှေကို လာပါ။</p>
+</blockquote>
+<p>✅ ကောင်းတဲ့ ဥပမာ:</p>
+<blockquote>
+<p>ရွှေလက်ဖက်ရည်က ဗိုလ်တထောင်မှာ မနက် ၆ နာရီ ဖွင့်တဲ့ လက်ဖက်ရည်ဆိုင်ပါ။ ချိုစိမ့်၊ ပေါ့ကျနဲ့ နံပြားက လူကြိုက်အများဆုံးပါ။</p>
+</blockquote>
+<p>ဒုတိယ ဥပမာမှာ "ရန်ကုန်" ဆိုတဲ့ စကားလုံးတောင် မပါပေမဲ့ Google က "ဗိုလ်တထောင်" က ရန်ကုန်မှာ ရှိမှန်း သိပါတယ်။ <strong>လူအတွက် ရေးပါ။ Google က နားလည်ပါတယ်။</strong></p>
+<h2 id="အနှစ်ချုပ်">အနှစ်ချုပ်</h2>
+<ul>
+<li>Keyword က ကိုယ်ပြောချင်တဲ့ စကားလုံး မဟုတ်ဘဲ <strong>customer ရိုက်တဲ့ စကားလုံး</strong> ပါ။</li>
+<li>Page တိုင်းက <strong>intent တစ်ခု</strong> ကို ဖြေပေးရမယ်။ Google မှာ ကိုယ်တိုင် ရှာကြည့်ပြီး intent ကို သိပါ။</li>
+<li>Site အသစ်တွေအတွက် <strong>long-tail keyword</strong> နဲ့ စပါ။</li>
+<li>မြန်မာ content: <strong>Unicode</strong> သုံးပါ၊ နည်းပညာ စကားလုံးကို အင်္ဂလိပ်လိုထားပါ၊ လူတွေ ရိုက်တဲ့ ပုံစံအတိုင်း ရေးပါ။</li>
+<li>Page တစ်ခု = အဓိက topic တစ်ခု။ Keyword stuffing မလုပ်ပါနဲ့။</li>
+</ul>
+<h2 id="လေ့ကျင့်ခန်း">လေ့ကျင့်ခန်း</h2>
+<ol>
+<li>သင် ဖွင့်ချင်တဲ့ (ဒါမှမဟုတ် စိတ်ကူးယဉ်) လုပ်ငန်းတစ်ခုအတွက် customer တွေ ရိုက်မယ့် query ၁၀ ခု ရေးပါ။ မြန်မာ၊ အင်္ဂလိပ်၊ ရောရေးတာ သုံးမျိုးလုံး ပါပါစေ။</li>
+<li>အဲဒီ query တစ်ခုချင်းကို Google မှာ ရှာပြီး intent ကို ဇယားထဲ မှတ်ပါ။</li>
+<li>Query တွေကို page ၃–၅ ခုထဲ ခွဲထည့်ပြီး keyword map တစ်ခု ဆွဲပါ။</li>
+</ol>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener noreferrer">Spam policies for Google web search</a> — Google Search Central</li>
+<li><a href="https://trends.google.com/" target="_blank" rel="noopener noreferrer">Google Trends</a></li>
+<li><a href="https://www.unicode.org/faq/myanmar.html" target="_blank" rel="noopener noreferrer">Myanmar Unicode — Unicode Consortium FAQ</a></li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 2","title":"Keyword နဲ့ Search Intent","minutes":7,"lang":"mm","html":"$25","headings":[{"id":"keyword-ဆိုတာ","text":"Keyword ဆိုတာ","depth":2},{"id":"search-intent-ဘာကြောင့်-ရှာတာလဲ","text":"Search Intent: ဘာကြောင့် ရှာတာလဲ","depth":2},{"id":"intent-ကို-ဘယ်လို-သိမလဲ","text":"Intent ကို ဘယ်လို သိမလဲ","depth":3},{"id":"keyword-အမျိုးအစားများ","text":"Keyword အမျိုးအစားများ","depth":2},{"id":"head-keyword-နဲ့-long-tail-keyword","text":"Head keyword နဲ့ Long-tail keyword","depth":3},{"id":"brand-keyword","text":"Brand keyword","depth":3},{"id":"မြန်မာဘာသာ-search-ရဲ့-ထူးခြားချက်များ","text":"မြန်မာဘာသာ search ရဲ့ ထူးခြားချက်များ","depth":2},{"id":"၁-unicode-နဲ့-zawgyi","text":"၁။ Unicode နဲ့ Zawgyi","depth":3},{"id":"၂-မြန်မာ-အင်္ဂလိပ်-ရောရေးတာ","text":"၂။ မြန်မာ-အင်္ဂလိပ် ရောရေးတာ","depth":3},{"id":"၃-စာလုံးပေါင်း-အမျိုးမျိုး","text":"၃။ စာလုံးပေါင်း အမျိုးမျိုး","depth":3},{"id":"keyword-research-ဘယ်လိုလုပ်မလဲ","text":"Keyword research ဘယ်လိုလုပ်မလဲ","depth":2},{"id":"keyword-map-လုပ်ပါ","text":"Keyword map လုပ်ပါ","depth":3},{"id":"keyword-stuffing-မလုပ်ရ","text":"Keyword stuffing: မလုပ်ရ","depth":2},{"id":"အနှစ်ချုပ်","text":"အနှစ်ချုပ်","depth":2},{"id":"လေ့ကျင့်ခန်း","text":"လေ့ကျင့်ခန်း","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-2/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":true},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},"next":{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false}}]}]

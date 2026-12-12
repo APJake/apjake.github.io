@@ -1,0 +1,74 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1e79,<p>Delivery API ကို တင်ပြီး နောက်နေ့မှာ service down တယ်ဆိုပါစို့။ သိနိုင်ဖို့ alert၊ ရှာနိုင်ဖို့ logs၊ data ပျက်ရင် ပြန်ယူဖို့ backup လိုပါတယ်။ VPS သုံးတဲ့အခါ ဒီအပိုင်းတွေကို ကိုယ်စီမံရပါတယ်။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/backup-restore.png" alt="VPS ထဲက database နဲ့ uploads ကို VPS အပြင်မှာ backup သိမ်းပြီး test environment ထဲ restore လုပ်ကာ data ပြန်ဖတ်နိုင်လား စစ်တယ်။" loading="lazy" decoding="async"><figcaption>VPS ထဲက database နဲ့ uploads ကို VPS အပြင်မှာ backup သိမ်းပြီး test environment ထဲ restore လုပ်ကာ data ပြန်ဖတ်နိုင်လား စစ်တယ်။</figcaption></figure>
+<h2 id="security-နဲ့-secrets">Security နဲ့ Secrets</h2>
+<ul>
+<li><strong>Least privilege</strong> ဆိုတာ အလုပ်လုပ်ဖို့ လိုသလောက်ပဲ access ပေးတာပါ။ App ကို root နဲ့ run တာရှောင်ပြီး admin access နဲ့ app access ကို ခွဲပါ။ DB ကို private network သို့မဟုတ် loopback မှာ ထားပါ။</li>
+<li>SSH key နဲ့ non-root login အဆင်ပြေတာ စစ်ပြီးမှ root/password login ကို ပိတ်ဖို့ စီစဉ်ပါ။ SSH config ပြောင်းရင် <code>sudo sshd -t</code> နဲ့ စစ်ပြီး ဒုတိယ SSH session နဲ့ ပြန်ဝင်စမ်းပါ။ OS နဲ့ app dependencies ကို update လုပ်ပြီး လိုအပ်တဲ့ reboot အချိန်ကို စီစဉ်ပါ။</li>
+<li><strong>Secret</strong> ဆိုတာ DB password၊ signing key၊ private API token လို ပေါက်ကြားရင် တခြားသူ သုံးနိုင်တဲ့ value ပါ။ Production မှာ secret manager သို့မဟုတ် service အတွက် access ကန့်သတ်ထားတဲ့ credential file သုံးပါ။ App binary သို့မဟုတ် web build ထဲ ထည့်ထားတဲ့ value ကို user ထုတ်ကြည့်နိုင်ပါတယ်။</li>
+<li>API မှာ login token စစ်ပြီး user က ကိုယ့် order ကိုပဲ မြင်ခွင့်ရကြောင်း <strong>authorization</strong> စစ်ပါ။ HTTPS က connection ကို ကာကွယ်ပေးတယ်။ API endpoint ရဲ့ access ကို app code က သတ်မှတ်ပါတယ်။ Access log မှာ password၊ token၊ sensitive query string တွေ မကျန်အောင် စစ်ပါ။</li>
+</ul>
+<h2 id="backup-နဲ့-restore">Backup နဲ့ Restore</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>သိမ်းမယ့်အရာ</th>
+<th>ဘယ်လိုပြန်ထူထောင်မလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Database</td>
+<td>PostgreSQL ဆို <code>pg_dump</code> လို DB backup tool သုံးပြီး သီးသန့် test database ထဲ restore စမ်းပါ</td>
+</tr>
+<tr>
+<td>User uploads</td>
+<td>သီးခြား storage ထဲ copy ထားပြီး sample files ပြန်ယူနိုင်ကြောင်း စစ်ပါ</td>
+</tr>
+<tr>
+<td>Config / deployment</td>
+<td>Caddyfile၊ service unit၊ release version နဲ့ secret ဘယ်မှာယူရမလဲဆိုတာ မှတ်ထားပါ</td>
+</tr>
+</tbody>
+</table></div>
+<p>Backup ကို VPS ပြင်ပမှာ encrypt လုပ်ပြီး ထားပါ။ <strong>Snapshot</strong> က disk သို့မဟုတ် VM ရဲ့ တစ်ချိန်တည်းအခြေအနေကို သိမ်းတာပါ။ Restore စမ်းတဲ့အခါ test database သီးသန့်ထဲ ပြန်ထည့်ပြီး sample order နဲ့ upload file တွေ ဖတ်လို့ရလား စစ်ပါ။</p>
+<p><strong>RPO (Recovery Point Objective)</strong> က နောက်ဆုံး ဘယ်လောက်ကြာအတွင်းက data ဆုံးရှုံးမှုကို လက်ခံနိုင်လဲ ဆိုတဲ့ target ပါ။ ဥပမာ <code>09:00</code> က backup ကို <code>09:40</code> မှာ ဖြစ်တဲ့ incident အတွက် ပြန်သုံးရင် မိနစ် ၄၀ အတွင်း ဝင်လာတဲ့ order တွေ ဆုံးရှုံးနိုင်တယ်။ <strong>RTO (Recovery Time Objective)</strong> က service ကို ဘယ်လောက်မြန်မြန် ပြန်ပေးနိုင်ရမလဲ ဆိုတဲ့ target ပါ။ <code>09:40</code> မှာ service ပျက်ပြီး <code>10:10</code> မှာ ပြန်တက်ရင် recovery ကြာချိန် မိနစ် ၃၀ ပါ။</p>
+<h2 id="monitoring-လုပ်မယ်">Monitoring လုပ်မယ်</h2>
+<p><strong>Logs</strong> က request သို့မဟုတ် error တစ်ခုချင်းစီရဲ့ မှတ်တမ်းပါ။ <strong>Metrics</strong> က error rate၊ response အချိန်၊ CPU၊ memory နဲ့ disk usage လို တိုင်းတာလို့ရတဲ့ ကိန်းဂဏန်းတွေပါ။ <strong>Alert</strong> က တိုင်းတာထားတဲ့ တန်ဖိုး သတ်မှတ်ချက်ကျော်ရင် အသိပေးတာပါ။ Public HTTPS endpoint ကို အပြင်ကနေ စစ်ပြီး service down၊ <code>5xx</code> များလာတာ၊ disk ပြည့်ခါနီးတာနဲ့ certificate သက်တမ်းကုန်ခါနီးတာကို alert လုပ်ထားပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> journalctl -u caddy -n 50 --no-pager
+<span class="hljs-built_in">sudo</span> journalctl -u delivery-api -n 50 --no-pager
+<span class="hljs-built_in">df</span> -h
+free -h
+</code></pre></div>
+<p><strong>Alert ဝင်တာနဲ့ ဘာကို အရင်ကြည့်မလဲ။</strong> ဥပမာ uptime monitor က <code>502</code> တွေ့ရင် Caddy logs မှာ <code>connection refused</code> လို upstream error ရှိလား ကြည့်ပါ။ ပြီးမှ အချိန်တူ <code>delivery-api</code> logs ထဲ API process ဘာကြောင့် ရပ်သွားလဲ ရှာပါ။ <code>df -h</code> က disk ပြည့်နေလား၊ <code>free -h</code> က memory အခြေအနေကို ကြည့်ဖို့ပါ။</p>
+<p><a href="https://ubuntu.com/server/docs/service-openssh/" target="_blank" rel="noopener noreferrer">Ubuntu OpenSSH</a> · <a href="https://www.postgresql.org/docs/current/backup.html" target="_blank" rel="noopener noreferrer">PostgreSQL Backup and Restore</a> · <a href="https://caddyserver.com/docs/logging" target="_blank" rel="noopener noreferrer">Caddy Logging</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 9","title":"Security၊ Backup နဲ့ Monitoring","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"security-နဲ့-secrets","text":"Security နဲ့ Secrets","depth":2},{"id":"backup-နဲ့-restore","text":"Backup နဲ့ Restore","depth":2},{"id":"monitoring-လုပ်မယ်","text":"Monitoring လုပ်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-9/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":false},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":false},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":true},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}],"prev":{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},"next":{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Security၊ Backup နဲ့ Monitoring · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"Delivery API ကို တင်ပြီး နောက်နေ့မှာ service down တယ်ဆိုပါစို့။ သိနိုင်ဖို့ alert၊ ရှာနိုင်ဖို့ logs၊ data ပျက်ရင် ပြန်ယူဖို့ backup လိုပါတယ်။ VPS သုံးတဲ့အခါ ဒီအပိုင်းတွေကို ကို…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-9/"}],["$","meta","3",{"property":"og:title","content":"Security၊ Backup နဲ့ Monitoring · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"Delivery API ကို တင်ပြီး နောက်နေ့မှာ service down တယ်ဆိုပါစို့။ သိနိုင်ဖို့ alert၊ ရှာနိုင်ဖို့ logs၊ data ပျက်ရင် ပြန်ယူဖို့ backup လိုပါတယ်။ VPS သုံးတဲ့အခါ ဒီအပိုင်းတွေကို ကို…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-9/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Security၊ Backup နဲ့ Monitoring · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Delivery API ကို တင်ပြီး နောက်နေ့မှာ service down တယ်ဆိုပါစို့။ သိနိုင်ဖို့ alert၊ ရှာနိုင်ဖို့ logs၊ data ပျက်ရင် ပြန်ယူဖို့ backup လိုပါတယ်။ VPS သုံးတဲ့အခါ ဒီအပိုင်းတွေကို ကို…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

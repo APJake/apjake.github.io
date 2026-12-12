@@ -1,0 +1,141 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","mobile","flutter-basics","chapter-1",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","mobile/flutter-basics/chapter-1","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T25c3,<p>မှာထားတဲ့ ပစ္စည်း ပို့နေပြီလား သိချင်တယ်ဆိုပါစို့။ <strong>Order Tracker</strong> app မှာ order စာရင်းကြည့်မယ်၊ order တစ်ခု နှိပ်ပြီး status ဖတ်မယ်၊ form ကနေ draft တစ်ခု ထည့်မယ်။ ဒီ series မှာ တစ်ခန်းပြီးတိုင်း အဲဒီ app ကို တစ်ဆင့်စီ တိုးသွားပါမယ်။ Android emulator၊ Android phone သို့မဟုတ် Chrome တစ်ခုနဲ့ စမ်းလို့ရပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခန်း</th>
+<th>ပြီးရင် ဘာလုပ်နိုင်မလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>Flutter project run ပြီး Dart model တစ်ခု ဖတ်နိုင်မယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>Widgets နဲ့ order စာရင်းကို တည်ဆောက်မယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>Filter state ပြောင်းပြီး Details ဆီ သွားမယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Form စစ်ပြီး draft ကို စာရင်းထဲ ထည့်မယ်</td>
+</tr>
+<tr>
+<td>၅</td>
+<td>Mock HTTP API ချိတ်ပြီး loading၊ error နဲ့ retry ကို ပြမယ်</td>
+</tr>
+<tr>
+<td>၆</td>
+<td>Widget test ရေးပြီး app တစ်ခုလုံး စစ်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="flutter-နဲ့-dart-က-ဘယ်နေရာမှာ-ပါလဲ">Flutter နဲ့ Dart က ဘယ်နေရာမှာ ပါလဲ</h2>
+<p><strong>Dart</strong> က code ရေးတဲ့ language ပါ။ <code>Order</code> model၊ <code>List</code> နဲ့ <code>async</code> code တွေကို Dart နဲ့ ရေးပါတယ်။ <strong>Flutter</strong> က Dart နဲ့ UI ဆောက်နိုင်ဖို့ <code>Text</code>၊ <code>ListView</code>၊ <code>Navigator</code> လို အဆင်သင့်သုံးလို့ရတဲ့ အပိုင်းတွေ ပေးတဲ့ SDK ပါ။ <strong>SDK</strong> ဆိုတာ app ရေးဖို့ လိုတဲ့ tools နဲ့ libraries စုစည်းမှုပါ။ Flutter SDK ထဲမှာ Dart SDK ပါပါတယ်။</p>
+<p>Editor ရှိပြီးသားဆို ကိုယ့် OS အတွက် official Flutter install လမ်းညွှန်အတိုင်း Flutter SDK ထည့်ပါ။ <code>flutter</code> command ကို terminal က တွေ့နိုင်ဖို့ SDK ထဲက <code>bin</code> ကို <code>PATH</code> မှာ ထည့်ရပါတယ်။ <code>PATH</code> က program နာမည်ရိုက်တဲ့အခါ terminal က executable ကို ဘယ် folders တွေထဲ ရှာရမလဲ သိမ်းထားတဲ့ စာရင်းပါ။ <a href="https://docs.flutter.dev/install" target="_blank" rel="noopener noreferrer">Flutter install လမ်းညွှန်</a></p>
+<p>Terminal အသစ် ဖွင့်ပြီး ကိုယ့် computer မှာ run ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter --version
+flutter doctor
+flutter devices
+</code></pre></div>
+<p><code>flutter --version</code> မှာ Flutter နဲ့ Dart versions ပေါ်ရမယ်။ <code>flutter doctor</code> က SDK နဲ့ platform tools တွေ အခြေအနေ စစ်ပေးတယ်။ Android လမ်းကြောင်း ရွေးရင် Android toolchain အပိုင်းကို ကြည့်ပါ။ Browser လမ်းကြောင်း ရွေးရင် <code>flutter devices</code> မှာ Chrome ကို ရှာပါ။ Device စာရင်းမပေါ်ရင် emulator ဖွင့်ပြီး ပြန်စစ်ပါ။ <code>flutter: command not found</code> ဆို SDK <code>bin</code> နဲ့ <code>PATH</code> ကို အရင်စစ်ပါ။</p>
+<h2 id="project-ဖန်တီးပြီး-တစ်ခါ-run-ပါ">Project ဖန်တီးပြီး တစ်ခါ run ပါ</h2>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">flutter create order_tracker
+<span class="hljs-built_in">cd</span> order_tracker
+flutter run
+</code></pre></div>
+<p>Default counter app ပေါ်လာရင် setup အောင်ပါပြီ။ Device တစ်ခု သီးသန့်ရွေးချင်ရင် <code>flutter devices</code> မှာ ပြတဲ့ ID နဲ့ <code>flutter run -d DEVICE_ID</code> သုံးပါ။ Chrome အတွက် ဥပမာ <code>flutter run -d chrome</code> ပါ။ ဒီအခန်းက run command တွေကို <code>pubspec.yaml</code> ရှိတဲ့ project root မှာ ရိုက်ပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>ဘာရှိလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>lib/main.dart</code></td>
+<td>App စတင်တဲ့ <code>main()</code> နဲ့ UI code</td>
+</tr>
+<tr>
+<td><code>pubspec.yaml</code></td>
+<td>Project name၊ SDK လိုအပ်ချက်နဲ့ packages</td>
+</tr>
+<tr>
+<td><code>test/</code></td>
+<td>Flutter မှာ စမ်းသပ်မှုတွေ ထားတဲ့ folder</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>flutter run</code> နဲ့ app ဖွင့်ထားစဉ် terminal မှာ <code>r</code> နှိပ်ရင် <strong>hot reload</strong> လုပ်နိုင်တယ်။ ဥပမာ UI ထဲက စာပြောင်းရင် counter ရဲ့ လက်ရှိတန်ဖိုး ကျန်နိုင်ပါတယ်။ <code>R</code> နဲ့ <strong>hot restart</strong> လုပ်ရင် Dart app ပြန်စပြီး in-memory state အသစ် ပြန်စပါတယ်။ <code>main()</code> ထဲ initialization ပြောင်းလဲရင် hot restart နဲ့ စစ်ပါ။</p>
+<h2 id="dart-နဲ့-order-တစ်ခု-ဖော်ပြမယ်">Dart နဲ့ order တစ်ခု ဖော်ပြမယ်</h2>
+<p><strong>Model</strong> ဆိုတာ app ထဲက data တစ်မျိုးကို code နဲ့ ဖော်ပြထားတာပါ။ ဥပမာ <code>A-101</code> order မှာ <code>id</code> ရှိတယ်၊ status က <code>Shipped</code> ဖြစ်ပြီး ETA မသိသေးရင် <code>null</code> ဖြစ်နိုင်တယ်။ အောက်က code ကို project root ရဲ့ <code>order_scratch.dart</code> မှာ ထည့်ပြီး <code>dart run order_scratch.dart</code> နဲ့ စမ်းနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>dart</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-dart">class Order {
+  const Order({required this.id, required this.status, this.eta});
+
+  final String id;
+  final String status;
+  final String? eta;
+}
+
+void main() {
+  const orders = [
+    Order(id: 'A-101', status: 'Shipped'),
+    Order(id: 'A-102', status: 'Delivered', eta: 'Arrived at 10:15'),
+  ];
+
+  for (final order in orders) {
+    print('${order.id} · ${order.status} · ${order.eta ?? 'ETA pending'}');
+  }
+}
+</code></pre></div>
+<p>ပထမ output က <code>A-101 · Shipped · ETA pending</code> ဖြစ်မယ်။ <code>required</code> က constructor ခေါ်ချိန် value ထည့်ရမယ်လို့ သတ်မှတ်တယ်။ <code>final</code> field က တစ်ခါတန်ဖိုးသတ်မှတ်ပြီးရင် အသစ် ပြန် assign လုပ်လို့မရဘူး။ <code>String?</code> မှာ <code>?</code> ပါလို့ <code>null</code> ရနိုင်တယ်။ <code>??</code> ရဲ့ ဘယ်ဘက်မှာ value ရှိရင် အဲဒါသုံးပြီး <code>null</code> ဆိုမှ ညာဘက် fallback ကို သုံးမယ်။ <code>orders</code> က order နှစ်ခုကို အစဉ်လိုက် သိမ်းထားတဲ့ <code>List&#x3C;Order></code> ပါ။</p>
+<p><strong>စမ်းကြည့်ပါ။</strong> ပထမ order ထဲ <code>eta: '5:30 PM'</code> ထည့်ရင် ဘာပြောင်းမလဲ။ အဖြေက ပထမစာကြောင်းရဲ့ နောက်ဆုံးအပိုင်း <code>ETA pending</code> ကနေ <code>5:30 PM</code> ဖြစ်သွားပါမယ်။ နောက်အခန်းကနေ ဒီလို data ကို UI ပေါ် တင်ပါမယ်။</p>
+<p><a href="https://docs.flutter.dev/reference/flutter-cli" target="_blank" rel="noopener noreferrer">Flutter CLI</a> · <a href="https://docs.flutter.dev/tools/hot-reload" target="_blank" rel="noopener noreferrer">Hot reload</a> · <a href="https://dart.dev/null-safety" target="_blank" rel="noopener noreferrer">Dart null safety</a></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","href":"/learn/mobile/flutter-basics/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/flutter-basics/","backLabel":"Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ်","lesson":{"label":"Chapter 1","title":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App","minutes":3,"lang":"mm","html":"$24","headings":[{"id":"flutter-နဲ့-dart-က-ဘယ်နေရာမှာ-ပါလဲ","text":"Flutter နဲ့ Dart က ဘယ်နေရာမှာ ပါလဲ","depth":2},{"id":"project-ဖန်တီးပြီး-တစ်ခါ-run-ပါ","text":"Project ဖန်တီးပြီး တစ်ခါ run ပါ","depth":2},{"id":"dart-နဲ့-order-တစ်ခု-ဖော်ပြမယ်","text":"Dart နဲ့ order တစ်ခု ဖော်ပြမယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/flutter-basics/chapter-1/"}],"lessons":[{"title":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App","label":"Chapter 1","href":"/learn/mobile/flutter-basics/chapter-1/","kind":"md","current":true},{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false},{"title":"State၊ Filter နဲ့ Screen Navigation","label":"Chapter 3","href":"/learn/mobile/flutter-basics/chapter-3/","kind":"md","current":false},{"title":"Form Validation နဲ့ Screen တစ်ခုမှ Result ပြန်ယူမယ်","label":"Chapter 4","href":"/learn/mobile/flutter-basics/chapter-4/","kind":"md","current":false},{"title":"HTTP API၊ Loading၊ Error နဲ့ Retry","label":"Chapter 5","href":"/learn/mobile/flutter-basics/chapter-5/","kind":"md","current":false},{"title":"Widget Tests နဲ့ Order Tracker ကို အစအဆုံး စစ်မယ်","label":"Chapter 6","href":"/learn/mobile/flutter-basics/chapter-6/","kind":"md","current":false}],"prev":"$undefined","next":{"title":"Widgets နဲ့ Layout ဖြင့် Order List တည်ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/flutter-basics/chapter-2/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","1",{"name":"description","content":"မှာထားတဲ့ ပစ္စည်း ပို့နေပြီလား သိချင်တယ်ဆိုပါစို့။ Order Tracker app မှာ order စာရင်းကြည့်မယ်၊ order တစ်ခု နှိပ်ပြီး status ဖတ်မယ်၊ form ကနေ draft တစ်ခု ထည့်မယ်။ ဒီ series မှာ တ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","4",{"property":"og:description","content":"မှာထားတဲ့ ပစ္စည်း ပို့နေပြီလား သိချင်တယ်ဆိုပါစို့။ Order Tracker app မှာ order စာရင်းကြည့်မယ်၊ order တစ်ခု နှိပ်ပြီး status ဖတ်မယ်၊ form ကနေ draft တစ်ခု ထည့်မယ်။ ဒီ series မှာ တ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/flutter-basics/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Flutter Setup၊ Dart နဲ့ ပထမဆုံး App · Flutter Basics — ပထမဆုံး App တစ်ခု တည်ဆောက်မယ် · Learn"}],["$","meta","14",{"name":"twitter:description","content":"မှာထားတဲ့ ပစ္စည်း ပို့နေပြီလား သိချင်တယ်ဆိုပါစို့။ Order Tracker app မှာ order စာရင်းကြည့်မယ်၊ order တစ်ခု နှိပ်ပြီး status ဖတ်မယ်၊ form ကနေ draft တစ်ခု ထည့်မယ်။ ဒီ series မှာ တ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

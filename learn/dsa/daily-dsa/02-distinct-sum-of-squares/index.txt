@@ -1,0 +1,205 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","dsa","daily-dsa","02-distinct-sum-of-squares",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","dsa/daily-dsa/02-distinct-sum-of-squares","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T2b9e,<p>Fix the right end, track every left end, and use a lazy segment tree.</p>
+<p>Problem: <a href="https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>. Hard.</p>
+<h2 id="1-what-the-problem-asks">1. What the problem asks</h2>
+<p>For <strong>every</strong> subarray, count how many <strong>different</strong> numbers it has. Square that count. Add all squares together. Return the answer mod <code>1e9 + 7</code>.</p>
+<p><code>n</code> can be 100,000, so checking every subarray (O(n²)) is too slow. We need about O(n log n).</p>
+<h2 id="2-the-big-idea">2. The big idea</h2>
+<p>Move the <strong>right end</strong> <code>r</code> from left to right, one step at a time.</p>
+<p>For each start <code>l</code> (where <code>l ≤ r</code>), keep:</p>
+<ul>
+<li><code>d[l]</code> = number of different values in <code>nums[l..r]</code></li>
+</ul>
+<p>Keep one running number:</p>
+<ul>
+<li><code>cur</code> = <code>d[0]² + d[1]² + ... + d[r]²</code> = the answer for all subarrays that <strong>end at <code>r</code></strong></li>
+</ul>
+<p>At each step, add <code>cur</code> to the final answer.</p>
+<p>So the only question is: <strong>when we add <code>nums[r]</code>, how does <code>cur</code> change?</strong></p>
+<h2 id="3-which-dl-change">3. Which <code>d[l]</code> change?</h2>
+<p>Let <code>p</code> = the last index before <code>r</code> where the value <code>nums[r]</code> appeared (<code>-1</code> if never).</p>
+<ul>
+<li>If <code>l ≤ p</code>: the subarray already had this value. <code>d[l]</code> stays the same.</li>
+<li>If <code>p &#x3C; l ≤ r</code>: the value is new for this subarray. <code>d[l]</code> goes up by 1.</li>
+</ul>
+<p>So we add 1 to every <code>d[l]</code> in the range <code>[p+1, r]</code>.</p>
+<h2 id="4-how-much-does-cur-grow">4. How much does <code>cur</code> grow?</h2>
+<p>When a number <code>x</code> becomes <code>x + 1</code>, its square grows by:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>(x + 1)² - x² = 2x + 1
+</code></pre></div>
+<p>Do this for every <code>l</code> in <code>[p+1, r]</code> and add them up:</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code>growth = 2 * (sum of d[l] for l in p+1..r) + (r - p)
+</code></pre></div>
+<p><code>(r - p)</code> is just how many <code>l</code> are in the range (one "+1" each).</p>
+<p>So we need two things fast:</p>
+<ol>
+<li><strong>Range sum</strong> of <code>d</code> on <code>[p+1, r]</code></li>
+<li><strong>Range add +1</strong> to <code>d</code> on <code>[p+1, r]</code></li>
+</ol>
+<p>That is exactly a <strong>segment tree with lazy propagation</strong>. Both steps are O(log n).</p>
+<p>Order matters: <strong>first</strong> read the sum (old values), <strong>then</strong> add 1.</p>
+<h2 id="5-small-example-nums-1-2-1">5. Small example: <code>nums = [1, 2, 1]</code></h2>
+<p>Expected answer: <code>[1]=1, [2]=1, [1]=1, [1,2]=4, [2,1]=4, [1,2,1]=4</code> → <strong>15</strong>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>r</th>
+<th>nums[r]</th>
+<th>p</th>
+<th>range</th>
+<th>sum of d in range (before)</th>
+<th>growth = 2·sum + (r−p)</th>
+<th>cur</th>
+<th>d after</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>-1</td>
+<td>[0,0]</td>
+<td>0</td>
+<td>2·0 + 1 = 1</td>
+<td>1</td>
+<td>[1]</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>-1</td>
+<td>[0,1]</td>
+<td>1 + 0 = 1</td>
+<td>2·1 + 2 = 4</td>
+<td>5</td>
+<td>[2, 1]</td>
+<td>6</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>[1,2]</td>
+<td>1 + 0 = 1</td>
+<td>2·1 + 2 = 4</td>
+<td>9</td>
+<td>[2, 2, 1]</td>
+<td><strong>15</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Check <code>r = 2</code>: <code>cur</code> should be <code>2² + 2² + 1² = 9</code>. Correct.</p>
+<p>Notice at <code>r = 2</code>: <code>d[0]</code> did <strong>not</strong> grow, because <code>[1,2,1]</code> already had a <code>1</code>.</p>
+<h2 id="6-kotlin-code">6. Kotlin code</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> MOD = <span class="hljs-number">1_000_000_007L</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> sum: LongArray   <span class="hljs-comment">// sum of d[l] inside this node</span>
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> lazy: LongArray  <span class="hljs-comment">// "+v" waiting to go to children</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">sumCounts</span><span class="hljs-params">(nums: <span class="hljs-type">IntArray</span>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">val</span> n = nums.size
+        sum = LongArray(<span class="hljs-number">4</span> * n)
+        lazy = LongArray(<span class="hljs-number">4</span> * n)
+        <span class="hljs-keyword">val</span> last = HashMap&#x3C;<span class="hljs-built_in">Int</span>, <span class="hljs-built_in">Int</span>>()
+        <span class="hljs-keyword">var</span> cur = <span class="hljs-number">0L</span>  <span class="hljs-comment">// sum of d[l]^2 for all l &#x3C;= r</span>
+        <span class="hljs-keyword">var</span> ans = <span class="hljs-number">0L</span>
+
+        <span class="hljs-keyword">for</span> (r <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) {
+            <span class="hljs-keyword">val</span> p = last[nums[r]] ?: -<span class="hljs-number">1</span>
+            <span class="hljs-keyword">val</span> s = query(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, n - <span class="hljs-number">1</span>, p + <span class="hljs-number">1</span>, r) % MOD  <span class="hljs-comment">// old values first</span>
+            cur = (cur + <span class="hljs-number">2</span> * s + (r - p)) % MOD
+            update(<span class="hljs-number">1</span>, <span class="hljs-number">0</span>, n - <span class="hljs-number">1</span>, p + <span class="hljs-number">1</span>, r)               <span class="hljs-comment">// then add +1</span>
+            ans = (ans + cur) % MOD
+            last[nums[r]] = r
+        }
+        <span class="hljs-keyword">return</span> ans.toInt()
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">apply</span><span class="hljs-params">(node: <span class="hljs-type">Int</span>, l: <span class="hljs-type">Int</span>, r: <span class="hljs-type">Int</span>, v: <span class="hljs-type">Long</span>)</span></span> {
+        sum[node] += v * (r - l + <span class="hljs-number">1</span>)
+        lazy[node] += v
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">push</span><span class="hljs-params">(node: <span class="hljs-type">Int</span>, l: <span class="hljs-type">Int</span>, r: <span class="hljs-type">Int</span>)</span></span> {
+        <span class="hljs-keyword">if</span> (lazy[node] != <span class="hljs-number">0L</span>) {
+            <span class="hljs-keyword">val</span> m = (l + r) / <span class="hljs-number">2</span>
+            apply(<span class="hljs-number">2</span> * node, l, m, lazy[node])
+            apply(<span class="hljs-number">2</span> * node + <span class="hljs-number">1</span>, m + <span class="hljs-number">1</span>, r, lazy[node])
+            lazy[node] = <span class="hljs-number">0L</span>
+        }
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">update</span><span class="hljs-params">(node: <span class="hljs-type">Int</span>, l: <span class="hljs-type">Int</span>, r: <span class="hljs-type">Int</span>, ql: <span class="hljs-type">Int</span>, qr: <span class="hljs-type">Int</span>)</span></span> {
+        <span class="hljs-keyword">if</span> (qr &#x3C; l || r &#x3C; ql) <span class="hljs-keyword">return</span>
+        <span class="hljs-keyword">if</span> (ql &#x3C;= l &#x26;&#x26; r &#x3C;= qr) { apply(node, l, r, <span class="hljs-number">1L</span>); <span class="hljs-keyword">return</span> }
+        push(node, l, r)
+        <span class="hljs-keyword">val</span> m = (l + r) / <span class="hljs-number">2</span>
+        update(<span class="hljs-number">2</span> * node, l, m, ql, qr)
+        update(<span class="hljs-number">2</span> * node + <span class="hljs-number">1</span>, m + <span class="hljs-number">1</span>, r, ql, qr)
+        sum[node] = sum[<span class="hljs-number">2</span> * node] + sum[<span class="hljs-number">2</span> * node + <span class="hljs-number">1</span>]
+    }
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">query</span><span class="hljs-params">(node: <span class="hljs-type">Int</span>, l: <span class="hljs-type">Int</span>, r: <span class="hljs-type">Int</span>, ql: <span class="hljs-type">Int</span>, qr: <span class="hljs-type">Int</span>)</span></span>: <span class="hljs-built_in">Long</span> {
+        <span class="hljs-keyword">if</span> (qr &#x3C; l || r &#x3C; ql) <span class="hljs-keyword">return</span> <span class="hljs-number">0L</span>
+        <span class="hljs-keyword">if</span> (ql &#x3C;= l &#x26;&#x26; r &#x3C;= qr) <span class="hljs-keyword">return</span> sum[node]
+        push(node, l, r)
+        <span class="hljs-keyword">val</span> m = (l + r) / <span class="hljs-number">2</span>
+        <span class="hljs-keyword">return</span> query(<span class="hljs-number">2</span> * node, l, m, ql, qr) + query(<span class="hljs-number">2</span> * node + <span class="hljs-number">1</span>, m + <span class="hljs-number">1</span>, r, ql, qr)
+    }
+}
+</code></pre></div>
+<p>Note: tree sums fit in <code>Long</code> without mod (max about 100,000 × 100,000 = 10¹⁰).</p>
+<p>Time: <strong>O(n log n)</strong>. Space: <strong>O(n)</strong>.</p>
+<h2 id="7-remember-this-pattern">7. Remember this pattern</h2>
+<ul>
+<li>"Sum over all subarrays" → fix the right end, keep a value for every left end.</li>
+<li>"Distinct count" → use the <strong>last position</strong> of each value. Only lefts after it change.</li>
+<li>"Square grows by +1" → <code>(x+1)² − x² = 2x + 1</code>. So you only need the <strong>sum</strong> of <code>x</code>, not the squares.</li>
+<li>"Add to a range + sum a range" → <strong>lazy segment tree</strong>.</li>
+</ul>
+<p>Easier warm-up: LC 2913 (Part I, <code>n ≤ 100</code>) can be solved with two loops and a set.</p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 2","title":"LC 2916: Subarrays Distinct Element Sum of Squares II","minutes":3,"lang":"en","html":"$24","headings":[{"id":"1-what-the-problem-asks","text":"1. What the problem asks","depth":2},{"id":"2-the-big-idea","text":"2. The big idea","depth":2},{"id":"3-which-dl-change","text":"3. Which d[l] change?","depth":2},{"id":"4-how-much-does-cur-grow","text":"4. How much does cur grow?","depth":2},{"id":"5-small-example-nums-1-2-1","text":"5. Small example: nums = [1, 2, 1]","depth":2},{"id":"6-kotlin-code","text":"6. Kotlin code","depth":2},{"id":"7-remember-this-pattern","text":"7. Remember this pattern","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":true},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":false},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},"next":{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"LC 2916: Subarrays Distinct Element Sum of Squares II · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"Fix the right end, track every left end, and use a lazy segment tree."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/02-distinct-sum-of-squares/"}],["$","meta","3",{"property":"og:title","content":"LC 2916: Subarrays Distinct Element Sum of Squares II · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"Fix the right end, track every left end, and use a lazy segment tree."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/02-distinct-sum-of-squares/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 2916: Subarrays Distinct Element Sum of Squares II · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Fix the right end, track every left end, and use a lazy segment tree."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

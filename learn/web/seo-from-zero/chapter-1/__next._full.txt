@@ -1,0 +1,198 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-1",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-1","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"SEO ဟာ \"Google ကို လှည့်စားတဲ့ နည်း\" မဟုတ်ပါဘူး။ Search engine တစ်ခုရဲ့ အလုပ်က ရှာတဲ့သူကို အကောင်းဆုံး အဖြေပေးဖို့ပါ။ SEO ဆိုတာ သင့် page က အဲဒီ အဖြေကောင်း ဖြစ်ကြောင်း search en…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"SEO ဟာ \"Google ကို လှည့်စားတဲ့ နည်း\" မဟုတ်ပါဘူး။ Search engine တစ်ခုရဲ့ အလုပ်က ရှာတဲ့သူကို အကောင်းဆုံး အဖြေပေးဖို့ပါ။ SEO ဆိုတာ သင့် page က အဲဒီ အဖြေကောင်း ဖြစ်ကြောင်း search en…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"SEO ဟာ \"Google ကို လှည့်စားတဲ့ နည်း\" မဟုတ်ပါဘူး။ Search engine တစ်ခုရဲ့ အလုပ်က ရှာတဲ့သူကို အကောင်းဆုံး အဖြေပေးဖို့ပါ။ SEO ဆိုတာ သင့် page က အဲဒီ အဖြေကောင်း ဖြစ်ကြောင်း search en…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+25:T4ae4,<h2 id="seo-ဆိုတာ-ဘာလဲ">SEO ဆိုတာ ဘာလဲ</h2>
+<p><strong>SEO (Search Engine Optimization)</strong> ဆိုတာ လူတွေ Google, Bing လို search engine မှာ ရှာတဲ့အခါ သင့် page က <strong>မှန်မှန်ကန်ကန်</strong> ပေါ်လာအောင်၊ <strong>နားလည်လွယ်အောင်</strong> နဲ့ <strong>နှိပ်ချင်စရာ</strong> ဖြစ်အောင် ပြင်ဆင်တဲ့ အလုပ်ပါ။</p>
+<p>SEO ဟာ "Google ကို လှည့်စားတဲ့ နည်း" မဟုတ်ပါဘူး။ Search engine တစ်ခုရဲ့ အလုပ်က ရှာတဲ့သူကို အကောင်းဆုံး အဖြေပေးဖို့ပါ။ SEO ဆိုတာ သင့် page က အဲဒီ အဖြေကောင်း ဖြစ်ကြောင်း search engine ကို <strong>ရှင်းရှင်းလင်းလင်း ပြောပြနိုင်အောင်</strong> လုပ်တာပါ။</p>
+<div class="callout callout-note" role="note"><p class="callout-title">note</p>
+<p>ဒီ series မှာ Google ကို အဓိကထား ပြောပါမယ်။ မြန်မာနိုင်ငံမှာ search လုပ်တဲ့သူ အများစုက Google ကို သုံးကြလို့ပါ။ Bing နဲ့ တခြား search engine တွေလည်း အခြေခံသဘောတရား အတူတူပါပဲ။</p>
+</div>
+<h2 id="အဆင့်-၄-ဆင့်">အဆင့် ၄ ဆင့်</h2>
+<p>Google က page တစ်ခုကို ရှာဖွေမှုရလဒ်မှာ ပြနိုင်ဖို့ အဆင့် ၄ ဆင့်ကို ဖြတ်ရပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အဆင့်</th>
+<th>English</th>
+<th>ဘာလုပ်လဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>၁</td>
+<td>Discovery</td>
+<td>Page ရှိမှန်း သိလာတယ်</td>
+</tr>
+<tr>
+<td>၂</td>
+<td>Crawling</td>
+<td>Page ကို ဖွင့်ဖတ်တယ်</td>
+</tr>
+<tr>
+<td>၃</td>
+<td>Indexing</td>
+<td>Page ရဲ့ အကြောင်းအရာကို နားလည်ပြီး database ထဲ သိမ်းတယ်</td>
+</tr>
+<tr>
+<td>၄</td>
+<td>Ranking &#x26; Serving</td>
+<td>တစ်ယောက်ယောက် ရှာတဲ့အခါ အသင့်တော်ဆုံး page တွေကို စီပြီး ပြတယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>တစ်ဆင့်ချင်း ကြည့်ရအောင်။</p>
+<h3 id="၁-discovery-page-ရှိမှန်း-ဘယ်လိုသိလဲ">၁။ Discovery: page ရှိမှန်း ဘယ်လိုသိလဲ</h3>
+<p>Google မှာ internet ပေါ်က page တိုင်းရဲ့ စာရင်း မရှိပါဘူး။ Page အသစ်တစ်ခု ရှိမှန်း သိဖို့ နည်း သုံးမျိုး ရှိပါတယ်။</p>
+<ol>
+<li><strong>Link တွေကနေ:</strong> Google သိပြီးသား page တစ်ခုက သင့် page ကို link ချိတ်ထားရင် အဲဒီ link ကို လိုက်ပြီး ရှာတွေ့တယ်။ ဒါက အဓိကနည်းပါ။</li>
+<li><strong>Sitemap ကနေ:</strong> သင့် site ရဲ့ page စာရင်းကို <code>sitemap.xml</code> file နဲ့ ပေးထားရင် Google က အဲဒီကနေ ဖတ်တယ်။ (အခန်း ၄ မှာ အသေးစိတ်)</li>
+<li><strong>Search Console ကနေ:</strong> URL တစ်ခုကို တိုက်ရိုက် index လုပ်ပေးဖို့ တောင်းဆိုလို့ရတယ်။ (အခန်း ၈)</li>
+</ol>
+<p><strong>ဥပမာ:</strong> Wikipedia မှာ article အသစ်တစ်ခု ရေးလိုက်ရင် Google က အမြန်ဆုံး ရှာတွေ့ပါတယ်။ ဘာလို့လဲဆိုတော့ Wikipedia ရဲ့ article တွေက တစ်ခုနဲ့တစ်ခု link တွေ အများကြီး ချိတ်ထားပြီး Google က Wikipedia ကို မကြာခဏ လာဖတ်နေလို့ပါ။ Link မရှိ၊ sitemap မရှိတဲ့ page က "ကျွန်းထဲက အိမ်" လိုပါပဲ။ ဘယ်သူမှ လမ်းမသိပါဘူး။</p>
+<h3 id="၂-crawling-page-ကို-ဖွင့်ဖတ်တာ">၂။ Crawling: page ကို ဖွင့်ဖတ်တာ</h3>
+<p>Google ရဲ့ program ကို <strong>Googlebot</strong> (crawler, spider လို့လည်း ခေါ်တယ်) လို့ ခေါ်ပါတယ်။ Googlebot က browser တစ်ခုလိုပဲ URL ကို request ပို့ပြီး HTML ကို download လုပ်ပါတယ်။</p>
+<p>Crawling လုပ်တဲ့အခါ စစ်တာတွေ:</p>
+<ul>
+<li><strong><code>robots.txt</code>:</strong> Site owner က "ဒီ folder ကို မဖတ်ပါနဲ့" လို့ ပြောထားသလား။</li>
+<li><strong>HTTP status code:</strong> <code>200</code> (ရတယ်)၊ <code>301</code> (တခြားနေရာ ပြောင်းသွားပြီ)၊ <code>404</code> (မရှိဘူး)၊ <code>500</code> (server error)။</li>
+<li><strong>Server မြန်မလား:</strong> Server နှေးရင် ဒါမှမဟုတ် error ခဏခဏ ပြန်ရင် Google က crawl လုပ်တာ လျှော့လိုက်တယ်။</li>
+</ul>
+<p><strong>Crawl budget:</strong> Google က site တစ်ခုကို တစ်ရက် page ဘယ်နှခု ဖတ်မလဲဆိုတာ ကန့်သတ်ထားပါတယ်။ Page ထောင်ချီ မရှိတဲ့ site အသေးလေးတွေအတွက် ဒါကို စိုးရိမ်စရာ မလိုပါဘူး။ Page သိန်းချီရှိတဲ့ online shop ကြီးတွေမှာမှ အရေးကြီးတာပါ။</p>
+<h4 id="javascript-rendering">JavaScript rendering</h4>
+<p>ခေတ်မီ website အများစုက JavaScript နဲ့ ဆောက်ထားပါတယ်။ Googlebot က JavaScript ကို run နိုင်ပါတယ် (ဒါကို <strong>rendering</strong> လို့ ခေါ်တယ်)။ ဒါပေမဲ့:</p>
+<ul>
+<li>Rendering ကို ချက်ချင်း မလုပ်ဘဲ နောက်မှ queue နဲ့ လုပ်တတ်တယ်။</li>
+<li>JavaScript error တက်ရင် content မမြင်ရဘူး။</li>
+<li>User click မှ ပေါ်လာတဲ့ content ကို Googlebot က မနှိပ်ပါဘူး။</li>
+</ul>
+<p>ဒါကြောင့် အရေးကြီးတဲ့ စာတွေ၊ link တွေကို HTML ထဲမှာ ကတည်းက ပါအောင် (server-side rendering ဒါမှမဟုတ် static site generation နဲ့) လုပ်ထားတာ အကောင်းဆုံးပါ။</p>
+<h3 id="၃-indexing-နားလည်ပြီး-သိမ်းထားတာ">၃။ Indexing: နားလည်ပြီး သိမ်းထားတာ</h3>
+<p>Page ကို ဖတ်ပြီးရင် Google က အဲဒီ page အကြောင်း နားလည်အောင် လုပ်ပါတယ်။</p>
+<ul>
+<li>Page က ဘာအကြောင်းလဲ (title, heading, စာသား, ပုံ)</li>
+<li>ဘယ်ဘာသာစကားနဲ့ ရေးထားလဲ</li>
+<li>ဒီ page နဲ့ အတူတူနီးပါး page တွေ ရှိသေးလား (duplicate)</li>
+<li>အဓိက version (<strong>canonical</strong>) က ဘယ်ဟာလဲ</li>
+</ul>
+<p>နားလည်ပြီးရင် <strong>index</strong> ဆိုတဲ့ database ကြီးထဲ သိမ်းပါတယ်။ စာကြည့်တိုက်က ကတ်တလောက်လိုပါပဲ။ စာအုပ်တိုင်းကို ဘာအကြောင်းလဲ၊ ဘယ်စင်မှာလဲ မှတ်ထားသလို Google ကလည်း page တိုင်းမှာ ဘယ်စကားလုံးတွေ ပါလဲ၊ ဘာအကြောင်းလဲ မှတ်ထားပါတယ်။</p>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p>Crawl လုပ်ခံရတိုင်း index ထဲ မရောက်ပါဘူး။ Page က ပါးလွန်းရင် (စာနည်းနည်းပဲပါရင်)၊ တခြား page နဲ့ တူနေရင်၊ ဒါမှမဟုတ် <code>noindex</code> tag ပါရင် Google က index မလုပ်ပါဘူး။ Search Console မှာ "Crawled – currently not indexed" လို့ ပြတာ ဒါပါ။</p>
+</div>
+<h3 id="၄-ranking-serving-ဘယ်သူ့ကို-ထိပ်ဆုံးမှာ-ထားမလဲ">၄။ Ranking &#x26; Serving: ဘယ်သူ့ကို ထိပ်ဆုံးမှာ ထားမလဲ</h3>
+<p>တစ်ယောက်ယောက် "ရန်ကုန် လက်ဖက်ရည်ဆိုင် ကောင်းကောင်း" လို့ ရှာလိုက်တယ် ဆိုပါစို့။ Google က index ထဲက ဆိုင်တဲ့ page ထောင်ချီထဲက မိုက်ခရိုစက္ကန့်ပိုင်းအတွင်း အသင့်တော်ဆုံးတွေကို ရွေးပြီး စီပါတယ်။</p>
+<p>Google က signal ရာချီကို သုံးပါတယ်။ အဓိကကျတာတွေကတော့:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>မေးခွန်း</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Relevance</strong> (ဆီလျော်မှု)</td>
+<td>ဒီ page က ရှာတဲ့ စကားလုံးနဲ့ ရည်ရွယ်ချက်ကို ဖြေပေးနိုင်လား</td>
+</tr>
+<tr>
+<td><strong>Quality</strong> (အရည်အသွေး)</td>
+<td>စာက တကယ်အသုံးဝင်လား၊ ယုံကြည်ရလား၊ ကျွမ်းကျင်သူ ရေးထားလား</td>
+</tr>
+<tr>
+<td><strong>Usability</strong> (သုံးရလွယ်မှု)</td>
+<td>Phone မှာ ဖတ်ရလွယ်လား၊ မြန်လား၊ HTTPS လား</td>
+</tr>
+<tr>
+<td><strong>Context</strong> (အခြေအနေ)</td>
+<td>ရှာတဲ့သူ ဘယ်နေရာမှာလဲ၊ ဘာဘာသာစကားလဲ၊ အရင်က ဘာရှာခဲ့လဲ</td>
+</tr>
+<tr>
+<td><strong>Links</strong></td>
+<td>တခြား site ကောင်းတွေက ဒီ page ကို ညွှန်းထားလား</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Context ရဲ့ ဥပမာ:</strong> "ထမင်းဆိုင်" လို့ ရန်ကုန်ကနေ ရှာတာနဲ့ မန္တလေးကနေ ရှာတာ ရလဒ် မတူပါဘူး။ "Python" လို့ ရှာရင် programming language (python.org) ကို ပြမလား၊ မြွေကို ပြမလား ဆိုတာ ရှာတဲ့သူ အရင်က ဘာတွေ ရှာခဲ့လဲ ပေါ်မူတည်တတ်ပါတယ်။</p>
+<h2 id="search-result-တစ်ခုမှာ-ဘာတွေ-ပါလဲ">Search result တစ်ခုမှာ ဘာတွေ ပါလဲ</h2>
+<p>Google ရလဒ်တစ်ခုကို ခွဲကြည့်ရအောင်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">example.com › menu › tea                          ← URL / breadcrumb
+ရွှေလက်ဖက်ရည် | ရန်ကုန် လက်ဖက်ရည်နဲ့ မုန့်       ← Title link
+ဗိုလ်တထောင်က မနက် ၆ နာရီဖွင့်တဲ့ ဆိုင်။ လက်ဖက်ရည်၊ ← Snippet (description)
+နံပြားနဲ့ မုန့်ဟင်းခါး ...
+★★★★☆ 4.5 · 120 reviews                            ← Rich result (ရှိရင်)
+</code></pre></div>
+<p>ဒီ အစိတ်အပိုင်း တစ်ခုချင်းကို သင် ထိန်းချုပ်နိုင်ပါတယ် (ဒါမှမဟုတ် အနည်းဆုံး လွှမ်းမိုးနိုင်ပါတယ်):</p>
+<ul>
+<li><strong>Title link</strong> ← <code>&#x3C;title></code> tag (အခန်း ၃)</li>
+<li><strong>Snippet</strong> ← <code>&#x3C;meta name="description"></code> နဲ့ page ထဲက စာ (အခန်း ၃)</li>
+<li><strong>Breadcrumb</strong> ← URL ဖွဲ့စည်းပုံနဲ့ structured data (အခန်း ၃၊ ၅)</li>
+<li><strong>Rich result</strong> ← structured data (အခန်း ၅)</li>
+</ul>
+<h2 id="ai-overviews-နဲ့-ai-mode">AI Overviews နဲ့ AI Mode</h2>
+<p>2024 နောက်ပိုင်း Google မှာ ရလဒ်တွေ အပေါ်က AI ရေးပေးတဲ့ အဖြေ (<strong>AI Overviews</strong>) နဲ့ AI နဲ့ ပြောဆိုရှာဖွေတဲ့ <strong>AI Mode</strong> တွေ ပါလာပါပြီ။ AI အဖြေတွေက source အဖြစ် website တွေကို link ပြန်ချိတ်ပါတယ်။</p>
+<p>"AI အတွက် SEO အသစ် (AEO, GEO) လုပ်ရမလား" ဆိုတဲ့ မေးခွန်း ခဏခဏ ကြားရပါတယ်။ Google ရဲ့ တရားဝင် လမ်းညွှန်ချက်အရ AI feature တွေမှာ ပေါ်ဖို့ <strong>ထူးခြားတဲ့ နည်းလမ်း မလိုပါဘူး</strong>။ Index ထဲ ရောက်ပြီး snippet ပြလို့ရတဲ့ page ဖြစ်ရင် အရည်အသွေးကောင်းတဲ့ content နဲ့ အခြေခံ SEO ကောင်းကောင်းလုပ်ထားတာက AI ရလဒ်အတွက်လည်း အလုပ်ဖြစ်ပါတယ်။</p>
+<h2 id="seo-က-ဘာမဟုတ်ဘူးလဲ">SEO က ဘာမဟုတ်ဘူးလဲ</h2>
+<ul>
+<li><strong>ပိုက်ဆံပေးပြီး ထိပ်ဆုံးရောက်တာ မဟုတ်ဘူး။</strong> အဲဒါက Google Ads (paid search) ပါ။ SEO ကတော့ <strong>organic</strong> (အခမဲ့) ရလဒ်တွေ အကြောင်းပါ။</li>
+<li><strong>တစ်ခါလုပ်ပြီး ပြီးတာ မဟုတ်ဘူး။</strong> Content အသစ်၊ ပြိုင်ဘက်အသစ်၊ Google algorithm update အသစ်တွေ အမြဲရှိနေလို့ပါ။</li>
+<li><strong>ချက်ချင်း မြင်ရတာ မဟုတ်ဘူး။</strong> Site အသစ်တစ်ခုအတွက် ရလဒ်မြင်ဖို့ ပုံမှန်အားဖြင့် လပေါင်းများစွာ ကြာတတ်ပါတယ်။</li>
+<li><strong>ထိပ်ဆုံးရောက်ဖို့ အာမခံချက် မရှိဘူး။</strong> "Google #1 အာမခံတယ်" ဆိုတဲ့ ဝန်ဆောင်မှုကို သတိထားပါ။ Google ကိုယ်တိုင်က ဘယ်သူ့ကိုမှ ranking ကို အာမခံမပေးပါဘူး။</li>
+</ul>
+<h2 id="အနှစ်ချုပ်">အနှစ်ချုပ်</h2>
+<ul>
+<li>Search engine ဟာ <strong>ရှာတွေ့ → ဖတ် → နားလည်/သိမ်း → စီပြီးပြ</strong> ဆိုတဲ့ အဆင့် ၄ ဆင့်နဲ့ အလုပ်လုပ်တယ်။</li>
+<li>SEO ဆိုတာ အဆင့်တိုင်းမှာ သင့် page က အဆင်ပြေအောင် လုပ်တာပါ။ ရှာတွေ့နိုင်အောင် (link, sitemap)၊ ဖတ်လို့ရအောင် (robots, status code)၊ နားလည်လွယ်အောင် (title, heading, structured data) နဲ့ ရွေးချယ်ခံရအောင် (အရည်အသွေး၊ မြန်နှုန်း)။</li>
+<li>အရည်အသွေးကောင်းတဲ့ content က အခြေခံပါ။ ကျန်တဲ့ နည်းပညာတွေက အဲဒီ content ကို search engine နားလည်အောင် ကူညီတာပါ။</li>
+</ul>
+<h2 id="လေ့ကျင့်ခန်း">လေ့ကျင့်ခန်း</h2>
+<ol>
+<li>Google မှာ သင်သိတဲ့ စကားလုံးတစ်ခု (ဥပမာ "Python tutorial") ကို ရှာပါ။ ပထမ ရလဒ် ၅ ခုရဲ့ title, URL, snippet ကို မှတ်ထားပါ။ ဘာတွေ တူကြလဲ။</li>
+<li>Google မှာ <code>site:wikipedia.org မြန်မာ</code> လို့ ရှာကြည့်ပါ။ <code>site:</code> operator က site တစ်ခုထဲမှာ index ရှိတဲ့ page တွေကို ပြပေးပါတယ်။</li>
+<li><code>https://www.python.org/robots.txt</code> ကို browser မှာ ဖွင့်ကြည့်ပါ။ Crawler တွေကို ဘာတွေ ပြောထားလဲ။</li>
+</ol>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/fundamentals/how-search-works" target="_blank" rel="noopener noreferrer">How Google Search works</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener noreferrer">AI features and your website</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener noreferrer">SEO Starter Guide</a> — Google Search Central</li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 1","title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","minutes":7,"lang":"mm","html":"$25","headings":[{"id":"seo-ဆိုတာ-ဘာလဲ","text":"SEO ဆိုတာ ဘာလဲ","depth":2},{"id":"အဆင့်-၄-ဆင့်","text":"အဆင့် ၄ ဆင့်","depth":2},{"id":"၁-discovery-page-ရှိမှန်း-ဘယ်လိုသိလဲ","text":"၁။ Discovery: page ရှိမှန်း ဘယ်လိုသိလဲ","depth":3},{"id":"၂-crawling-page-ကို-ဖွင့်ဖတ်တာ","text":"၂။ Crawling: page ကို ဖွင့်ဖတ်တာ","depth":3},{"id":"၃-indexing-နားလည်ပြီး-သိမ်းထားတာ","text":"၃။ Indexing: နားလည်ပြီး သိမ်းထားတာ","depth":3},{"id":"၄-ranking-serving-ဘယ်သူ့ကို-ထိပ်ဆုံးမှာ-ထားမလဲ","text":"၄။ Ranking & Serving: ဘယ်သူ့ကို ထိပ်ဆုံးမှာ ထားမလဲ","depth":3},{"id":"search-result-တစ်ခုမှာ-ဘာတွေ-ပါလဲ","text":"Search result တစ်ခုမှာ ဘာတွေ ပါလဲ","depth":2},{"id":"ai-overviews-နဲ့-ai-mode","text":"AI Overviews နဲ့ AI Mode","depth":2},{"id":"seo-က-ဘာမဟုတ်ဘူးလဲ","text":"SEO က ဘာမဟုတ်ဘူးလဲ","depth":2},{"id":"အနှစ်ချုပ်","text":"အနှစ်ချုပ်","depth":2},{"id":"လေ့ကျင့်ခန်း","text":"လေ့ကျင့်ခန်း","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-1/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":true},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":false},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":"$undefined","next":{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false}}]}]

@@ -1,0 +1,115 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2cd3,<p>Mobile app က <code>https://api.example.com/health</code> ကို ခေါ်တဲ့အခါ Caddy က HTTPS request လက်ခံပြီး တစ်စက်တည်းမှာ run နေတဲ့ API ဆီ လွှဲပေးပါမယ်။ ဒီလို client request ကို လက်ခံပြီး backend ဆီ လွှဲပေးတဲ့ service ကို <strong>reverse proxy</strong> လို့ ခေါ်ပါတယ်။ <strong>Upstream</strong> က proxy လွှဲပေးမယ့် နောက်က service ပါ။ <code>127.0.0.1</code> ကို <strong>loopback</strong> လို့ခေါ်ပြီး စက်ကိုယ်တိုင်ဆီ ပြန်ညွှန်းပါတယ်။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/reverse-proxy.png" alt="App က public port 443 မှာ Caddy နဲ့ HTTPS ချိတ်တယ်။ Caddy က VPS အတွင်း 127.0.0.1:8000 ကို ခေါ်ပြီး API response ကို app ဆီ ပြန်ပို့တယ်။" loading="lazy" decoding="async"><figcaption>App က public port 443 မှာ Caddy နဲ့ HTTPS ချိတ်တယ်။ Caddy က VPS အတွင်း 127.0.0.1:8000 ကို ခေါ်ပြီး API response ကို app ဆီ ပြန်ပို့တယ်။</figcaption></figure>
+<p><strong>Hostname နှစ်ခု၊ VPS တစ်လုံး။</strong> အခန်း ၄ က <code>example.com</code> block က file ပြန်ပေးတယ်။ ဒီအခန်းက <code>api.example.com</code> block က request ကို Gunicorn ဆီ လွှဲပေးတယ်။ App ရဲ့ URL က <code>https://api.example.com/health</code> ပဲ ဖြစ်နေပြီး <code>8000</code> က VPS အတွင်းမှာ Caddy သုံးတဲ့ port ပါ။ URL ပြန်ပြောင်းပြီး app ကို ထပ်ခေါ်ခိုင်းတာက အခန်း ၆ က redirect ဖြစ်တယ်။ Proxy က app ကို ထပ်ခေါ်ခိုင်းစရာမလိုဘဲ request ကို ကိုယ်တိုင် လွှဲပေးတယ်။</p>
+<h2 id="၁-api-process-ရေးမယ်">၁။ API process ရေးမယ်</h2>
+<p>Ubuntu VPS မှာ Gunicorn package (<code>universe</code> repository) တင်ပါ။ Gunicorn က HTTP request လက်ခံပြီး Python app ကို ခေါ်ပေးတဲ့ <strong>app server</strong> ပါ။ <strong>WSGI</strong> က Python app နဲ့ web server ကြား request/response လဲလှယ်တဲ့ interface ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> apt install gunicorn
+<span class="hljs-built_in">sudo</span> adduser --system --group --no-create-home delivery-api
+<span class="hljs-built_in">sudo</span> install -d -m 0755 /srv/delivery-api
+sudoedit /srv/delivery-api/app.py
+</code></pre></div>
+<p>အောက်က code ကို <code>/srv/delivery-api/app.py</code> ထဲ သိမ်းပါ။ <code>environ</code> ထဲမှာ request path နဲ့ method ရှိတယ်။ <code>start_response</code> နဲ့ status code၊ headers သတ်မှတ်ပြီး <code>return</code> ကနေ response body ပြန်ပေးတယ်။ Python အပိုင်းကို Flutter callback တစ်ခုလို ဖတ်လို့ရပါတယ်။ Request ဝင်လာတိုင်း Gunicorn က <code>application</code> function ကို လာခေါ်ပေးတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>python</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">application</span>(<span class="hljs-params">environ, start_response</span>):
+    <span class="hljs-keyword">if</span> environ[<span class="hljs-string">"PATH_INFO"</span>] != <span class="hljs-string">"/health"</span>:
+        status, body = <span class="hljs-string">"404 Not Found"</span>, <span class="hljs-string">b'{"error":"not found"}'</span>
+    <span class="hljs-keyword">elif</span> environ[<span class="hljs-string">"REQUEST_METHOD"</span>] != <span class="hljs-string">"GET"</span>:
+        start_response(<span class="hljs-string">"405 Method Not Allowed"</span>, [(<span class="hljs-string">"Allow"</span>, <span class="hljs-string">"GET"</span>)])
+        <span class="hljs-keyword">return</span> [<span class="hljs-string">b""</span>]
+    <span class="hljs-keyword">else</span>:
+        status, body = <span class="hljs-string">"200 OK"</span>, <span class="hljs-string">b'{"status":"ok"}'</span>
+
+    start_response(status, [(<span class="hljs-string">"Content-Type"</span>, <span class="hljs-string">"application/json"</span>)])
+    <span class="hljs-keyword">return</span> [body]
+</code></pre></div>
+<h2 id="၂-server-reboot-ဖြစ်ရင်-api-ပြန်တက်အောင်လုပ်မယ်">၂။ Server reboot ဖြစ်ရင် API ပြန်တက်အောင်လုပ်မယ်</h2>
+<p><code>sudoedit /etc/systemd/system/delivery-api.service</code> နဲ့ အောက်က unit file ကို ဖန်တီးပါ။ <strong>systemd</strong> က Linux service တွေကို start၊ stop၊ restart လုပ်ပြီး boot မှာ ပြန်တက်လာအောင် စီမံပေးတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>ini</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-ini"><span class="hljs-section">[Unit]</span>
+<span class="hljs-attr">Description</span>=Delivery demo API
+
+<span class="hljs-section">[Service]</span>
+<span class="hljs-attr">User</span>=delivery-api
+<span class="hljs-attr">Group</span>=delivery-api
+<span class="hljs-attr">WorkingDirectory</span>=/srv/delivery-api
+<span class="hljs-attr">ExecStart</span>=/usr/bin/gunicorn --bind <span class="hljs-number">127.0</span>.<span class="hljs-number">0.1</span>:<span class="hljs-number">8000</span> --workers <span class="hljs-number">2</span> app:application
+<span class="hljs-attr">Restart</span>=<span class="hljs-literal">on</span>-failure
+
+<span class="hljs-section">[Install]</span>
+<span class="hljs-attr">WantedBy</span>=multi-user.target
+</code></pre></div>
+<p><code>app:application</code> က <code>app.py</code> ထဲက <code>application</code> function ပါ။ <code>User</code> က API ကို root privileges မပေးဘဲ run စေတယ်။ <code>enable --now</code> က အခုချက်ချင်း start လုပ်ပြီး boot တိုင်း start ဖို့ မှတ်ထားတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> <span class="hljs-built_in">chmod</span> 0644 /srv/delivery-api/app.py
+<span class="hljs-built_in">sudo</span> systemctl daemon-reload
+<span class="hljs-built_in">sudo</span> systemctl <span class="hljs-built_in">enable</span> --now delivery-api
+curl -fsS http://127.0.0.1:8000/health
+</code></pre></div>
+<p><code>daemon-reload</code> က unit file အသစ်ကို systemd သိအောင် ဖတ်ခိုင်းတာပါ။ နောက်ဆုံး <code>curl</code> က VPS ပေါ်က Gunicorn ကို တိုက်ရိုက် ခေါ်တဲ့ test ပါ။ <code>{"status":"ok"}</code> ရရင် API process ဖြေနေပြီ။ <code>Connection refused</code> ရရင် <code>sudo systemctl status delivery-api --no-pager</code> နဲ့ <code>sudo journalctl -u delivery-api -n 30 --no-pager</code> ကို ကြည့်ပါ။ ဒီ test အောင်ပြီးမှ public URL ကို ထည့်စမ်းရင် ပြဿနာရှိတဲ့ အပိုင်းကို ခွဲရလွယ်ပါတယ်။</p>
+<h2 id="၃-public-hostname-ချိတ်မယ်">၃။ Public hostname ချိတ်မယ်</h2>
+<p>Local test က <code>{"status":"ok"}</code> ရပြီဆို <code>api.example.com</code> ရဲ့ DNS record ရှိတာ စစ်ပြီး Caddyfile မှာ ဒီ block ထပ်ထည့်ပါ။ အခန်း ၄ အတိုင်း validate ပြီး reload လုပ်ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>caddyfile</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-caddyfile">api.example.com {
+    reverse_proxy 127.0.0.1:8000
+    log
+}
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-comment"># VPS အပြင်ဘက်ကနေ စမ်းပါ။</span>
+curl -fsS https://api.example.com/health
+curl -sS -o /dev/null -w <span class="hljs-string">'%{http_code}\n'</span> https://api.example.com/missing
+</code></pre></div>
+<p>ပထမ command က JSON၊ ဒုတိယက <code>404</code> ရမယ်။ API code ပြောင်းရင် <code>sudo systemctl restart delivery-api</code> လုပ်ပါ။ Service unit file ပြောင်းရင် restart မလုပ်ခင် <code>sudo systemctl daemon-reload</code> လုပ်ပါ။ <code>/health</code> က ဒီ lab မှာ process ဖြေနိုင်တာကိုပဲ ပြတယ်။ Database နဲ့ အခြား dependency တွေ အဆင်ပြေကြောင်း သိဖို့ သီးခြား readiness check ထားနိုင်ပါတယ်။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>VPS ပေါ်က <code>127.0.0.1</code></th>
+<th>အပြင်က <code>https://api…</code></th>
+<th>အရင် ဆက်စစ်ရန်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>200</code></td>
+<td><code>200</code></td>
+<td>API နဲ့ public route နှစ်ခုလုံး ဖြေနေပြီ</td>
+</tr>
+<tr>
+<td><code>200</code></td>
+<td>TLS error သို့မဟုတ် <code>502</code></td>
+<td>TLS error ဆို certificate ကို စစ်ပါ။ <code>502</code> ဆို Caddy log နဲ့ upstream address ကို စစ်ပါ</td>
+</tr>
+<tr>
+<td><code>Connection refused</code></td>
+<td><code>502</code></td>
+<td>Gunicorn process တက်လား၊ bind address နဲ့ port မှန်လား စစ်ပါ</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://gunicorn.org/reference/settings/" target="_blank" rel="noopener noreferrer">Gunicorn Settings</a> · <a href="https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html" target="_blank" rel="noopener noreferrer">systemd.service</a> · <a href="https://caddyserver.com/docs/caddyfile/directives/reverse_proxy" target="_blank" rel="noopener noreferrer">Caddy reverse_proxy</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 7","title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"၁-api-process-ရေးမယ်","text":"၁။ API process ရေးမယ်","depth":2},{"id":"၂-server-reboot-ဖြစ်ရင်-api-ပြန်တက်အောင်လုပ်မယ်","text":"၂။ Server reboot ဖြစ်ရင် API ပြန်တက်အောင်လုပ်မယ်","depth":2},{"id":"၃-public-hostname-ချိတ်မယ်","text":"၃။ Public hostname ချိတ်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-7/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":false},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":false},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":true},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}],"prev":{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},"next":{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"Mobile app က https://api.example.com/health ကို ခေါ်တဲ့အခါ Caddy က HTTPS request လက်ခံပြီး တစ်စက်တည်းမှာ run နေတဲ့ API ဆီ လွှဲပေးပါမယ်။ ဒီလို client request ကို လက်ခံပြီး backen…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-7/"}],["$","meta","3",{"property":"og:title","content":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"Mobile app က https://api.example.com/health ကို ခေါ်တဲ့အခါ Caddy က HTTPS request လက်ခံပြီး တစ်စက်တည်းမှာ run နေတဲ့ API ဆီ လွှဲပေးပါမယ်။ ဒီလို client request ကို လက်ခံပြီး backen…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-7/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Mobile app က https://api.example.com/health ကို ခေါ်တဲ့အခါ Caddy က HTTPS request လက်ခံပြီး တစ်စက်တည်းမှာ run နေတဲ့ API ဆီ လွှဲပေးပါမယ်။ ဒီလို client request ကို လက်ခံပြီး backen…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

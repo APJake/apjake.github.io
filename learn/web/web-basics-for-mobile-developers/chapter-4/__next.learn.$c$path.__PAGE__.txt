@@ -1,0 +1,175 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T5313,<p>UI မှာ orders loading ပြနေတုန်း local server က JSON ပြန်လာမယ်။ Request အောင်ရင် cards ပေါ်မယ်။ Order မရှိရင် empty message ပေါ်မယ်။ Server အမှားအတွက် <code>Reload orders</code> ပြန်သုံးနိုင်တဲ့ message ပြမယ်။ အခန်း ၃ က fixture array ကို <code>fetch()</code> call နဲ့ အစားထိုးပြီး JavaScript က request အခြေအနေကို state အဖြစ် ထိန်းပါမယ်။</p>
+<figure><img src="/learn-assets/web/web-basics-for-mobile-developers/fetch-states.png" alt="Browser က GET orders ပို့ပြီး loading ပြတယ်။ HTTP response နဲ့ JSON စစ်ပြီး success၊ empty သို့ error UI ဆီ ခွဲသွားတယ်။" loading="lazy" decoding="async"><figcaption>Browser က GET orders ပို့ပြီး loading ပြတယ်။ HTTP response နဲ့ JSON စစ်ပြီး success၊ empty သို့ error UI ဆီ ခွဲသွားတယ်။</figcaption></figure>
+<h2 id="servermjs-နဲ့-local-fixture-api-တည်ဆောက်ပါ"><code>server.mjs</code> နဲ့ local fixture API တည်ဆောက်ပါ</h2>
+<p>Node.js version ကို <code>node --version</code> နဲ့ စစ်ပါ။ Python server ဖွင့်ထားရင် <code>Ctrl+C</code> နဲ့ ရပ်ပါ။ Project root မှာ <code>server.mjs</code> ဖန်တီးပါ။ ဒီ file က page၊ CSS၊ JavaScript နဲ့ <code>/orders</code> response အားလုံးကို host နဲ့ port တူတူကနေ ပေးပါမယ်။ Request URL path ကို ဆုံးဖြတ်ပြီး သတ်မှတ်ထားတဲ့ files သုံးခုသာ ပြန်ပေးတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>javascript</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-javascript"><span class="hljs-keyword">import</span> { createServer } <span class="hljs-keyword">from</span> <span class="hljs-string">"node:http"</span>;
+<span class="hljs-keyword">import</span> { readFile } <span class="hljs-keyword">from</span> <span class="hljs-string">"node:fs/promises"</span>;
+
+<span class="hljs-keyword">const</span> address = <span class="hljs-string">"http://127.0.0.1:8000"</span>;
+<span class="hljs-keyword">const</span> staticFiles = <span class="hljs-keyword">new</span> <span class="hljs-title class_">Map</span>([
+  [<span class="hljs-string">"/"</span>, [<span class="hljs-string">"index.html"</span>, <span class="hljs-string">"text/html"</span>]],
+  [<span class="hljs-string">"/styles.css"</span>, [<span class="hljs-string">"styles.css"</span>, <span class="hljs-string">"text/css"</span>]],
+  [<span class="hljs-string">"/app.js"</span>, [<span class="hljs-string">"app.js"</span>, <span class="hljs-string">"text/javascript"</span>]],
+]);
+<span class="hljs-keyword">const</span> orders = [
+  { <span class="hljs-attr">id</span>: <span class="hljs-string">"A-102"</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">"Paper filters"</span>, <span class="hljs-attr">status</span>: <span class="hljs-string">"Delivered"</span> },
+  { <span class="hljs-attr">id</span>: <span class="hljs-string">"A-101"</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">"Coffee beans"</span>, <span class="hljs-attr">status</span>: <span class="hljs-string">"Shipped"</span> },
+];
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">send</span>(<span class="hljs-params">response, status, type, payload</span>) {
+  response.<span class="hljs-title function_">writeHead</span>(status, {
+    <span class="hljs-string">"Content-Type"</span>: <span class="hljs-string">`<span class="hljs-subst">${type}</span>; charset=utf-8`</span>,
+    <span class="hljs-string">"Cache-Control"</span>: <span class="hljs-string">"no-store"</span>,
+  });
+  response.<span class="hljs-title function_">end</span>(payload);
+}
+
+<span class="hljs-keyword">const</span> server = <span class="hljs-title function_">createServer</span>(<span class="hljs-title function_">async</span> (request, response) => {
+  <span class="hljs-keyword">try</span> {
+    <span class="hljs-keyword">if</span> (request.<span class="hljs-property">method</span> !== <span class="hljs-string">"GET"</span>) {
+      response.<span class="hljs-title function_">setHeader</span>(<span class="hljs-string">"Allow"</span>, <span class="hljs-string">"GET"</span>);
+      <span class="hljs-title function_">send</span>(response, <span class="hljs-number">405</span>, <span class="hljs-string">"text/plain"</span>, <span class="hljs-string">"Method not allowed"</span>);
+      <span class="hljs-keyword">return</span>;
+    }
+    <span class="hljs-keyword">const</span> url = <span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(request.<span class="hljs-property">url</span>, address);
+    <span class="hljs-keyword">if</span> (url.<span class="hljs-property">pathname</span> === <span class="hljs-string">"/orders"</span>) {
+      <span class="hljs-keyword">const</span> mode = url.<span class="hljs-property">searchParams</span>.<span class="hljs-title function_">get</span>(<span class="hljs-string">"demo"</span>);
+      <span class="hljs-keyword">await</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Promise</span>(<span class="hljs-function">(<span class="hljs-params">resolve</span>) =></span> <span class="hljs-built_in">setTimeout</span>(resolve, <span class="hljs-number">350</span>));
+      <span class="hljs-keyword">if</span> (mode === <span class="hljs-string">"error"</span>) {
+        <span class="hljs-title function_">send</span>(response, <span class="hljs-number">503</span>, <span class="hljs-string">"application/json"</span>, <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>({ <span class="hljs-attr">error</span>: <span class="hljs-string">"Demo unavailable"</span> }));
+      } <span class="hljs-keyword">else</span> {
+        <span class="hljs-title function_">send</span>(response, <span class="hljs-number">200</span>, <span class="hljs-string">"application/json"</span>, <span class="hljs-title class_">JSON</span>.<span class="hljs-title function_">stringify</span>(mode === <span class="hljs-string">"empty"</span> ? [] : orders));
+      }
+      <span class="hljs-keyword">return</span>;
+    }
+
+    <span class="hljs-keyword">const</span> asset = staticFiles.<span class="hljs-title function_">get</span>(url.<span class="hljs-property">pathname</span>);
+    <span class="hljs-keyword">if</span> (!asset) {
+      <span class="hljs-title function_">send</span>(response, <span class="hljs-number">404</span>, <span class="hljs-string">"text/plain"</span>, <span class="hljs-string">"Not found"</span>);
+      <span class="hljs-keyword">return</span>;
+    }
+    <span class="hljs-keyword">const</span> [name, type] = asset;
+    <span class="hljs-keyword">const</span> content = <span class="hljs-keyword">await</span> <span class="hljs-title function_">readFile</span>(<span class="hljs-keyword">new</span> <span class="hljs-title function_">URL</span>(name, <span class="hljs-keyword">import</span>.<span class="hljs-property">meta</span>.<span class="hljs-property">url</span>));
+    <span class="hljs-title function_">send</span>(response, <span class="hljs-number">200</span>, type, content);
+  } <span class="hljs-keyword">catch</span> (error) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(error.<span class="hljs-property">message</span>);
+    <span class="hljs-title function_">send</span>(response, <span class="hljs-number">500</span>, <span class="hljs-string">"text/plain"</span>, <span class="hljs-string">"Unable to serve this request"</span>);
+  }
+});
+
+server.<span class="hljs-title function_">listen</span>(<span class="hljs-number">8000</span>, <span class="hljs-string">"127.0.0.1"</span>, <span class="hljs-function">() =></span> <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">`Order Tracker at <span class="hljs-subst">${address}</span>`</span>));
+</code></pre></div>
+<p>350ms စောင့်ထားတာက loading UI ကြည့်ရလွယ်ဖို့ demo delay ပါ။ Terminal မှာ <code>node server.mjs</code> run ပြီး အခြား terminal မှာ <code>curl</code> နဲ့ API ကို သီးသန့် စစ်ပါ။ <code>EADDRINUSE</code> ဆို အရင် server ရပ်မထားသေးလား ကြည့်ပါ။ Port ပြောင်းဖို့ လိုရင် <code>address</code> နဲ့ <code>server.listen</code> မှာ နှစ်နေရာလုံး တူတူ ပြောင်းပြီး browser URL နဲ့ curl port ကိုပါ ပြောင်းပါ။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">node server.mjs
+</code></pre></div>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">curl -i http://127.0.0.1:8000/orders
+curl -i <span class="hljs-string">'http://127.0.0.1:8000/orders?demo=error'</span>
+</code></pre></div>
+<p>ပထမ request က HTTP <code>200</code> နဲ့ order objects နှစ်ခု ပါတဲ့ JSON array ပြန်သင့်တယ်။ ဒုတိယက <code>503</code> ပြန်သင့်တယ်။ <strong>JSON</strong> က client နဲ့ server ကြား structured data ပို့ဖို့ string format ပါ။ <code>response.json()</code> က JSON body ကို JavaScript object သို့ array ပြောင်းပေးပါတယ်။</p>
+<h2 id="appjs-ကို-api-သုံးတဲ့-version-နဲ့-အစားထိုးပါ"><code>app.js</code> ကို API သုံးတဲ့ version နဲ့ အစားထိုးပါ</h2>
+<div class="code-block"><div class="code-bar"><span>javascript</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-javascript"><span class="hljs-keyword">const</span> ordersElement = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">"#orders"</span>);
+<span class="hljs-keyword">const</span> statusElement = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">"#status"</span>);
+<span class="hljs-keyword">const</span> reloadButton = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">querySelector</span>(<span class="hljs-string">"#reload"</span>);
+<span class="hljs-keyword">const</span> state = { <span class="hljs-attr">phase</span>: <span class="hljs-string">"idle"</span>, <span class="hljs-attr">orders</span>: [] };
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">orderCard</span>(<span class="hljs-params">order</span>) {
+  <span class="hljs-keyword">const</span> card = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">createElement</span>(<span class="hljs-string">"li"</span>);
+  card.<span class="hljs-property">className</span> = <span class="hljs-string">"order-card"</span>;
+  <span class="hljs-keyword">const</span> title = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">createElement</span>(<span class="hljs-string">"h3"</span>);
+  title.<span class="hljs-property">textContent</span> = order.<span class="hljs-property">title</span>;
+  <span class="hljs-keyword">const</span> detail = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">createElement</span>(<span class="hljs-string">"p"</span>);
+  detail.<span class="hljs-property">textContent</span> = <span class="hljs-string">`<span class="hljs-subst">${order.id}</span> · <span class="hljs-subst">${order.status}</span>`</span>;
+  card.<span class="hljs-title function_">append</span>(title, detail);
+  <span class="hljs-keyword">return</span> card;
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">render</span>(<span class="hljs-params"></span>) {
+  reloadButton.<span class="hljs-property">disabled</span> = state.<span class="hljs-property">phase</span> === <span class="hljs-string">"loading"</span>;
+  ordersElement.<span class="hljs-title function_">replaceChildren</span>(...state.<span class="hljs-property">orders</span>.<span class="hljs-title function_">map</span>(orderCard));
+
+  <span class="hljs-keyword">if</span> (state.<span class="hljs-property">phase</span> === <span class="hljs-string">"loading"</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"Loading orders…"</span>;
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (state.<span class="hljs-property">phase</span> === <span class="hljs-string">"error"</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"Could not load orders. Try Reload orders."</span>;
+  } <span class="hljs-keyword">else</span> <span class="hljs-keyword">if</span> (state.<span class="hljs-property">orders</span>.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">"No orders yet."</span>;
+  } <span class="hljs-keyword">else</span> {
+    statusElement.<span class="hljs-property">textContent</span> = <span class="hljs-string">`Orders shown: <span class="hljs-subst">${state.orders.length}</span>`</span>;
+  }
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">endpoint</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">const</span> demo = <span class="hljs-keyword">new</span> <span class="hljs-title class_">URLSearchParams</span>(location.<span class="hljs-property">search</span>).<span class="hljs-title function_">get</span>(<span class="hljs-string">"demo"</span>);
+  <span class="hljs-keyword">if</span> (demo === <span class="hljs-string">"empty"</span> || demo === <span class="hljs-string">"error"</span>) {
+    <span class="hljs-keyword">return</span> <span class="hljs-string">`/orders?demo=<span class="hljs-subst">${demo}</span>`</span>;
+  }
+  <span class="hljs-keyword">return</span> <span class="hljs-string">"/orders"</span>;
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">isOrder</span>(<span class="hljs-params">item</span>) {
+  <span class="hljs-keyword">return</span> item !== <span class="hljs-literal">null</span> &#x26;&#x26; <span class="hljs-keyword">typeof</span> item === <span class="hljs-string">"object"</span> &#x26;&#x26;
+    [<span class="hljs-string">"id"</span>, <span class="hljs-string">"title"</span>, <span class="hljs-string">"status"</span>].<span class="hljs-title function_">every</span>(<span class="hljs-function">(<span class="hljs-params">key</span>) =></span> <span class="hljs-keyword">typeof</span> item[key] === <span class="hljs-string">"string"</span>);
+}
+
+<span class="hljs-keyword">async</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">loadOrders</span>(<span class="hljs-params"></span>) {
+  <span class="hljs-keyword">if</span> (state.<span class="hljs-property">phase</span> === <span class="hljs-string">"loading"</span>) <span class="hljs-keyword">return</span>;
+  state.<span class="hljs-property">phase</span> = <span class="hljs-string">"loading"</span>;
+  state.<span class="hljs-property">orders</span> = [];
+  <span class="hljs-title function_">render</span>();
+
+  <span class="hljs-keyword">try</span> {
+    <span class="hljs-keyword">const</span> response = <span class="hljs-keyword">await</span> <span class="hljs-title function_">fetch</span>(<span class="hljs-title function_">endpoint</span>());
+    <span class="hljs-keyword">if</span> (!response.<span class="hljs-property">ok</span>) <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">`HTTP <span class="hljs-subst">${response.status}</span>`</span>);
+    <span class="hljs-keyword">const</span> payload = <span class="hljs-keyword">await</span> response.<span class="hljs-title function_">json</span>();
+    <span class="hljs-keyword">if</span> (!<span class="hljs-title class_">Array</span>.<span class="hljs-title function_">isArray</span>(payload) || !payload.<span class="hljs-title function_">every</span>(isOrder)) {
+      <span class="hljs-keyword">throw</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Error</span>(<span class="hljs-string">"Unexpected order payload"</span>);
+    }
+    state.<span class="hljs-property">orders</span> = payload;
+    state.<span class="hljs-property">phase</span> = <span class="hljs-string">"ready"</span>;
+  } <span class="hljs-keyword">catch</span> (error) {
+    state.<span class="hljs-property">phase</span> = <span class="hljs-string">"error"</span>;
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">"Order request failed:"</span>, error);
+  } <span class="hljs-keyword">finally</span> {
+    <span class="hljs-title function_">render</span>();
+  }
+}
+
+reloadButton.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">"click"</span>, loadOrders);
+<span class="hljs-title function_">loadOrders</span>();
+</code></pre></div>
+<p><code>await fetch()</code> က HTTP <code>503</code> ပြန်လာရင်လည်း <code>Response</code> ရနိုင်ပါတယ်။ <code>response.ok</code> နဲ့ success status စစ်ပြီးမှ body ကို ဖတ်ပါ။ Network error၊ အဆင်မပြေတဲ့ HTTP status၊ မမှန်တဲ့ JSON structure သုံးမျိုးလုံး <code>catch</code> ဆီ ရောက်မယ်။ Loading မှာ button ကို disable လုပ်ထားတာကြောင့် request တစ်ခုဆဲမှာ ထပ်နှိပ်ပြီး state ထပ်ပြောင်းတာ လျော့ပါတယ်။ <code>finally</code> က အောင်မြင်သည်ဖြစ်စေ၊ အမှားဖြစ်သည်ဖြစ်စေ UI ပြန်ဆောက်ပေးပါတယ်။</p>
+<p>Browser မှာ <code>/</code>၊ <code>/?demo=empty</code> နဲ့ <code>/?demo=error</code> တစ်ခုစီ ဖွင့်ပါ။ <code>demo=error</code> mode က server ကို အမှားပြန်ခိုင်းတာကြောင့် အဲဒီ URL မှာ reload ထပ်လုပ်လည်း အမှား ဆက်ဖြစ်မယ်။ <code>/</code> ဆီ ပြန်သွားရင် normal fixture ကို ပြန်ရပါတယ်။</p>
+<p><strong>Origin</strong> က URL ရဲ့ scheme၊ host နဲ့ port ပေါင်းထားတာပါ။ Page နဲ့ <code>/orders</code> က <code>http://127.0.0.1:8000</code> တူလို့ ဒီ demo က same-origin ဖြစ်ပါတယ်။ တခြား port က API နဲ့ ချိတ်ရင် browser မှာ cross-origin ဖြစ်ပြီး server policy နဲ့ ကိုက်ဖို့ လိုနိုင်ပါတယ်။ ဒီ lab ကို <code>file://</code> သို့ Python server ကနေ ဆက်မဖွင့်ဘဲ <code>node server.mjs</code> ရဲ့ URL ကို သုံးပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>200</code> နဲ့ <code>[]</code> ရတာကို error ပြသင့်လား။ <strong>အဖြေ။</strong> API က မှန်မှန်ကန်ကန် အလွတ် list ပြန်ပေးတာပါ။ <code>No orders yet.</code> ကို ပြပါ။ <code>503</code> ဖြစ်ရင်တော့ retry လုပ်လို့ရတဲ့ error UI ကို ပြပါ။</p>
+<p><a href="https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch" target="_blank" rel="noopener noreferrer">Using Fetch</a> · <a href="https://developer.mozilla.org/en-US/docs/Glossary/Origin" target="_blank" rel="noopener noreferrer">Origin</a> · <a href="https://nodejs.org/api/http.html" target="_blank" rel="noopener noreferrer">Node.js HTTP</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Basics for Mobile Developers","href":"/learn/web/web-basics-for-mobile-developers/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/web-basics-for-mobile-developers/","backLabel":"Web Basics for Mobile Developers","lesson":{"label":"Chapter 4","title":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"servermjs-နဲ့-local-fixture-api-တည်ဆောက်ပါ","text":"server.mjs နဲ့ local fixture API တည်ဆောက်ပါ","depth":2},{"id":"appjs-ကို-api-သုံးတဲ့-version-နဲ့-အစားထိုးပါ","text":"app.js ကို API သုံးတဲ့ version နဲ့ အစားထိုးပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/web-basics-for-mobile-developers/chapter-4/"}],"lessons":[{"title":"၁။ HTML နဲ့ Order Tracker Page တည်ဆောက်မယ်","label":"Chapter 1","href":"/learn/web/web-basics-for-mobile-developers/chapter-1/","kind":"md","current":false},{"title":"၂။ CSS နဲ့ Phone၊ Desktop အကျယ်အလိုက် Layout ချိန်မယ်","label":"Chapter 2","href":"/learn/web/web-basics-for-mobile-developers/chapter-2/","kind":"md","current":false},{"title":"၃။ JavaScript Event ကနေ Order List ကို Update လုပ်မယ်","label":"Chapter 3","href":"/learn/web/web-basics-for-mobile-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ်","label":"Chapter 4","href":"/learn/web/web-basics-for-mobile-developers/chapter-4/","kind":"md","current":true},{"title":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ်","label":"Chapter 5","href":"/learn/web/web-basics-for-mobile-developers/chapter-5/","kind":"md","current":false}],"prev":{"title":"၃။ JavaScript Event ကနေ Order List ကို Update လုပ်မယ်","label":"Chapter 3","href":"/learn/web/web-basics-for-mobile-developers/chapter-3/","kind":"md","current":false},"next":{"title":"၅။ Status Filter ထည့်ပြီး Browser မှာ Project စစ်မယ်","label":"Chapter 5","href":"/learn/web/web-basics-for-mobile-developers/chapter-5/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","1",{"name":"description","content":"UI မှာ orders loading ပြနေတုန်း local server က JSON ပြန်လာမယ်။ Request အောင်ရင် cards ပေါ်မယ်။ Order မရှိရင် empty message ပေါ်မယ်။ Server အမှားအတွက် Reload orders ပြန်သုံးနိုင်…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"UI မှာ orders loading ပြနေတုန်း local server က JSON ပြန်လာမယ်။ Request အောင်ရင် cards ပေါ်မယ်။ Order မရှိရင် empty message ပေါ်မယ်။ Server အမှားအတွက် Reload orders ပြန်သုံးနိုင်…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/web-basics-for-mobile-developers/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၄။ Fetch နဲ့ Local API က Orders တွေ ဖတ်မယ် · Web Basics for Mobile Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"UI မှာ orders loading ပြနေတုန်း local server က JSON ပြန်လာမယ်။ Request အောင်ရင် cards ပေါ်မယ်။ Order မရှိရင် empty message ပေါ်မယ်။ Server အမှားအတွက် Reload orders ပြန်သုံးနိုင်…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

@@ -1,0 +1,290 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","web","seo-from-zero","chapter-5",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","web/seo-from-zero/chapter-5","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1e:null
+22:[["$","title","0",{"children":"Structured Data နဲ့ Rich Results · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","1",{"name":"description","content":"လူတစ်ယောက်က recipe page ကို ကြည့်ရင် \"ဒါ ဟင်းချက်နည်း၊ ၁ နာရီကြာတယ်၊ လူ ၄ ယောက်စာ\" ဆိုတာ ချက်ချင်း နားလည်ပါတယ်။ Computer အတွက်တော့ ဒါတွေက စာသားတွေ သက်သက်ပါ။"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-5/"}],["$","meta","3",{"property":"og:title","content":"Structured Data နဲ့ Rich Results · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","4",{"property":"og:description","content":"လူတစ်ယောက်က recipe page ကို ကြည့်ရင် \"ဒါ ဟင်းချက်နည်း၊ ၁ နာရီကြာတယ်၊ လူ ၄ ယောက်စာ\" ဆိုတာ ချက်ချင်း နားလည်ပါတယ်။ Computer အတွက်တော့ ဒါတွေက စာသားတွေ သက်သက်ပါ။"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/web/seo-from-zero/chapter-5/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Structured Data နဲ့ Rich Results · SEO ကို အခြေခံကနေ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"လူတစ်ယောက်က recipe page ကို ကြည့်ရင် \"ဒါ ဟင်းချက်နည်း၊ ၁ နာရီကြာတယ်၊ လူ ၄ ယောက်စာ\" ဆိုတာ ချက်ချင်း နားလည်ပါတယ်။ Computer အတွက်တော့ ဒါတွေက စာသားတွေ သက်သက်ပါ။"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:T65c6,<h2 id="structured-data-ဆိုတာ">Structured data ဆိုတာ</h2>
+<p>လူတစ်ယောက်က recipe page ကို ကြည့်ရင် "ဒါ ဟင်းချက်နည်း၊ ၁ နာရီကြာတယ်၊ လူ ၄ ယောက်စာ" ဆိုတာ ချက်ချင်း နားလည်ပါတယ်။ Computer အတွက်တော့ ဒါတွေက စာသားတွေ သက်သက်ပါ။</p>
+<p><strong>Structured data</strong> ဆိုတာ page ရဲ့ အချက်အလက်တွေကို computer ဖတ်လို့ရတဲ့ <strong>စံပုံစံ</strong> နဲ့ ထပ်ပြောပြတာပါ။ "ဒီ page က Recipe ဖြစ်တယ်၊ ချက်ချိန် ၁ နာရီ၊ ပါဝင်ပစ္စည်းတွေက ဒါတွေ" လိုမျိုးပေါ့။</p>
+<p>စံ vocabulary ကို <strong>schema.org</strong> က သတ်မှတ်ပါတယ်။ Google, Microsoft (Bing), Yahoo, Yandex တို့ ပူးပေါင်းပြီး 2011 မှာ စတင်ခဲ့တာပါ။</p>
+<h2 id="json-ld">JSON-LD</h2>
+<p>Structured data ရေးနည်း ၃ မျိုး (JSON-LD, Microdata, RDFa) ရှိပေမဲ့ Google က <strong>JSON-LD</strong> ကို အကြံပြုပါတယ်။ HTML နဲ့ သီးခြား <code>&#x3C;script></code> tag ထဲမှာ ရေးလို့ ထိန်းသိမ်းရ အလွယ်ဆုံးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>html</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-html"><span class="hljs-tag">&#x3C;<span class="hljs-name">script</span> <span class="hljs-attr">type</span>=<span class="hljs-string">"application/ld+json"</span>></span><span class="javascript">
+{
+  <span class="hljs-string">"@context"</span>: <span class="hljs-string">"https://schema.org"</span>,
+  <span class="hljs-string">"@type"</span>: <span class="hljs-string">"Recipe"</span>,
+  <span class="hljs-string">"name"</span>: <span class="hljs-string">"မုန့်ဟင်းခါး"</span>,
+  <span class="hljs-string">"description"</span>: <span class="hljs-string">"ငါးကြင်းနဲ့ ငှက်ပျောအူ ဟင်းရည်နဲ့ စားတဲ့ မြန်မာ မနက်စာ။"</span>,
+  <span class="hljs-string">"image"</span>: [<span class="hljs-string">"https://example.com/recipes/mohinga/bowl-16x9.jpg"</span>],
+  <span class="hljs-string">"author"</span>: { <span class="hljs-string">"@type"</span>: <span class="hljs-string">"Person"</span>, <span class="hljs-string">"name"</span>: <span class="hljs-string">"ဒေါ်ရွှေ"</span> },
+  <span class="hljs-string">"datePublished"</span>: <span class="hljs-string">"2026-11-20"</span>,
+  <span class="hljs-string">"prepTime"</span>: <span class="hljs-string">"PT20M"</span>,
+  <span class="hljs-string">"cookTime"</span>: <span class="hljs-string">"PT40M"</span>,
+  <span class="hljs-string">"totalTime"</span>: <span class="hljs-string">"PT1H"</span>,
+  <span class="hljs-string">"recipeYield"</span>: <span class="hljs-string">"4"</span>,
+  <span class="hljs-string">"recipeCuisine"</span>: <span class="hljs-string">"Burmese"</span>,
+  <span class="hljs-string">"recipeIngredient"</span>: [
+    <span class="hljs-string">"ငါးကြင်း ၅၀၀ ဂရမ်"</span>,
+    <span class="hljs-string">"ငှက်ပျောအူ ၁ ချောင်း"</span>,
+    <span class="hljs-string">"ပဲမှုန့် ၃ ဇွန်း"</span>
+  ],
+  <span class="hljs-string">"recipeInstructions"</span>: [
+    { <span class="hljs-string">"@type"</span>: <span class="hljs-string">"HowToStep"</span>, <span class="hljs-string">"text"</span>: <span class="hljs-string">"ငါးကို ဆနွင်းနဲ့ ပြုတ်ပြီး အရိုးထုတ်ပါ။"</span> },
+    { <span class="hljs-string">"@type"</span>: <span class="hljs-string">"HowToStep"</span>, <span class="hljs-string">"text"</span>: <span class="hljs-string">"ကြက်သွန်၊ ဂျင်း၊ စပါးလင်ကို ဆီသတ်ပါ။"</span> }
+  ]
+}
+</span><span class="hljs-tag">&#x3C;/<span class="hljs-name">script</span>></span>
+</code></pre></div>
+<h3 id="syntax-အခြေခံ">Syntax အခြေခံ</h3>
+<ul>
+<li><code>"@context": "https://schema.org"</code> — vocabulary ဘယ်ကလဲ</li>
+<li><code>"@type"</code> — ဘာအမျိုးအစားလဲ (<code>Recipe</code>, <code>Person</code>, <code>Article</code>, <code>Product</code>...)</li>
+<li>ကျန်တာတွေက အဲဒီ type ရဲ့ <strong>property</strong> တွေ</li>
+<li>Object ထဲမှာ object ထည့်လို့ရတယ် (<code>author</code> က <code>Person</code>)</li>
+<li>အချိန်ကို <strong>ISO 8601</strong> နဲ့ ရေးတယ်: <code>PT1H</code> = ၁ နာရီ၊ <code>PT20M</code> = ၂၀ မိနစ်</li>
+<li>ရက်စွဲကို <code>2026-11-20</code> ပုံစံ</li>
+</ul>
+<h2 id="rich-results">Rich results</h2>
+<p>Structured data ရဲ့ အဓိက အကျိုးကျေးဇူးက <strong>rich result</strong> ပါ။ ရလဒ်ကို ပုံ၊ rating ကြယ်၊ ဈေးနှုန်း စတာတွေနဲ့ ပိုလှအောင် ပြတာပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Schema type</th>
+<th>Rich result မှာ ပြတာ</th>
+<th>Real-world ဥပမာ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Product</code> + <code>Offer</code> + <code>Review</code></td>
+<td>ဈေးနှုန်း၊ ရှိ/မရှိ၊ ကြယ် rating</td>
+<td>Online shop တွေ</td>
+</tr>
+<tr>
+<td><code>Recipe</code></td>
+<td>ပုံ၊ ချက်ချိန်၊ rating</td>
+<td>ဟင်းချက် site တွေ</td>
+</tr>
+<tr>
+<td><code>Article</code> / <code>NewsArticle</code></td>
+<td>ခေါင်းစဉ်၊ ပုံ၊ ရက်စွဲ (Top stories)</td>
+<td>သတင်း site တွေ</td>
+</tr>
+<tr>
+<td><code>Event</code></td>
+<td>ရက်စွဲ၊ နေရာ၊ လက်မှတ်</td>
+<td>ပွဲ၊ concert site တွေ</td>
+</tr>
+<tr>
+<td><code>JobPosting</code></td>
+<td>Google for Jobs မှာ ပေါ်တယ်</td>
+<td>အလုပ်ခေါ် site တွေ</td>
+</tr>
+<tr>
+<td><code>LocalBusiness</code></td>
+<td>ဖွင့်ချိန်၊ လိပ်စာ</td>
+<td>ဆိုင်တွေ (Business Profile နဲ့ တွဲ)</td>
+</tr>
+<tr>
+<td><code>BreadcrumbList</code></td>
+<td>URL နေရာမှာ <code>Home › Recipes › Mohinga</code></td>
+<td>Site အများစု</td>
+</tr>
+<tr>
+<td><code>Organization</code></td>
+<td>Logo၊ Knowledge Panel အချက်အလက်</td>
+<td>ကုမ္ပဏီ site တွေ</td>
+</tr>
+<tr>
+<td><code>VideoObject</code></td>
+<td>Video thumbnail၊ ကြာချိန်</td>
+<td>Video ပါတဲ့ page တွေ</td>
+</tr>
+<tr>
+<td><code>SoftwareApplication</code></td>
+<td>App rating၊ ဈေးနှုန်း</td>
+<td>App/software page တွေ</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout callout-important" role="note"><p class="callout-title">important</p>
+<p><strong>Structured data ထည့်တာနဲ့ rich result ရမယ်လို့ အာမခံချက် မရှိပါဘူး။</strong> Google က page အရည်အသွေး၊ ရှာတဲ့ query နဲ့ device ကို ကြည့်ပြီး ဆုံးဖြတ်ပါတယ်။ ပြီးတော့ structured data က <strong>ranking ကို တိုက်ရိုက် မမြှင့်ပါဘူး</strong>။ ရလဒ်ကို ပိုလှစေပြီး click ပိုရစေတာပါ။</p>
+</div>
+<h3 id="google-က-ရပ်လိုက်တဲ့-rich-result-များ">Google က ရပ်လိုက်တဲ့ rich result များ</h3>
+<p>Google က search result page ကို ရိုးရှင်းအောင် rich result အမျိုးအစား တချို့ကို တဖြည်းဖြည်း ဖြုတ်နေပါတယ်။</p>
+<ul>
+<li><strong>HowTo</strong> rich result — 2023 မှာ ဖြုတ်ခဲ့တယ်</li>
+<li><strong>FAQ</strong> rich result — 2023 မှာ အစိုးရနဲ့ ကျန်းမာရေး site တွေကိုပဲ ကန့်သတ်ပြီး 2026 မှာ လုံးဝ ဖြုတ်လိုက်ပြီ</li>
+<li>2025 မှာ Course info, Claim review, Estimated salary, Learning video, Special announcement, Vehicle listing, Book actions စတာတွေ ထပ်ဖြုတ်ခဲ့တယ်</li>
+</ul>
+<p>ဒီ type တွေက schema.org vocabulary အနေနဲ့ မှန်ကန်တုန်းပါပဲ။ ထည့်ထားလည်း ပြဿနာ မရှိပါဘူး။ ဒါပေမဲ့ Google ရလဒ်မှာ ထူးခြားတဲ့ ပုံစံနဲ့ မပြတော့ပါဘူး။ <strong>Rich result ရဖို့ ထည့်မယ်ဆိုရင် Google ရဲ့ <a href="https://developers.google.com/search/docs/appearance/structured-data/search-gallery" target="_blank" rel="noopener noreferrer">Search Gallery</a> မှာ လက်ရှိ support လုပ်တာကို အရင် စစ်ပါ။</strong></p>
+<h2 id="rich-result-မဟုတ်ပေမဲ့-အသုံးဝင်တဲ့-structured-data">Rich result မဟုတ်ပေမဲ့ အသုံးဝင်တဲ့ structured data</h2>
+<p>Rich result မထွက်တဲ့ schema တွေကလည်း Google ကို <strong>entity</strong> (လူ၊ အဖွဲ့အစည်း၊ အရာဝတ္ထု) တွေကို နားလည်စေပါတယ်။</p>
+<h3 id="organization">Organization</h3>
+<p>ကုမ္ပဏီ ဒါမှမဟုတ် အဖွဲ့အစည်းရဲ့ homepage မှာ:</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"@context"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://schema.org"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Organization"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/#org"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ရွှေမီးဖိုချောင်"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"alternateName"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Shwe Kitchen"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"logo"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/logo-512.png"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"sameAs"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-string">"https://www.facebook.com/example"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"https://www.youtube.com/@example"</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<ul>
+<li><code>alternateName</code> — တခြား နာမည်တွေ (အင်္ဂလိပ်နာမည်၊ အတိုကောက်)</li>
+<li><code>sameAs</code> — တရားဝင် social profile တွေ။ Google က "ဒီ Facebook page နဲ့ ဒီ website က entity တစ်ခုတည်းပါ" လို့ ချိတ်ဆက်နိုင်ပါတယ်။</li>
+<li><code>@id</code> — entity ကို ID ပေးထားတာပါ။ တခြား schema တွေကနေ <code>{"@id": "https://example.com/#org"}</code> နဲ့ ပြန်ညွှန်းလို့ရပါတယ်။</li>
+</ul>
+<h3 id="person">Person</h3>
+<p>ကိုယ်ရေးကိုယ်တာ site (portfolio, blog) တွေအတွက်:</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"@context"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://schema.org"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Person"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/#person"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Mg Mg"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"alternateName"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"MgMg Dev"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"မောင်မောင်"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"jobTitle"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Web Developer"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"sameAs"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-string">"https://github.com/example"</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-string">"https://www.linkedin.com/in/example"</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<p>ဒါက လူတစ်ယောက်ကို နာမည် အမျိုးမျိုး (အင်္ဂလိပ်၊ မြန်မာ၊ handle) နဲ့ ရှာတဲ့အခါ အလုပ်ဖြစ်ပါတယ်။</p>
+<h3 id="website">WebSite</h3>
+<p>Homepage မှာ site name ကို ပြောပြဖို့:</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"@context"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://schema.org"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"WebSite"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ရွှေမီးဖိုချောင်"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"alternateName"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"Shwe Kitchen"</span><span class="hljs-punctuation">,</span> <span class="hljs-string">"example.com"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"url"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<p>Google ရလဒ်မှာ URL အပေါ်က <strong>site name</strong> ကို ရွေးတဲ့အခါ ဒါကို ကြည့်ပါတယ်။</p>
+<h3 id="breadcrumblist">BreadcrumbList</h3>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"@context"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://schema.org"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"BreadcrumbList"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"itemListElement"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ListItem"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"position"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">1</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ပင်မ"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"item"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ListItem"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"position"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">2</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ချက်နည်းများ"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"item"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://example.com/recipes/"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"@type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"ListItem"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"position"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">3</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"name"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"မုန့်ဟင်းခါး"</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<h2 id="စည်းမျဉ်းများ-မလုပ်ရတာ">စည်းမျဉ်းများ: မလုပ်ရတာ</h2>
+<p>Google ရဲ့ structured data guideline တွေကို ချိုးဖောက်ရင် <strong>manual action</strong> (လက်နဲ့ ပြစ်ဒဏ်) ခံရနိုင်ပြီး site တစ်ခုလုံးရဲ့ rich result တွေ ပျောက်သွားနိုင်ပါတယ်။</p>
+<ul>
+<li>❌ <strong>Page ပေါ်မှာ မမြင်ရတဲ့ အချက်အလက်</strong> ကို structured data ထဲ မထည့်ပါနဲ့။ Rating ၄.၉ လို့ ရေးထားရင် page ပေါ်မှာလည်း review တွေ ပြရပါမယ်။</li>
+<li>❌ <strong>မမှန်တဲ့ အချက်အလက်</strong> မထည့်ပါနဲ့ (review အတု၊ ဈေးနှုန်း အတု)။</li>
+<li>❌ ကိုယ့်ဆိုင်ကို ကိုယ် review ပေးတာ (<strong>self-serving review</strong>) ကို <code>LocalBusiness</code> / <code>Organization</code> မှာ မထည့်ပါနဲ့။</li>
+<li>❌ Page အကြောင်းအရာနဲ့ မဆိုင်တဲ့ type မသုံးပါနဲ့ (blog post ကို <code>Product</code> လို့ မခေါ်ပါနဲ့)။</li>
+<li>✅ Required property အားလုံး ထည့်ပါ၊ recommended property တွေကို ဖြစ်နိုင်သလောက် ထည့်ပါ။</li>
+</ul>
+<h2 id="စစ်ဆေးနည်း">စစ်ဆေးနည်း</h2>
+<ol>
+<li><strong><a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener noreferrer">Rich Results Test</a></strong> — URL ဒါမှမဟုတ် code ထည့်ပြီး Google က ဘယ် rich result ကို support လုပ်လဲ၊ error ရှိလား စစ်ပါတယ်။</li>
+<li><strong><a href="https://validator.schema.org/" target="_blank" rel="noopener noreferrer">Schema Markup Validator</a></strong> — schema.org ရဲ့ တရားဝင် validator။ Rich result မဟုတ်တဲ့ type (Person, WebSite) တွေကိုပါ စစ်ပါတယ်။</li>
+<li><strong>Search Console → Enhancements</strong> — site တစ်ခုလုံးရဲ့ structured data error တွေကို ပြပါတယ်။</li>
+</ol>
+<h2 id="social-preview-နဲ့-structured-data-ဘာကွာလဲ">Social preview နဲ့ structured data ဘာကွာလဲ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Open Graph (<code>og:*</code>)</th>
+<th>Structured data (JSON-LD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ဘယ်သူ ဖတ်လဲ</td>
+<td>Facebook, Telegram, Viber, LinkedIn, X</td>
+<td>Google, Bing</td>
+</tr>
+<tr>
+<td>ရည်ရွယ်ချက်</td>
+<td>Link share တဲ့အခါ card ပြဖို့</td>
+<td>Search engine ကို content နားလည်စေဖို့</td>
+</tr>
+<tr>
+<td>ပုံစံ</td>
+<td><code>&#x3C;meta property></code></td>
+<td><code>&#x3C;script type="application/ld+json"></code></td>
+</tr>
+<tr>
+<td>နှစ်ခုလုံး ထည့်သင့်လား</td>
+<td>✅</td>
+<td>✅</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="အနှစ်ချုပ်">အနှစ်ချုပ်</h2>
+<ul>
+<li>Structured data = page ရဲ့ အချက်အလက်ကို <strong>schema.org</strong> vocabulary နဲ့ <strong>JSON-LD</strong> ပုံစံ ထပ်ပြောတာ။</li>
+<li>Rich result ရနိုင်ပေမဲ့ <strong>အာမခံချက် မရှိ</strong>၊ ranking ကို <strong>တိုက်ရိုက် မမြှင့်</strong>ဘူး။</li>
+<li>Google support လုပ်တဲ့ type တွေ ပြောင်းနေတတ်လို့ <strong>Search Gallery</strong> ကို စစ်ပါ။</li>
+<li><code>Organization</code> / <code>Person</code> + <code>sameAs</code> + <code>alternateName</code> က brand နာမည် ရှာတဲ့အခါ ကူညီတယ်။</li>
+<li>Page ပေါ်မှာ <strong>မမြင်ရတာ</strong>၊ <strong>မမှန်တာ</strong> ကို မထည့်ပါနဲ့။</li>
+</ul>
+<h2 id="လေ့ကျင့်ခန်း">လေ့ကျင့်ခန်း</h2>
+<ol>
+<li>ကြိုက်တဲ့ online shop ရဲ့ product page တစ်ခုကို Rich Results Test မှာ ထည့်စစ်ပါ။ ဘယ် schema type တွေ တွေ့လဲ။</li>
+<li>Wikipedia article တစ်ခုရဲ့ page source မှာ <code>application/ld+json</code> ကို ရှာကြည့်ပါ။ ဘာ type လဲ။</li>
+<li>စိတ်ကူးယဉ် ဆိုင်တစ်ဆိုင်အတွက် <code>LocalBusiness</code> JSON-LD (နာမည်၊ လိပ်စာ၊ ဖုန်း၊ ဖွင့်ချိန်) ကို ရေးပြီး Schema Markup Validator နဲ့ စစ်ပါ။</li>
+</ol>
+<h2 id="ကိုးကား">ကိုးကား</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener noreferrer">Introduction to structured data</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/search-gallery" target="_blank" rel="noopener noreferrer">Structured data search gallery</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener noreferrer">General structured data guidelines</a> — Google Search Central</li>
+<li><a href="https://developers.google.com/search/blog/2025/11/update-on-our-efforts" target="_blank" rel="noopener noreferrer">Simplifying the search results page (Nov 2025)</a> — Google Search Central Blog</li>
+<li><a href="https://schema.org/" target="_blank" rel="noopener noreferrer">schema.org</a></li>
+</ul>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"SEO ကို အခြေခံကနေ","href":"/learn/web/seo-from-zero/","shelfTitle":"Web","isSeries":true},"backHref":"/learn/web/seo-from-zero/","backLabel":"SEO ကို အခြေခံကနေ","lesson":{"label":"Chapter 5","title":"Structured Data နဲ့ Rich Results","minutes":6,"lang":"mm","html":"$25","headings":[{"id":"structured-data-ဆိုတာ","text":"Structured data ဆိုတာ","depth":2},{"id":"json-ld","text":"JSON-LD","depth":2},{"id":"syntax-အခြေခံ","text":"Syntax အခြေခံ","depth":3},{"id":"rich-results","text":"Rich results","depth":2},{"id":"google-က-ရပ်လိုက်တဲ့-rich-result-များ","text":"Google က ရပ်လိုက်တဲ့ rich result များ","depth":3},{"id":"rich-result-မဟုတ်ပေမဲ့-အသုံးဝင်တဲ့-structured-data","text":"Rich result မဟုတ်ပေမဲ့ အသုံးဝင်တဲ့ structured data","depth":2},{"id":"organization","text":"Organization","depth":3},{"id":"person","text":"Person","depth":3},{"id":"website","text":"WebSite","depth":3},{"id":"breadcrumblist","text":"BreadcrumbList","depth":3},{"id":"စည်းမျဉ်းများ-မလုပ်ရတာ","text":"စည်းမျဉ်းများ: မလုပ်ရတာ","depth":2},{"id":"စစ်ဆေးနည်း","text":"စစ်ဆေးနည်း","depth":2},{"id":"social-preview-နဲ့-structured-data-ဘာကွာလဲ","text":"Social preview နဲ့ structured data ဘာကွာလဲ","depth":2},{"id":"အနှစ်ချုပ်","text":"အနှစ်ချုပ်","depth":2},{"id":"လေ့ကျင့်ခန်း","text":"လေ့ကျင့်ခန်း","depth":2},{"id":"ကိုးကား","text":"ကိုးကား","depth":2}]},"langs":[{"lang":"mm","href":"/learn/web/seo-from-zero/chapter-5/"}],"lessons":[{"title":"Search engine တွေ ဘယ်လိုအလုပ်လုပ်လဲ","label":"Chapter 1","href":"/learn/web/seo-from-zero/chapter-1/","kind":"md","current":false},{"title":"Keyword နဲ့ Search Intent","label":"Chapter 2","href":"/learn/web/seo-from-zero/chapter-2/","kind":"md","current":false},{"title":"On-page SEO: Page တစ်ခုကို ပြင်ဆင်ခြင်း","label":"Chapter 3","href":"/learn/web/seo-from-zero/chapter-3/","kind":"md","current":false},{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},{"title":"Structured Data နဲ့ Rich Results","label":"Chapter 5","href":"/learn/web/seo-from-zero/chapter-5/","kind":"md","current":true},{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false},{"title":"Off-page SEO: Link, Brand နဲ့ Local","label":"Chapter 7","href":"/learn/web/seo-from-zero/chapter-7/","kind":"md","current":false},{"title":"Setup လုပ်နည်း: Search Console ကနေ တိုင်းတာခြင်းအထိ","label":"Chapter 8","href":"/learn/web/seo-from-zero/chapter-8/","kind":"md","current":false},{"title":"Checklist နဲ့ အထင်လွဲမှုများ","label":"Chapter 9","href":"/learn/web/seo-from-zero/chapter-9/","kind":"md","current":false}],"prev":{"title":"Technical SEO: robots, sitemap, canonical နဲ့ အမြန်နှုန်း","label":"Chapter 4","href":"/learn/web/seo-from-zero/chapter-4/","kind":"md","current":false},"next":{"title":"Content အရည်အသွေး: Google က ဘာကို ဆုလာဘ်ပေးလဲ","label":"Chapter 6","href":"/learn/web/seo-from-zero/chapter-6/","kind":"md","current":false}}]}]

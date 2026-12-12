@@ -1,0 +1,247 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","mobile","android-system","chapter-2",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","mobile/android-system/chapter-2","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+1e:null
+22:[["$","title","0",{"children":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","1",{"name":"description","content":"Home screen မှာ Open details နှိပ်လိုက်တဲ့အခါ lab မှာ DetailsActivity ကို တိတိကျကျ ဖွင့်ချင်ပါတယ်။ Details ရောက်ရင် note စာသားတစ်ကြောင်းကို share လုပ်နိုင်မယ့် apps တွေ ပြချင်တယ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/android-system/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","4",{"property":"og:description","content":"Home screen မှာ Open details နှိပ်လိုက်တဲ့အခါ lab မှာ DetailsActivity ကို တိတိကျကျ ဖွင့်ချင်ပါတယ်။ Details ရောက်ရင် note စာသားတစ်ကြောင်းကို share လုပ်နိုင်မယ့် apps တွေ ပြချင်တယ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/android-system/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ် · Android System — Launch၊ Lifecycle နဲ့ Back Stack · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Home screen မှာ Open details နှိပ်လိုက်တဲ့အခါ lab မှာ DetailsActivity ကို တိတိကျကျ ဖွင့်ချင်ပါတယ်။ Details ရောက်ရင် note စာသားတစ်ကြောင်းကို share လုပ်နိုင်မယ့် apps တွေ ပြချင်တယ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L23","20",{}]]
+25:T532f,<p>Home screen မှာ <code>Open details</code> နှိပ်လိုက်တဲ့အခါ lab မှာ <code>DetailsActivity</code> ကို တိတိကျကျ ဖွင့်ချင်ပါတယ်။ Details ရောက်ရင် note စာသားတစ်ကြောင်းကို share လုပ်နိုင်မယ့် apps တွေ ပြချင်တယ်။ ဖွင့်မယ့် component ကို သိထားတဲ့ ပထမဖြစ်ရပ်နဲ့ လုပ်စေချင်တဲ့ action ကိုပဲ သိထားတဲ့ ဒုတိယဖြစ်ရပ်အတွက် Intent ပုံစံ နှစ်မျိုး သုံးပါမယ်။</p>
+<h2 id="project-နဲ့-manifest-ပြင်ပါ">Project နဲ့ Manifest ပြင်ပါ</h2>
+<p>Android Studio မှာ <code>New Project</code> → <code>Empty Views Activity</code> ရွေးပါ။ Name ကို <code>SystemLab</code>၊ Package name ကို <code>com.example.systemlab</code>၊ Language ကို <code>Kotlin</code>၊ Minimum SDK ကို <code>API 30</code> ထားပါ။ Project sync အောင်ပြီးမှ ဖိုင်နှစ်ဖိုင် ပြောင်းပါမယ်။ <code>Empty Activity</code> အမည်တူ template တချို့က Compose နဲ့ စတတ်လို့ ဒီ lab အတွက် <code>Empty Views Activity</code> ကို ရွေးပါ။ View XML အဟောင်းက project ထဲ ကျန်နိုင်ပြီး Kotlin က programmatically views ဖန်တီးတာမို့ ဒီ lab မှာ သုံးစရာ မလိုပါဘူး။ <a href="https://developer.android.com/studio/projects/create-project" target="_blank" rel="noopener noreferrer">Create an Android project</a></p>
+<p><code>app/src/main/AndroidManifest.xml</code> ကို ဒီ lab manifest နဲ့ အစားထိုးပါ။ <strong>Manifest</strong> က app က ဖွင့်ပေးထားတဲ့ components၊ launcher entry နဲ့ permissions စတဲ့ metadata ကို Android ဆီ ကြေညာပေးပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>xml</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-xml"><span class="hljs-tag">&#x3C;<span class="hljs-name">manifest</span> <span class="hljs-attr">xmlns:android</span>=<span class="hljs-string">"http://schemas.android.com/apk/res/android"</span>></span>
+    <span class="hljs-tag">&#x3C;<span class="hljs-name">application</span>
+        <span class="hljs-attr">android:label</span>=<span class="hljs-string">"SystemLab"</span>
+        <span class="hljs-attr">android:theme</span>=<span class="hljs-string">"@android:style/Theme.Material.Light.NoActionBar"</span>></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">activity</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">".DetailsActivity"</span> <span class="hljs-attr">android:exported</span>=<span class="hljs-string">"false"</span> /></span>
+        <span class="hljs-tag">&#x3C;<span class="hljs-name">activity</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">".MainActivity"</span> <span class="hljs-attr">android:exported</span>=<span class="hljs-string">"true"</span>></span>
+            <span class="hljs-tag">&#x3C;<span class="hljs-name">intent-filter</span>></span>
+                <span class="hljs-tag">&#x3C;<span class="hljs-name">action</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">"android.intent.action.MAIN"</span> /></span>
+                <span class="hljs-tag">&#x3C;<span class="hljs-name">category</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">"android.intent.category.LAUNCHER"</span> /></span>
+            <span class="hljs-tag">&#x3C;/<span class="hljs-name">intent-filter</span>></span>
+        <span class="hljs-tag">&#x3C;/<span class="hljs-name">activity</span>></span>
+    <span class="hljs-tag">&#x3C;/<span class="hljs-name">application</span>></span>
+<span class="hljs-tag">&#x3C;/<span class="hljs-name">manifest</span>></span>
+</code></pre></div>
+<p>Launcher က app အပြင်ဘက်က component ဖြစ်လို့ <code>MainActivity</code> ကို <code>exported="true"</code> ထားတယ်။ <code>DetailsActivity</code> က app အတွင်းပဲ ဖွင့်မယ့် screen ဖြစ်လို့ <code>false</code> ထားပါတယ်။ <code>intent-filter</code> က component လက်ခံနိုင်တဲ့ action နဲ့ category ကို Android ဆီ ပြောပေးတယ်။ <code>android:exported</code> က အခြား apps က component ကို ဖွင့်လို့ရမရ သတ်မှတ်ပါတယ်။</p>
+<h2 id="kotlin-file-ထည့်ပါ">Kotlin file ထည့်ပါ</h2>
+<p><code>app/src/main/java/com/example/systemlab/MainActivity.kt</code> ကို အောက်က code နဲ့ အစားထိုးပါ။ ဖိုင်တစ်ဖိုင်ထဲမှာ Activities နှစ်ခု ပါပါတယ်။ <code>viewColumn()</code> က System bars ထိတွေ့မနေအောင် insets ရသလောက် padding ထည့်ပေးပါတယ်။ App label တွေကို terminal output နဲ့ တိုက်ဖတ်ရလွယ်ဖို့ English ထားပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-keyword">package</span> com.example.systemlab
+
+<span class="hljs-keyword">import</span> android.app.Activity
+<span class="hljs-keyword">import</span> android.content.Intent
+<span class="hljs-keyword">import</span> android.os.Bundle
+<span class="hljs-keyword">import</span> android.os.Process
+<span class="hljs-keyword">import</span> android.util.Log
+<span class="hljs-keyword">import</span> android.view.WindowInsets
+<span class="hljs-keyword">import</span> android.widget.Button
+<span class="hljs-keyword">import</span> android.widget.LinearLayout
+<span class="hljs-keyword">import</span> android.widget.TextView
+<span class="hljs-keyword">import</span> kotlin.math.roundToInt
+
+<span class="hljs-keyword">private</span> <span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> TAG = <span class="hljs-string">"SystemLab"</span>
+<span class="hljs-keyword">private</span> <span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> DRAFT = <span class="hljs-string">"draft_count"</span>
+<span class="hljs-keyword">private</span> <span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> DURABLE = <span class="hljs-string">"saved_count"</span>
+<span class="hljs-keyword">private</span> <span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> PREFS = <span class="hljs-string">"lab_preferences"</span>
+<span class="hljs-keyword">private</span> <span class="hljs-keyword">const</span> <span class="hljs-keyword">val</span> NOTE = <span class="hljs-string">"com.example.systemlab.NOTE"</span>
+
+<span class="hljs-keyword">abstract</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">LoggedActivity</span> : <span class="hljs-type">Activity</span>() {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">val</span> instance = Integer.toHexString(System.identityHashCode(<span class="hljs-keyword">this</span>))
+
+    <span class="hljs-keyword">private</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">record</span><span class="hljs-params">(event: <span class="hljs-type">String</span>)</span></span> {
+        Log.d(TAG, <span class="hljs-string">"<span class="hljs-subst">${javaClass.simpleName}</span> <span class="hljs-variable">$event</span> pid=<span class="hljs-subst">${Process.myPid()}</span> task=<span class="hljs-variable">$taskId</span> instance=<span class="hljs-variable">$instance</span>"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle</span>?)</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState)
+        record(<span class="hljs-string">"onCreate restored=<span class="hljs-subst">${savedInstanceState != null}</span>"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStart()
+        record(<span class="hljs-string">"onStart"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onResume()
+        record(<span class="hljs-string">"onResume"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onPause()
+        record(<span class="hljs-string">"onPause"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStop()
+        record(<span class="hljs-string">"onStop"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onRestart</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onRestart()
+        record(<span class="hljs-string">"onRestart"</span>)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onDestroy</span><span class="hljs-params">()</span></span> {
+        record(<span class="hljs-string">"onDestroy"</span>)
+        <span class="hljs-keyword">super</span>.onDestroy()
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span></span> {
+        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState)
+        record(<span class="hljs-string">"onSaveInstanceState"</span>)
+    }
+
+    <span class="hljs-keyword">protected</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">viewColumn</span><span class="hljs-params">()</span></span>: LinearLayout = LinearLayout(<span class="hljs-keyword">this</span>).apply {
+        orientation = LinearLayout.VERTICAL
+        <span class="hljs-keyword">val</span> gap = (<span class="hljs-number">16</span> * resources.displayMetrics.density).roundToInt()
+        setOnApplyWindowInsetsListener { view, insets ->
+            <span class="hljs-keyword">val</span> bars = insets.getInsets(WindowInsets.Type.systemBars())
+            view.setPadding(bars.left + gap, bars.top + gap, bars.right + gap, bars.bottom + gap)
+            insets
+        }
+    }
+
+    <span class="hljs-keyword">protected</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> LinearLayout.<span class="hljs-title">label</span><span class="hljs-params">(value: <span class="hljs-type">String</span>)</span></span>: TextView =
+        TextView(<span class="hljs-keyword">this</span><span class="hljs-symbol">@LoggedActivity</span>).apply {
+            text = value
+            textSize = <span class="hljs-number">18f</span>
+            <span class="hljs-keyword">this</span><span class="hljs-symbol">@label</span>.addView(<span class="hljs-keyword">this</span>)
+        }
+
+    <span class="hljs-keyword">protected</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> LinearLayout.<span class="hljs-title">button</span><span class="hljs-params">(title: <span class="hljs-type">String</span>, action: () -> <span class="hljs-type">Unit</span>)</span></span> {
+        addView(Button(<span class="hljs-keyword">this</span><span class="hljs-symbol">@LoggedActivity</span>).apply {
+            text = title
+            setOnClickListener { action() }
+        })
+    }
+}
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">MainActivity</span> : <span class="hljs-type">LoggedActivity</span>() {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">var</span> draftCount = <span class="hljs-number">0</span>
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle</span>?)</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState)
+        draftCount = savedInstanceState?.getInt(DRAFT) ?: <span class="hljs-number">0</span>
+        <span class="hljs-keyword">val</span> prefs = getSharedPreferences(PREFS, MODE_PRIVATE)
+
+        <span class="hljs-keyword">val</span> column = viewColumn()
+        column.label(<span class="hljs-string">"Home"</span>)
+        <span class="hljs-keyword">val</span> counter = column.label(<span class="hljs-string">""</span>)
+        <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">updateLabel</span><span class="hljs-params">()</span></span> {
+            counter.text = <span class="hljs-string">"Draft: <span class="hljs-variable">$draftCount</span> · Saved: <span class="hljs-subst">${prefs.getInt(DURABLE, <span class="hljs-number">0</span>)}</span>"</span>
+        }
+        updateLabel()
+        column.button(<span class="hljs-string">"Add draft"</span>) {
+            draftCount++
+            updateLabel()
+        }
+        column.button(<span class="hljs-string">"Save count locally"</span>) {
+            prefs.edit().putInt(DURABLE, draftCount).apply()
+            updateLabel()
+        }
+        column.button(<span class="hljs-string">"Open details"</span>) {
+            <span class="hljs-keyword">val</span> intent = Intent(<span class="hljs-keyword">this</span>, DetailsActivity::<span class="hljs-keyword">class</span>.java)
+            intent.putExtra(NOTE, <span class="hljs-string">"Sample delivery note"</span>)
+            startActivity(intent)
+        }
+        setContentView(column)
+    }
+
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span></span> {
+        outState.putInt(DRAFT, draftCount)
+        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState)
+    }
+}
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">DetailsActivity</span> : <span class="hljs-type">LoggedActivity</span>() {
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle</span>?)</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState)
+        <span class="hljs-keyword">val</span> note = intent.getStringExtra(NOTE) ?: <span class="hljs-string">"No note provided"</span>
+        <span class="hljs-keyword">val</span> column = viewColumn()
+        column.label(<span class="hljs-string">"Details"</span>)
+        column.label(note)
+        column.button(<span class="hljs-string">"Open another detail"</span>) {
+            startActivity(Intent(<span class="hljs-keyword">this</span>, DetailsActivity::<span class="hljs-keyword">class</span>.java).putExtra(NOTE, <span class="hljs-string">"Second detail"</span>))
+        }
+        column.button(<span class="hljs-string">"Share note"</span>) {
+            <span class="hljs-keyword">val</span> share = Intent(Intent.ACTION_SEND).apply {
+                type = <span class="hljs-string">"text/plain"</span>
+                putExtra(Intent.EXTRA_TEXT, note)
+            }
+            startActivity(Intent.createChooser(share, <span class="hljs-string">"Share note"</span>))
+        }
+        column.button(<span class="hljs-string">"Close details"</span>) { finish() }
+        setContentView(column)
+    }
+}
+</code></pre></div>
+<p><code>Intent(this, DetailsActivity::class.java)</code> က target class အတိအကျ ထည့်ထားတဲ့ <strong>explicit intent</strong> ပါ။ <code>putExtra()</code> နဲ့ <code>getStringExtra()</code> က message နဲ့အတူ string တစ်ခု ပို့/ဖတ်တာပါ။ <code>ACTION_SEND</code> က class name မသတ်မှတ်ထားတဲ့ <strong>implicit intent</strong> ဖြစ်ပါတယ်။ MIME type <code>text/plain</code> က ပို့မယ့် data အမျိုးအစား ပြောတယ်။ <code>createChooser()</code> က user ကို လက်ခံမယ့် app ရွေးခိုင်းပါတယ်။ Lab မှာ chooser ရောက်တာကို စစ်ပြီး Back ပြန်ထွက်ရုံနဲ့ လုံလောက်ပါတယ်။</p>
+<h2 id="components-လေးမျိုးကို-ဥပမာနဲ့-ခွဲပါ">Components လေးမျိုးကို ဥပမာနဲ့ ခွဲပါ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Android က ဘာအတွက် သုံးသလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Activity</td>
+<td><code>Home</code>၊ <code>Details</code> လို user သုံးမယ့် UI entry point</td>
+</tr>
+<tr>
+<td>Service</td>
+<td>UI မပါဘဲ လုပ်ငန်းတစ်ခု ဆောင်ရွက်ဖို့ component။ Long-running playback လို အလုပ်အတွက် foreground service သုံးနိုင်တယ်</td>
+</tr>
+<tr>
+<td>BroadcastReceiver</td>
+<td>Android သို့ app တစ်ခုက ပို့တဲ့ event ကို ခဏလက်ခံဖို့ component</td>
+</tr>
+<tr>
+<td>ContentProvider</td>
+<td>URI နဲ့ data access ပေးမယ့် component။ ဥပမာ app တချို့က file ကို share ဖို့ <code>FileProvider</code> သုံးတယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p>Service က component ဖြစ်ပြီး background thread ကို အလိုအလျောက် ဖန်တီးပေးတာ မဟုတ်ပါဘူး။ Broadcast receiver မှာ အချိန်ကြာမယ့် အလုပ်ကို တန်းထည့်ရင် lifecycle မကိုက်နိုင်ပါဘူး။ ဒီ lab က UI lifecycle ကို ကြည့်ဖို့ Activities နှစ်ခုသာ သုံးပါတယ်။</p>
+<p>Android Studio မှာ <code>Run</code> နှိပ်ပါ။ <code>Home</code> နဲ့ <code>Draft: 0 · Saved: 0</code> ပေါ်ပြီး <code>Open details</code> နှိပ်ရင် <code>Sample delivery note</code> မြင်ရမယ်။ Activity မတွေ့ဘူးဆို Gradle ရဲ့ <code>namespace</code>၊ <code>applicationId</code> နဲ့ Kotlin <code>package</code> က <code>com.example.systemlab</code> ဖြစ်လား၊ manifest မှာ Activities နှစ်ခု ပါလား စစ်ပါ။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>DetailsActivity</code> ကို <code>exported="false"</code> ထားလည်း ဘာကြောင့် <code>Open details</code> အလုပ်လုပ်သလဲ။ <strong>အဖြေ။</strong> Caller နဲ့ target က app တစ်ခုတည်းထဲမှာ ရှိပြီး explicit intent က target class ကို အတိအကျ ညွှန်ထားလို့ပါ။</p>
+<p><a href="https://developer.android.com/guide/components/fundamentals" target="_blank" rel="noopener noreferrer">Components overview</a> · <a href="https://developer.android.com/guide/components/intents-filters" target="_blank" rel="noopener noreferrer">Intents and intent filters</a> · <a href="https://developer.android.com/develop/ui/views/layout/edge-to-edge" target="_blank" rel="noopener noreferrer">Window insets</a></p>1b:["$","main",null,{"id":"main","children":["$","$L24",null,{"book":{"title":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","href":"/learn/mobile/android-system/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/android-system/","backLabel":"Android System — Launch၊ Lifecycle နဲ့ Back Stack","lesson":{"label":"Chapter 2","title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","minutes":3,"lang":"mm","html":"$25","headings":[{"id":"project-နဲ့-manifest-ပြင်ပါ","text":"Project နဲ့ Manifest ပြင်ပါ","depth":2},{"id":"kotlin-file-ထည့်ပါ","text":"Kotlin file ထည့်ပါ","depth":2},{"id":"components-လေးမျိုးကို-ဥပမာနဲ့-ခွဲပါ","text":"Components လေးမျိုးကို ဥပမာနဲ့ ခွဲပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/android-system/chapter-2/"}],"lessons":[{"title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","label":"Chapter 1","href":"/learn/mobile/android-system/chapter-1/","kind":"md","current":false},{"title":"၂။ Components၊ Intent နဲ့ SystemLab App ဆောက်မယ်","label":"Chapter 2","href":"/learn/mobile/android-system/chapter-2/","kind":"md","current":true},{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":false},{"title":"၄။ Task၊ Back Stack နဲ့ Activity Instances","label":"Chapter 4","href":"/learn/mobile/android-system/chapter-4/","kind":"md","current":false},{"title":"၅။ Process Death Lab နဲ့ UI State ပြန်တည်ဆောက်မယ်","label":"Chapter 5","href":"/learn/mobile/android-system/chapter-5/","kind":"md","current":false}],"prev":{"title":"၁။ App icon နှိပ်လိုက်ရင် Android ဘာလုပ်သလဲ","label":"Chapter 1","href":"/learn/mobile/android-system/chapter-1/","kind":"md","current":false},"next":{"title":"၃။ Home၊ Back နဲ့ Rotation ကို Lifecycle Logs နဲ့ ဖတ်မယ်","label":"Chapter 3","href":"/learn/mobile/android-system/chapter-3/","kind":"md","current":false}}]}]

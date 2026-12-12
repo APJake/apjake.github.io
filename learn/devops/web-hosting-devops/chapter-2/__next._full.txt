@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+2:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+3:I[8821,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/016hwra9tq2-n.js"],"default"]
+4:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+5:I[42724,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+6:I[22016,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],""]
+7:I[59095,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2p8_p-7geun95.js"],"default"]
+16:I[53348,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/2265_pq7qfscm.js"],"default"]
+:HL["/_next/static/chunks/41io6m7gftpdv.css","style"]
+:HL["/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+14:X
+0:{"P":null,"c":["","learn","devops","web-hosting-devops","chapter-2",""],"q":"","i":false,"f":[[["",{"children":["learn",{"children":[["path","devops/web-hosting-devops/chapter-2","c",[]],{"children":["__PAGE__",{},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4608]},"$undefined","$undefined",4624],[["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3sjpv0qzbaubz.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Person\",\"@id\":\"https://aungminkhant.me/#person\",\"name\":\"Aung Min Khant\",\"alternateName\":[\"Jake\",\"AP Jake\",\"APJake\",\"Aung Minn Khant\",\"အောင်မင်းခန့်\",\"ဂျိတ်\"],\"url\":\"https://aungminkhant.me\",\"image\":\"https://aungminkhant.me/portrait.jpg\",\"jobTitle\":\"Android & Flutter Developer\",\"description\":\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\",\"email\":\"mailto:apjake.me@gmail.com\",\"nationality\":{\"@type\":\"Country\",\"name\":\"Myanmar\"},\"homeLocation\":{\"@type\":\"Place\",\"name\":\"Da Nang, Vietnam\"},\"knowsAbout\":[\"Android\",\"Kotlin\",\"Jetpack Compose\",\"Flutter\",\"Mobile app development\"],\"sameAs\":[\"https://github.com/apjake\",\"https://linkedin.com/in/apjake\",\"https://t.me/AP_Jake\"]}"}}],["$","$L2",null,{"parallelRouterKey":"children","error":"$3","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/016hwra9tq2-n.js","async":true}]],"template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","$L5",null,{}],["$","main",null,{"id":"main","children":[["$","section",null,{"className":"NotFoundView-module__W3lIka__section","aria-labelledby":"not-found-heading","children":["$","div",null,{"className":"shell","children":["$","div",null,{"className":"NotFoundView-module__W3lIka__head","children":[["$","p",null,{"className":"monoLabel NotFoundView-module__W3lIka__kicker","children":"404"}],["$","h1",null,{"id":"not-found-heading","className":"display NotFoundView-module__W3lIka__title","children":"PAGE NOT FOUND"}],["$","p",null,{"className":"NotFoundView-module__W3lIka__note","children":"That page doesn't exist, or it moved. Try the homepage or my work."}],["$","div",null,{"className":"NotFoundView-module__W3lIka__actions","children":[["$","$L6",null,{"className":"NotFoundView-module__W3lIka__primary","href":"/","children":"Back to home"}],["$","$L6",null,{"className":"NotFoundView-module__W3lIka__secondary","href":"/work/","children":"See my work"}]]}]]}]}]}],["$","footer",null,{"id":"contact","className":"Contact-module__OWeMSG__section","aria-labelledby":"contact-heading","data-track-section":"contact","children":[["$","div",null,{"className":"Contact-module__OWeMSG__glow","aria-hidden":"true"}],["$","div",null,{"className":"shell Contact-module__OWeMSG__inner","children":[["$","$L7",null,{"children":["$","h2",null,{"id":"contact-heading","className":"Contact-module__OWeMSG__headline","children":[["$","span","LET'S BUILD",{"className":"Contact-module__OWeMSG__line","children":"LET'S BUILD"}],["$","span","SOMETHING.",{"className":"Contact-module__OWeMSG__line","children":["SOMETHING",["$","a",null,{"href":"/life/","className":"Contact-module__OWeMSG__dot","tabIndex":-1,"aria-hidden":"true","draggable":false,"children":"."}]]}]]}]}],["$","$L7",null,{"delay":80,"children":["$","p",null,{"className":"Contact-module__OWeMSG__note","children":"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email."}]}],["$","$L7",null,{"delay":160,"children":["$","ul",null,{"className":"Contact-module__OWeMSG__channels","children":["$L8","$L9","$La","$Lb"]}]}],"$Lc"]}]]}]]}]],["$Ld"]],"forbidden":"$undefined","unauthorized":"$undefined"}],"$Le","$Lf","$L10"]}]}]]}],{"children":["$L11",{"children":["$L12",{"children":["$L13",{},null,false,null]},null,false,"$14"]},null,false,"$14"]},null,false,null],"$L15",false]],"m":"$undefined","G":["$16",["$L17"]],"S":true,"h":null,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"7VyVa4xzMeDofy0xl4VmX"}
+18:I[7815,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+19:I[28977,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1a:I[63104,["/_next/static/chunks/3sjpv0qzbaubz.js"],"default"]
+1c:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+1f:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+21:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+8:["$","li","Email",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Email"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"mailto:apjake.me@gmail.com","data-track":"contact_click","data-track-channel":"email","children":"apjake.me@gmail.com"}]]}]
+9:["$","li","GitHub",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"GitHub"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://github.com/apjake","data-track":"contact_click","data-track-channel":"github","target":"_blank","rel":"noreferrer","children":"github.com/apjake"}]]}]
+a:["$","li","LinkedIn",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"LinkedIn"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://linkedin.com/in/apjake","data-track":"contact_click","data-track-channel":"linkedin","target":"_blank","rel":"noreferrer","children":"linkedin.com/in/apjake"}]]}]
+b:["$","li","Telegram",{"className":"Contact-module__OWeMSG__channel","children":[["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__channelLabel","children":"Telegram"}],["$","a",null,{"className":"Contact-module__OWeMSG__channelLink","href":"https://t.me/AP_Jake","data-track":"contact_click","data-track-channel":"telegram","target":"_blank","rel":"noreferrer","children":"@AP_Jake"}]]}]
+c:["$","div",null,{"className":"Contact-module__OWeMSG__colophon","children":[["$","hr",null,{"className":"rule"}],["$","div",null,{"className":"Contact-module__OWeMSG__colophonRow","children":[["$","span",null,{"className":"Contact-module__OWeMSG__wordmark","children":"JAKE"}],["$","span",null,{"className":"monoLabel Contact-module__OWeMSG__colophonMeta","children":["Aung Min Khant"," · ","Da Nang, Vietnam"]}],["$","$L18",null,{}]]}]]}]
+d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+e:["$","div",null,{"className":"Grain-module__W5v_EW__grain","aria-hidden":"true"}]
+f:["$","$L19",null,{}]
+10:["$","$L1a",null,{}]
+11:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+12:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+13:["$","$1","c",{"children":["$L1b",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true,"nonce":"$undefined"}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+15:["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","div",null,{"hidden":true,"children":["$","$L21",null,{"children":["$","$1d",null,{"name":"Next.Metadata","children":"$L22"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/41io6m7gftpdv.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:C
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]
+23:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+25:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+24:T28ee,<p>ဥပမာ domain ကို registrar မှာ register လုပ်ပြီး <code>api.example.com</code> က VPS ကို ရောက်စေချင်တယ်။ <strong>Registrar</strong> က domain registration နဲ့ renewal ကို ကိုင်တယ်။ <strong>DNS provider</strong> က DNS records ကို သိမ်းပြီး ဖြေတယ်။ <strong>Hosting provider</strong> က site သို့မဟုတ် API run မယ့်နေရာကို ပေးတယ်။ ကုမ္ပဏီတစ်ခုတည်းက ဝန်ဆောင်မှု အများကြီး ပေးနိုင်တယ်။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/dns-delegation.png" alt="Registrar မှာ သတ်မှတ်ထားတဲ့ nameserver ကို resolver က မေးတယ်။ DNS provider က API hostname နဲ့ ကိုက်တဲ့ VPS IP ကို ဖြေတယ်။" loading="lazy" decoding="async"><figcaption>Registrar မှာ သတ်မှတ်ထားတဲ့ nameserver ကို resolver က မေးတယ်။ DNS provider က API hostname နဲ့ ကိုက်တဲ့ VPS IP ကို ဖြေတယ်။</figcaption></figure>
+<h2 id="dashboard-နှစ်ခုမှာ-ဘာပြင်ရမလဲ">Dashboard နှစ်ခုမှာ ဘာပြင်ရမလဲ</h2>
+<p>Registrar ရဲ့ <strong>Nameservers</strong> settings မှာ DNS ကို ဘယ် provider က ဖြေရမလဲ သတ်မှတ်ပါ။ DNS provider ရဲ့ <strong>DNS Records</strong> settings မှာ <code>api</code> က ဘယ် IP ကို ညွှန်းလဲ ထည့်ပါ။ ဥပမာ registrar က အခြားကုမ္ပဏီဖြစ်ပြီး Cloudflare nameservers သတ်မှတ်ထားရင် <code>A</code> record ကို Cloudflare dashboard မှာ ထည့်ရပါမယ်။ Registrar က မူလ DNS dashboard ထဲမှာ ထည့်ထားတဲ့ record ကို public resolver တွေ မေးတော့မှာ မဟုတ်ပါဘူး။</p>
+<ol>
+<li>Registrar မှာ domain ရွေးပါ။ ပထမနှစ်ဈေးနဲ့ renewal ဈေးကို စစ်ပြီး <code>auto-renew</code> နဲ့ MFA ဖွင့်ပါ။ Registrar တောင်းတဲ့ email verification ကို ပြီးအောင်လုပ်ပါ။</li>
+<li>DNS provider ပြောင်းမယ်ဆို DNS zone တည်ဆောက်ပြီး အဟောင်းထဲက records တွေကို အရင်ကူးပါ။ Registrar မှာ provider အသစ်ပေးတဲ့ <strong>nameservers</strong> ကို သတ်မှတ်ပါ။ လက်ရှိ DNSSEC ဖွင့်ထားရင် <code>DS</code> record ပြောင်းရွှေ့ပုံကို provider လမ်းညွှန်အတိုင်း စစ်ပါ။ <code>DS</code> မကိုက်ရင် DNS lookup မှာ <code>SERVFAIL</code> ဖြစ်နိုင်တယ်။</li>
+<li>VPS ရဲ့ public IP ရပြီဆို DNS ကို ဖြေမယ့် provider ရဲ့ dashboard ထဲမှာ အောက်က lab records ထည့်ပါ။ Cloudflare သုံးရင် ဒီ lab မှာ <code>DNS only</code> နဲ့ စပါ။</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Value</th>
+<th>ဘာအတွက်လဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>@</code></td>
+<td><code>A</code></td>
+<td><code>203.0.113.10</code></td>
+<td><code>@</code> က zone ရဲ့ ထိပ်ဆုံးနာမည်ဖြစ်တဲ့ <code>example.com</code> ကို ဆိုလိုတယ်။ <code>A</code> က IPv4 ကို ညွှန်းတယ်</td>
+</tr>
+<tr>
+<td><code>api</code></td>
+<td><code>A</code></td>
+<td><code>203.0.113.10</code></td>
+<td><code>api.example.com</code> ကို VPS တစ်လုံးတည်းဆီ ပို့တယ်</td>
+</tr>
+<tr>
+<td><code>www</code></td>
+<td><code>CNAME</code></td>
+<td><code>example.com</code></td>
+<td><code>www</code> ကို တခြား hostname ရဲ့ alias လုပ်တယ်။ URL redirect ကို အခန်း ၆ မှာ သတ်မှတ်မယ်</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခြား record</th>
+<th>ဘယ်အချိန် သုံးလဲ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>AAAA</code></td>
+<td>IPv6 အတွက်။ VPS နဲ့ firewall မှာ IPv6 အမှန်တကယ် အလုပ်လုပ်မှ ထည့်ပါ</td>
+</tr>
+<tr>
+<td><code>MX</code></td>
+<td>Email လက်ခံမယ့် mail server ကို ညွှန်းတယ်</td>
+</tr>
+<tr>
+<td><code>TXT</code></td>
+<td>Domain ownership verification၊ SPF/DKIM/DMARC လို email settings</td>
+</tr>
+<tr>
+<td><code>NS</code></td>
+<td>Zone ကို တာဝန်ယူဖြေမယ့် authoritative nameservers</td>
+</tr>
+<tr>
+<td><code>CAA</code></td>
+<td>ဘယ် Certificate Authority တွေက certificate ထုတ်ပေးခွင့်ရှိလဲ သတ်မှတ်တယ်</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Apex</strong> က zone ရဲ့ ထိပ်ဆုံးနာမည် (<code>example.com</code>) ပါ။ Apex မှာ <code>NS</code> နဲ့ <code>SOA</code> လို records ရှိရတဲ့အတွက် standard <code>CNAME</code> ထည့်လို့မရပါ။ Managed host က hostname ပဲပေးရင် provider ပံ့ပိုးတဲ့ <code>ALIAS</code>၊ <code>ANAME</code> သို့မဟုတ် <code>CNAME flattening</code> ကို ကြည့်ပါ။ DNS record ထဲမှာ hostname သို့မဟုတ် IP ကို record type အလိုက် ထည့်ပြီး URL path ကို HTTP layer မှာ ကိုင်ပါတယ်။</p>
+<h2 id="dns-ပြောင်းပြီး-ဘယ်လိုစစ်မလဲ">DNS ပြောင်းပြီး ဘယ်လိုစစ်မလဲ</h2>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">dig +short NS example.com
+dig api.example.com A +noall +answer
+dig api.example.com AAAA +noall +answer
+dig @1.1.1.1 api.example.com A +noall +answer
+dig +trace api.example.com A
+</code></pre></div>
+<p><strong>Recursive resolver</strong> က client ကိုယ်စား မေးပြီး ရလဒ်ကို cache လုပ်တယ်။ <strong>Authoritative nameserver</strong> က zone ရဲ့ records ကို ကိုယ်တိုင် သိပြီး တုံ့ပြန်တယ်။ <code>dig @</code> နောက်မှာ NS lookup ကရတဲ့ nameserver ကို ရေးရင် authoritative answer ကို စစ်နိုင်တယ်။ <code>+trace</code> က root → TLD → authoritative အဆင့်တွေကို လိုက်စစ်တယ်။</p>
+<p><code>dig api.example.com A +noall +answer</code> ရဲ့ အဖြေက ဒီပုံစံမျိုး ဖြစ်မယ်။ ကိုယ့် domain သုံးတဲ့အခါ နောက်ဆုံး column က ကိုယ့် VPS IP ဖြစ်ရပါမယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">api.example.com.   300   IN   A   203.0.113.10
+</code></pre></div>
+<p><code>300</code> က အဲဒီအဖြေ cache ထဲမှာ စက္ကန့် ဘယ်လောက် ကျန်နိုင်လဲ ပြတာပါ။ <code>IN</code> က Internet record class၊ <code>A</code> က IPv4 record ပါ။ အဖြေမပေါ်ရင် <code>+noall +answer</code> ဖြုတ်ပြီး full output ကြည့်ပါ။ <code>NXDOMAIN</code> ဆို နာမည်ကို ရှာမတွေ့တာ၊ <code>SERVFAIL</code> ဆို resolver က အဖြေထုတ်မပေးနိုင်တာပါ။ <code>NOERROR</code> ဖြစ်ပြီး answer မပါရင် နာမည်ရှိပေမယ့် မေးတဲ့ type ရှိမနေတတ်ပါတယ်။ ဥပမာ IPv4 ပဲ သုံးထားရင် <code>AAAA</code> အဖြေမရတာ ပုံမှန်ပါ။</p>
+<p><strong>TTL (Time to Live)</strong> က DNS အဖြေကို cache ထဲ ဘယ်လောက်ကြာထားနိုင်လဲဆိုတဲ့ စက္ကန့်ပမာဏပါ။ IP ပြောင်းမယ်ဆို TTL ကို ကြိုလျှော့ပြီး TTL အဟောင်းကုန်အောင် စောင့်ပါ။ ဥပမာ <code>3600</code> ကနေ <code>300</code> ပြောင်းလိုက်ရင် cache အဟောင်းတချို့မှာ တစ်နာရီအထိ ကျန်နိုင်တယ်။</p>
+<div class="callout callout-tip" role="note"><p class="callout-title">tip</p>
+<p>DNS provider ရဲ့ nameserver က IP အသစ် ဖြေနေပြီး public resolver တစ်ခုက IP အဟောင်း ဖြေနေတာဆို အရင်ဆုံး cache ကို စဉ်းစားပါ။ Nameserver ကိုယ်တိုင်က IP အမှား ဖြေနေရင် active DNS zone ထဲက record ကို ပြန်စစ်ပါ။</p>
+</div>
+<p><a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/dns-record-types/" target="_blank" rel="noopener noreferrer">DNS record types</a> · <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/ttl/" target="_blank" rel="noopener noreferrer">TTL</a> · <a href="https://developers.cloudflare.com/dns/cname-flattening/set-up-cname-flattening/" target="_blank" rel="noopener noreferrer">CNAME flattening</a> · <a href="https://developers.cloudflare.com/dns/dnssec/" target="_blank" rel="noopener noreferrer">DNSSEC</a></p>1b:["$","main",null,{"id":"main","children":["$","$L23",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 2","title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","minutes":4,"lang":"mm","html":"$24","headings":[{"id":"dashboard-နှစ်ခုမှာ-ဘာပြင်ရမလဲ","text":"Dashboard နှစ်ခုမှာ ဘာပြင်ရမလဲ","depth":2},{"id":"dns-ပြောင်းပြီး-ဘယ်လိုစစ်မလဲ","text":"DNS ပြောင်းပြီး ဘယ်လိုစစ်မလဲ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-2/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":true},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":false},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}],"prev":{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},"next":{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false}}]}]
+1e:null
+22:[["$","title","0",{"children":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"ဥပမာ domain ကို registrar မှာ register လုပ်ပြီး api.example.com က VPS ကို ရောက်စေချင်တယ်။ Registrar က domain registration နဲ့ renewal ကို ကိုင်တယ်။ DNS provider က DNS records ကိ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"ဥပမာ domain ကို registrar မှာ register လုပ်ပြီး api.example.com က VPS ကို ရောက်စေချင်တယ်။ Registrar က domain registration နဲ့ renewal ကို ကိုင်တယ်။ DNS provider က DNS records ကိ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"ဥပမာ domain ကို registrar မှာ register လုပ်ပြီး api.example.com က VPS ကို ရောက်စေချင်တယ်။ Registrar က domain registration နဲ့ renewal ကို ကိုင်တယ်။ DNS provider က DNS records ကိ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L25","20",{}]]

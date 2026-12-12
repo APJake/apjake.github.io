@@ -1,0 +1,73 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1f46,<p>VPS တစ်လုံးနဲ့ domain ရပြီဆို <code>example.com</code> မှာ ပစ္စည်းပို့တဲ့ service ရဲ့ info page တင်ကြည့်ပါမယ်။ <strong>Web server</strong> က browser ရဲ့ request ကို လက်ခံပြီး <code>index.html</code> လို file ကို ပြန်ပေးနိုင်တယ်။ ဒီ lab မှာ Caddy သုံးမယ်။ DNS <code>A</code> record နဲ့ TCP <code>80</code>၊ <code>443</code> ကို အခန်း ၂၊ ၃ အတိုင်း အရင်ပြင်ထားပါ။</p>
+<figure><img src="/learn-assets/devops/web-hosting-devops/static-hosting.png" alt="Browser က HTTPS နဲ့ Caddy ကို ခေါ်တယ်။ Caddy က site directory ထဲက index.html ကို ဖတ်ပြီး HTML ပြန်ပေးတယ်။" loading="lazy" decoding="async"><figcaption>Browser က HTTPS နဲ့ Caddy ကို ခေါ်တယ်။ Caddy က site directory ထဲက index.html ကို ဖတ်ပြီး HTML ပြန်ပေးတယ်။</figcaption></figure>
+<h2 id="caddy-install-လုပ်ပြီး-site-ဖိုင်-ထည့်မယ်">Caddy install လုပ်ပြီး site ဖိုင် ထည့်မယ်</h2>
+<p><a href="https://caddyserver.com/docs/install#debian-ubuntu-raspbian" target="_blank" rel="noopener noreferrer">Caddy ရဲ့ Debian/Ubuntu install လမ်းညွှန်</a> အတိုင်း official package တင်ပါ။ Package က Caddy ကို <code>systemd</code> service အဖြစ် တင်ပေးပါတယ်။ Port <code>80</code> သို့မဟုတ် <code>443</code> ကို Nginx လို service တစ်ခုက သုံးနေပြီးသားဆို <code>sudo ss -ltnp</code> နဲ့ အရင်စစ်ပါ။</p>
+<p>Commands တွေကို <strong>VPS ပေါ်မှာ</strong> run ပါ။ <code>caddy version</code> နဲ့ install ဖြစ်ကြောင်း စစ်နိုင်ပါတယ်။ အောက်က <code>install -d</code> က directory ဖန်တီးတာ၊ <code>tee</code> က ရေးထားတဲ့ HTML ကို <code>index.html</code> ထဲ သိမ်းတာပါ။ <code>cp</code> နဲ့ config အဟောင်းကို ကူးထားလို့ ပြင်ပြီး ပြန်လိုချင်ရင် backup ကို သုံးနိုင်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> install -d -m 0755 /srv/delivery-site
+<span class="hljs-built_in">printf</span> <span class="hljs-string">'%s\n'</span> <span class="hljs-string">'&#x3C;!doctype html>&#x3C;title>Delivery demo&#x3C;/title>&#x3C;h1>Delivery demo&#x3C;/h1>'</span> \
+  | <span class="hljs-built_in">sudo</span> <span class="hljs-built_in">tee</span> /srv/delivery-site/index.html > /dev/null
+<span class="hljs-built_in">sudo</span> <span class="hljs-built_in">cp</span> /etc/caddy/Caddyfile /etc/caddy/Caddyfile.backup
+sudoedit /etc/caddy/Caddyfile
+</code></pre></div>
+<p>Lab အတွက် <code>/etc/caddy/Caddyfile</code> ကို အောက်ပါအတိုင်း ထားပါ။ <code>example.com</code> နေရာမှာ ကိုယ် DNS ချိတ်ထားတဲ့ domain ကို သုံးပါ။</p>
+<div class="code-block"><div class="code-bar"><span>caddyfile</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-caddyfile">example.com {
+    root * /srv/delivery-site
+    file_server
+    log
+}
+</code></pre></div>
+<p><code>root</code> က files ရှာမယ့် directory ဖြစ်တယ်။ <code>file_server</code> က request path နဲ့ ကိုက်တဲ့ file ကို serve လုပ်တယ်။ <code>log</code> က HTTP request တွေကို access log အဖြစ် မှတ်ပေးတယ်။ Site directory ထဲမှာ browser ကနေ ဖွင့်ခွင့်ပေးမယ့် files တွေပဲ ထားပါ။</p>
+<p>ဥပမာ <code>https://example.com/</code> ကို ဖွင့်ရင် Caddy က <code>/srv/delivery-site/index.html</code> ကို ဖတ်ပေးမယ်။ <code>https://example.com/help.html</code> ကို ဖွင့်ပြီး <code>help.html</code> file မရှိရင် <code>404</code> ရမယ်။ နှစ်ခုလုံး DNS နဲ့ TLS တူတယ်။ Caddy ရှာတဲ့ file ပဲ ကွာတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">sudo</span> caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile \
+  &#x26;&#x26; <span class="hljs-built_in">sudo</span> systemctl reload caddy
+<span class="hljs-built_in">sudo</span> systemctl status caddy --no-pager
+</code></pre></div>
+<p><strong>Reload</strong> က service ကို config အသစ် သုံးခိုင်းတာပါ။ Validate အဆင်ပြေမှ reload လုပ်ပါ။ ဒီ public hostname အတွက် Caddy က certificate ရယူ၊ renew လုပ်ပြီး HTTP ကနေ HTTPS ဆီ redirect တင်ပေးပါတယ်။</p>
+<h2 id="vps-အပြင်ဘက်ကနေ-စမ်းမယ်">VPS အပြင်ဘက်ကနေ စမ်းမယ်</h2>
+<div class="code-block"><div class="code-bar"><span>bash</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-bash">curl -I http://example.com/
+curl -I https://example.com/
+curl -fsS https://example.com/
+</code></pre></div>
+<p>HTTP မှာ <code>Location: https://example.com/</code>၊ HTTPS မှာ <code>200</code>၊ နောက်ဆုံး command မှာ HTML ရသင့်တယ်။ Certificate ရယူတာ မအောင်မြင်သေးရင် <code>sudo journalctl -u caddy -n 50 --no-pager</code> နဲ့ log စစ်ပါ။</p>
+<p><code>-I</code> က response headers တွေကို ကြည့်ဖို့ <strong>HEAD</strong> request ပို့တယ်။ အောက်ကလို status နဲ့ <code>Location</code> ကို ဖတ်ပါ။ <code>curl -fsS</code> က HTML body ကို ယူဖို့ GET request ပို့ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>text</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-text">$ curl -I http://example.com/
+HTTP/1.1 308 Permanent Redirect
+Location: https://example.com/
+
+$ curl -I https://example.com/
+HTTP/2 200
+content-type: text/html; charset=utf-8
+</code></pre></div>
+<p><strong><code>Valid configuration</code> ရပေမယ့် HTTPS မရသေးရင်</strong> Caddyfile syntax အဆင်ပြေကြောင်းပဲ သေချာပါသေးတယ်။ DNS က VPS IP ကို ဖြေလား၊ VPS အပြင်ကနေ <code>80</code> နဲ့ <code>443</code> ချိတ်လို့ရလား၊ Caddy log ထဲ certificate error ရှိလား ဆက်စစ်ပါ။</p>
+<p><a href="https://caddyserver.com/docs/quick-starts/https" target="_blank" rel="noopener noreferrer">Caddy HTTPS Quick-start</a> · <a href="https://caddyserver.com/docs/running#using-the-service" target="_blank" rel="noopener noreferrer">System service</a> · <a href="https://caddyserver.com/docs/caddyfile/directives/file_server" target="_blank" rel="noopener noreferrer">Caddy file_server</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Web Hosting နဲ့ DevOps အခြေခံ","href":"/learn/devops/web-hosting-devops/","shelfTitle":"DevOps","isSeries":true},"backHref":"/learn/devops/web-hosting-devops/","backLabel":"Web Hosting နဲ့ DevOps အခြေခံ","lesson":{"label":"Chapter 4","title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","minutes":2,"lang":"mm","html":"$3","headings":[{"id":"caddy-install-လုပ်ပြီး-site-ဖိုင်-ထည့်မယ်","text":"Caddy install လုပ်ပြီး site ဖိုင် ထည့်မယ်","depth":2},{"id":"vps-အပြင်ဘက်ကနေ-စမ်းမယ်","text":"VPS အပြင်ဘက်ကနေ စမ်းမယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/devops/web-hosting-devops/chapter-4/"}],"lessons":[{"title":"App က API ကို ခေါ်လိုက်တဲ့အခါ","label":"Chapter 1","href":"/learn/devops/web-hosting-devops/chapter-1/","kind":"md","current":false},{"title":"Domain ဝယ်တာ၊ Nameserver နဲ့ DNS Records","label":"Chapter 2","href":"/learn/devops/web-hosting-devops/chapter-2/","kind":"md","current":false},{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},{"title":"Static Website တင်ပြီး HTTPS ဖွင့်မယ်","label":"Chapter 4","href":"/learn/devops/web-hosting-devops/chapter-4/","kind":"md","current":true},{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false},{"title":"Redirects၊ www နဲ့ URL အဟောင်းများ","label":"Chapter 6","href":"/learn/devops/web-hosting-devops/chapter-6/","kind":"md","current":false},{"title":"API တင်မယ်၊ systemd နဲ့ Reverse Proxy","label":"Chapter 7","href":"/learn/devops/web-hosting-devops/chapter-7/","kind":"md","current":false},{"title":"Deploy၊ CI/CD၊ Rollback နဲ့ Docker","label":"Chapter 8","href":"/learn/devops/web-hosting-devops/chapter-8/","kind":"md","current":false},{"title":"Security၊ Backup နဲ့ Monitoring","label":"Chapter 9","href":"/learn/devops/web-hosting-devops/chapter-9/","kind":"md","current":false},{"title":"Hosting ပြဿနာရှာနည်းနဲ့ Launch Checklist","label":"Chapter 10","href":"/learn/devops/web-hosting-devops/chapter-10/","kind":"md","current":false}],"prev":{"title":"Ubuntu VPS၊ SSH နဲ့ Firewall","label":"Chapter 3","href":"/learn/devops/web-hosting-devops/chapter-3/","kind":"md","current":false},"next":{"title":"SSL၊ TLS Certificate နဲ့ Renewal","label":"Chapter 5","href":"/learn/devops/web-hosting-devops/chapter-5/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Static Website တင်ပြီး HTTPS ဖွင့်မယ် · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","1",{"name":"description","content":"VPS တစ်လုံးနဲ့ domain ရပြီဆို example.com မှာ ပစ္စည်းပို့တဲ့ service ရဲ့ info page တင်ကြည့်ပါမယ်။ Web server က browser ရဲ့ request ကို လက်ခံပြီး index.html လို file ကို ပြန်ပေးန…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-4/"}],["$","meta","3",{"property":"og:title","content":"Static Website တင်ပြီး HTTPS ဖွင့်မယ် · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","4",{"property":"og:description","content":"VPS တစ်လုံးနဲ့ domain ရပြီဆို example.com မှာ ပစ္စည်းပို့တဲ့ service ရဲ့ info page တင်ကြည့်ပါမယ်။ Web server က browser ရဲ့ request ကို လက်ခံပြီး index.html လို file ကို ပြန်ပေးန…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/devops/web-hosting-devops/chapter-4/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Static Website တင်ပြီး HTTPS ဖွင့်မယ် · Web Hosting နဲ့ DevOps အခြေခံ · Learn"}],["$","meta","14",{"name":"twitter:description","content":"VPS တစ်လုံးနဲ့ domain ရပြီဆို example.com မှာ ပစ္စည်းပို့တဲ့ service ရဲ့ info page တင်ကြည့်ပါမယ်။ Web server က browser ရဲ့ request ကို လက်ခံပြီး index.html လို file ကို ပြန်ပေးန…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

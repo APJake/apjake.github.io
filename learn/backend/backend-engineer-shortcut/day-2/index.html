@@ -1,0 +1,1213 @@
+<!DOCTYPE html><html lang="en" class="display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="preload" href="/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2" as="font" crossorigin="" type="font/woff2"/><link rel="stylesheet" href="/_next/static/chunks/41io6m7gftpdv.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/2fq8gpilueoy5.css" data-precedence="next"/><link rel="stylesheet" href="/_next/static/chunks/3kes1a8upi7th.css" data-precedence="next"/><link rel="preload" as="script" fetchPriority="low" href="/_next/static/chunks/3ihkj4bc4_5fr.js"/><script src="/_next/static/chunks/11jq0c2_zavac.js" async=""></script><script src="/_next/static/chunks/2yc0-qotszwe6.js" async=""></script><script src="/_next/static/chunks/2_4nww4pyj1_y.js" async=""></script><script src="/_next/static/chunks/turbopack-0aafjagwe-w3e.js" async=""></script><script src="/_next/static/chunks/280abr9-vs5lr.js" async="" crossorigin=""></script><script src="/_next/static/chunks/3sjpv0qzbaubz.js" async="" crossorigin=""></script><script src="/_next/static/chunks/016hwra9tq2-n.js" async="" crossorigin=""></script><script src="/_next/static/chunks/3upkzcy6zvdmm.js" async="" crossorigin=""></script><script src="/_next/static/chunks/1wbdrws_fc91n.js" async="" crossorigin=""></script><script src="/_next/static/chunks/2p8_p-7geun95.js" async="" crossorigin=""></script><script src="/_next/static/chunks/2265_pq7qfscm.js" async="" crossorigin=""></script><meta name="theme-color" content="#0b0b0c"/><meta name="color-scheme" content="dark"/><meta name="next-size-adjust" content=""/><title>API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn</title><meta name="description" content="How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases."/><link rel="canonical" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/"/><link rel="alternate" hrefLang="en" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/"/><link rel="alternate" hrefLang="my" href="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/mm/"/><meta property="og:title" content="API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn"/><meta property="og:description" content="How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases."/><meta property="og:url" content="https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/"/><meta property="og:site_name" content="Learn"/><meta property="og:image" content="https://aungminkhant.me/learn-og.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="Learn. A reading library."/><meta property="og:type" content="article"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn"/><meta name="twitter:description" content="How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases."/><meta name="twitter:image" content="https://aungminkhant.me/learn-og.png"/><meta name="twitter:image:alt" content="Learn. A reading library."/><meta name="twitter:image:width" content="1200"/><meta name="twitter:image:height" content="630"/><link rel="icon" href="/icon.svg?icon.2hvl3iq0lvl40.svg" sizes="any" type="image/svg+xml"/><script src="/_next/static/chunks/0cz1d0mv5g_q7.js" noModule=""></script></head><body><div hidden=""><!--$--><!--/$--></div><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://aungminkhant.me/#person","name":"Aung Min Khant","alternateName":["Jake","AP Jake","APJake","Aung Minn Khant","အောင်မင်းခန့်","ဂျိတ်"],"url":"https://aungminkhant.me","image":"https://aungminkhant.me/portrait.jpg","jobTitle":"Android & Flutter Developer","description":"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.","email":"mailto:apjake.me@gmail.com","nationality":{"@type":"Country","name":"Myanmar"},"homeLocation":{"@type":"Place","name":"Da Nang, Vietnam"},"knowsAbout":["Android","Kotlin","Jetpack Compose","Flutter","Mobile app development"],"sameAs":["https://github.com/apjake","https://linkedin.com/in/apjake","https://t.me/AP_Jake"]}</script><main id="main"><div class="Reader-module__rtc3Ca__page" data-size="0"><header class="Reader-module__rtc3Ca__bar"><div class="Reader-module__rtc3Ca__barIn"><a class="Reader-module__rtc3Ca__iconBtn" aria-label="Back to Backend Engineer Shortcut" href="/learn/backend/backend-engineer-shortcut/">←</a><a class="Reader-module__rtc3Ca__brand" href="/learn/">LEARN</a><span class="Reader-module__rtc3Ca__slash" aria-hidden="true">/</span><div class="Reader-module__rtc3Ca__barText"><span class="monoLabel Reader-module__rtc3Ca__barEyebrow">Backend Engineer Shortcut · Day 2</span><span class="Reader-module__rtc3Ca__barTitle">API Design That Mobile Apps Love to Use</span></div><button type="button" class="Reader-module__rtc3Ca__iconBtn Reader-module__rtc3Ca__sizeBtn" aria-label="Text size 1 of 3" title="Text size">Aa</button><button type="button" class="Reader-module__rtc3Ca__iconBtn Reader-module__rtc3Ca__menuBtn" aria-label="Contents" aria-expanded="false">≡</button></div><div class="Reader-module__rtc3Ca__progress" role="progressbar" aria-label="Reading progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><i style="width:0%"></i></div></header><div class="shell Reader-module__rtc3Ca__layout"><aside class="Reader-module__rtc3Ca__side"><nav aria-label="Lessons" class="Reader-module__rtc3Ca__navBlock"><p class="monoLabel Reader-module__rtc3Ca__sideHead">Backend Engineer Shortcut</p><ol class="Reader-module__rtc3Ca__lessonList"><li><a href="/learn/backend/backend-engineer-shortcut/day-1/"><span class="mono">01</span>Go Essentials for Reading and Reviewing Code</a></li><li><a class="Reader-module__rtc3Ca__lessonOn" aria-current="page" href="/learn/backend/backend-engineer-shortcut/day-2/"><span class="mono">02</span>API Design That Mobile Apps Love to Use</a></li><li><a href="/learn/backend/backend-engineer-shortcut/day-3/"><span class="mono">03</span>Go Backend Architecture &amp; Project Structure</a></li></ol></nav><nav aria-label="On this page" class="Reader-module__rtc3Ca__navBlock"><p class="monoLabel Reader-module__rtc3Ca__sideHead">On this page</p><ul class="Reader-module__rtc3Ca__headingList"><li><a href="#before-you-start" class=" ">Before you start</a></li><li><a href="#part-1-think-like-the-api-owner" class=" ">Part 1 — Think like the API owner</a></li><li><a href="#four-facts-that-change-how-you-design" class="Reader-module__rtc3Ca__sub ">Four facts that change how you design</a></li><li><a href="#design-the-contract-first-code-second" class="Reader-module__rtc3Ca__sub ">Design the contract first, code second</a></li><li><a href="#review-rules" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-2-resources-urls-and-http-methods" class=" ">Part 2 — Resources, URLs and HTTP methods</a></li><li><a href="#url-rules" class="Reader-module__rtc3Ca__sub ">URL rules</a></li><li><a href="#safe-and-idempotent-methods" class="Reader-module__rtc3Ca__sub ">Safe and idempotent methods</a></li><li><a href="#go-routing-go-122" class="Reader-module__rtc3Ca__sub ">Go routing (Go 1.22+)</a></li><li><a href="#review-rules-1" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-3-status-codes-that-actually-matter" class=" ">Part 3 — Status codes that actually matter</a></li><li><a href="#things-ai-gets-wrong" class="Reader-module__rtc3Ca__sub ">Things AI gets wrong</a></li><li><a href="#review-rules-2" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-4-request-and-response-shape-json-rules" class=" ">Part 4 — Request and response shape (JSON rules)</a></li><li><a href="#never-send-your-database-struct-directly" class="Reader-module__rtc3Ca__sub ">Never send your database struct directly</a></li><li><a href="#read-the-body-safely" class="Reader-module__rtc3Ca__sub ">Read the body safely</a></li><li><a href="#review-rules-3" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-5-errors-the-client-can-use" class=" ">Part 5 — Errors the client can use</a></li><li><a href="#one-helper-used-everywhere" class="Reader-module__rtc3Ca__sub ">One helper, used everywhere</a></li><li><a href="#review-rules-4" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-6-lists-pagination-filtering-sorting" class=" ">Part 6 — Lists: pagination, filtering, sorting</a></li><li><a href="#limits-filters-and-sorting" class="Reader-module__rtc3Ca__sub ">Limits, filters and sorting</a></li><li><a href="#review-rules-5" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-7-safe-writes-idempotency-patch-conflicts" class=" ">Part 7 — Safe writes: idempotency, PATCH, conflicts</a></li><li><a href="#idempotency-keys" class="Reader-module__rtc3Ca__sub ">Idempotency keys</a></li><li><a href="#put-vs-patch" class="Reader-module__rtc3Ca__sub ">PUT vs PATCH</a></li><li><a href="#lost-updates" class="Reader-module__rtc3Ca__sub ">Lost updates</a></li><li><a href="#slow-work-202-accepted" class="Reader-module__rtc3Ca__sub ">Slow work: 202 Accepted</a></li><li><a href="#review-rules-6" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#part-8-versioning-and-changing-an-api-without-breaking-apps" class=" ">Part 8 — Versioning and changing an API without breaking apps</a></li><li><a href="#how-to-version" class="Reader-module__rtc3Ca__sub ">How to version</a></li><li><a href="#mobile-safety-valve-minimum-app-version" class="Reader-module__rtc3Ca__sub ">Mobile safety valve: minimum app version</a></li><li><a href="#review-rules-7" class="Reader-module__rtc3Ca__sub ">Review rules</a></li><li><a href="#api-review-checklist" class=" ">API review checklist</a></li><li><a href="#design" class="Reader-module__rtc3Ca__sub ">Design</a></li><li><a href="#responses" class="Reader-module__rtc3Ca__sub ">Responses</a></li><li><a href="#input" class="Reader-module__rtc3Ca__sub ">Input</a></li><li><a href="#errors" class="Reader-module__rtc3Ca__sub ">Errors</a></li><li><a href="#lists" class="Reader-module__rtc3Ca__sub ">Lists</a></li><li><a href="#writes-and-change" class="Reader-module__rtc3Ca__sub ">Writes and change</a></li><li><a href="#quiz-think-like-an-api-owner" class=" ">Quiz — Think like an API owner</a></li><li><a href="#section-a-urls-and-methods" class="Reader-module__rtc3Ca__sub ">Section A — URLs and methods</a></li><li><a href="#section-b-status-codes" class="Reader-module__rtc3Ca__sub ">Section B — Status codes</a></li><li><a href="#section-c-request-and-response-shape" class="Reader-module__rtc3Ca__sub ">Section C — Request and response shape</a></li><li><a href="#section-d-errors" class="Reader-module__rtc3Ca__sub ">Section D — Errors</a></li><li><a href="#section-e-lists" class="Reader-module__rtc3Ca__sub ">Section E — Lists</a></li><li><a href="#section-f-safe-writes-and-versioning" class="Reader-module__rtc3Ca__sub ">Section F — Safe writes and versioning</a></li><li><a href="#answer-key" class=" ">Answer key</a></li><li><a href="#how-did-you-do" class="Reader-module__rtc3Ca__sub ">How did you do?</a></li><li><a href="#optional-10-minutes" class="Reader-module__rtc3Ca__sub ">Optional — 10 minutes</a></li></ul></nav></aside><article class="Reader-module__rtc3Ca__main" aria-labelledby="lesson-title"><header class="Reader-module__rtc3Ca__head"><p class="monoLabel Reader-module__rtc3Ca__kicker">Day 2</p><h1 id="lesson-title" class="display Reader-module__rtc3Ca__title " lang="en">API Design That Mobile Apps Love to Use</h1><p class="monoLabel Reader-module__rtc3Ca__meta"><span>17<!-- --> min read</span></p><ul class="Reader-module__rtc3Ca__langs" aria-label="Language"><li><a class="Reader-module__rtc3Ca__lang Reader-module__rtc3Ca__langOn" aria-current="true" aria-label="English" href="/learn/backend/backend-engineer-shortcut/day-2/">EN</a></li><li><a class="Reader-module__rtc3Ca__lang " aria-label="မြန်မာ" href="/learn/backend/backend-engineer-shortcut/day-2/mm/">MM</a></li></ul></header><div class="Reader-module__rtc3Ca__prose " lang="en"><p>How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases.</p>
+<p><strong>Today's goal:</strong> Look at any API an AI generates and say “this will hurt us later, because…” before it ships.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Time</th>
+<th>Activity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Read</td>
+<td>60 min</td>
+<td>Parts 1–8, including code</td>
+</tr>
+<tr>
+<td>Break</td>
+<td>10 min</td>
+<td>Walk away from the screen</td>
+</tr>
+<tr>
+<td>Quiz</td>
+<td>30 min</td>
+<td>30 questions; answer key at the end</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="before-you-start">Before you start</h2>
+<p>Yesterday you learned to read Go. Today you learn to design what the Go code exposes: the API. As a mobile developer you have used many APIs, including bad ones with random status codes, <code>null</code> where a list should be, and unhelpful errors. Today you sit on the other side of the table.</p>
+<p>Why API design first? Code can be rewritten in a day, but an API is a promise. Once an app version in the App Store calls <code>/v1/orders</code>, you must keep that promise until the last user updates. AI can write the handler quickly, but cannot decide the promise for you.</p>
+<p>Each part ends with review rules. Add them to your review checklist. Complete the quiz without looking back, then use the answer key to revisit missed parts.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Topic</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Think like the API owner</td>
+<td>6 min</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Resources, URLs and HTTP methods</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Status codes that actually matter</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Request and response shape</td>
+<td>9 min</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Errors the client can use</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Lists: pagination, filtering, sorting</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Safe writes: idempotency, PATCH, conflicts</td>
+<td>8 min</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Versioning and changing an API without breaking apps</td>
+<td>7 min</td>
+</tr>
+<tr>
+<td>Checklist</td>
+<td>API review checklist</td>
+<td></td>
+</tr>
+<tr>
+<td>Quiz</td>
+<td>30 questions and answer key</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Your role with AI:</strong> AI is the builder; you are the API owner. Write the contract (URLs, shapes, errors) and reject anything that breaks it.</p>
+<h2 id="part-1-think-like-the-api-owner">Part 1 — Think like the API owner</h2>
+<p><em>Mobile view vs server view · 6 min</em></p>
+<p>On mobile you ask what data this screen needs. On the server, ask what every client will need, for years, and what happens when it is misused.</p>
+<h3 id="four-facts-that-change-how-you-design">Four facts that change how you design</h3>
+<ol>
+<li>You don't control the clients. Old app versions may remain installed for years; web apps, partners and scripts may use the same API.</li>
+<li>Clients retry. Mobile networks drop, and the same request may reach the server twice.</li>
+<li>Clients are not trusted. User IDs, prices, roles and limits can all be faked. The server decides what is true.</li>
+<li>Changes are expensive. Renaming a field takes seconds in Go but may take months of app releases to clean up.</li>
+</ol>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Use it when</th>
+<th>Senior's default?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>REST + JSON</td>
+<td>Mobile apps, web apps, public and partner APIs; easy to debug and works with HTTP caching</td>
+<td>Yes, start here</td>
+</tr>
+<tr>
+<td>gRPC</td>
+<td>Service-to-service inside the backend; typed, generated code</td>
+<td>Later</td>
+</tr>
+<tr>
+<td>GraphQL</td>
+<td>Different clients need different data shapes</td>
+<td>Only with a clear reason; more caching, security and performance work</td>
+</tr>
+<tr>
+<td>WebSocket / SSE</td>
+<td>Live updates: chat, scores, progress</td>
+<td>Add next to REST</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="design-the-contract-first-code-second">Design the contract first, code second</h3>
+<p>Write the API before writing handlers. OpenAPI describes endpoints, fields and errors in YAML. Share it with the mobile team, generate clients from it, and give it to AI as the source of truth.</p>
+<div class="code-block"><div class="code-bar"><span>yaml</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-yaml"><span class="hljs-comment"># openapi.yaml (small piece)</span>
+<span class="hljs-attr">paths:</span>
+  <span class="hljs-string">/v1/notes/{id}:</span>
+    <span class="hljs-attr">get:</span>
+      <span class="hljs-attr">summary:</span> <span class="hljs-string">Get</span> <span class="hljs-string">one</span> <span class="hljs-string">note</span>
+      <span class="hljs-attr">responses:</span>
+        <span class="hljs-attr">"200":</span> { <span class="hljs-string">$ref:</span> <span class="hljs-string">"#/components/responses/Note"</span> }
+        <span class="hljs-attr">"404":</span> { <span class="hljs-string">$ref:</span> <span class="hljs-string">"#/components/responses/Problem"</span> }
+</code></pre></div>
+<p><strong>Prompt pattern:</strong> “Here is <code>openapi.yaml</code>. Implement these endpoints in Go with <code>net/http</code>. Do not add, rename or remove any field, status code or endpoint. If the spec is unclear, ask me instead of guessing.”</p>
+<h3 id="review-rules">Review rules</h3>
+<ul>
+<li>No endpoint ships without a written contract (OpenAPI or at least a table).</li>
+<li>Ask what happens when a request arrives twice, the client lies, or an app from two years ago calls it.</li>
+<li>Design for the use case, not the database table.</li>
+</ul>
+<h2 id="part-2-resources-urls-and-http-methods">Part 2 — Resources, URLs and HTTP methods</h2>
+<p><em>8 min · Nouns in the URL, verbs in the method</em></p>
+<p>A resource is something the API manages: a user, note or order. The URL names it; the HTTP method says what to do with it.</p>
+<div class="code-block"><div class="code-bar"><span>http</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-http">GET    /v1/notes          # list notes
+POST   /v1/notes          # create a note
+GET    /v1/notes/{id}     # get one note
+PATCH  /v1/notes/{id}     # change some fields
+PUT    /v1/notes/{id}     # replace the whole note
+DELETE /v1/notes/{id}     # delete it
+
+GET    /v1/users/{id}/notes # notes that belong to a user
+GET    /v1/me/notes         # notes of the logged-in user (common for mobile)
+</code></pre></div>
+<h3 id="url-rules">URL rules</h3>
+<ol>
+<li>Use plural, lowercase nouns: <code>/notes</code>, not <code>/getNotes</code> or <code>/Note</code>.</li>
+<li>Use kebab-case for multiple words: <code>/payment-methods</code>.</li>
+<li>Nest only one level when possible: <code>/users/{id}/notes</code>, not many levels of comments and likes.</li>
+<li>Use path parameters for identity and query parameters for options: <code>/notes/{id}</code> vs <code>/notes?done=true&#x26;sort=-created_at</code>.</li>
+<li>Actions outside CRUD can use a clear sub-resource, e.g. <code>POST /v1/orders/{id}/cancel</code>.</li>
+</ol>
+<h3 id="safe-and-idempotent-methods">Safe and idempotent methods</h3>
+<p>Safe means read-only. Idempotent means repeating the request has the same intended effect as doing it once.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Use for</th>
+<th>Safe</th>
+<th>Idempotent</th>
+<th>Usual success code</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>Read</td>
+<td>Yes</td>
+<td>Yes</td>
+<td>200</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>Create or action</td>
+<td>No</td>
+<td>No</td>
+<td>201, 200 or 202</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>Replace entire resource</td>
+<td>No</td>
+<td>Yes</td>
+<td>200</td>
+</tr>
+<tr>
+<td>PATCH</td>
+<td>Change some fields</td>
+<td>No</td>
+<td>Not guaranteed</td>
+<td>200</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>Delete</td>
+<td>No</td>
+<td>Yes</td>
+<td>204</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Trap:</strong> GET must never change state. Link previews, crawlers and prefetching may trigger <code>GET /notes/5/delete</code> or <code>GET /verify?token=...</code> by accident.</p>
+<h3 id="go-routing-go-122">Go routing (Go 1.22+)</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">mux := http.NewServeMux()
+mux.HandleFunc(<span class="hljs-string">"GET /v1/notes"</span>, h.listNotes)
+mux.HandleFunc(<span class="hljs-string">"POST /v1/notes"</span>, h.createNote)
+mux.HandleFunc(<span class="hljs-string">"GET /v1/notes/{id}"</span>, h.getNote)
+mux.HandleFunc(<span class="hljs-string">"PATCH /v1/notes/{id}"</span>, h.updateNote)
+mux.HandleFunc(<span class="hljs-string">"DELETE /v1/notes/{id}"</span>, h.deleteNote)
+mux.HandleFunc(<span class="hljs-string">"POST /v1/notes/{id}/archive"</span>, h.archiveNote) <span class="hljs-comment">// action</span>
+
+<span class="hljs-comment">// inside a handler</span>
+id := r.PathValue(<span class="hljs-string">"id"</span>)
+</code></pre></div>
+<p>If only GET and POST are registered, sending DELETE to that path returns 405 Method Not Allowed. The standard library supports routing; ask whether an added framework is actually needed.</p>
+<p><strong>Mobile tip:</strong> Avoid chatty APIs. A home screen needing nine requests may be slow on 3G. A screen-shaped endpoint such as <code>GET /v1/me/home</code> or <code>?expand=author</code> can reduce round trips.</p>
+<h3 id="review-rules-1">Review rules</h3>
+<ul>
+<li>Verbs in URLs often mean the method is ignored.</li>
+<li>Any GET that writes to the database is a bug.</li>
+<li>Check whether the authenticated user owns the requested resource (Day 5).</li>
+</ul>
+<h2 id="part-3-status-codes-that-actually-matter">Part 3 — Status codes that actually matter</h2>
+<p><em>7 min</em></p>
+<p>Mobile clients inspect status codes first. The wrong 401 can log users out unnecessarily.</p>
+<ul>
+<li>2xx: success.</li>
+<li>4xx: a client-side problem; blindly retrying normally won't help (exceptions include 408 and 429).</li>
+<li>5xx: server-side failure; the client may retry later.</li>
+</ul>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Meaning / use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200 OK</td>
+<td>GET, PATCH, PUT and most actions with a response body</td>
+</tr>
+<tr>
+<td>201 Created</td>
+<td>New resource; return it with a <code>Location</code> header</td>
+</tr>
+<tr>
+<td>202 Accepted</td>
+<td>Accepted for later processing</td>
+</tr>
+<tr>
+<td>204 No Content</td>
+<td>Successful operation with no body</td>
+</tr>
+<tr>
+<td>400 Bad Request</td>
+<td>Broken JSON, wrong types, missing required field</td>
+</tr>
+<tr>
+<td>401 Unauthorized</td>
+<td>Missing, invalid or expired login token; log in or refresh</td>
+</tr>
+<tr>
+<td>403 Forbidden</td>
+<td>Authenticated but not allowed</td>
+</tr>
+<tr>
+<td>404 Not Found</td>
+<td>Unknown ID or resource not visible to this user</td>
+</tr>
+<tr>
+<td>409 Conflict</td>
+<td>Current state conflicts, e.g. duplicate email or version mismatch</td>
+</tr>
+<tr>
+<td>422 Unprocessable Content</td>
+<td>Valid JSON that violates a rule; optional alternative to 400</td>
+</tr>
+<tr>
+<td>429 Too Many Requests</td>
+<td>Rate limit; include <code>Retry-After</code></td>
+</tr>
+<tr>
+<td>500 Internal Server Error</td>
+<td>Unexpected failure; log details internally</td>
+</tr>
+<tr>
+<td>503 Service Unavailable</td>
+<td>Overloaded, maintenance or dependency unavailable; use <code>Retry-After</code> when appropriate</td>
+</tr>
+</tbody>
+</table></div>
+<p>401 is about login; 403 is about permission. Returning 401 for a permission issue can log out a valid user. For another user's invoice, returning 404 can avoid revealing that it exists.</p>
+<h3 id="things-ai-gets-wrong">Things AI gets wrong</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// BAD: always 200, error hidden in the body</span>
+json.NewEncoder(w).Encode(<span class="hljs-keyword">map</span>[<span class="hljs-type">string</span>]any{<span class="hljs-string">"success"</span>: <span class="hljs-literal">false</span>, <span class="hljs-string">"error"</span>: <span class="hljs-string">"not found"</span>})
+
+<span class="hljs-comment">// BAD: every error is a 500, even user mistakes</span>
+http.Error(w, <span class="hljs-string">"error"</span>, http.StatusInternalServerError)
+
+<span class="hljs-comment">// GOOD: map known errors to codes, everything else is 500</span>
+<span class="hljs-keyword">switch</span> {
+<span class="hljs-keyword">case</span> errors.Is(err, note.ErrNotFound):
+    writeError(w, http.StatusNotFound, <span class="hljs-string">"note_not_found"</span>, <span class="hljs-string">"Note not found"</span>)
+<span class="hljs-keyword">case</span> errors.Is(err, note.ErrTitleTaken):
+    writeError(w, http.StatusConflict, <span class="hljs-string">"title_taken"</span>, <span class="hljs-string">"A note with this title exists"</span>)
+<span class="hljs-keyword">default</span>:
+    h.log.Error(<span class="hljs-string">"update note"</span>, <span class="hljs-string">"err"</span>, err)
+    writeError(w, http.StatusInternalServerError, <span class="hljs-string">"internal"</span>, <span class="hljs-string">"Something went wrong"</span>)
+}
+</code></pre></div>
+<h3 id="review-rules-2">Review rules</h3>
+<ul>
+<li>A 200 with <code>success:false</code> is a red flag.</li>
+<li>User mistakes should not return 5xx; false alerts obscure real server failures.</li>
+<li>Check every 401 vs 403 decision.</li>
+</ul>
+<h2 id="part-4-request-and-response-shape-json-rules">Part 4 — Request and response shape (JSON rules)</h2>
+<p><em>9 min · Save the mobile team from decoder bugs</em></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Good</th>
+<th>Bad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consistent naming</td>
+<td><code>created_at</code> (or <code>createdAt</code>, choose one)</td>
+<td>Mix both</td>
+</tr>
+<tr>
+<td>Time</td>
+<td><code>"2026-11-09T10:18:48Z"</code> (RFC 3339, UTC)</td>
+<td><code>"09/11/2026"</code>, inconsistent epoch</td>
+</tr>
+<tr>
+<td>Money</td>
+<td><code>{"amount":1999,"currency":"USD"}</code></td>
+<td><code>19.99</code> as float</td>
+</tr>
+<tr>
+<td>IDs</td>
+<td><code>"id":"01JC3X..."</code></td>
+<td><code>"id":9007199254740993</code></td>
+</tr>
+<tr>
+<td>Empty list</td>
+<td><code>"items":[]</code></td>
+<td><code>"items":null</code></td>
+</tr>
+<tr>
+<td>Enums</td>
+<td><code>"status":"shipped"</code></td>
+<td><code>"status":3</code></td>
+</tr>
+<tr>
+<td>Lists in object</td>
+<td><code>{"items":[...],"next_cursor":"..."}</code></td>
+<td>Bare array</td>
+</tr>
+<tr>
+<td>Boolean</td>
+<td><code>"done":true</code></td>
+<td><code>"done":"yes"</code> or <code>1</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Floating point cannot represent all decimal money values exactly; JavaScript integers lose precision above 2^53. Numeric enum values are hard to read in logs, and a bare array cannot easily gain a <code>next_cursor</code> field.</p>
+<h3 id="never-send-your-database-struct-directly">Never send your database struct directly</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-comment">// The DB model</span>
+<span class="hljs-keyword">type</span> User <span class="hljs-keyword">struct</span> {
+    ID           <span class="hljs-type">string</span>
+    Email        <span class="hljs-type">string</span>
+    PasswordHash <span class="hljs-type">string</span>
+    Role         <span class="hljs-type">string</span> <span class="hljs-comment">// "user" or "admin"</span>
+}
+
+<span class="hljs-comment">// BAD 1: response leaks the password hash</span>
+json.NewEncoder(w).Encode(user)
+
+<span class="hljs-comment">// BAD 2: "mass assignment". Client sends {"role":"admin"} and becomes admin</span>
+<span class="hljs-keyword">var</span> u User
+json.NewDecoder(r.Body).Decode(&#x26;u)
+store.UpdateUser(u)
+</code></pre></div>
+<p>Separate request and response types (DTOs) allow only the fields a client is allowed to send or receive.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> updateProfileRequest <span class="hljs-keyword">struct</span> {
+    Name *<span class="hljs-type">string</span> <span class="hljs-string">`json:"name"`</span> <span class="hljs-comment">// only fields the user may change</span>
+    Bio  *<span class="hljs-type">string</span> <span class="hljs-string">`json:"bio"`</span>
+}
+
+<span class="hljs-keyword">type</span> userResponse <span class="hljs-keyword">struct</span> {
+    ID        <span class="hljs-type">string</span>    <span class="hljs-string">`json:"id"`</span>
+    Email     <span class="hljs-type">string</span>    <span class="hljs-string">`json:"email"`</span>
+    Name      <span class="hljs-type">string</span>    <span class="hljs-string">`json:"name"`</span>
+    CreatedAt time.Time <span class="hljs-string">`json:"created_at"`</span> <span class="hljs-comment">// Go writes RFC 3339 for you</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">toUserResponse</span><span class="hljs-params">(u User)</span></span> userResponse { ... }
+</code></pre></div>
+<h3 id="read-the-body-safely">Read the body safely</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">decodeJSON</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request, dst any)</span></span> <span class="hljs-type">error</span> {
+    r.Body = http.MaxBytesReader(w, r.Body, <span class="hljs-number">1</span>&#x3C;&#x3C;<span class="hljs-number">20</span>) <span class="hljs-comment">// max 1 MB</span>
+    dec := json.NewDecoder(r.Body)
+    <span class="hljs-keyword">if</span> err := dec.Decode(dst); err != <span class="hljs-literal">nil</span> {
+        <span class="hljs-keyword">return</span> fmt.Errorf(<span class="hljs-string">"decode body: %w"</span>, err) <span class="hljs-comment">// handler returns 400</span>
+    }
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">nil</span>
+}
+</code></pre></div>
+<p>Without a size limit, a huge body can consume server resources. Validate required fields, ranges, lengths and formats after decoding; mobile checks can be bypassed.</p>
+<p><strong>Go traps:</strong> nil slices encode as <code>null</code>; use <code>make([]T, 0)</code> for an empty list. <code>omitempty</code> omits false, zero and empty strings. Without JSON tags Go uses the field name (e.g. <code>CreatedAt</code>).</p>
+<h3 id="review-rules-3">Review rules</h3>
+<ul>
+<li>Reject direct decoding into or encoding from database models.</li>
+<li>Use integer minor units for money, not <code>float64</code>.</li>
+<li>Every body read needs a size limit and server-side validation.</li>
+</ul>
+<h2 id="part-5-errors-the-client-can-use">Part 5 — Errors the client can use</h2>
+<p><em>7 min</em></p>
+<p>A good error tells code what happened, humans what to show, and support how to find it in logs. Use one shape everywhere, e.g. Problem Details (RFC 9457), <code>application/problem+json</code>.</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"type"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"https://api.example.com/errors/validation"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Some fields are invalid"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"status"</span><span class="hljs-punctuation">:</span> <span class="hljs-number">400</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"validation_failed"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"request_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"req_8f2a91c4"</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"errors"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"field"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"title"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"too_long"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Max 200 characters"</span> <span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"field"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"due_date"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"code"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"in_past"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"message"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Must be in the future"</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td>Stable machine-readable identifier; app can switch on it</td>
+</tr>
+<tr>
+<td><code>title</code> / <code>message</code></td>
+<td>Human-readable text, which may be translated or reworded</td>
+</tr>
+<tr>
+<td><code>errors[]</code></td>
+<td>Per-field form validation errors</td>
+</tr>
+<tr>
+<td><code>request_id</code></td>
+<td>Correlates screenshots and reports with server logs</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="one-helper-used-everywhere">One helper, used everywhere</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> problem <span class="hljs-keyword">struct</span> {
+    Title     <span class="hljs-type">string</span>       <span class="hljs-string">`json:"title"`</span>
+    Status    <span class="hljs-type">int</span>          <span class="hljs-string">`json:"status"`</span>
+    Code      <span class="hljs-type">string</span>       <span class="hljs-string">`json:"code"`</span>
+    RequestID <span class="hljs-type">string</span>       <span class="hljs-string">`json:"request_id,omitempty"`</span>
+    Errors    []fieldError <span class="hljs-string">`json:"errors,omitempty"`</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">writeError</span><span class="hljs-params">(w http.ResponseWriter, r *http.Request,
+    status <span class="hljs-type">int</span>, code, title <span class="hljs-type">string</span>)</span></span> {
+    w.Header().Set(<span class="hljs-string">"Content-Type"</span>, <span class="hljs-string">"application/problem+json"</span>)
+    w.WriteHeader(status)
+    json.NewEncoder(w).Encode(problem{
+        Title: title, Status: status, Code: code,
+        RequestID: requestIDFrom(r.Context()), <span class="hljs-comment">// set by a middleware</span>
+    })
+}
+</code></pre></div>
+<p>Different error shapes force mobile clients to maintain multiple parsers. Never expose <code>err.Error()</code> to the client: raw SQL errors can reveal table, column and constraint names. Log the real error and return a generic message plus request ID.</p>
+<p>Expected errors (not found, invalid input, conflict, not allowed) produce 4xx and a stable code. Unexpected errors (DB down, bugs) produce 500 with generic text and internal error logging.</p>
+<h3 id="review-rules-4">Review rules</h3>
+<ul>
+<li>Search for <code>err.Error()</code> in responses.</li>
+<li>All errors go through one shared helper and shape.</li>
+<li>Error code values are part of the contract.</li>
+</ul>
+<h2 id="part-6-lists-pagination-filtering-sorting">Part 6 — Lists: pagination, filtering, sorting</h2>
+<p><em>8 min</em></p>
+<p>Never return every row from a growing table.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th></th>
+<th>Offset</th>
+<th>Cursor / keyset</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Example</td>
+<td><code>?limit=20&#x26;offset=40</code></td>
+<td><code>?limit=20&#x26;cursor=...</code></td>
+</tr>
+<tr>
+<td>Good for</td>
+<td>Admin pages, jump to page 7</td>
+<td>Feeds, infinite scroll, sync, large tables</td>
+</tr>
+<tr>
+<td>Performance</td>
+<td>Deep pages can be slow</td>
+<td>Can use an index for efficient continuation</td>
+</tr>
+<tr>
+<td>New rows</td>
+<td>Pages shift, duplicates or misses</td>
+<td>Stable continuation with a suitable order</td>
+</tr>
+<tr>
+<td>Jump to page N</td>
+<td>Easy</td>
+<td>Not supported directly</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cursor pagination is the default for mobile infinite scroll. Encode the last item's sort value and ID in an opaque cursor.</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-comment">-- First page</span>
+<span class="hljs-keyword">SELECT</span> id, title, created_at <span class="hljs-keyword">FROM</span> notes
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-operator">=</span> $<span class="hljs-number">1</span>
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> created_at <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span>
+LIMIT <span class="hljs-number">21</span>;                <span class="hljs-comment">-- ask for limit + 1</span>
+
+<span class="hljs-comment">-- Next page: continue after the last item (created_at, id)</span>
+<span class="hljs-keyword">SELECT</span> id, title, created_at <span class="hljs-keyword">FROM</span> notes
+<span class="hljs-keyword">WHERE</span> user_id <span class="hljs-operator">=</span> $<span class="hljs-number">1</span> <span class="hljs-keyword">AND</span> (created_at, id) <span class="hljs-operator">&#x3C;</span> ($<span class="hljs-number">2</span>, $<span class="hljs-number">3</span>)
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> created_at <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span>
+LIMIT <span class="hljs-number">21</span>;
+</code></pre></div>
+<p>Fetch one extra row (<code>limit + 1</code>); return only the requested number of items and a cursor if more exist, otherwise <code>next_cursor: null</code>. Include ID as a tie-breaker when timestamps match. No need to count every row.</p>
+<div class="code-block"><div class="code-bar"><span>json</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+  <span class="hljs-attr">"items"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
+    <span class="hljs-punctuation">{</span> <span class="hljs-attr">"id"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"n_91"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"title"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"Buy milk"</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">"created_at"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"2026-11-09T08:00:00Z"</span> <span class="hljs-punctuation">}</span>
+  <span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
+  <span class="hljs-attr">"next_cursor"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"eyJ0IjoiMjAyNi0xMS0wOVQwODowMDowMFoiLCJpZCI6Im5fOTEifQ"</span>
+<span class="hljs-punctuation">}</span>
+</code></pre></div>
+<h3 id="limits-filters-and-sorting">Limits, filters and sorting</h3>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">limit := <span class="hljs-number">20</span>                                 <span class="hljs-comment">// default</span>
+<span class="hljs-keyword">if</span> v := r.URL.Query().Get(<span class="hljs-string">"limit"</span>); v != <span class="hljs-string">""</span> {
+    n, err := strconv.Atoi(v)
+    <span class="hljs-keyword">if</span> err != <span class="hljs-literal">nil</span> || n &#x3C; <span class="hljs-number">1</span> {
+        writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"invalid_limit"</span>,
+            <span class="hljs-string">"limit must be a positive number"</span>)
+        <span class="hljs-keyword">return</span>
+    }
+    limit = min(n, <span class="hljs-number">100</span>)                      <span class="hljs-comment">// clamp: never trust the client</span>
+}
+</code></pre></div>
+<p>Set default and maximum limits. Use query parameters for filters, e.g. <code>?status=open&#x26;created_after=2026-01-01T00:00:00Z</code>. Allow-list sort fields such as <code>?sort=-created_at</code>, never concatenate arbitrary input into SQL. Plan database indexes for common filter and sort combinations (Day 4).</p>
+<h3 id="review-rules-5">Review rules</h3>
+<ul>
+<li>Every list endpoint has a limit.</li>
+<li>Cursor queries use a unique sort combination (value + ID).</li>
+<li>Filter and sort values come from allow-lists, not raw SQL strings.</li>
+</ul>
+<h2 id="part-7-safe-writes-idempotency-patch-conflicts">Part 7 — Safe writes: idempotency, PATCH, conflicts</h2>
+<p><em>8 min</em></p>
+<p>A payment succeeds but its response is lost in a tunnel. The app retries. Without protection, the user may be charged twice.</p>
+<h3 id="idempotency-keys">Idempotency keys</h3>
+<p>Generate a UUID once per user action, send it as <code>Idempotency-Key</code> on every retry, and save the result scoped to the user and key. A repeat gets the saved response, not another execution.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">key := r.Header.Get(<span class="hljs-string">"Idempotency-Key"</span>)
+<span class="hljs-keyword">if</span> key == <span class="hljs-string">""</span> {
+    writeError(w, r, <span class="hljs-number">400</span>, <span class="hljs-string">"missing_idempotency_key"</span>,
+        <span class="hljs-string">"Idempotency-Key is required"</span>)
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-comment">// Saved per user, so two users can't clash on the same key.</span>
+<span class="hljs-keyword">if</span> saved, ok, err := h.idem.Get(ctx, userID, key); err == <span class="hljs-literal">nil</span> &#x26;&#x26; ok {
+    writeSaved(w, saved)     <span class="hljs-comment">// same status + body as the first time</span>
+    <span class="hljs-keyword">return</span>
+}
+<span class="hljs-comment">// ... charge the card, then save (userID, key, status, body) for 24h.</span>
+<span class="hljs-comment">// A UNIQUE index on (user_id, key) stops two parallel retries both running.</span>
+</code></pre></div>
+<p>Use this for payments, orders, messages and bookings where repeated effects matter. The source example is illustrative; concurrent retry protection must be designed carefully.</p>
+<h3 id="put-vs-patch">PUT vs PATCH</h3>
+<p>PUT replaces the resource; PATCH changes only supplied fields. Go pointers help distinguish missing from zero-valued fields.</p>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> patchNoteRequest <span class="hljs-keyword">struct</span> {
+    Title *<span class="hljs-type">string</span> <span class="hljs-string">`json:"title"`</span>
+    Done  *<span class="hljs-type">bool</span>   <span class="hljs-string">`json:"done"`</span>
+}
+<span class="hljs-comment">// {"done": false} -> Title is nil (leave it),</span>
+<span class="hljs-comment">// Done points to false (change it)</span>
+<span class="hljs-keyword">if</span> req.Title != <span class="hljs-literal">nil</span> { note.Title = *req.Title }
+<span class="hljs-keyword">if</span> req.Done  != <span class="hljs-literal">nil</span> { note.Done  = *req.Done }
+</code></pre></div>
+<p>Without pointers, <code>{"done":false}</code> could inadvertently clear the title.</p>
+<h3 id="lost-updates">Lost updates</h3>
+<p>Two admins edit one product; the second save silently overwrites the first. Optimistic concurrency uses a version number or ETag.</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> products <span class="hljs-keyword">SET</span> name <span class="hljs-operator">=</span> $<span class="hljs-number">1</span>, version <span class="hljs-operator">=</span> version <span class="hljs-operator">+</span> <span class="hljs-number">1</span>
+<span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> $<span class="hljs-number">2</span> <span class="hljs-keyword">AND</span> version <span class="hljs-operator">=</span> $<span class="hljs-number">3</span>;    <span class="hljs-comment">-- the version the client read</span>
+<span class="hljs-comment">-- 0 rows changed? Someone saved first. Return 409 Conflict</span>
+<span class="hljs-comment">-- (or 412 Precondition Failed when using an If-Match header).</span>
+</code></pre></div>
+<p>Zero affected rows may indicate a conflict: return 409 (or 412 for an <code>If-Match</code> precondition failure), and let the app reload instead of silently losing data.</p>
+<h3 id="slow-work-202-accepted">Slow work: 202 Accepted</h3>
+<p>For a long report or video job, return a job ID and let the client poll or receive a notification (Day 8).</p>
+<div class="code-block"><div class="code-bar"><span>http</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-http">POST /v1/reports     -> 202  {"job_id":"job_42","status":"pending"}
+GET /v1/jobs/job_42  -> 200  {"status":"done","result_url":"..."}
+</code></pre></div>
+<h3 id="review-rules-6">Review rules</h3>
+<ul>
+<li>Block payment, order or message POSTs without retry protection.</li>
+<li>PATCH needs a way to distinguish missing fields from zero values.</li>
+<li>Shared edits need version checking.</li>
+<li>Slow work may need a 202 response and job.</li>
+</ul>
+<h2 id="part-8-versioning-and-changing-an-api-without-breaking-apps">Part 8 — Versioning and changing an API without breaking apps</h2>
+<p><em>7 min</em></p>
+<p>Mobile app versions may continue calling your API long after release.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Usually non-breaking</th>
+<th>Breaking or potentially breaking</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Add endpoint</td>
+<td>Remove or rename endpoint</td>
+</tr>
+<tr>
+<td>Add optional request field</td>
+<td>Add required request field</td>
+</tr>
+<tr>
+<td>Add response field</td>
+<td>Remove or rename response field</td>
+</tr>
+<tr>
+<td>Add optional query parameter</td>
+<td>Change field type</td>
+</tr>
+<tr>
+<td>Loosen validation</td>
+<td>Make validation stricter</td>
+</tr>
+<tr>
+<td></td>
+<td>Change meaning of field or status code</td>
+</tr>
+<tr>
+<td></td>
+<td>Add enum value when old clients cannot handle it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Enum trap:</strong> a new <code>"status":"refunded"</code> can break an older app decoder that lacks an unknown fallback. Both client and server need to consider this.</p>
+<h3 id="how-to-version">How to version</h3>
+<p>Use a major version in the URL such as <code>/v1/notes</code>. Make safe additions in v1. Introduce v2 for significant redesigns, run versions together while clients migrate, and deprecate old endpoints with documentation, <code>Deprecation</code> / <code>Sunset</code> headers where appropriate and usage monitoring.</p>
+<h3 id="mobile-safety-valve-minimum-app-version">Mobile safety valve: minimum app version</h3>
+<p>Plan a force-update mechanism before launch, such as <code>X-App-Version: 3.4.1</code> and a stable <code>app_update_required</code> error, or <code>GET /v1/config</code> returning <code>min_version</code>.</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Production API requirement</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rate limits (429 + Retry-After)</td>
+<td>Protect against request loops and excessive traffic</td>
+</tr>
+<tr>
+<td>HTTPS</td>
+<td>Protect requests in transit</td>
+</tr>
+<tr>
+<td>Request ID</td>
+<td>Connect user reports to logs</td>
+</tr>
+<tr>
+<td>Server timeouts</td>
+<td>Avoid indefinite waits; e.g. <code>http.Server{ReadHeaderTimeout: 5 * time.Second}</code></td>
+</tr>
+<tr>
+<td>Docs from spec</td>
+<td>Contract is the source of truth</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="review-rules-7">Review rules</h3>
+<ul>
+<li>Ask whether last year's app still works for every API change.</li>
+<li>Block renamed or removed response fields unless versioned.</li>
+<li>Provide a force-update mechanism before the first release.</li>
+</ul>
+<h2 id="api-review-checklist">API review checklist</h2>
+<h3 id="design">Design</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Endpoint written in spec before code.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Plural lowercase nouns; limited nesting.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Correct methods; GET read-only.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Few round trips for mobile screens.</li>
+</ul>
+<h3 id="responses">Responses</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Status code tells the truth; no 200 + failure flag.</li>
+<li class="task-list-item"><input type="checkbox" disabled> 401 login, 403 permission, 404 where appropriate to hide other users' data.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Separate response struct, not database model.</li>
+<li class="task-list-item"><input type="checkbox" disabled> RFC 3339 UTC, integer money + currency, string IDs.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Empty lists <code>[]</code>; list wrapped in object.</li>
+</ul>
+<h3 id="input">Input</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Separate request struct; allowed fields only.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Body size limit using <code>http.MaxBytesReader</code>.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Server-side validation.</li>
+<li class="task-list-item"><input type="checkbox" disabled> PATCH distinguishes missing fields.</li>
+</ul>
+<h3 id="errors">Errors</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> One shape, stable code and request ID.</li>
+<li class="task-list-item"><input type="checkbox" disabled> No raw error, SQL or stack trace leaks.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Client mistakes use 4xx, not 5xx.</li>
+</ul>
+<h3 id="lists">Lists</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Default and maximum pagination limits.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Cursor order includes value + ID.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Allow-listed filter and sort fields; suitable indexes.</li>
+</ul>
+<h3 id="writes-and-change">Writes and change</h3>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Idempotency for high-impact retried writes.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Version / ETag conflict checks for shared edits.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Slow work returns 202 + job where appropriate.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Backward-compatible change or a new version.</li>
+<li class="task-list-item"><input type="checkbox" disabled> Rate limits and timeouts.</li>
+</ul>
+<h2 id="quiz-think-like-an-api-owner">Quiz — Think like an API owner</h2>
+<p>30 questions · 30 minutes · Pick one best answer. Don't look back until finished.</p>
+<h3 id="section-a-urls-and-methods">Section A — URLs and methods</h3>
+<h4 id="1-best-endpoint-for-listing-user-42s-orders">1. Best endpoint for listing user 42's orders?</h4>
+<ul>
+<li>A. <code>GET /getOrders?userId=42</code></li>
+<li>B. <code>POST /orders/list</code> with <code>{"user_id":42}</code></li>
+<li>C. <code>GET /v1/users/42/orders</code></li>
+<li>D. <code>GET /v1/Order/User/42/All</code></li>
+</ul>
+<h4 id="2-which-methods-are-idempotent">2. Which methods are idempotent?</h4>
+<ul>
+<li>A. GET, POST, PUT</li>
+<li>B. POST, PATCH</li>
+<li>C. All HTTP methods</li>
+<li>D. GET, PUT, DELETE</li>
+</ul>
+<h4 id="3-main-problem-with-get-v1notesiddelete">3. Main problem with <code>GET /v1/notes/{id}/delete</code>?</h4>
+<ul>
+<li>A. GET must not change data; prefetching or previews can delete notes.</li>
+<li>B. URL too long.</li>
+<li>C. GET cannot have path parameters.</li>
+<li>D. None; works in Postman.</li>
+</ul>
+<h4 id="4-clearest-cancel-order-endpoint">4. Clearest cancel-order endpoint?</h4>
+<ul>
+<li>A. <code>POST /v1/orders/{id}/cancel</code></li>
+<li>B. <code>GET /v1/cancelOrder?id=5</code></li>
+<li>C. <code>DELETE /v1/orders/{id}</code> but keep order as cancelled</li>
+<li>D. <code>PUT /v1/orders</code> with full order list</li>
+</ul>
+<h4 id="5-only-this-route-is-registered-client-sends-delete-v1notes5-what-happens">5. Only this route is registered; client sends DELETE /v1/notes/5. What happens?</h4>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">mux.HandleFunc(<span class="hljs-string">"GET /v1/notes/{id}"</span>, h.getNote)
+</code></pre></div>
+<ul>
+<li>A. getNote runs</li>
+<li>B. Server panics</li>
+<li>C. Go returns 405 automatically</li>
+<li>D. Empty 200</li>
+</ul>
+<h3 id="section-b-status-codes">Section B — Status codes</h3>
+<h4 id="6-post-v1users-creates-a-user-best-response">6. POST /v1/users creates a user. Best response?</h4>
+<ul>
+<li>A. 200 with “ok”</li>
+<li>B. 201 with user and Location header</li>
+<li>C. 204 without body</li>
+<li>D. 202</li>
+</ul>
+<h4 id="7-expired-access-token-which-status">7. Expired access token: which status?</h4>
+<ul>
+<li>A. 400</li>
+<li>B. 403</li>
+<li>C. 500</li>
+<li>D. 401</li>
+</ul>
+<h4 id="8-normal-logged-in-user-calls-an-admin-endpoint-best-response">8. Normal logged-in user calls an admin endpoint. Best response?</h4>
+<ul>
+<li>A. 403; show not allowed, keep logged in</li>
+<li>B. 401; log out</li>
+<li>C. 500; server error</li>
+<li>D. 200 with <code>{"allowed":false}</code></li>
+</ul>
+<h4 id="9-user-a-requests-user-bs-invoice-best-response-to-conceal-its-existence">9. User A requests user B's invoice. Best response to conceal its existence?</h4>
+<ul>
+<li>A. 200 and hide in client</li>
+<li>B. 403 revealing it is private</li>
+<li>C. 404</li>
+<li>D. 409</li>
+</ul>
+<h4 id="10-broken-json-returns-500-why-wrong">10. Broken JSON returns 500. Why wrong?</h4>
+<ul>
+<li>A. 500 is fine for every error</li>
+<li>B. Client mistake is 400; false 500s obscure server bugs</li>
+<li>C. Should be 404</li>
+<li>D. Should be 200</li>
+</ul>
+<h4 id="11-client-exceeds-rate-limit-best-response">11. Client exceeds rate limit. Best response?</h4>
+<ul>
+<li>A. 403</li>
+<li>B. 503 without headers</li>
+<li>C. 429 with Retry-After</li>
+<li>D. Drop connection</li>
+</ul>
+<h3 id="section-c-request-and-response-shape">Section C — Request and response shape</h3>
+<h4 id="12-best-json-price">12. Best JSON price?</h4>
+<ul>
+<li>A. <code>"price":19.99</code></li>
+<li>B. <code>"price":"$19.99"</code></li>
+<li>C. <code>"price":{"amount":1999,"currency":"USD"}</code></li>
+<li>D. <code>"price":20</code></li>
+</ul>
+<h4 id="13-best-time-representation">13. Best time representation?</h4>
+<ul>
+<li>A. <code>"09/11/2026 10:18"</code></li>
+<li>B. <code>"2026-11-09 10:18:48"</code> in server time zone</li>
+<li>C. <code>"Nov 9, 2026"</code></li>
+<li>D. <code>"2026-11-09T10:18:48Z"</code></li>
+</ul>
+<h4 id="14-why-use-string-ids-even-if-db-uses-large-integers">14. Why use string IDs even if DB uses large integers?</h4>
+<ul>
+<li>A. JavaScript precision above 2^53; string IDs also permit type changes</li>
+<li>B. Strings faster</li>
+<li>C. JSON lacks numbers</li>
+<li>D. Go cannot encode int64</li>
+</ul>
+<h4 id="15-main-danger-in-this-handler">15. Main danger in this handler?</h4>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">type</span> User <span class="hljs-keyword">struct</span> {
+    ID           <span class="hljs-type">string</span> <span class="hljs-string">`json:"id"`</span>
+    Email        <span class="hljs-type">string</span> <span class="hljs-string">`json:"email"`</span>
+    PasswordHash <span class="hljs-type">string</span> <span class="hljs-string">`json:"password_hash"`</span>
+    Role         <span class="hljs-type">string</span> <span class="hljs-string">`json:"role"`</span>
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(h *Handler)</span></span> getMe(w http.ResponseWriter, r *http.Request) {
+    u, _ := h.store.GetUser(r.Context(), userIDFrom(r))
+    json.NewEncoder(w).Encode(u)
+}
+</code></pre></div>
+<ul>
+<li>A. snake_case tags</li>
+<li>B. Leaks password hash and ignores error; use separate DTO</li>
+<li>C. JSON encoder slow</li>
+<li>D. Should use POST</li>
+</ul>
+<h4 id="16-what-can-an-attacker-do-with-this-edit-profile-handler">16. What can an attacker do with this edit-profile handler?</h4>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go"><span class="hljs-keyword">var</span> u User
+json.NewDecoder(r.Body).Decode(&#x26;u)
+u.ID = userIDFrom(r)
+h.store.SaveUser(r.Context(), u)
+</code></pre></div>
+<ul>
+<li>A. Nothing; server sets ID</li>
+<li>B. Trigger 405</li>
+<li>C. Read other users' emails</li>
+<li>D. Send <code>{"role":"admin"}</code> (mass assignment)</li>
+</ul>
+<h4 id="17-no-notes-returns-itemsnull-cause-and-fix">17. No notes returns <code>{"items":null}</code>. Cause and fix?</h4>
+<ul>
+<li>A. Nil slice; use <code>make([]Note, 0)</code></li>
+<li>B. Database broken; restart</li>
+<li>C. Add omitempty</li>
+<li>D. Return 404</li>
+</ul>
+<h4 id="18-why-add-maxbytesreader">18. Why add MaxBytesReader?</h4>
+<ul>
+<li>A. Faster JSON parsing</li>
+<li>B. Required for HTTPS</li>
+<li>C. Validates JSON fields</li>
+<li>D. Prevent excessively large bodies consuming resources</li>
+</ul>
+<h3 id="section-d-errors">Section D — Errors</h3>
+<h4 id="19-whats-wrong-with-this-line">19. What's wrong with this line?</h4>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">http.Error(w, err.Error(), http.StatusInternalServerError)
+</code></pre></div>
+<ul>
+<li>A. Nothing</li>
+<li>B. Leaks internal details</li>
+<li>C. 500 is not a real status</li>
+<li>D. http.Error does not exist</li>
+</ul>
+<h4 id="20-best-error-response-for-mobile">20. Best error response for mobile?</h4>
+<ul>
+<li>A. Plain text Error!</li>
+<li>B. <code>{"success":false}</code> with 200</li>
+<li>C. Stable code, title, request ID, and field errors</li>
+<li>D. Different JSON for each endpoint</li>
+</ul>
+<h4 id="21-why-switch-on-code-not-message">21. Why switch on code, not message?</h4>
+<ul>
+<li>A. Messages can change or be translated; codes are stable</li>
+<li>B. Codes are shorter</li>
+<li>C. Messages aren't in JSON</li>
+<li>D. No difference</li>
+</ul>
+<h3 id="section-e-lists">Section E — Lists</h3>
+<h4 id="22-feed-uses-offset-pagination-while-new-posts-arrive-what-happens">22. Feed uses offset pagination while new posts arrive. What happens?</h4>
+<ul>
+<li>A. Nothing</li>
+<li>B. 409</li>
+<li>C. Images fail</li>
+<li>D. Duplicate/missing posts and slow deep pages; use cursor</li>
+</ul>
+<h4 id="23-cursor-query-orders-only-by-createdat-and-uses-createdat-cursor-risk">23. Cursor query orders only by created_at and uses created_at &#x3C; cursor. Risk?</h4>
+<ul>
+<li>A. None</li>
+<li>B. Equal timestamps at page boundary can skip rows; add ID</li>
+<li>C. Random order</li>
+<li>D. Cursors only work with UUIDs</li>
+</ul>
+<h4 id="24-client-requests-limit500000-server-should">24. Client requests limit=500000. Server should?</h4>
+<ul>
+<li>A. Return all</li>
+<li>B. 500</li>
+<li>C. Clamp to max or reject with 4xx</li>
+<li>D. Ignore pagination</li>
+</ul>
+<h4 id="25-problem-in-this-sort-code">25. Problem in this sort code?</h4>
+<div class="code-block"><div class="code-bar"><span>go</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-go">sort := r.URL.Query().Get(<span class="hljs-string">"sort"</span>)
+q := <span class="hljs-string">"SELECT * FROM notes ORDER BY "</span> + sort
+</code></pre></div>
+<ul>
+<li>A. SQL injection; map to allow-listed columns</li>
+<li>B. SELECT * is slightly slow only</li>
+<li>C. Sort in Go, not SQL</li>
+<li>D. Query params can't sort</li>
+</ul>
+<h3 id="section-f-safe-writes-and-versioning">Section F — Safe writes and versioning</h3>
+<h4 id="26-payment-retry-causes-double-charge-best-fix">26. Payment retry causes double charge. Best fix?</h4>
+<ul>
+<li>A. Never retry</li>
+<li>B. Longer timeout</li>
+<li>C. Idempotency-Key per user action; replay stored result</li>
+<li>D. Switch to PUT</li>
+</ul>
+<h4 id="27-patch-v1me-distinguish-bio-not-sent-from-empty">27. PATCH /v1/me: distinguish bio not sent from empty?</h4>
+<ul>
+<li>A. <code>Bio *string</code>; nil means not sent</li>
+<li>B. <code>Bio string</code>; check empty</li>
+<li>C. omitempty</li>
+<li>D. Use PUT instead</li>
+</ul>
+<h4 id="28-two-admins-edit-product-and-later-save-overwrites-first-best-fix">28. Two admins edit product and later save overwrites first. Best fix?</h4>
+<ul>
+<li>A. Only one admin</li>
+<li>B. Retry until success</li>
+<li>C. Mutex in handler</li>
+<li>D. Version / ETag check; 409 or 412 on conflict</li>
+</ul>
+<h4 id="29-which-is-breaking-for-old-clients">29. Which is breaking for old clients?</h4>
+<ul>
+<li>A. Add optional avatar_url</li>
+<li>B. Add GET /v1/tags</li>
+<li>C. Rename name to full_name</li>
+<li>D. Add optional include_archived query</li>
+</ul>
+<h4 id="30-best-approach-to-asking-ai-to-build-new-api">30. Best approach to asking AI to build new API?</h4>
+<ul>
+<li>A. Write contract first and require AI not to change it</li>
+<li>B. Ask for backend and accept whatever it creates</li>
+<li>C. Copy database tables into endpoints</li>
+<li>D. Let AI choose a framework per endpoint</li>
+</ul>
+<h2 id="answer-key">Answer key</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Q</th>
+<th>Answer</th>
+<th>Why</th>
+<th>Part</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>C</td>
+<td>Plural resource, version prefix, appropriate nesting and GET</td>
+<td>2</td>
+</tr>
+<tr>
+<td>2</td>
+<td>D</td>
+<td>GET, PUT and DELETE have idempotent semantics; POST and PATCH are not guaranteed</td>
+<td>2</td>
+</tr>
+<tr>
+<td>3</td>
+<td>A</td>
+<td>GET must be safe; clients and previews can send it freely</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4</td>
+<td>A</td>
+<td>Clear action sub-resource; don't hide cancellation in delete</td>
+<td>2</td>
+</tr>
+<tr>
+<td>5</td>
+<td>C</td>
+<td>Method-aware Go mux returns 405 and Allow header</td>
+<td>2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>B</td>
+<td>201 with new resource and Location saves another round trip</td>
+<td>3</td>
+</tr>
+<tr>
+<td>7</td>
+<td>D</td>
+<td>Authentication missing or invalid</td>
+<td>3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>A</td>
+<td>Known user, not allowed; no logout</td>
+<td>3</td>
+</tr>
+<tr>
+<td>9</td>
+<td>C</td>
+<td>Conceals resource existence</td>
+<td>3</td>
+</tr>
+<tr>
+<td>10</td>
+<td>B</td>
+<td>Malformed client input is a 400</td>
+<td>3</td>
+</tr>
+<tr>
+<td>11</td>
+<td>C</td>
+<td>429 communicates rate limit and Retry-After indicates retry time</td>
+<td>3,8</td>
+</tr>
+<tr>
+<td>12</td>
+<td>C</td>
+<td>Integer minor units avoid floating-point money errors; include currency</td>
+<td>4</td>
+</tr>
+<tr>
+<td>13</td>
+<td>D</td>
+<td>RFC 3339 UTC is unambiguous</td>
+<td>4</td>
+</tr>
+<tr>
+<td>14</td>
+<td>A</td>
+<td>JavaScript cannot safely represent all large integers</td>
+<td>4</td>
+</tr>
+<tr>
+<td>15</td>
+<td>B</td>
+<td>DB model exposes password hash and error ignored</td>
+<td>4</td>
+</tr>
+<tr>
+<td>16</td>
+<td>D</td>
+<td>Unrestricted decoding permits mass assignment</td>
+<td>4</td>
+</tr>
+<tr>
+<td>17</td>
+<td>A</td>
+<td>Nil slice encodes null; initialized empty slice encodes []</td>
+<td>4</td>
+</tr>
+<tr>
+<td>18</td>
+<td>D</td>
+<td>Bound the request body</td>
+<td>4</td>
+</tr>
+<tr>
+<td>19</td>
+<td>B</td>
+<td>Raw errors can reveal SQL, paths, constraints</td>
+<td>5</td>
+</tr>
+<tr>
+<td>20</td>
+<td>C</td>
+<td>Consistent, stable machine code, field errors and request ID</td>
+<td>5</td>
+</tr>
+<tr>
+<td>21</td>
+<td>A</td>
+<td>Code is the contract; message is copy</td>
+<td>5</td>
+</tr>
+<tr>
+<td>22</td>
+<td>D</td>
+<td>Offset positions shift and deep offsets cost more</td>
+<td>6</td>
+</tr>
+<tr>
+<td>23</td>
+<td>B</td>
+<td>Unique order (created_at, id) prevents skipped equal timestamps</td>
+<td>6</td>
+</tr>
+<tr>
+<td>24</td>
+<td>C</td>
+<td>Never trust client limits</td>
+<td>6</td>
+</tr>
+<tr>
+<td>25</td>
+<td>A</td>
+<td>Map user input to known SQL column expressions</td>
+<td>6</td>
+</tr>
+<tr>
+<td>26</td>
+<td>C</td>
+<td>Same key for every retry of one user action</td>
+<td>7</td>
+</tr>
+<tr>
+<td>27</td>
+<td>A</td>
+<td>Pointer distinguishes missing and empty value</td>
+<td>7</td>
+</tr>
+<tr>
+<td>28</td>
+<td>D</td>
+<td>Optimistic concurrency catches stale writes across server instances</td>
+<td>7</td>
+</tr>
+<tr>
+<td>29</td>
+<td>C</td>
+<td>Old apps still expect name; renaming breaks them</td>
+<td>8</td>
+</tr>
+<tr>
+<td>30</td>
+<td>A</td>
+<td>API contract is your job; implementation is AI's job</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="how-did-you-do">How did you do?</h3>
+<ul>
+<li>27–30: Move to Day 3.</li>
+<li>21–26: Re-read the parts you missed, then move on.</li>
+<li>Below 21: Re-read Parts 3, 4 and 7 and retake the quiz.</li>
+<li>Questions 15, 16, 19, 25 and 26 cover particularly serious bugs: data leaks, privilege escalation, leaked internals, SQL injection and duplicate charges.</li>
+</ul>
+<h3 id="optional-10-minutes">Optional — 10 minutes</h3>
+<p>Ask AI to design a REST API for a simple notes app with users and provide OpenAPI. Review it against the checklist; count the missed pagination limits, retry protection and error-shape rules.</p>
+<p><strong>Next: Day 3 — Architecture and project structure:</strong> split handler, service and repository so today's API stays clean as it grows.</p></div><a class="Reader-module__rtc3Ca__nextCard" href="/learn/backend/backend-engineer-shortcut/day-3/"><span><span class="monoLabel Reader-module__rtc3Ca__nextKicker">Next<!-- --> · Day 3</span><span class="display Reader-module__rtc3Ca__nextTitle">Go Backend Architecture &amp; Project Structure</span></span><span class="Reader-module__rtc3Ca__go" aria-hidden="true">→</span></a><div class="Reader-module__rtc3Ca__footer"><footer data-track-section="learn_footer"><div><hr class="rule"/><div class="Contact-module__OWeMSG__colophonRow"><span class="Contact-module__OWeMSG__wordmark">LEARN</span><span class="monoLabel Contact-module__OWeMSG__colophonMeta">Made after hours by<!-- --> <a class="LifeFooter-module__iD9CtW__signature" data-track="nav_click" data-track-label="Profile" href="/">Jake</a></span><button type="button" class="monoLabel ConsentSettings-module__NOr3dq__button">Analytics settings</button></div></div></footer></div></article><aside class="Reader-module__rtc3Ca__right" aria-hidden="true"><div class="Reader-module__rtc3Ca__pc">0<span>%</span></div><p class="monoLabel Reader-module__rtc3Ca__pcLabel">of this <!-- -->lesson</p><span class="Reader-module__rtc3Ca__pcBar"><i style="width:0%"></i></span><p class="Reader-module__rtc3Ca__pcNote">Saved for this tab only. Close the tab and it starts fresh.</p></aside></div><nav class="Reader-module__rtc3Ca__bottom" aria-label="Lesson"><a class="Reader-module__rtc3Ca__bottomLink" href="/learn/backend/backend-engineer-shortcut/day-1/"><small class="monoLabel">← Prev</small><span>Day 1</span></a><span class="mono Reader-module__rtc3Ca__bottomPct">0<!-- -->%</span><a class="Reader-module__rtc3Ca__bottomLink Reader-module__rtc3Ca__bottomRight" href="/learn/backend/backend-engineer-shortcut/day-3/"><small class="monoLabel">Next →</small><span>Day 3</span></a></nav></div></main><!--$--><!--/$--><div class="Grain-module__W5v_EW__grain" aria-hidden="true"></div><script src="/_next/static/chunks/3ihkj4bc4_5fr.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[39756,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"default\"]\n3:I[8821,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/016hwra9tq2-n.js\"],\"default\"]\n4:I[37457,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"default\"]\n5:I[42724,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n6:I[22016,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"\"]\n7:I[59095,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/2p8_p-7geun95.js\"],\"default\"]\n16:I[53348,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/2265_pq7qfscm.js\"],\"default\"]\n:HL[\"/_next/static/chunks/41io6m7gftpdv.css\",\"style\"]\n:HL[\"/_next/static/media/bricolage_grotesque_800_latin-s.p.3wu8zis1p120o.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/instrument_sans_400_500_latin-s.p.3h2wr6o8p949u.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/jetbrains_mono_500_latin-s.p.2h52d08o60qht.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/media/noto_sans_myanmar_400_500_myanmar-s.p.0acn9g1wqsr9g.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"/_next/static/chunks/2fq8gpilueoy5.css\",\"style\"]\n:HL[\"/_next/static/chunks/3kes1a8upi7th.css\",\"style\"]\n14:X\n0:{\"P\":null,\"c\":[\"\",\"learn\",\"backend\",\"backend-engineer-shortcut\",\"day-2\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"learn\",{\"children\":[[\"path\",\"backend/backend-engineer-shortcut/day-2\",\"c\",[]],{\"children\":[\"__PAGE__\",{},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4608]},\"$undefined\",\"$undefined\",4624],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/41io6m7gftpdv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"display_4ddd7166-module__STm40G__variable body_63eb81bb-module__2Jt0MG__variable mono_ff672ae2-module__CuSSqW__variable mm_757abdc3-module__v-h4pG__variable\",\"children\":[\"$\",\"body\",null,{\"children\":[[\"$\",\"script\",null,{\"type\":\"application/ld+json\",\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"https://schema.org\\\",\\\"@type\\\":\\\"Person\\\",\\\"@id\\\":\\\"https://aungminkhant.me/#person\\\",\\\"name\\\":\\\"Aung Min Khant\\\",\\\"alternateName\\\":[\\\"Jake\\\",\\\"AP Jake\\\",\\\"APJake\\\",\\\"Aung Minn Khant\\\",\\\"အောင်မင်းခန့်\\\",\\\"ဂျိတ်\\\"],\\\"url\\\":\\\"https://aungminkhant.me\\\",\\\"image\\\":\\\"https://aungminkhant.me/portrait.jpg\\\",\\\"jobTitle\\\":\\\"Android \u0026 Flutter Developer\\\",\\\"description\\\":\\\"Developer Aung Min Khant (Jake, AP Jake): Android and Flutter developer from Myanmar, based in Da Nang, Vietnam. Kotlin, Jetpack Compose, apps with 2M+ downloads.\\\",\\\"email\\\":\\\"mailto:apjake.me@gmail.com\\\",\\\"nationality\\\":{\\\"@type\\\":\\\"Country\\\",\\\"name\\\":\\\"Myanmar\\\"},\\\"homeLocation\\\":{\\\"@type\\\":\\\"Place\\\",\\\"name\\\":\\\"Da Nang, Vietnam\\\"},\\\"knowsAbout\\\":[\\\"Android\\\",\\\"Kotlin\\\",\\\"Jetpack Compose\\\",\\\"Flutter\\\",\\\"Mobile app development\\\"],\\\"sameAs\\\":[\\\"https://github.com/apjake\\\",\\\"https://linkedin.com/in/apjake\\\",\\\"https://t.me/AP_Jake\\\"]}\"}}],[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$3\",\"errorStyles\":[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],\"errorScripts\":[[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/016hwra9tq2-n.js\",\"async\":true}]],\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"$L5\",null,{}],[\"$\",\"main\",null,{\"id\":\"main\",\"children\":[[\"$\",\"section\",null,{\"className\":\"NotFoundView-module__W3lIka__section\",\"aria-labelledby\":\"not-found-heading\",\"children\":[\"$\",\"div\",null,{\"className\":\"shell\",\"children\":[\"$\",\"div\",null,{\"className\":\"NotFoundView-module__W3lIka__head\",\"children\":[[\"$\",\"p\",null,{\"className\":\"monoLabel NotFoundView-module__W3lIka__kicker\",\"children\":\"404\"}],[\"$\",\"h1\",null,{\"id\":\"not-found-heading\",\"className\":\"display NotFoundView-module__W3lIka__title\",\"children\":\"PAGE NOT FOUND\"}],[\"$\",\"p\",null,{\"className\":\"NotFoundView-module__W3lIka__note\",\"children\":\"That page doesn't exist, or it moved. Try the homepage or my work.\"}],[\"$\",\"div\",null,{\"className\":\"NotFoundView-module__W3lIka__actions\",\"children\":[[\"$\",\"$L6\",null,{\"className\":\"NotFoundView-module__W3lIka__primary\",\"href\":\"/\",\"children\":\"Back to home\"}],[\"$\",\"$L6\",null,{\"className\":\"NotFoundView-module__W3lIka__secondary\",\"href\":\"/work/\",\"children\":\"See my work\"}]]}]]}]}]}],[\"$\",\"footer\",null,{\"id\":\"contact\",\"className\":\"Contact-module__OWeMSG__section\",\"aria-labelledby\":\"contact-heading\",\"data-track-section\":\"contact\",\"children\":[[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__glow\",\"aria-hidden\":\"true\"}],[\"$\",\"div\",null,{\"className\":\"shell Contact-module__OWeMSG__inner\",\"children\":[[\"$\",\"$L7\",null,{\"children\":[\"$\",\"h2\",null,{\"id\":\"contact-heading\",\"className\":\"Contact-module__OWeMSG__headline\",\"children\":[[\"$\",\"span\",\"LET'S BUILD\",{\"className\":\"Contact-module__OWeMSG__line\",\"children\":\"LET'S BUILD\"}],[\"$\",\"span\",\"SOMETHING.\",{\"className\":\"Contact-module__OWeMSG__line\",\"children\":[\"SOMETHING\",[\"$\",\"a\",null,{\"href\":\"/life/\",\"className\":\"Contact-module__OWeMSG__dot\",\"tabIndex\":-1,\"aria-hidden\":\"true\",\"draggable\":false,\"children\":\".\"}]]}]]}]}],[\"$\",\"$L7\",null,{\"delay\":80,\"children\":[\"$\",\"p\",null,{\"className\":\"Contact-module__OWeMSG__note\",\"children\":\"Open to Android and Flutter roles in Vietnam, Thailand, or remote. The fastest way to reach me is email.\"}]}],[\"$\",\"$L7\",null,{\"delay\":160,\"children\":[\"$\",\"ul\",null,{\"className\":\"Contact-module__OWeMSG__channels\",\"children\":[\"$L8\",\"$L9\",\"$La\",\"$Lb\"]}]}],\"$Lc\"]}]]}]]}]],[\"$Ld\"]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],\"$Le\",\"$Lf\",\"$L10\"]}]}]]}],{\"children\":[\"$L11\",{\"children\":[\"$L12\",{\"children\":[\"$L13\",{},null,false,null]},null,false,\"$14\"]},null,false,\"$14\"]},null,false,null],\"$L15\",false]],\"m\":\"$undefined\",\"G\":[\"$16\",[\"$L17\"]],\"S\":true,\"h\":null,\"r\":\"$undefined\",\"s\":\"$undefined\",\"a\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"7VyVa4xzMeDofy0xl4VmX\"}\n18:I[7815,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n19:I[28977,[\"/_next/static/chunks/3sjpv0qzbaubz.js\"],\"default\"]\n1a:I[63104,[\"/_next/static/chunks/3sjpv0qzbaubz.js\"],\"default\"]\n1c:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"OutletBoundary\"]\n1d:\"$Sreact.suspense\"\n1f:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"ViewportBoundary\"]\n21:I[97367,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"MetadataBoundary\"]\n8:[\"$\",\"li\",\"Email\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"Email\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"mailto:apjake.me@gmail.com\",\"data-track\":\"contact_click\",\"data-track-channel\":\"email\",\"children\":\"apjake.me@gmail.com\"}]]}]\n9:[\"$\",\"li\",\"GitHub\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"GitHub\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://github.com/apjake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"github\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"github.com/apjake\"}]]}]\na:[\"$\",\"li\",\"LinkedIn\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"LinkedIn\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://linkedin.com/in/apjake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"linkedin\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"linkedin.com/in/apjake\"}]]}]\nb:[\"$\",\"li\",\"Telegram\",{\"className\":\"Contact-module__OWeMSG__channel\",\"children\":[[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__channelLabel\",\"children\":\"Telegram\"}],[\"$\",\"a\",null,{\"className\":\"Contact-module__OWeMSG__channelLink\",\"href\":\"https://t.me/AP_Jake\",\"data-track\":\"contact_click\",\"data-track-channel\":\"telegram\",\"target\":\"_blank\",\"rel\":\"noreferrer\",\"children\":\"@AP_Jake\"}]]}]\nc:[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__colophon\",\"children\":[[\"$\",\"hr\",null,{\"className\":\"rule\"}],[\"$\",\"div\",null,{\"className\":\"Contact-module__OWeMSG__colophonRow\",\"children\":[[\"$\",\"span\",null,{\"className\":\"Contact-module__OWeMSG__wordmark\",\"children\":\"JAKE\"}],[\"$\",\"span\",null,{\"className\":\"monoLabel Contact-module__OWeMSG__colophonMeta\",\"children\":[\"Aung Min Khant\",\" · \",\"Da Nang, Vietnam\"]}],[\"$\",\"$L18\",null,{}]]}]]}]\nd:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\ne:[\"$\",\"div\",null,{\"className\":\"Grain-module__W5v_EW__grain\",\"aria-hidden\":\"true\"}]\nf:[\"$\",\"$L19\",null,{}]\n10:[\"$\",\"$L1a\",null,{}]\n11:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\n12:[\"$\",\"$1\",\"c\",{\"children\":[null,[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L4\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]]}]\n13:[\"$\",\"$1\",\"c\",{\"children\":[\"$L1b\",[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/2fq8gpilueoy5.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"link\",\"1\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/3kes1a8upi7th.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"/_next/static/chunks/1wbdrws_fc91n.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L1c\",null,{\"children\":[\"$\",\"$1d\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@1e\"}]}]]}]\n15:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L1f\",null,{\"children\":\"$L20\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L21\",null,{\"children\":[\"$\",\"$1d\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L22\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\n17:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/41io6m7gftpdv.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]\n14:C\n20:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#0b0b0c\"}],[\"$\",\"meta\",\"3\",{\"name\":\"color-scheme\",\"content\":\"dark\"}]]\n"])</script><script>self.__next_f.push([1,"23:I[27201,[\"/_next/static/chunks/280abr9-vs5lr.js\"],\"IconMark\"]\n24:I[2798,[\"/_next/static/chunks/3sjpv0qzbaubz.js\",\"/_next/static/chunks/3upkzcy6zvdmm.js\",\"/_next/static/chunks/1wbdrws_fc91n.js\"],\"default\"]\n1e:null\n22:[[\"$\",\"title\",\"0\",{\"children\":\"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases.\"}],[\"$\",\"link\",\"2\",{\"rel\":\"canonical\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/\"}],[\"$\",\"link\",\"3\",{\"rel\":\"alternate\",\"hrefLang\":\"en\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/\"}],[\"$\",\"link\",\"4\",{\"rel\":\"alternate\",\"hrefLang\":\"my\",\"href\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/mm/\"}],[\"$\",\"meta\",\"5\",{\"property\":\"og:title\",\"content\":\"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"6\",{\"property\":\"og:description\",\"content\":\"How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases.\"}],[\"$\",\"meta\",\"7\",{\"property\":\"og:url\",\"content\":\"https://aungminkhant.me/learn/backend/backend-engineer-shortcut/day-2/\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:site_name\",\"content\":\"Learn\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:image\",\"content\":\"https://aungminkhant.me/learn-og.png\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image:alt\",\"content\":\"Learn. A reading library.\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:type\",\"content\":\"article\"}],[\"$\",\"meta\",\"14\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"15\",{\"name\":\"twitter:title\",\"content\":\"API Design That Mobile Apps Love to Use · Backend Engineer Shortcut · Learn\"}],[\"$\",\"meta\",\"16\",{\"name\":\"twitter:description\",\"content\":\"How a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases.\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:image\",\"content\":\"https://aungminkhant.me/learn-og.png\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:image:alt\",\"content\":\"Learn. A reading library.\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:image:height\",\"content\":\"630\"}],[\"$\",\"link\",\"21\",{\"rel\":\"icon\",\"href\":\"/icon.svg?icon.2hvl3iq0lvl40.svg\",\"sizes\":\"any\",\"type\":\"image/svg+xml\"}],[\"$\",\"$L23\",\"22\",{}]]\n25:Tdcf0,\u003cp\u003eHow a senior designs URLs, status codes, errors, pagination and versions, so the API still works after two years and five app releases.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eToday's goal:\u003c/strong\u003e Look at any API an AI generates and say “this will hurt us later, because…” before it ships.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eBlock\u003c/th\u003e\n\u003cth\u003eTime\u003c/th\u003e\n\u003cth\u003eActivity\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eRead\u003c/td\u003e\n\u003ctd\u003e60 min\u003c/td\u003e\n\u003ctd\u003eParts 1–8, including code\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eBreak\u003c/td\u003e\n\u003ctd\u003e10 min\u003c/td\u003e\n\u003ctd\u003eWalk away from the screen\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eQuiz\u003c/td\u003e\n\u003ctd\u003e30 min\u003c/td\u003e\n\u003ctd\u003e30 questions; answer key at the end\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch2 id=\"before-you-start\"\u003eBefore you start\u003c/h2\u003e\n\u003cp\u003eYesterday you learned to read Go. Today you learn to design what the Go code exposes: the API. As a mobile developer you have used many APIs, including bad ones with random status codes, \u003ccode\u003enull\u003c/code\u003e where a list should be, and unhelpful errors. Today you sit on the other side of the table.\u003c/p\u003e\n\u003cp\u003eWhy API design first? Code can be rewritten in a day, but an API is a promise. Once an app version in the App Store calls \u003ccode\u003e/v1/orders\u003c/code\u003e, you must keep that promise until the last user updates. AI can write the handler quickly, but cannot decide the promise for you.\u003c/p\u003e\n\u003cp\u003eEach part ends with review rules. Add them to your review checklist. Complete the quiz without looking back, then use the answer key to revisit missed parts.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003ePart\u003c/th\u003e\n\u003cth\u003eTopic\u003c/th\u003e\n\u003cth\u003eTime\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eThink like the API owner\u003c/td\u003e\n\u003ctd\u003e6 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eResources, URLs and HTTP methods\u003c/td\u003e\n\u003ctd\u003e8 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eStatus codes that actually matter\u003c/td\u003e\n\u003ctd\u003e7 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eRequest and response shape\u003c/td\u003e\n\u003ctd\u003e9 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eErrors the client can use\u003c/td\u003e\n\u003ctd\u003e7 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eLists: pagination, filtering, sorting\u003c/td\u003e\n\u003ctd\u003e8 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eSafe writes: idempotency, PATCH, conflicts\u003c/td\u003e\n\u003ctd\u003e8 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eVersioning and changing an API without breaking apps\u003c/td\u003e\n\u003ctd\u003e7 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eChecklist\u003c/td\u003e\n\u003ctd\u003eAPI review checklist\u003c/td\u003e\n\u003ctd\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eQuiz\u003c/td\u003e\n\u003ctd\u003e30 questions and answer key\u003c/td\u003e\n\u003ctd\u003e30 min\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003e\u003cstrong\u003eYour role with AI:\u003c/strong\u003e AI is the builder; you are the API owner. Write the contract (URLs, shapes, errors) and reject anything that breaks it.\u003c/p\u003e\n\u003ch2 id=\"part-1-think-like-the-api-owner\"\u003ePart 1 — Think like the API owner\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003eMobile view vs server view · 6 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eOn mobile you ask what data this screen needs. On the server, ask what every client will need, for years, and what happens when it is misused.\u003c/p\u003e\n\u003ch3 id=\"four-facts-that-change-how-you-design\"\u003eFour facts that change how you design\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003eYou don't control the clients. Old app versions may remain installed for years; web apps, partners and scripts may use the same API.\u003c/li\u003e\n\u003cli\u003eClients retry. Mobile networks drop, and the same request may reach the server twice.\u003c/li\u003e\n\u003cli\u003eClients are not trusted. User IDs, prices, roles and limits can all be faked. The server decides what is true.\u003c/li\u003e\n\u003cli\u003eChanges are expensive. Renaming a field takes seconds in Go but may take months of app releases to clean up.\u003c/li\u003e\n\u003c/ol\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eStyle\u003c/th\u003e\n\u003cth\u003eUse it when\u003c/th\u003e\n\u003cth\u003eSenior's default?\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eREST + JSON\u003c/td\u003e\n\u003ctd\u003eMobile apps, web apps, public and partner APIs; easy to debug and works with HTTP caching\u003c/td\u003e\n\u003ctd\u003eYes, start here\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003egRPC\u003c/td\u003e\n\u003ctd\u003eService-to-service inside the backend; typed, generated code\u003c/td\u003e\n\u003ctd\u003eLater\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eGraphQL\u003c/td\u003e\n\u003ctd\u003eDifferent clients need different data shapes\u003c/td\u003e\n\u003ctd\u003eOnly with a clear reason; more caching, security and performance work\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eWebSocket / SSE\u003c/td\u003e\n\u003ctd\u003eLive updates: chat, scores, progress\u003c/td\u003e\n\u003ctd\u003eAdd next to REST\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch3 id=\"design-the-contract-first-code-second\"\u003eDesign the contract first, code second\u003c/h3\u003e\n\u003cp\u003eWrite the API before writing handlers. OpenAPI describes endpoints, fields and errors in YAML. Share it with the mobile team, generate clients from it, and give it to AI as the source of truth.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003eyaml\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-yaml\"\u003e\u003cspan class=\"hljs-comment\"\u003e# openapi.yaml (small piece)\u003c/span\u003e\n\u003cspan class=\"hljs-attr\"\u003epaths:\u003c/span\u003e\n  \u003cspan class=\"hljs-string\"\u003e/v1/notes/{id}:\u003c/span\u003e\n    \u003cspan class=\"hljs-attr\"\u003eget:\u003c/span\u003e\n      \u003cspan class=\"hljs-attr\"\u003esummary:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003eGet\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003eone\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003enote\u003c/span\u003e\n      \u003cspan class=\"hljs-attr\"\u003eresponses:\u003c/span\u003e\n        \u003cspan class=\"hljs-attr\"\u003e\"200\":\u003c/span\u003e { \u003cspan class=\"hljs-string\"\u003e$ref:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"#/components/responses/Note\"\u003c/span\u003e }\n        \u003cspan class=\"hljs-attr\"\u003e\"404\":\u003c/span\u003e { \u003cspan class=\"hljs-string\"\u003e$ref:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"#/components/responses/Problem\"\u003c/span\u003e }\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003e\u003cstrong\u003ePrompt pattern:\u003c/strong\u003e “Here is \u003ccode\u003eopenapi.yaml\u003c/code\u003e. Implement these endpoints in Go with \u003ccode\u003enet/http\u003c/code\u003e. Do not add, rename or remove any field, status code or endpoint. If the spec is unclear, ask me instead of guessing.”\u003c/p\u003e\n\u003ch3 id=\"review-rules\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eNo endpoint ships without a written contract (OpenAPI or at least a table).\u003c/li\u003e\n\u003cli\u003eAsk what happens when a request arrives twice, the client lies, or an app from two years ago calls it.\u003c/li\u003e\n\u003cli\u003eDesign for the use case, not the database table.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-2-resources-urls-and-http-methods\"\u003ePart 2 — Resources, URLs and HTTP methods\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e8 min · Nouns in the URL, verbs in the method\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eA resource is something the API manages: a user, note or order. The URL names it; the HTTP method says what to do with it.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ehttp\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-http\"\u003eGET    /v1/notes          # list notes\nPOST   /v1/notes          # create a note\nGET    /v1/notes/{id}     # get one note\nPATCH  /v1/notes/{id}     # change some fields\nPUT    /v1/notes/{id}     # replace the whole note\nDELETE /v1/notes/{id}     # delete it\n\nGET    /v1/users/{id}/notes # notes that belong to a user\nGET    /v1/me/notes         # notes of the logged-in user (common for mobile)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"url-rules\"\u003eURL rules\u003c/h3\u003e\n\u003col\u003e\n\u003cli\u003eUse plural, lowercase nouns: \u003ccode\u003e/notes\u003c/code\u003e, not \u003ccode\u003e/getNotes\u003c/code\u003e or \u003ccode\u003e/Note\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eUse kebab-case for multiple words: \u003ccode\u003e/payment-methods\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eNest only one level when possible: \u003ccode\u003e/users/{id}/notes\u003c/code\u003e, not many levels of comments and likes.\u003c/li\u003e\n\u003cli\u003eUse path parameters for identity and query parameters for options: \u003ccode\u003e/notes/{id}\u003c/code\u003e vs \u003ccode\u003e/notes?done=true\u0026#x26;sort=-created_at\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eActions outside CRUD can use a clear sub-resource, e.g. \u003ccode\u003ePOST /v1/orders/{id}/cancel\u003c/code\u003e.\u003c/li\u003e\n\u003c/ol\u003e\n\u003ch3 id=\"safe-and-idempotent-methods\"\u003eSafe and idempotent methods\u003c/h3\u003e\n\u003cp\u003eSafe means read-only. Idempotent means repeating the request has the same intended effect as doing it once.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eMethod\u003c/th\u003e\n\u003cth\u003eUse for\u003c/th\u003e\n\u003cth\u003eSafe\u003c/th\u003e\n\u003cth\u003eIdempotent\u003c/th\u003e\n\u003cth\u003eUsual success code\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eGET\u003c/td\u003e\n\u003ctd\u003eRead\u003c/td\u003e\n\u003ctd\u003eYes\u003c/td\u003e\n\u003ctd\u003eYes\u003c/td\u003e\n\u003ctd\u003e200\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ePOST\u003c/td\u003e\n\u003ctd\u003eCreate or action\u003c/td\u003e\n\u003ctd\u003eNo\u003c/td\u003e\n\u003ctd\u003eNo\u003c/td\u003e\n\u003ctd\u003e201, 200 or 202\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ePUT\u003c/td\u003e\n\u003ctd\u003eReplace entire resource\u003c/td\u003e\n\u003ctd\u003eNo\u003c/td\u003e\n\u003ctd\u003eYes\u003c/td\u003e\n\u003ctd\u003e200\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ePATCH\u003c/td\u003e\n\u003ctd\u003eChange some fields\u003c/td\u003e\n\u003ctd\u003eNo\u003c/td\u003e\n\u003ctd\u003eNot guaranteed\u003c/td\u003e\n\u003ctd\u003e200\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eDELETE\u003c/td\u003e\n\u003ctd\u003eDelete\u003c/td\u003e\n\u003ctd\u003eNo\u003c/td\u003e\n\u003ctd\u003eYes\u003c/td\u003e\n\u003ctd\u003e204\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003e\u003cstrong\u003eTrap:\u003c/strong\u003e GET must never change state. Link previews, crawlers and prefetching may trigger \u003ccode\u003eGET /notes/5/delete\u003c/code\u003e or \u003ccode\u003eGET /verify?token=...\u003c/code\u003e by accident.\u003c/p\u003e\n\u003ch3 id=\"go-routing-go-122\"\u003eGo routing (Go 1.22+)\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003emux := http.NewServeMux()\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"GET /v1/notes\"\u003c/span\u003e, h.listNotes)\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"POST /v1/notes\"\u003c/span\u003e, h.createNote)\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"GET /v1/notes/{id}\"\u003c/span\u003e, h.getNote)\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"PATCH /v1/notes/{id}\"\u003c/span\u003e, h.updateNote)\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"DELETE /v1/notes/{id}\"\u003c/span\u003e, h.deleteNote)\nmux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"POST /v1/notes/{id}/archive\"\u003c/span\u003e, h.archiveNote) \u003cspan class=\"hljs-comment\"\u003e// action\u003c/span\u003e\n\n\u003cspan class=\"hljs-comment\"\u003e// inside a handler\u003c/span\u003e\nid := r.PathValue(\u003cspan class=\"hljs-string\"\u003e\"id\"\u003c/span\u003e)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eIf only GET and POST are registered, sending DELETE to that path returns 405 Method Not Allowed. The standard library supports routing; ask whether an added framework is actually needed.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eMobile tip:\u003c/strong\u003e Avoid chatty APIs. A home screen needing nine requests may be slow on 3G. A screen-shaped endpoint such as \u003ccode\u003eGET /v1/me/home\u003c/code\u003e or \u003ccode\u003e?expand=author\u003c/code\u003e can reduce round trips.\u003c/p\u003e\n\u003ch3 id=\"review-rules-1\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eVerbs in URLs often mean the method is ignored.\u003c/li\u003e\n\u003cli\u003eAny GET that writes to the database is a bug.\u003c/li\u003e\n\u003cli\u003eCheck whether the authenticated user owns the requested resource (Day 5).\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-3-status-codes-that-actually-matter\"\u003ePart 3 — Status codes that actually matter\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e7 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eMobile clients inspect status codes first. The wrong 401 can log users out unnecessarily.\u003c/p\u003e\n\u003cul\u003e\n\u003cli\u003e2xx: success.\u003c/li\u003e\n\u003cli\u003e4xx: a client-side problem; blindly retrying normally won't help (exceptions include 408 and 429).\u003c/li\u003e\n\u003cli\u003e5xx: server-side failure; the client may retry later.\u003c/li\u003e\n\u003c/ul\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eCode\u003c/th\u003e\n\u003cth\u003eMeaning / use\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e200 OK\u003c/td\u003e\n\u003ctd\u003eGET, PATCH, PUT and most actions with a response body\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e201 Created\u003c/td\u003e\n\u003ctd\u003eNew resource; return it with a \u003ccode\u003eLocation\u003c/code\u003e header\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e202 Accepted\u003c/td\u003e\n\u003ctd\u003eAccepted for later processing\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e204 No Content\u003c/td\u003e\n\u003ctd\u003eSuccessful operation with no body\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e400 Bad Request\u003c/td\u003e\n\u003ctd\u003eBroken JSON, wrong types, missing required field\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e401 Unauthorized\u003c/td\u003e\n\u003ctd\u003eMissing, invalid or expired login token; log in or refresh\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e403 Forbidden\u003c/td\u003e\n\u003ctd\u003eAuthenticated but not allowed\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e404 Not Found\u003c/td\u003e\n\u003ctd\u003eUnknown ID or resource not visible to this user\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e409 Conflict\u003c/td\u003e\n\u003ctd\u003eCurrent state conflicts, e.g. duplicate email or version mismatch\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e422 Unprocessable Content\u003c/td\u003e\n\u003ctd\u003eValid JSON that violates a rule; optional alternative to 400\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e429 Too Many Requests\u003c/td\u003e\n\u003ctd\u003eRate limit; include \u003ccode\u003eRetry-After\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e500 Internal Server Error\u003c/td\u003e\n\u003ctd\u003eUnexpected failure; log details internally\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e503 Service Unavailable\u003c/td\u003e\n\u003ctd\u003eOverloaded, maintenance or dependency unavailable; use \u003ccode\u003eRetry-After\u003c/code\u003e when appropriate\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003e401 is about login; 403 is about permission. Returning 401 for a permission issue can log out a valid user. For another user's invoice, returning 404 can avoid revealing that it exists.\u003c/p\u003e\n\u003ch3 id=\"things-ai-gets-wrong\"\u003eThings AI gets wrong\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-comment\"\u003e// BAD: always 200, error hidden in the body\u003c/span\u003e\njson.NewEncoder(w).Encode(\u003cspan class=\"hljs-keyword\"\u003emap\u003c/span\u003e[\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e]any{\u003cspan class=\"hljs-string\"\u003e\"success\"\u003c/span\u003e: \u003cspan class=\"hljs-literal\"\u003efalse\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"error\"\u003c/span\u003e: \u003cspan class=\"hljs-string\"\u003e\"not found\"\u003c/span\u003e})\n\n\u003cspan class=\"hljs-comment\"\u003e// BAD: every error is a 500, even user mistakes\u003c/span\u003e\nhttp.Error(w, \u003cspan class=\"hljs-string\"\u003e\"error\"\u003c/span\u003e, http.StatusInternalServerError)\n\n\u003cspan class=\"hljs-comment\"\u003e// GOOD: map known errors to codes, everything else is 500\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eswitch\u003c/span\u003e {\n\u003cspan class=\"hljs-keyword\"\u003ecase\u003c/span\u003e errors.Is(err, note.ErrNotFound):\n    writeError(w, http.StatusNotFound, \u003cspan class=\"hljs-string\"\u003e\"note_not_found\"\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"Note not found\"\u003c/span\u003e)\n\u003cspan class=\"hljs-keyword\"\u003ecase\u003c/span\u003e errors.Is(err, note.ErrTitleTaken):\n    writeError(w, http.StatusConflict, \u003cspan class=\"hljs-string\"\u003e\"title_taken\"\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"A note with this title exists\"\u003c/span\u003e)\n\u003cspan class=\"hljs-keyword\"\u003edefault\u003c/span\u003e:\n    h.log.Error(\u003cspan class=\"hljs-string\"\u003e\"update note\"\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"err\"\u003c/span\u003e, err)\n    writeError(w, http.StatusInternalServerError, \u003cspan class=\"hljs-string\"\u003e\"internal\"\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"Something went wrong\"\u003c/span\u003e)\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"review-rules-2\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eA 200 with \u003ccode\u003esuccess:false\u003c/code\u003e is a red flag.\u003c/li\u003e\n\u003cli\u003eUser mistakes should not return 5xx; false alerts obscure real server failures.\u003c/li\u003e\n\u003cli\u003eCheck every 401 vs 403 decision.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-4-request-and-response-shape-json-rules\"\u003ePart 4 — Request and response shape (JSON rules)\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e9 min · Save the mobile team from decoder bugs\u003c/em\u003e\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eRule\u003c/th\u003e\n\u003cth\u003eGood\u003c/th\u003e\n\u003cth\u003eBad\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eConsistent naming\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003ecreated_at\u003c/code\u003e (or \u003ccode\u003ecreatedAt\u003c/code\u003e, choose one)\u003c/td\u003e\n\u003ctd\u003eMix both\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eTime\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"2026-11-09T10:18:48Z\"\u003c/code\u003e (RFC 3339, UTC)\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"09/11/2026\"\u003c/code\u003e, inconsistent epoch\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eMoney\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e{\"amount\":1999,\"currency\":\"USD\"}\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e19.99\u003c/code\u003e as float\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eIDs\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"id\":\"01JC3X...\"\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"id\":9007199254740993\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eEmpty list\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"items\":[]\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"items\":null\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eEnums\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"status\":\"shipped\"\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"status\":3\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eLists in object\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e{\"items\":[...],\"next_cursor\":\"...\"}\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003eBare array\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eBoolean\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"done\":true\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e\"done\":\"yes\"\u003c/code\u003e or \u003ccode\u003e1\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eFloating point cannot represent all decimal money values exactly; JavaScript integers lose precision above 2^53. Numeric enum values are hard to read in logs, and a bare array cannot easily gain a \u003ccode\u003enext_cursor\u003c/code\u003e field.\u003c/p\u003e\n\u003ch3 id=\"never-send-your-database-struct-directly\"\u003eNever send your database struct directly\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-comment\"\u003e// The DB model\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e User \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    ID           \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e\n    Email        \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e\n    PasswordHash \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e\n    Role         \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-comment\"\u003e// \"user\" or \"admin\"\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-comment\"\u003e// BAD 1: response leaks the password hash\u003c/span\u003e\njson.NewEncoder(w).Encode(user)\n\n\u003cspan class=\"hljs-comment\"\u003e// BAD 2: \"mass assignment\". Client sends {\"role\":\"admin\"} and becomes admin\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e u User\njson.NewDecoder(r.Body).Decode(\u0026#x26;u)\nstore.UpdateUser(u)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eSeparate request and response types (DTOs) allow only the fields a client is allowed to send or receive.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e updateProfileRequest \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    Name *\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"name\"`\u003c/span\u003e \u003cspan class=\"hljs-comment\"\u003e// only fields the user may change\u003c/span\u003e\n    Bio  *\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"bio\"`\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e userResponse \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    ID        \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e    \u003cspan class=\"hljs-string\"\u003e`json:\"id\"`\u003c/span\u003e\n    Email     \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e    \u003cspan class=\"hljs-string\"\u003e`json:\"email\"`\u003c/span\u003e\n    Name      \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e    \u003cspan class=\"hljs-string\"\u003e`json:\"name\"`\u003c/span\u003e\n    CreatedAt time.Time \u003cspan class=\"hljs-string\"\u003e`json:\"created_at\"`\u003c/span\u003e \u003cspan class=\"hljs-comment\"\u003e// Go writes RFC 3339 for you\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003etoUserResponse\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(u User)\u003c/span\u003e\u003c/span\u003e userResponse { ... }\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"read-the-body-safely\"\u003eRead the body safely\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003edecodeJSON\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request, dst any)\u003c/span\u003e\u003c/span\u003e \u003cspan class=\"hljs-type\"\u003eerror\u003c/span\u003e {\n    r.Body = http.MaxBytesReader(w, r.Body, \u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e\u0026#x3C;\u0026#x3C;\u003cspan class=\"hljs-number\"\u003e20\u003c/span\u003e) \u003cspan class=\"hljs-comment\"\u003e// max 1 MB\u003c/span\u003e\n    dec := json.NewDecoder(r.Body)\n    \u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err := dec.Decode(dst); err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e {\n        \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e fmt.Errorf(\u003cspan class=\"hljs-string\"\u003e\"decode body: %w\"\u003c/span\u003e, err) \u003cspan class=\"hljs-comment\"\u003e// handler returns 400\u003c/span\u003e\n    }\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eWithout a size limit, a huge body can consume server resources. Validate required fields, ranges, lengths and formats after decoding; mobile checks can be bypassed.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eGo traps:\u003c/strong\u003e nil slices encode as \u003ccode\u003enull\u003c/code\u003e; use \u003ccode\u003emake([]T, 0)\u003c/code\u003e for an empty list. \u003ccode\u003eomitempty\u003c/code\u003e omits false, zero and empty strings. Without JSON tags Go uses the field name (e.g. \u003ccode\u003eCreatedAt\u003c/code\u003e).\u003c/p\u003e\n\u003ch3 id=\"review-rules-3\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eReject direct decoding into or encoding from database models.\u003c/li\u003e\n\u003cli\u003eUse integer minor units for money, not \u003ccode\u003efloat64\u003c/code\u003e.\u003c/li\u003e\n\u003cli\u003eEvery body read needs a size limit and server-side validation.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-5-errors-the-client-can-use\"\u003ePart 5 — Errors the client can use\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e7 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eA good error tells code what happened, humans what to show, and support how to find it in logs. Use one shape everywhere, e.g. Problem Details (RFC 9457), \u003ccode\u003eapplication/problem+json\u003c/code\u003e.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ejson\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-json\"\u003e\u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"type\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"https://api.example.com/errors/validation\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"title\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"Some fields are invalid\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"status\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-number\"\u003e400\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"code\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"validation_failed\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"request_id\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"req_8f2a91c4\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"errors\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e[\u003c/span\u003e\n    \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"field\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"title\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"code\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"too_long\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"message\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"Max 200 characters\"\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n    \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"field\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"due_date\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"code\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"in_past\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"message\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"Must be in the future\"\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n  \u003cspan class=\"hljs-punctuation\"\u003e]\u003c/span\u003e\n\u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eField\u003c/th\u003e\n\u003cth\u003ePurpose\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003ccode\u003ecode\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003eStable machine-readable identifier; app can switch on it\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003ccode\u003etitle\u003c/code\u003e / \u003ccode\u003emessage\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003eHuman-readable text, which may be translated or reworded\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003ccode\u003eerrors[]\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003ePer-field form validation errors\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003ccode\u003erequest_id\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003eCorrelates screenshots and reports with server logs\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch3 id=\"one-helper-used-everywhere\"\u003eOne helper, used everywhere\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e problem \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    Title     \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e       \u003cspan class=\"hljs-string\"\u003e`json:\"title\"`\u003c/span\u003e\n    Status    \u003cspan class=\"hljs-type\"\u003eint\u003c/span\u003e          \u003cspan class=\"hljs-string\"\u003e`json:\"status\"`\u003c/span\u003e\n    Code      \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e       \u003cspan class=\"hljs-string\"\u003e`json:\"code\"`\u003c/span\u003e\n    RequestID \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e       \u003cspan class=\"hljs-string\"\u003e`json:\"request_id,omitempty\"`\u003c/span\u003e\n    Errors    []fieldError \u003cspan class=\"hljs-string\"\u003e`json:\"errors,omitempty\"`\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-title\"\u003ewriteError\u003c/span\u003e\u003cspan class=\"hljs-params\"\u003e(w http.ResponseWriter, r *http.Request,\n    status \u003cspan class=\"hljs-type\"\u003eint\u003c/span\u003e, code, title \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e)\u003c/span\u003e\u003c/span\u003e {\n    w.Header().Set(\u003cspan class=\"hljs-string\"\u003e\"Content-Type\"\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"application/problem+json\"\u003c/span\u003e)\n    w.WriteHeader(status)\n    json.NewEncoder(w).Encode(problem{\n        Title: title, Status: status, Code: code,\n        RequestID: requestIDFrom(r.Context()), \u003cspan class=\"hljs-comment\"\u003e// set by a middleware\u003c/span\u003e\n    })\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eDifferent error shapes force mobile clients to maintain multiple parsers. Never expose \u003ccode\u003eerr.Error()\u003c/code\u003e to the client: raw SQL errors can reveal table, column and constraint names. Log the real error and return a generic message plus request ID.\u003c/p\u003e\n\u003cp\u003eExpected errors (not found, invalid input, conflict, not allowed) produce 4xx and a stable code. Unexpected errors (DB down, bugs) produce 500 with generic text and internal error logging.\u003c/p\u003e\n\u003ch3 id=\"review-rules-4\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eSearch for \u003ccode\u003eerr.Error()\u003c/code\u003e in responses.\u003c/li\u003e\n\u003cli\u003eAll errors go through one shared helper and shape.\u003c/li\u003e\n\u003cli\u003eError code values are part of the contract.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-6-lists-pagination-filtering-sorting\"\u003ePart 6 — Lists: pagination, filtering, sorting\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e8 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eNever return every row from a growing table.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003e\u003c/th\u003e\n\u003cth\u003eOffset\u003c/th\u003e\n\u003cth\u003eCursor / keyset\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eExample\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e?limit=20\u0026#x26;offset=40\u003c/code\u003e\u003c/td\u003e\n\u003ctd\u003e\u003ccode\u003e?limit=20\u0026#x26;cursor=...\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eGood for\u003c/td\u003e\n\u003ctd\u003eAdmin pages, jump to page 7\u003c/td\u003e\n\u003ctd\u003eFeeds, infinite scroll, sync, large tables\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003ePerformance\u003c/td\u003e\n\u003ctd\u003eDeep pages can be slow\u003c/td\u003e\n\u003ctd\u003eCan use an index for efficient continuation\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eNew rows\u003c/td\u003e\n\u003ctd\u003ePages shift, duplicates or misses\u003c/td\u003e\n\u003ctd\u003eStable continuation with a suitable order\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eJump to page N\u003c/td\u003e\n\u003ctd\u003eEasy\u003c/td\u003e\n\u003ctd\u003eNot supported directly\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003eCursor pagination is the default for mobile infinite scroll. Encode the last item's sort value and ID in an opaque cursor.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003esql\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-sql\"\u003e\u003cspan class=\"hljs-comment\"\u003e-- First page\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eSELECT\u003c/span\u003e id, title, created_at \u003cspan class=\"hljs-keyword\"\u003eFROM\u003c/span\u003e notes\n\u003cspan class=\"hljs-keyword\"\u003eWHERE\u003c/span\u003e user_id \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e $\u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eORDER\u003c/span\u003e \u003cspan class=\"hljs-keyword\"\u003eBY\u003c/span\u003e created_at \u003cspan class=\"hljs-keyword\"\u003eDESC\u003c/span\u003e, id \u003cspan class=\"hljs-keyword\"\u003eDESC\u003c/span\u003e\nLIMIT \u003cspan class=\"hljs-number\"\u003e21\u003c/span\u003e;                \u003cspan class=\"hljs-comment\"\u003e-- ask for limit + 1\u003c/span\u003e\n\n\u003cspan class=\"hljs-comment\"\u003e-- Next page: continue after the last item (created_at, id)\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eSELECT\u003c/span\u003e id, title, created_at \u003cspan class=\"hljs-keyword\"\u003eFROM\u003c/span\u003e notes\n\u003cspan class=\"hljs-keyword\"\u003eWHERE\u003c/span\u003e user_id \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e $\u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e \u003cspan class=\"hljs-keyword\"\u003eAND\u003c/span\u003e (created_at, id) \u003cspan class=\"hljs-operator\"\u003e\u0026#x3C;\u003c/span\u003e ($\u003cspan class=\"hljs-number\"\u003e2\u003c/span\u003e, $\u003cspan class=\"hljs-number\"\u003e3\u003c/span\u003e)\n\u003cspan class=\"hljs-keyword\"\u003eORDER\u003c/span\u003e \u003cspan class=\"hljs-keyword\"\u003eBY\u003c/span\u003e created_at \u003cspan class=\"hljs-keyword\"\u003eDESC\u003c/span\u003e, id \u003cspan class=\"hljs-keyword\"\u003eDESC\u003c/span\u003e\nLIMIT \u003cspan class=\"hljs-number\"\u003e21\u003c/span\u003e;\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eFetch one extra row (\u003ccode\u003elimit + 1\u003c/code\u003e); return only the requested number of items and a cursor if more exist, otherwise \u003ccode\u003enext_cursor: null\u003c/code\u003e. Include ID as a tie-breaker when timestamps match. No need to count every row.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ejson\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-json\"\u003e\u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"items\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e[\u003c/span\u003e\n    \u003cspan class=\"hljs-punctuation\"\u003e{\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"id\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"n_91\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"title\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"Buy milk\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e \u003cspan class=\"hljs-attr\"\u003e\"created_at\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"2026-11-09T08:00:00Z\"\u003c/span\u003e \u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n  \u003cspan class=\"hljs-punctuation\"\u003e]\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e,\u003c/span\u003e\n  \u003cspan class=\"hljs-attr\"\u003e\"next_cursor\"\u003c/span\u003e\u003cspan class=\"hljs-punctuation\"\u003e:\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e\"eyJ0IjoiMjAyNi0xMS0wOVQwODowMDowMFoiLCJpZCI6Im5fOTEifQ\"\u003c/span\u003e\n\u003cspan class=\"hljs-punctuation\"\u003e}\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"limits-filters-and-sorting\"\u003eLimits, filters and sorting\u003c/h3\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003elimit := \u003cspan class=\"hljs-number\"\u003e20\u003c/span\u003e                                 \u003cspan class=\"hljs-comment\"\u003e// default\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e v := r.URL.Query().Get(\u003cspan class=\"hljs-string\"\u003e\"limit\"\u003c/span\u003e); v != \u003cspan class=\"hljs-string\"\u003e\"\"\u003c/span\u003e {\n    n, err := strconv.Atoi(v)\n    \u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e err != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e || n \u0026#x3C; \u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e {\n        writeError(w, r, \u003cspan class=\"hljs-number\"\u003e400\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"invalid_limit\"\u003c/span\u003e,\n            \u003cspan class=\"hljs-string\"\u003e\"limit must be a positive number\"\u003c/span\u003e)\n        \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e\n    }\n    limit = min(n, \u003cspan class=\"hljs-number\"\u003e100\u003c/span\u003e)                      \u003cspan class=\"hljs-comment\"\u003e// clamp: never trust the client\u003c/span\u003e\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eSet default and maximum limits. Use query parameters for filters, e.g. \u003ccode\u003e?status=open\u0026#x26;created_after=2026-01-01T00:00:00Z\u003c/code\u003e. Allow-list sort fields such as \u003ccode\u003e?sort=-created_at\u003c/code\u003e, never concatenate arbitrary input into SQL. Plan database indexes for common filter and sort combinations (Day 4).\u003c/p\u003e\n\u003ch3 id=\"review-rules-5\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eEvery list endpoint has a limit.\u003c/li\u003e\n\u003cli\u003eCursor queries use a unique sort combination (value + ID).\u003c/li\u003e\n\u003cli\u003eFilter and sort values come from allow-lists, not raw SQL strings.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-7-safe-writes-idempotency-patch-conflicts\"\u003ePart 7 — Safe writes: idempotency, PATCH, conflicts\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e8 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eA payment succeeds but its response is lost in a tunnel. The app retries. Without protection, the user may be charged twice.\u003c/p\u003e\n\u003ch3 id=\"idempotency-keys\"\u003eIdempotency keys\u003c/h3\u003e\n\u003cp\u003eGenerate a UUID once per user action, send it as \u003ccode\u003eIdempotency-Key\u003c/code\u003e on every retry, and save the result scoped to the user and key. A repeat gets the saved response, not another execution.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003ekey := r.Header.Get(\u003cspan class=\"hljs-string\"\u003e\"Idempotency-Key\"\u003c/span\u003e)\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e key == \u003cspan class=\"hljs-string\"\u003e\"\"\u003c/span\u003e {\n    writeError(w, r, \u003cspan class=\"hljs-number\"\u003e400\u003c/span\u003e, \u003cspan class=\"hljs-string\"\u003e\"missing_idempotency_key\"\u003c/span\u003e,\n        \u003cspan class=\"hljs-string\"\u003e\"Idempotency-Key is required\"\u003c/span\u003e)\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// Saved per user, so two users can't clash on the same key.\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e saved, ok, err := h.idem.Get(ctx, userID, key); err == \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e \u0026#x26;\u0026#x26; ok {\n    writeSaved(w, saved)     \u003cspan class=\"hljs-comment\"\u003e// same status + body as the first time\u003c/span\u003e\n    \u003cspan class=\"hljs-keyword\"\u003ereturn\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// ... charge the card, then save (userID, key, status, body) for 24h.\u003c/span\u003e\n\u003cspan class=\"hljs-comment\"\u003e// A UNIQUE index on (user_id, key) stops two parallel retries both running.\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eUse this for payments, orders, messages and bookings where repeated effects matter. The source example is illustrative; concurrent retry protection must be designed carefully.\u003c/p\u003e\n\u003ch3 id=\"put-vs-patch\"\u003ePUT vs PATCH\u003c/h3\u003e\n\u003cp\u003ePUT replaces the resource; PATCH changes only supplied fields. Go pointers help distinguish missing from zero-valued fields.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e patchNoteRequest \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    Title *\u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"title\"`\u003c/span\u003e\n    Done  *\u003cspan class=\"hljs-type\"\u003ebool\u003c/span\u003e   \u003cspan class=\"hljs-string\"\u003e`json:\"done\"`\u003c/span\u003e\n}\n\u003cspan class=\"hljs-comment\"\u003e// {\"done\": false} -\u003e Title is nil (leave it),\u003c/span\u003e\n\u003cspan class=\"hljs-comment\"\u003e// Done points to false (change it)\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e req.Title != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e { note.Title = *req.Title }\n\u003cspan class=\"hljs-keyword\"\u003eif\u003c/span\u003e req.Done  != \u003cspan class=\"hljs-literal\"\u003enil\u003c/span\u003e { note.Done  = *req.Done }\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eWithout pointers, \u003ccode\u003e{\"done\":false}\u003c/code\u003e could inadvertently clear the title.\u003c/p\u003e\n\u003ch3 id=\"lost-updates\"\u003eLost updates\u003c/h3\u003e\n\u003cp\u003eTwo admins edit one product; the second save silently overwrites the first. Optimistic concurrency uses a version number or ETag.\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003esql\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-sql\"\u003e\u003cspan class=\"hljs-keyword\"\u003eUPDATE\u003c/span\u003e products \u003cspan class=\"hljs-keyword\"\u003eSET\u003c/span\u003e name \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e $\u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e, version \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e version \u003cspan class=\"hljs-operator\"\u003e+\u003c/span\u003e \u003cspan class=\"hljs-number\"\u003e1\u003c/span\u003e\n\u003cspan class=\"hljs-keyword\"\u003eWHERE\u003c/span\u003e id \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e $\u003cspan class=\"hljs-number\"\u003e2\u003c/span\u003e \u003cspan class=\"hljs-keyword\"\u003eAND\u003c/span\u003e version \u003cspan class=\"hljs-operator\"\u003e=\u003c/span\u003e $\u003cspan class=\"hljs-number\"\u003e3\u003c/span\u003e;    \u003cspan class=\"hljs-comment\"\u003e-- the version the client read\u003c/span\u003e\n\u003cspan class=\"hljs-comment\"\u003e-- 0 rows changed? Someone saved first. Return 409 Conflict\u003c/span\u003e\n\u003cspan class=\"hljs-comment\"\u003e-- (or 412 Precondition Failed when using an If-Match header).\u003c/span\u003e\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cp\u003eZero affected rows may indicate a conflict: return 409 (or 412 for an \u003ccode\u003eIf-Match\u003c/code\u003e precondition failure), and let the app reload instead of silently losing data.\u003c/p\u003e\n\u003ch3 id=\"slow-work-202-accepted\"\u003eSlow work: 202 Accepted\u003c/h3\u003e\n\u003cp\u003eFor a long report or video job, return a job ID and let the client poll or receive a notification (Day 8).\u003c/p\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ehttp\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-http\"\u003ePOST /v1/reports     -\u003e 202  {\"job_id\":\"job_42\",\"status\":\"pending\"}\nGET /v1/jobs/job_42  -\u003e 200  {\"status\":\"done\",\"result_url\":\"...\"}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003ch3 id=\"review-rules-6\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eBlock payment, order or message POSTs without retry protection.\u003c/li\u003e\n\u003cli\u003ePATCH needs a way to distinguish missing fields from zero values.\u003c/li\u003e\n\u003cli\u003eShared edits need version checking.\u003c/li\u003e\n\u003cli\u003eSlow work may need a 202 response and job.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"part-8-versioning-and-changing-an-api-without-breaking-apps\"\u003ePart 8 — Versioning and changing an API without breaking apps\u003c/h2\u003e\n\u003cp\u003e\u003cem\u003e7 min\u003c/em\u003e\u003c/p\u003e\n\u003cp\u003eMobile app versions may continue calling your API long after release.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eUsually non-breaking\u003c/th\u003e\n\u003cth\u003eBreaking or potentially breaking\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eAdd endpoint\u003c/td\u003e\n\u003ctd\u003eRemove or rename endpoint\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eAdd optional request field\u003c/td\u003e\n\u003ctd\u003eAdd required request field\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eAdd response field\u003c/td\u003e\n\u003ctd\u003eRemove or rename response field\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eAdd optional query parameter\u003c/td\u003e\n\u003ctd\u003eChange field type\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eLoosen validation\u003c/td\u003e\n\u003ctd\u003eMake validation stricter\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003c/td\u003e\n\u003ctd\u003eChange meaning of field or status code\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e\u003c/td\u003e\n\u003ctd\u003eAdd enum value when old clients cannot handle it\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003cp\u003e\u003cstrong\u003eEnum trap:\u003c/strong\u003e a new \u003ccode\u003e\"status\":\"refunded\"\u003c/code\u003e can break an older app decoder that lacks an unknown fallback. Both client and server need to consider this.\u003c/p\u003e\n\u003ch3 id=\"how-to-version\"\u003eHow to version\u003c/h3\u003e\n\u003cp\u003eUse a major version in the URL such as \u003ccode\u003e/v1/notes\u003c/code\u003e. Make safe additions in v1. Introduce v2 for significant redesigns, run versions together while clients migrate, and deprecate old endpoints with documentation, \u003ccode\u003eDeprecation\u003c/code\u003e / \u003ccode\u003eSunset\u003c/code\u003e headers where appropriate and usage monitoring.\u003c/p\u003e\n\u003ch3 id=\"mobile-safety-valve-minimum-app-version\"\u003eMobile safety valve: minimum app version\u003c/h3\u003e\n\u003cp\u003ePlan a force-update mechanism before launch, such as \u003ccode\u003eX-App-Version: 3.4.1\u003c/code\u003e and a stable \u003ccode\u003eapp_update_required\u003c/code\u003e error, or \u003ccode\u003eGET /v1/config\u003c/code\u003e returning \u003ccode\u003emin_version\u003c/code\u003e.\u003c/p\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eProduction API requirement\u003c/th\u003e\n\u003cth\u003eWhy\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003eRate limits (429 + Retry-After)\u003c/td\u003e\n\u003ctd\u003eProtect against request loops and excessive traffic\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eHTTPS\u003c/td\u003e\n\u003ctd\u003eProtect requests in transit\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eRequest ID\u003c/td\u003e\n\u003ctd\u003eConnect user reports to logs\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eServer timeouts\u003c/td\u003e\n\u003ctd\u003eAvoid indefinite waits; e.g. \u003ccode\u003ehttp.Server{ReadHeaderTimeout: 5 * time.Second}\u003c/code\u003e\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003eDocs from spec\u003c/td\u003e\n\u003ctd\u003eContract is the source of truth\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch3 id=\"review-rules-7\"\u003eReview rules\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003eAsk whether last year's app still works for every API change.\u003c/li\u003e\n\u003cli\u003eBlock renamed or removed response fields unless versioned.\u003c/li\u003e\n\u003cli\u003eProvide a force-update mechanism before the first release.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"api-review-checklist\"\u003eAPI review checklist\u003c/h2\u003e\n\u003ch3 id=\"design\"\u003eDesign\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Endpoint written in spec before code.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Plural lowercase nouns; limited nesting.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Correct methods; GET read-only.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Few round trips for mobile screens.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"responses\"\u003eResponses\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Status code tells the truth; no 200 + failure flag.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e 401 login, 403 permission, 404 where appropriate to hide other users' data.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Separate response struct, not database model.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e RFC 3339 UTC, integer money + currency, string IDs.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Empty lists \u003ccode\u003e[]\u003c/code\u003e; list wrapped in object.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"input\"\u003eInput\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Separate request struct; allowed fields only.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Body size limit using \u003ccode\u003ehttp.MaxBytesReader\u003c/code\u003e.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Server-side validation.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e PATCH distinguishes missing fields.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"errors\"\u003eErrors\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e One shape, stable code and request ID.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e No raw error, SQL or stack trace leaks.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Client mistakes use 4xx, not 5xx.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"lists\"\u003eLists\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Default and maximum pagination limits.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Cursor order includes value + ID.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Allow-listed filter and sort fields; suitable indexes.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"writes-and-change\"\u003eWrites and change\u003c/h3\u003e\n\u003cul class=\"contains-task-list\"\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Idempotency for high-impact retried writes.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Version / ETag conflict checks for shared edits.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Slow work returns 202 + job where appropriate.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Backward-compatible change or a new version.\u003c/li\u003e\n\u003cli class=\"task-list-item\"\u003e\u003cinput type=\"checkbox\" disabled\u003e Rate limits and timeouts.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"quiz-think-like-an-api-owner\"\u003eQuiz — Think like an API owner\u003c/h2\u003e\n\u003cp\u003e30 questions · 30 minutes · Pick one best answer. Don't look back until finished.\u003c/p\u003e\n\u003ch3 id=\"section-a-urls-and-methods\"\u003eSection A — URLs and methods\u003c/h3\u003e\n\u003ch4 id=\"1-best-endpoint-for-listing-user-42s-orders\"\u003e1. Best endpoint for listing user 42's orders?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. \u003ccode\u003eGET /getOrders?userId=42\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003ePOST /orders/list\u003c/code\u003e with \u003ccode\u003e{\"user_id\":42}\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eC. \u003ccode\u003eGET /v1/users/42/orders\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eD. \u003ccode\u003eGET /v1/Order/User/42/All\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"2-which-methods-are-idempotent\"\u003e2. Which methods are idempotent?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. GET, POST, PUT\u003c/li\u003e\n\u003cli\u003eB. POST, PATCH\u003c/li\u003e\n\u003cli\u003eC. All HTTP methods\u003c/li\u003e\n\u003cli\u003eD. GET, PUT, DELETE\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"3-main-problem-with-get-v1notesiddelete\"\u003e3. Main problem with \u003ccode\u003eGET /v1/notes/{id}/delete\u003c/code\u003e?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. GET must not change data; prefetching or previews can delete notes.\u003c/li\u003e\n\u003cli\u003eB. URL too long.\u003c/li\u003e\n\u003cli\u003eC. GET cannot have path parameters.\u003c/li\u003e\n\u003cli\u003eD. None; works in Postman.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"4-clearest-cancel-order-endpoint\"\u003e4. Clearest cancel-order endpoint?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. \u003ccode\u003ePOST /v1/orders/{id}/cancel\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003eGET /v1/cancelOrder?id=5\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eC. \u003ccode\u003eDELETE /v1/orders/{id}\u003c/code\u003e but keep order as cancelled\u003c/li\u003e\n\u003cli\u003eD. \u003ccode\u003ePUT /v1/orders\u003c/code\u003e with full order list\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"5-only-this-route-is-registered-client-sends-delete-v1notes5-what-happens\"\u003e5. Only this route is registered; client sends DELETE /v1/notes/5. What happens?\u003c/h4\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003emux.HandleFunc(\u003cspan class=\"hljs-string\"\u003e\"GET /v1/notes/{id}\"\u003c/span\u003e, h.getNote)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cul\u003e\n\u003cli\u003eA. getNote runs\u003c/li\u003e\n\u003cli\u003eB. Server panics\u003c/li\u003e\n\u003cli\u003eC. Go returns 405 automatically\u003c/li\u003e\n\u003cli\u003eD. Empty 200\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"section-b-status-codes\"\u003eSection B — Status codes\u003c/h3\u003e\n\u003ch4 id=\"6-post-v1users-creates-a-user-best-response\"\u003e6. POST /v1/users creates a user. Best response?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 200 with “ok”\u003c/li\u003e\n\u003cli\u003eB. 201 with user and Location header\u003c/li\u003e\n\u003cli\u003eC. 204 without body\u003c/li\u003e\n\u003cli\u003eD. 202\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"7-expired-access-token-which-status\"\u003e7. Expired access token: which status?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 400\u003c/li\u003e\n\u003cli\u003eB. 403\u003c/li\u003e\n\u003cli\u003eC. 500\u003c/li\u003e\n\u003cli\u003eD. 401\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"8-normal-logged-in-user-calls-an-admin-endpoint-best-response\"\u003e8. Normal logged-in user calls an admin endpoint. Best response?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 403; show not allowed, keep logged in\u003c/li\u003e\n\u003cli\u003eB. 401; log out\u003c/li\u003e\n\u003cli\u003eC. 500; server error\u003c/li\u003e\n\u003cli\u003eD. 200 with \u003ccode\u003e{\"allowed\":false}\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"9-user-a-requests-user-bs-invoice-best-response-to-conceal-its-existence\"\u003e9. User A requests user B's invoice. Best response to conceal its existence?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 200 and hide in client\u003c/li\u003e\n\u003cli\u003eB. 403 revealing it is private\u003c/li\u003e\n\u003cli\u003eC. 404\u003c/li\u003e\n\u003cli\u003eD. 409\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"10-broken-json-returns-500-why-wrong\"\u003e10. Broken JSON returns 500. Why wrong?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 500 is fine for every error\u003c/li\u003e\n\u003cli\u003eB. Client mistake is 400; false 500s obscure server bugs\u003c/li\u003e\n\u003cli\u003eC. Should be 404\u003c/li\u003e\n\u003cli\u003eD. Should be 200\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"11-client-exceeds-rate-limit-best-response\"\u003e11. Client exceeds rate limit. Best response?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. 403\u003c/li\u003e\n\u003cli\u003eB. 503 without headers\u003c/li\u003e\n\u003cli\u003eC. 429 with Retry-After\u003c/li\u003e\n\u003cli\u003eD. Drop connection\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"section-c-request-and-response-shape\"\u003eSection C — Request and response shape\u003c/h3\u003e\n\u003ch4 id=\"12-best-json-price\"\u003e12. Best JSON price?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. \u003ccode\u003e\"price\":19.99\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003e\"price\":\"$19.99\"\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eC. \u003ccode\u003e\"price\":{\"amount\":1999,\"currency\":\"USD\"}\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eD. \u003ccode\u003e\"price\":20\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"13-best-time-representation\"\u003e13. Best time representation?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. \u003ccode\u003e\"09/11/2026 10:18\"\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003e\"2026-11-09 10:18:48\"\u003c/code\u003e in server time zone\u003c/li\u003e\n\u003cli\u003eC. \u003ccode\u003e\"Nov 9, 2026\"\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eD. \u003ccode\u003e\"2026-11-09T10:18:48Z\"\u003c/code\u003e\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"14-why-use-string-ids-even-if-db-uses-large-integers\"\u003e14. Why use string IDs even if DB uses large integers?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. JavaScript precision above 2^53; string IDs also permit type changes\u003c/li\u003e\n\u003cli\u003eB. Strings faster\u003c/li\u003e\n\u003cli\u003eC. JSON lacks numbers\u003c/li\u003e\n\u003cli\u003eD. Go cannot encode int64\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"15-main-danger-in-this-handler\"\u003e15. Main danger in this handler?\u003c/h4\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003etype\u003c/span\u003e User \u003cspan class=\"hljs-keyword\"\u003estruct\u003c/span\u003e {\n    ID           \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"id\"`\u003c/span\u003e\n    Email        \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"email\"`\u003c/span\u003e\n    PasswordHash \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"password_hash\"`\u003c/span\u003e\n    Role         \u003cspan class=\"hljs-type\"\u003estring\u003c/span\u003e \u003cspan class=\"hljs-string\"\u003e`json:\"role\"`\u003c/span\u003e\n}\n\n\u003cspan class=\"hljs-function\"\u003e\u003cspan class=\"hljs-keyword\"\u003efunc\u003c/span\u003e \u003cspan class=\"hljs-params\"\u003e(h *Handler)\u003c/span\u003e\u003c/span\u003e getMe(w http.ResponseWriter, r *http.Request) {\n    u, _ := h.store.GetUser(r.Context(), userIDFrom(r))\n    json.NewEncoder(w).Encode(u)\n}\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cul\u003e\n\u003cli\u003eA. snake_case tags\u003c/li\u003e\n\u003cli\u003eB. Leaks password hash and ignores error; use separate DTO\u003c/li\u003e\n\u003cli\u003eC. JSON encoder slow\u003c/li\u003e\n\u003cli\u003eD. Should use POST\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"16-what-can-an-attacker-do-with-this-edit-profile-handler\"\u003e16. What can an attacker do with this edit-profile handler?\u003c/h4\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003e\u003cspan class=\"hljs-keyword\"\u003evar\u003c/span\u003e u User\njson.NewDecoder(r.Body).Decode(\u0026#x26;u)\nu.ID = userIDFrom(r)\nh.store.SaveUser(r.Context(), u)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cul\u003e\n\u003cli\u003eA. Nothing; server sets ID\u003c/li\u003e\n\u003cli\u003eB. Trigger 405\u003c/li\u003e\n\u003cli\u003eC. Read other users' emails\u003c/li\u003e\n\u003cli\u003eD. Send \u003ccode\u003e{\"role\":\"admin\"}\u003c/code\u003e (mass assignment)\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"17-no-notes-returns-itemsnull-cause-and-fix\"\u003e17. No notes returns \u003ccode\u003e{\"items\":null}\u003c/code\u003e. Cause and fix?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Nil slice; use \u003ccode\u003emake([]Note, 0)\u003c/code\u003e\u003c/li\u003e\n\u003cli\u003eB. Database broken; restart\u003c/li\u003e\n\u003cli\u003eC. Add omitempty\u003c/li\u003e\n\u003cli\u003eD. Return 404\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"18-why-add-maxbytesreader\"\u003e18. Why add MaxBytesReader?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Faster JSON parsing\u003c/li\u003e\n\u003cli\u003eB. Required for HTTPS\u003c/li\u003e\n\u003cli\u003eC. Validates JSON fields\u003c/li\u003e\n\u003cli\u003eD. Prevent excessively large bodies consuming resources\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"section-d-errors\"\u003eSection D — Errors\u003c/h3\u003e\n\u003ch4 id=\"19-whats-wrong-with-this-line\"\u003e19. What's wrong with this line?\u003c/h4\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003ehttp.Error(w, err.Error(), http.StatusInternalServerError)\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cul\u003e\n\u003cli\u003eA. Nothing\u003c/li\u003e\n\u003cli\u003eB. Leaks internal details\u003c/li\u003e\n\u003cli\u003eC. 500 is not a real status\u003c/li\u003e\n\u003cli\u003eD. http.Error does not exist\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"20-best-error-response-for-mobile\"\u003e20. Best error response for mobile?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Plain text Error!\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003e{\"success\":false}\u003c/code\u003e with 200\u003c/li\u003e\n\u003cli\u003eC. Stable code, title, request ID, and field errors\u003c/li\u003e\n\u003cli\u003eD. Different JSON for each endpoint\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"21-why-switch-on-code-not-message\"\u003e21. Why switch on code, not message?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Messages can change or be translated; codes are stable\u003c/li\u003e\n\u003cli\u003eB. Codes are shorter\u003c/li\u003e\n\u003cli\u003eC. Messages aren't in JSON\u003c/li\u003e\n\u003cli\u003eD. No difference\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"section-e-lists\"\u003eSection E — Lists\u003c/h3\u003e\n\u003ch4 id=\"22-feed-uses-offset-pagination-while-new-posts-arrive-what-happens\"\u003e22. Feed uses offset pagination while new posts arrive. What happens?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Nothing\u003c/li\u003e\n\u003cli\u003eB. 409\u003c/li\u003e\n\u003cli\u003eC. Images fail\u003c/li\u003e\n\u003cli\u003eD. Duplicate/missing posts and slow deep pages; use cursor\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"23-cursor-query-orders-only-by-createdat-and-uses-createdat-cursor-risk\"\u003e23. Cursor query orders only by created_at and uses created_at \u0026#x3C; cursor. Risk?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. None\u003c/li\u003e\n\u003cli\u003eB. Equal timestamps at page boundary can skip rows; add ID\u003c/li\u003e\n\u003cli\u003eC. Random order\u003c/li\u003e\n\u003cli\u003eD. Cursors only work with UUIDs\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"24-client-requests-limit500000-server-should\"\u003e24. Client requests limit=500000. Server should?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Return all\u003c/li\u003e\n\u003cli\u003eB. 500\u003c/li\u003e\n\u003cli\u003eC. Clamp to max or reject with 4xx\u003c/li\u003e\n\u003cli\u003eD. Ignore pagination\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"25-problem-in-this-sort-code\"\u003e25. Problem in this sort code?\u003c/h4\u003e\n\u003cdiv class=\"code-block\"\u003e\u003cdiv class=\"code-bar\"\u003e\u003cspan\u003ego\u003c/span\u003e\u003cbutton type=\"button\" class=\"code-copy\" data-copy=\"\"\u003eCopy\u003c/button\u003e\u003c/div\u003e\u003cpre\u003e\u003ccode class=\"hljs language-go\"\u003esort := r.URL.Query().Get(\u003cspan class=\"hljs-string\"\u003e\"sort\"\u003c/span\u003e)\nq := \u003cspan class=\"hljs-string\"\u003e\"SELECT * FROM notes ORDER BY \"\u003c/span\u003e + sort\n\u003c/code\u003e\u003c/pre\u003e\u003c/div\u003e\n\u003cul\u003e\n\u003cli\u003eA. SQL injection; map to allow-listed columns\u003c/li\u003e\n\u003cli\u003eB. SELECT * is slightly slow only\u003c/li\u003e\n\u003cli\u003eC. Sort in Go, not SQL\u003c/li\u003e\n\u003cli\u003eD. Query params can't sort\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"section-f-safe-writes-and-versioning\"\u003eSection F — Safe writes and versioning\u003c/h3\u003e\n\u003ch4 id=\"26-payment-retry-causes-double-charge-best-fix\"\u003e26. Payment retry causes double charge. Best fix?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Never retry\u003c/li\u003e\n\u003cli\u003eB. Longer timeout\u003c/li\u003e\n\u003cli\u003eC. Idempotency-Key per user action; replay stored result\u003c/li\u003e\n\u003cli\u003eD. Switch to PUT\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"27-patch-v1me-distinguish-bio-not-sent-from-empty\"\u003e27. PATCH /v1/me: distinguish bio not sent from empty?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. \u003ccode\u003eBio *string\u003c/code\u003e; nil means not sent\u003c/li\u003e\n\u003cli\u003eB. \u003ccode\u003eBio string\u003c/code\u003e; check empty\u003c/li\u003e\n\u003cli\u003eC. omitempty\u003c/li\u003e\n\u003cli\u003eD. Use PUT instead\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"28-two-admins-edit-product-and-later-save-overwrites-first-best-fix\"\u003e28. Two admins edit product and later save overwrites first. Best fix?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Only one admin\u003c/li\u003e\n\u003cli\u003eB. Retry until success\u003c/li\u003e\n\u003cli\u003eC. Mutex in handler\u003c/li\u003e\n\u003cli\u003eD. Version / ETag check; 409 or 412 on conflict\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"29-which-is-breaking-for-old-clients\"\u003e29. Which is breaking for old clients?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Add optional avatar_url\u003c/li\u003e\n\u003cli\u003eB. Add GET /v1/tags\u003c/li\u003e\n\u003cli\u003eC. Rename name to full_name\u003c/li\u003e\n\u003cli\u003eD. Add optional include_archived query\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch4 id=\"30-best-approach-to-asking-ai-to-build-new-api\"\u003e30. Best approach to asking AI to build new API?\u003c/h4\u003e\n\u003cul\u003e\n\u003cli\u003eA. Write contract first and require AI not to change it\u003c/li\u003e\n\u003cli\u003eB. Ask for backend and accept whatever it creates\u003c/li\u003e\n\u003cli\u003eC. Copy database tables into endpoints\u003c/li\u003e\n\u003cli\u003eD. Let AI choose a framework per endpoint\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch2 id=\"answer-key\"\u003eAnswer key\u003c/h2\u003e\n\u003cdiv class=\"table-wrap\" tabindex=\"0\"\u003e\u003ctable\u003e\n\u003cthead\u003e\n\u003ctr\u003e\n\u003cth\u003eQ\u003c/th\u003e\n\u003cth\u003eAnswer\u003c/th\u003e\n\u003cth\u003eWhy\u003c/th\u003e\n\u003cth\u003ePart\u003c/th\u003e\n\u003c/tr\u003e\n\u003c/thead\u003e\n\u003ctbody\u003e\n\u003ctr\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003ePlural resource, version prefix, appropriate nesting and GET\u003c/td\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eGET, PUT and DELETE have idempotent semantics; POST and PATCH are not guaranteed\u003c/td\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eGET must be safe; clients and previews can send it freely\u003c/td\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eClear action sub-resource; don't hide cancellation in delete\u003c/td\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eMethod-aware Go mux returns 405 and Allow header\u003c/td\u003e\n\u003ctd\u003e2\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003ctd\u003eB\u003c/td\u003e\n\u003ctd\u003e201 with new resource and Location saves another round trip\u003c/td\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eAuthentication missing or invalid\u003c/td\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eKnown user, not allowed; no logout\u003c/td\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e9\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eConceals resource existence\u003c/td\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e10\u003c/td\u003e\n\u003ctd\u003eB\u003c/td\u003e\n\u003ctd\u003eMalformed client input is a 400\u003c/td\u003e\n\u003ctd\u003e3\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e11\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003e429 communicates rate limit and Retry-After indicates retry time\u003c/td\u003e\n\u003ctd\u003e3,8\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e12\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eInteger minor units avoid floating-point money errors; include currency\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e13\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eRFC 3339 UTC is unambiguous\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e14\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eJavaScript cannot safely represent all large integers\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e15\u003c/td\u003e\n\u003ctd\u003eB\u003c/td\u003e\n\u003ctd\u003eDB model exposes password hash and error ignored\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e16\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eUnrestricted decoding permits mass assignment\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e17\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eNil slice encodes null; initialized empty slice encodes []\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e18\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eBound the request body\u003c/td\u003e\n\u003ctd\u003e4\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e19\u003c/td\u003e\n\u003ctd\u003eB\u003c/td\u003e\n\u003ctd\u003eRaw errors can reveal SQL, paths, constraints\u003c/td\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e20\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eConsistent, stable machine code, field errors and request ID\u003c/td\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e21\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eCode is the contract; message is copy\u003c/td\u003e\n\u003ctd\u003e5\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e22\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eOffset positions shift and deep offsets cost more\u003c/td\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e23\u003c/td\u003e\n\u003ctd\u003eB\u003c/td\u003e\n\u003ctd\u003eUnique order (created_at, id) prevents skipped equal timestamps\u003c/td\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e24\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eNever trust client limits\u003c/td\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e25\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eMap user input to known SQL column expressions\u003c/td\u003e\n\u003ctd\u003e6\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e26\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eSame key for every retry of one user action\u003c/td\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e27\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003ePointer distinguishes missing and empty value\u003c/td\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e28\u003c/td\u003e\n\u003ctd\u003eD\u003c/td\u003e\n\u003ctd\u003eOptimistic concurrency catches stale writes across server instances\u003c/td\u003e\n\u003ctd\u003e7\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e29\u003c/td\u003e\n\u003ctd\u003eC\u003c/td\u003e\n\u003ctd\u003eOld apps still expect name; renaming breaks them\u003c/td\u003e\n\u003ctd\u003e8\u003c/td\u003e\n\u003c/tr\u003e\n\u003ctr\u003e\n\u003ctd\u003e30\u003c/td\u003e\n\u003ctd\u003eA\u003c/td\u003e\n\u003ctd\u003eAPI contract is your job; implementation is AI's job\u003c/td\u003e\n\u003ctd\u003e1\u003c/td\u003e\n\u003c/tr\u003e\n\u003c/tbody\u003e\n\u003c/table\u003e\u003c/div\u003e\n\u003ch3 id=\"how-did-you-do\"\u003eHow did you do?\u003c/h3\u003e\n\u003cul\u003e\n\u003cli\u003e27–30: Move to Day 3.\u003c/li\u003e\n\u003cli\u003e21–26: Re-read the parts you missed, then move on.\u003c/li\u003e\n\u003cli\u003eBelow 21: Re-read Parts 3, 4 and 7 and retake the quiz.\u003c/li\u003e\n\u003cli\u003eQuestions 15, 16, 19, 25 and 26 cover particularly serious bugs: data leaks, privilege escalation, leaked internals, SQL injection and duplicate charges.\u003c/li\u003e\n\u003c/ul\u003e\n\u003ch3 id=\"optional-10-minutes\"\u003eOptional — 10 minutes\u003c/h3\u003e\n\u003cp\u003eAsk AI to design a REST API for a simple notes app with users and provide OpenAPI. Review it against the checklist; count the missed pagination limits, retry protection and error-shape rules.\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eNext: Day 3 — Architecture and project structure:\u003c/strong\u003e split handler, service and repository so today's API stays clean as it grows.\u003c/p\u003e1b:[\"$\",\"main\",null,{\"id\":\"main\",\"children\":[\"$\",\"$L24\",null,{\"book\":{\"title\":\"Backend Engineer Shortcut\",\"href\":\"/learn/backend/backend-engineer-shortcut/\",\"shelfTitle\":\"Backend\",\"isSeries\":true},\"backHref\":\"/learn/backend/backend-engineer-shortcut/\",\"backLabel\":\"Backend Engineer Shortcut\",\"lesson\":{\"label\":\"Day 2\",\"title\":\"API Design That Mobile Apps Love to Use\",\"minutes\":17,\"lang\":\"en\",\"html\":\"$25\",\"headings\":[{\"id\":\"before-you-start\",\"text\":\"Before you start\",\"depth\":2},{\"id\":\"part-1-think-like-the-api-owner\",\"text\":\"Part 1 — Think like the API owner\",\"depth\":2},{\"id\":\"four-facts-that-change-how-you-design\",\"text\":\"Four facts that change how you design\",\"depth\":3},{\"id\":\"design-the-contract-first-code-second\",\"text\":\"Design the contract first, code second\",\"depth\":3},{\"id\":\"review-rules\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-2-resources-urls-and-http-methods\",\"text\":\"Part 2 — Resources, URLs and HTTP methods\",\"depth\":2},{\"id\":\"url-rules\",\"text\":\"URL rules\",\"depth\":3},{\"id\":\"safe-and-idempotent-methods\",\"text\":\"Safe and idempotent methods\",\"depth\":3},{\"id\":\"go-routing-go-122\",\"text\":\"Go routing (Go 1.22+)\",\"depth\":3},{\"id\":\"review-rules-1\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-3-status-codes-that-actually-matter\",\"text\":\"Part 3 — Status codes that actually matter\",\"depth\":2},{\"id\":\"things-ai-gets-wrong\",\"text\":\"Things AI gets wrong\",\"depth\":3},{\"id\":\"review-rules-2\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-4-request-and-response-shape-json-rules\",\"text\":\"Part 4 — Request and response shape (JSON rules)\",\"depth\":2},{\"id\":\"never-send-your-database-struct-directly\",\"text\":\"Never send your database struct directly\",\"depth\":3},{\"id\":\"read-the-body-safely\",\"text\":\"Read the body safely\",\"depth\":3},{\"id\":\"review-rules-3\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-5-errors-the-client-can-use\",\"text\":\"Part 5 — Errors the client can use\",\"depth\":2},{\"id\":\"one-helper-used-everywhere\",\"text\":\"One helper, used everywhere\",\"depth\":3},{\"id\":\"review-rules-4\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-6-lists-pagination-filtering-sorting\",\"text\":\"Part 6 — Lists: pagination, filtering, sorting\",\"depth\":2},{\"id\":\"limits-filters-and-sorting\",\"text\":\"Limits, filters and sorting\",\"depth\":3},{\"id\":\"review-rules-5\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-7-safe-writes-idempotency-patch-conflicts\",\"text\":\"Part 7 — Safe writes: idempotency, PATCH, conflicts\",\"depth\":2},{\"id\":\"idempotency-keys\",\"text\":\"Idempotency keys\",\"depth\":3},{\"id\":\"put-vs-patch\",\"text\":\"PUT vs PATCH\",\"depth\":3},{\"id\":\"lost-updates\",\"text\":\"Lost updates\",\"depth\":3},{\"id\":\"slow-work-202-accepted\",\"text\":\"Slow work: 202 Accepted\",\"depth\":3},{\"id\":\"review-rules-6\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"part-8-versioning-and-changing-an-api-without-breaking-apps\",\"text\":\"Part 8 — Versioning and changing an API without breaking apps\",\"depth\":2},{\"id\":\"how-to-version\",\"text\":\"How to version\",\"depth\":3},{\"id\":\"mobile-safety-valve-minimum-app-version\",\"text\":\"Mobile safety valve: minimum app version\",\"depth\":3},{\"id\":\"review-rules-7\",\"text\":\"Review rules\",\"depth\":3},{\"id\":\"api-review-checklist\",\"text\":\"API review checklist\",\"depth\":2},{\"id\":\"design\",\"text\":\"Design\",\"depth\":3},{\"id\":\"responses\",\"text\":\"Responses\",\"depth\":3},{\"id\":\"input\",\"text\":\"Input\",\"depth\":3},{\"id\":\"errors\",\"text\":\"Errors\",\"depth\":3},{\"id\":\"lists\",\"text\":\"Lists\",\"depth\":3},{\"id\":\"writes-and-change\",\"text\":\"Writes and change\",\"depth\":3},{\"id\":\"quiz-think-like-an-api-owner\",\"text\":\"Quiz — Think like an API owner\",\"depth\":2},{\"id\":\"section-a-urls-and-methods\",\"text\":\"Section A — URLs and methods\",\"depth\":3},{\"id\":\"section-b-status-codes\",\"text\":\"Section B — Status codes\",\"depth\":3},{\"id\":\"section-c-request-and-response-shape\",\"text\":\"Section C — Request and response shape\",\"depth\":3},{\"id\":\"section-d-errors\",\"text\":\"Section D — Errors\",\"depth\":3},{\"id\":\"section-e-lists\",\"text\":\"Section E — Lists\",\"depth\":3},{\"id\":\"section-f-safe-writes-and-versioning\",\"text\":\"Section F — Safe writes and versioning\",\"depth\":3},{\"id\":\"answer-key\",\"text\":\"Answer key\",\"depth\":2},{\"id\":\"how-did-you-do\",\"text\":\"How did you do?\",\"depth\":3},{\"id\":\"optional-10-minutes\",\"text\":\"Optional — 10 minutes\",\"depth\":3}]},\"langs\":[{\"lang\":\"en\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-2/\"},{\"lang\":\"mm\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-2/mm/\"}],\"lessons\":[{\"title\":\"Go Essentials for Reading and Reviewing Code\",\"label\":\"Day 1\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-1/\",\"kind\":\"md\",\"current\":false},{\"title\":\"API Design That Mobile Apps Love to Use\",\"label\":\"Day 2\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-2/\",\"kind\":\"md\",\"current\":true},{\"title\":\"Go Backend Architecture \u0026 Project Structure\",\"label\":\"Day 3\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-3/\",\"kind\":\"md\",\"current\":false}],\"prev\":{\"title\":\"Go Essentials for Reading and Reviewing Code\",\"label\":\"Day 1\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-1/\",\"kind\":\"md\",\"current\":false},\"next\":{\"title\":\"Go Backend Architecture \u0026 Project Structure\",\"label\":\"Day 3\",\"href\":\"/learn/backend/backend-engineer-shortcut/day-3/\",\"kind\":\"md\",\"current\":false}}]}]\n"])</script></body></html>

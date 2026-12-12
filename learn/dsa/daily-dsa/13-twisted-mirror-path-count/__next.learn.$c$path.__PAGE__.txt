@@ -1,0 +1,138 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1dfd,<p>LeetCode daily, 31 Oct 2026. Medium. Problem: <a href="https://leetcode.com/problems/twisted-mirror-path-count/" target="_blank" rel="noopener noreferrer">open on LeetCode</a>.</p>
+<h2 id="hints-try-before-reading-on">Hints (try before reading on)</h2>
+<ol>
+<li>Without mirrors, this is the classic <strong>Unique Paths</strong> (LC 62): <code>dp[i][j] = dp[i-1][j] + dp[i][j-1]</code>.</li>
+<li>A mirror is a cell where the robot has <strong>no choice</strong>. Where it goes next depends on <strong>which way it came in</strong>.</li>
+<li>So "cell" alone is not enough. Add the direction to the state: <strong>(cell, came right / came down)</strong>.</li>
+</ol>
+<h2 id="1-the-key-idea-cell-direction">1. The key idea: cell + direction</h2>
+<p>Keep two tables:</p>
+<ul>
+<li><code>right[i][j]</code> = ways to enter <code>(i, j)</code> moving <strong>right</strong></li>
+<li><code>down[i][j]</code> = ways to enter <code>(i, j)</code> moving <strong>down</strong></li>
+</ul>
+<p>Go row by row and <strong>push</strong> ways forward:</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>What happens</th>
+<th>Push to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Empty</td>
+<td>Robot stops, picks again. <code>total = right + down</code></td>
+<td><code>total</code> → right cell (as <code>right</code>), <code>total</code> → cell below (as <code>down</code>)</td>
+</tr>
+<tr>
+<td>Mirror, came right</td>
+<td>Turned down</td>
+<td><code>right[i][j]</code> → cell below (as <code>down</code>)</td>
+</tr>
+<tr>
+<td>Mirror, came down</td>
+<td>Turned right</td>
+<td><code>down[i][j]</code> → right cell (as <code>right</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the push goes outside the grid, just drop it. That path is invalid.</p>
+<p>Chains of mirrors work for free: the next mirror cell is processed later and bounces again.</p>
+<p>Start: <code>right[0][0] = 1</code>. Answer: <code>right[m-1][n-1] + down[m-1][n-1]</code>, mod 1e9+7.</p>
+<h2 id="2-example">2. Example</h2>
+<p><code>grid = [[0,1,1],[1,1,0]]</code> → answer 1.</p>
+<ul>
+<li>(0,0): total 1 → right into (0,1), down into (1,0).</li>
+<li>(0,1) mirror, came right → down into (1,1).</li>
+<li>(1,0) mirror, came down → right into (1,1).</li>
+<li>(1,1) mirror: came right (1 way) → down = out of grid ❌. Came down (1 way) → right into (1,2) ✅.</li>
+<li>(1,2) = 1. ✅</li>
+</ul>
+<h2 id="3-cost">3. Cost</h2>
+<p>Each cell is visited once. Time O(m·n), space O(m·n). Use <code>Long</code> before taking mod.</p>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li><strong>"The next move depends on how I got here" → put the direction in the state.</strong> Same trick as yesterday (LC 3970: add the run length).</li>
+<li><strong>Push DP</strong> (send my value forward) is often easier than pull DP when the move rules are odd.</li>
+<li>Row-by-row order is safe because every move goes right or down.</li>
+<li>Tested against a brute-force walk on 3000 random small grids.</li>
+</ul>
+<h2 id="full-solution-kotlin">Full solution (Kotlin)</h2>
+<div class="code-block"><div class="code-bar"><span>kotlin</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-kotlin"><span class="hljs-comment">// LC 3665. Twisted Mirror Path Count (Medium)</span>
+<span class="hljs-comment">// Idea:</span>
+<span class="hljs-comment">//   - Grid DP, like "Unique Paths", but the state is (cell, direction you came in).</span>
+<span class="hljs-comment">//     ways[i][j][0] = ways to enter (i, j) moving RIGHT</span>
+<span class="hljs-comment">//     ways[i][j][1] = ways to enter (i, j) moving DOWN</span>
+<span class="hljs-comment">//   - Empty cell: the robot stops here and may choose again.</span>
+<span class="hljs-comment">//       total = right + down, push total to the right cell AND to the cell below.</span>
+<span class="hljs-comment">//   - Mirror cell: no choice, it bounces.</span>
+<span class="hljs-comment">//       came RIGHT -> goes DOWN  (push to cell below)</span>
+<span class="hljs-comment">//       came DOWN  -> goes RIGHT (push to right cell)</span>
+<span class="hljs-comment">//   - Every push goes right or down, so plain row-by-row order is safe.</span>
+<span class="hljs-comment">//</span>
+<span class="hljs-comment">// Time: O(m * n). Space: O(m * n).</span>
+
+<span class="hljs-keyword">class</span> <span class="hljs-title class_">Solution</span> {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">uniquePaths</span><span class="hljs-params">(grid: <span class="hljs-type">Array</span>&#x3C;<span class="hljs-type">IntArray</span>>)</span></span>: <span class="hljs-built_in">Int</span> {
+        <span class="hljs-keyword">val</span> MOD = <span class="hljs-number">1_000_000_007L</span>
+        <span class="hljs-keyword">val</span> m = grid.size
+        <span class="hljs-keyword">val</span> n = grid[<span class="hljs-number">0</span>].size
+        <span class="hljs-keyword">val</span> right = Array(m) { LongArray(n) }   <span class="hljs-comment">// entered moving right</span>
+        <span class="hljs-keyword">val</span> down = Array(m) { LongArray(n) }    <span class="hljs-comment">// entered moving down</span>
+        right[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>] = <span class="hljs-number">1</span>                          <span class="hljs-comment">// start: count it once</span>
+
+        <span class="hljs-keyword">for</span> (i <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until m) {
+            <span class="hljs-keyword">for</span> (j <span class="hljs-keyword">in</span> <span class="hljs-number">0</span> until n) {
+                <span class="hljs-keyword">val</span> r = right[i][j]
+                <span class="hljs-keyword">val</span> d = down[i][j]
+                <span class="hljs-keyword">if</span> (r == <span class="hljs-number">0L</span> &#x26;&#x26; d == <span class="hljs-number">0L</span>) <span class="hljs-keyword">continue</span>
+
+                <span class="hljs-keyword">if</span> (grid[i][j] == <span class="hljs-number">0</span>) {
+                    <span class="hljs-comment">// free choice: go right or go down</span>
+                    <span class="hljs-keyword">val</span> total = (r + d) % MOD
+                    <span class="hljs-keyword">if</span> (j + <span class="hljs-number">1</span> &#x3C; n) right[i][j + <span class="hljs-number">1</span>] = (right[i][j + <span class="hljs-number">1</span>] + total) % MOD
+                    <span class="hljs-keyword">if</span> (i + <span class="hljs-number">1</span> &#x3C; m) down[i + <span class="hljs-number">1</span>][j] = (down[i + <span class="hljs-number">1</span>][j] + total) % MOD
+                } <span class="hljs-keyword">else</span> {
+                    <span class="hljs-comment">// mirror: forced turn (out of grid = path dies)</span>
+                    <span class="hljs-keyword">if</span> (i + <span class="hljs-number">1</span> &#x3C; m) down[i + <span class="hljs-number">1</span>][j] = (down[i + <span class="hljs-number">1</span>][j] + r) % MOD
+                    <span class="hljs-keyword">if</span> (j + <span class="hljs-number">1</span> &#x3C; n) right[i][j + <span class="hljs-number">1</span>] = (right[i][j + <span class="hljs-number">1</span>] + d) % MOD
+                }
+            }
+        }
+        <span class="hljs-keyword">return</span> ((right[m - <span class="hljs-number">1</span>][n - <span class="hljs-number">1</span>] + down[m - <span class="hljs-number">1</span>][n - <span class="hljs-number">1</span>]) % MOD).toInt()
+    }
+}
+</code></pre></div>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Daily DSA: Medium to Hard","href":"/learn/dsa/daily-dsa/","shelfTitle":"Data Structures & Algorithms","isSeries":true},"backHref":"/learn/dsa/daily-dsa/","backLabel":"Daily DSA: Medium to Hard","lesson":{"label":"Part 13","title":"LC 3665: Twisted Mirror Path Count","minutes":2,"lang":"en","html":"$3","headings":[{"id":"hints-try-before-reading-on","text":"Hints (try before reading on)","depth":2},{"id":"1-the-key-idea-cell-direction","text":"1. The key idea: cell + direction","depth":2},{"id":"2-example","text":"2. Example","depth":2},{"id":"3-cost","text":"3. Cost","depth":2},{"id":"key-takeaways","text":"Key takeaways","depth":2},{"id":"full-solution-kotlin","text":"Full solution (Kotlin)","depth":2}]},"langs":[{"lang":"en","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/"}],"lessons":[{"title":"Sliding Window","label":"Part 1","href":"/learn/dsa/daily-dsa/01-sliding-window/","kind":"md","current":false},{"title":"LC 2916: Subarrays Distinct Element Sum of Squares II","label":"Part 2","href":"/learn/dsa/daily-dsa/02-distinct-sum-of-squares/","kind":"md","current":false},{"title":"Minimum Swaps to Sort","label":"Part 3","href":"/learn/dsa/daily-dsa/03-minimum-swaps-to-sort/","kind":"md","current":false},{"title":"Same BST, New Order","label":"Part 4","href":"/learn/dsa/daily-dsa/04-same-bst-new-order/","kind":"md","current":false},{"title":"LC 1569: Number of Ways to Reorder Array to Get Same BST","label":"Part 5","href":"/learn/dsa/daily-dsa/05-reorder-array-same-bst/","kind":"md","current":false},{"title":"Where Does It Land? Lower Bound","label":"Part 6","href":"/learn/dsa/daily-dsa/06-lower-bound/","kind":"md","current":false},{"title":"Advanced Two Pointers","label":"Part 7","href":"/learn/dsa/daily-dsa/07-advanced-two-pointers/","kind":"md","current":false},{"title":"LC 3886: Sum of Sortable Integers","label":"Part 8","href":"/learn/dsa/daily-dsa/08-sum-of-sortable-integers/","kind":"md","current":false},{"title":"DFS and BFS on a Grid","label":"Part 9","href":"/learn/dsa/daily-dsa/09-dfs-bfs-grid/","kind":"md","current":false},{"title":"LC 3882: Minimum XOR Path in a Grid","label":"Part 10","href":"/learn/dsa/daily-dsa/10-minimum-xor-path-in-a-grid/","kind":"md","current":false},{"title":"LC 3841: Palindromic Path Queries in a Tree","label":"Part 11","href":"/learn/dsa/daily-dsa/11-palindromic-path-queries/","kind":"md","current":false},{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},{"title":"LC 3665: Twisted Mirror Path Count","label":"Part 13","href":"/learn/dsa/daily-dsa/13-twisted-mirror-path-count/","kind":"md","current":true},{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false},{"title":"LC 1899: Merge Triplets to Form Target Triplet","label":"Part 15","href":"/learn/dsa/daily-dsa/15-merge-triplets-to-form-target/","kind":"md","current":false},{"title":"LC 3505: Minimum Operations to Make Elements Within K Subarrays Equal","label":"Part 16","href":"/learn/dsa/daily-dsa/16-min-ops-k-subarrays-equal/","kind":"md","current":false}],"prev":{"title":"LC 3970: Shortest Path With At Most K Consecutive Identical Characters","label":"Part 12","href":"/learn/dsa/daily-dsa/12-shortest-path-k-consecutive-labels/","kind":"md","current":false},"next":{"title":"LC 453: Minimum Moves to Equal Array Elements","label":"Part 14","href":"/learn/dsa/daily-dsa/14-minimum-moves-to-equal-elements/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LC 3665: Twisted Mirror Path Count · Daily DSA: Medium to Hard · Learn"}],["$","meta","1",{"name":"description","content":"LeetCode daily, 31 Oct 2026. Medium. Problem: open on LeetCode."}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/dsa/daily-dsa/13-twisted-mirror-path-count/"}],["$","meta","3",{"property":"og:title","content":"LC 3665: Twisted Mirror Path Count · Daily DSA: Medium to Hard · Learn"}],["$","meta","4",{"property":"og:description","content":"LeetCode daily, 31 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/dsa/daily-dsa/13-twisted-mirror-path-count/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"LC 3665: Twisted Mirror Path Count · Daily DSA: Medium to Hard · Learn"}],["$","meta","14",{"name":"twitter:description","content":"LeetCode daily, 31 Oct 2026. Medium. Problem: open on LeetCode."}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

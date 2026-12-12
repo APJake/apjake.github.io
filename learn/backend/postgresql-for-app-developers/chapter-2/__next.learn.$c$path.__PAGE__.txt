@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2dd3,<p>Order Tracker ရဲ့ list screen မှာ <code>A-101</code> နဲ့ <code>Shipped</code> ပဲ လိုပါတယ်။ Detail screen ကတော့ <code>Coffee beans</code> နှစ်အိတ်၊ တစ်အိတ် <code>$4.50</code> ဆိုတာ ထပ်လိုတယ်။ ဒီနှစ်မျိုးအတွက် SQL query သီးသန့် ရေးပါမယ်။ UI က ဘာလိုချင်လဲဆိုတာ သိရင် ဘယ် table ကို ချိတ်ရမလဲ၊ row ဘယ်နှခု ပြန်လာသင့်လဲ ဆုံးဖြတ်ရ လွယ်ပါတယ်။</p>
+<p>အခန်း ၁ က <code>order_tracker_lab</code> database ကို <code>psql</code> နဲ့ ဆက်ချိတ်ထားပါ။ SQL blocks တွေကို အစဉ်လိုက် run လို့ရပါတယ်။</p>
+<h2 id="inner-join-နဲ့-တကယ်ရှိတဲ့-order-items-ဖတ်မယ်">INNER JOIN နဲ့ တကယ်ရှိတဲ့ order items ဖတ်မယ်</h2>
+<p><code>JOIN</code> က tables နှစ်ခုထဲက သတ်မှတ်ချက်ကိုက်တဲ့ rows တွေကို query result မှာ တွဲပေးတယ်။ <code>ON</code> က ဘယ် columns နဲ့ ကိုက်ရမလဲ သတ်မှတ်ပါတယ်။ အောက်က query မှာ order ချင်း <code>order_id</code> နဲ့ချိတ်ပြီး product ကို <code>sku</code> နဲ့ ဆက်ချိတ်ပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> o.public_id, p.title, i.quantity, i.unit_price_minor,
+       i.quantity::<span class="hljs-type">bigint</span> <span class="hljs-operator">*</span> i.unit_price_minor <span class="hljs-keyword">AS</span> line_total_minor
+<span class="hljs-keyword">FROM</span> orders <span class="hljs-keyword">AS</span> o
+<span class="hljs-keyword">JOIN</span> order_items <span class="hljs-keyword">AS</span> i <span class="hljs-keyword">ON</span> i.order_id <span class="hljs-operator">=</span> o.id
+<span class="hljs-keyword">JOIN</span> products <span class="hljs-keyword">AS</span> p <span class="hljs-keyword">ON</span> p.sku <span class="hljs-operator">=</span> i.sku
+<span class="hljs-keyword">WHERE</span> o.public_id <span class="hljs-operator">=</span> <span class="hljs-string">'A-101'</span>
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> i.sku;
+</code></pre></div>
+<p><code>A-101 | Coffee beans | 2 | 450 | 900</code> ဆိုတဲ့ row ရသင့်တယ်။ <code>AS</code> နဲ့ table နာမည်တိုပေးထားလို့ <code>o.id</code> နဲ့ <code>i.order_id</code> ကို ရှင်းရှင်း ခွဲဖတ်လို့ရတယ်။ <code>quantity::bigint</code> က မမြှောက်ခင် ပိုကြီးတဲ့ integer type ကို ပြောင်းပေးပါတယ်။ <code>A-103</code> ကို စမ်းရင် <code>0 rows</code> ရမယ်။ ဒီ query က line items ရှာနေတာမို့ အဲဒီရလဒ်တစ်ခုတည်းနဲ့ order ရှိမရှိ မဆုံးဖြတ်နိုင်သေးပါဘူး။</p>
+<h2 id="left-join-နဲ့-item-မရှိသေးတဲ့-order-ကိုပါ-ထားမယ်">LEFT JOIN နဲ့ item မရှိသေးတဲ့ order ကိုပါ ထားမယ်</h2>
+<p>List မှာ <code>A-103</code> ကို <code>0 items</code> အဖြစ် ပြချင်တယ်။ <code>LEFT JOIN</code> က ဘယ်ဘက် <code>orders</code> rows တွေကို ထိန်းထားပြီး item မကိုက်တဲ့နေရာမှာ ညာဘက် columns တွေကို <code>NULL</code> ဖြည့်ပေးတယ်။ <code>GROUP BY</code> က order တစ်ခုစီထဲက item rows တွေကို တစ်စုတည်း ရေတွက်နိုင်အောင် စုပါတယ်။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">SELECT</span> o.public_id,
+       <span class="hljs-built_in">count</span>(i.sku) <span class="hljs-keyword">AS</span> line_count,
+       <span class="hljs-built_in">coalesce</span>(<span class="hljs-built_in">sum</span>(i.quantity), <span class="hljs-number">0</span>) <span class="hljs-keyword">AS</span> item_count,
+       <span class="hljs-built_in">coalesce</span>(<span class="hljs-built_in">sum</span>(i.quantity::<span class="hljs-type">bigint</span> <span class="hljs-operator">*</span> i.unit_price_minor), <span class="hljs-number">0</span>) <span class="hljs-keyword">AS</span> total_minor
+<span class="hljs-keyword">FROM</span> orders <span class="hljs-keyword">AS</span> o
+<span class="hljs-keyword">LEFT</span> <span class="hljs-keyword">JOIN</span> order_items <span class="hljs-keyword">AS</span> i <span class="hljs-keyword">ON</span> i.order_id <span class="hljs-operator">=</span> o.id
+<span class="hljs-keyword">GROUP</span> <span class="hljs-keyword">BY</span> o.id, o.public_id
+<span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> o.public_id;
+</code></pre></div>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Order</th>
+<th align="right">line_count</th>
+<th align="right">item_count</th>
+<th align="right">total_minor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A-101</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">900</td>
+</tr>
+<tr>
+<td>A-102</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">250</td>
+</tr>
+<tr>
+<td>A-103</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>count(i.sku)</code> က <code>NULL</code> ကို မရေတွက်ပါဘူး။ ဒီနေရာမှာ <code>count(*)</code> သုံးရင် <code>A-103</code> အတွက် LEFT JOIN က ထိန်းထားတဲ့ row တစ်ခုပါ ရေတွက်သွားတယ်။ <code>sum</code> က ပေါင်းစရာ value မရှိရင် <code>NULL</code> ပြန်နိုင်လို့ <code>coalesce(..., 0)</code> နဲ့ UI အတွက် <code>0</code> ပြန်ပေးထားတယ်။ SKU တစ်မျိုးတည်းကို detail နဲ့ စစ်ချင်ရင် <code>i.sku</code> filter ကို <code>ON</code> ထဲ ထည့်ပြီး မကိုက်တဲ့ orders တွေ ဆက်ထားနိုင်ပါတယ်။ <code>WHERE i.sku = ...</code> လို့ query အဆုံးမှာ စစ်ရင် <code>NULL</code> ဖြစ်တဲ့ rows တွေပါ ပြုတ်သွားပါတယ်။</p>
+<h2 id="flutter-model-ဖတ်နိုင်တဲ့-json-ထုတ်မယ်">Flutter model ဖတ်နိုင်တဲ့ JSON ထုတ်မယ်</h2>
+<p>Flutter Basics ရဲ့ order loader က string <code>id</code>၊ <code>title</code>၊ <code>status</code> ပါတဲ့ JSON array ဖတ်ပါတယ်။ SQL ထဲမှာ <code>public_id</code> ကို <code>id</code> အဖြစ် ပြန်ပေးပြီး အဲဒီ contract ကို ဆက်သုံးနိုင်တယ်။ Database အတွင်းသုံး numeric <code>id</code> ကိုတော့ အချိန်တူတဲ့ rows တွေ စီရာမှာ tie-breaker အဖြစ် သုံးထားတယ်။ <strong>Tie-breaker</strong> က ပထမ sort field တူတဲ့အခါ နောက်တစ်ဆင့် အစီအစဉ် ဆုံးဖြတ်တဲ့ value ပါ။</p>
+<div class="code-block"><div class="code-bar"><span>sql</span><button type="button" class="code-copy" data-copy="">Copy</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">PREPARE</span> order_feed(<span class="hljs-type">bigint</span>) <span class="hljs-keyword">AS</span>
+<span class="hljs-keyword">SELECT</span> <span class="hljs-built_in">coalesce</span>(
+  jsonb_agg(
+    jsonb_build_object(<span class="hljs-string">'id'</span>, o.public_id, <span class="hljs-string">'title'</span>, o.title, <span class="hljs-string">'status'</span>, o.status)
+    <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> o.created_at <span class="hljs-keyword">DESC</span>, o.id <span class="hljs-keyword">DESC</span>
+  ), <span class="hljs-string">'[]'</span>::jsonb
+) <span class="hljs-keyword">AS</span> response
+<span class="hljs-keyword">FROM</span> orders <span class="hljs-keyword">AS</span> o
+<span class="hljs-keyword">WHERE</span> o.customer_id <span class="hljs-operator">=</span> $<span class="hljs-number">1</span>;
+
+<span class="hljs-keyword">EXECUTE</span> order_feed(<span class="hljs-number">1</span>);
+<span class="hljs-keyword">EXECUTE</span> order_feed(<span class="hljs-number">3</span>);
+<span class="hljs-keyword">DEALLOCATE</span> order_feed;
+</code></pre></div>
+<p>Fresh fixture အတိုင်းဆို customer <code>1</code> အတွက် <code>A-102</code> အရင်၊ <code>A-101</code> နောက် ရမယ်။ Customer <code>3</code> အတွက် <code>[]</code> ရမယ်။ JSON object ထဲ key အစီအစဉ် ကွာနိုင်ပြီး parser က key နာမည်နဲ့ ဖတ်ပါတယ်။ <code>PREPARE</code> က <code>$1</code> နေရာမှာ <code>bigint</code> တန်ဖိုး ထည့်ပေးလို့ရတဲ့ SQL ကို session ထဲ သတ်မှတ်တယ်။ API code မှာလည်း driver ရဲ့ parameter binding ကို သုံးပါ။ Customer ID ကို HTTP client ပေးတဲ့ value ကနေ တိုက်ရိုက် ယုံမယ့်အစား authenticated session နဲ့ ဘယ် account ပိုင်လဲ backend မှာ တိုက်စစ်ပြီးမှ query ထဲပေးပါ။ ဒီ <code>psql</code> lab က response shape ကို စမ်းထားတာပါ။ API server ရဲ့ connection ကို နောက်ပိုင်း လက်တွေ့ ချိတ်နိုင်ပါတယ်။</p>
+<p><strong>နားလည်မှုစစ်ဆေးချက်။</strong> <code>A-103</code> က LEFT JOIN result မှာ ပါပေမယ့် detail query အတွက် zero rows ဘာကြောင့် ရလဲ။ <strong>အဖြေ။</strong> Detail query က ကိုက်ညီတဲ့ items တွေကို ရှာတယ်။ Summary query က order row ကို ထိန်းထားပြီး ကိုက်ညီတဲ့ item မရှိလည်း counts ကို <code>0</code> ထုတ်တယ်။</p>
+<p><a href="https://www.postgresql.org/docs/18/queries-table-expressions.html" target="_blank" rel="noopener noreferrer">Table expressions and joins</a> · <a href="https://www.postgresql.org/docs/18/functions-aggregate.html" target="_blank" rel="noopener noreferrer">Aggregate functions</a> · <a href="https://www.postgresql.org/docs/18/sql-prepare.html" target="_blank" rel="noopener noreferrer">PREPARE</a></p>a:X
+f:X
+f:C
+0:{"buildId":"7VyVa4xzMeDofy0xl4VmX","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"PostgreSQL for App Developers","href":"/learn/backend/postgresql-for-app-developers/","shelfTitle":"Backend","isSeries":true},"backHref":"/learn/backend/postgresql-for-app-developers/","backLabel":"PostgreSQL for App Developers","lesson":{"label":"Chapter 2","title":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ်","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"inner-join-နဲ့-တကယ်ရှိတဲ့-order-items-ဖတ်မယ်","text":"INNER JOIN နဲ့ တကယ်ရှိတဲ့ order items ဖတ်မယ်","depth":2},{"id":"left-join-နဲ့-item-မရှိသေးတဲ့-order-ကိုပါ-ထားမယ်","text":"LEFT JOIN နဲ့ item မရှိသေးတဲ့ order ကိုပါ ထားမယ်","depth":2},{"id":"flutter-model-ဖတ်နိုင်တဲ့-json-ထုတ်မယ်","text":"Flutter model ဖတ်နိုင်တဲ့ JSON ထုတ်မယ်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/backend/postgresql-for-app-developers/chapter-2/"}],"lessons":[{"title":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ်","label":"Chapter 1","href":"/learn/backend/postgresql-for-app-developers/chapter-1/","kind":"md","current":false},{"title":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ်","label":"Chapter 2","href":"/learn/backend/postgresql-for-app-developers/chapter-2/","kind":"md","current":true},{"title":"၃။ Index နဲ့ EXPLAIN သုံးပြီး Order Feed ကို စစ်မယ်","label":"Chapter 3","href":"/learn/backend/postgresql-for-app-developers/chapter-3/","kind":"md","current":false},{"title":"၄။ Stock နဲ့ Order ကို Transaction တစ်ခုထဲမှာ ပြောင်းမယ်","label":"Chapter 4","href":"/learn/backend/postgresql-for-app-developers/chapter-4/","kind":"md","current":false},{"title":"၅။ Migration နဲ့ App Version အဟောင်း၊ အသစ်ကို တွဲသုံးမယ်","label":"Chapter 5","href":"/learn/backend/postgresql-for-app-developers/chapter-5/","kind":"md","current":false}],"prev":{"title":"၁။ Order တစ်ခုကနေ Database Schema ဆောက်မယ်","label":"Chapter 1","href":"/learn/backend/postgresql-for-app-developers/chapter-1/","kind":"md","current":false},"next":{"title":"၃။ Index နဲ့ EXPLAIN သုံးပြီး Order Feed ကို စစ်မယ်","label":"Chapter 3","href":"/learn/backend/postgresql-for-app-developers/chapter-3/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","1",{"name":"description","content":"Order Tracker ရဲ့ list screen မှာ A-101 နဲ့ Shipped ပဲ လိုပါတယ်။ Detail screen ကတော့ Coffee beans နှစ်အိတ်၊ တစ်အိတ် $4.50 ဆိုတာ ထပ်လိုတယ်။ ဒီနှစ်မျိုးအတွက် SQL query သီးသန့် ရေး…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-2/"}],["$","meta","3",{"property":"og:title","content":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","4",{"property":"og:description","content":"Order Tracker ရဲ့ list screen မှာ A-101 နဲ့ Shipped ပဲ လိုပါတယ်။ Detail screen ကတော့ Coffee beans နှစ်အိတ်၊ တစ်အိတ် $4.50 ဆိုတာ ထပ်လိုတယ်။ ဒီနှစ်မျိုးအတွက် SQL query သီးသန့် ရေး…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/backend/postgresql-for-app-developers/chapter-2/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၂။ Joins နဲ့ Order List၊ Detail ကို ဖတ်မယ် · PostgreSQL for App Developers · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Order Tracker ရဲ့ list screen မှာ A-101 နဲ့ Shipped ပဲ လိုပါတယ်။ Detail screen ကတော့ Coffee beans နှစ်အိတ်၊ တစ်အိတ် $4.50 ဆိုတာ ထပ်လိုတယ်။ ဒီနှစ်မျိုးအတွက် SQL query သီးသန့် ရေး…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"
