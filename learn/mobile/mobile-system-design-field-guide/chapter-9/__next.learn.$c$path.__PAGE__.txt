@@ -1,0 +1,92 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T2095,<p>Weekend demo မတိုင်ခင် နွယ်လာစမ်းတဲ့ phone မှာ network ပိတ်ထားတယ်ဆိုပါစို့။ <code>S42</code> ကို အရင်ဖွင့်ထားလို့ board ပြန်ပေါ်လာတယ်။ <code>S07</code> ကို link နဲ့ဖွင့်တော့ အရင် data မရှိလို့ <code>Try again</code> ပေါ်တယ်။ Demo အောင်မအောင်ကို happy path တစ်ခုတည်းနဲ့ မဆုံးဖြတ်ပါနဲ့။ အဲဒီ behavior နှစ်ခုကို အစအဆုံး တည်ဆောက်ပြီး design review မှာ ဘာကြောင့် ခွဲပြထားသလဲ ရှင်းပြပါမယ်။</p>
+<h2 id="project-ကို-တည်ဆောက်ပါ">Project ကို တည်ဆောက်ပါ</h2>
+<p>ကိုယ်ကျွမ်းကျင်တဲ့ mobile stack ရဲ့ project root မှာ <code>Saved Stops</code>၊ <code>Arrival Board</code> နဲ့ <code>Route Detail</code> screens သုံးခုဆောက်ပါ။ အစပိုင်းမှာ fixture-driven repository သုံးပါ။ အောက်က table က app စဖို့ လုံလောက်တဲ့ sample data ပါ။ <code>S07</code> အတွက် empty response fixture တစ်ခုနဲ့ network failure တစ်ခု သီးခြားပြင်ထားပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Stop</th>
+<th>Route</th>
+<th>Observed at</th>
+<th>Expected arrival</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S42</td>
+<td>12</td>
+<td>08:10:00</td>
+<td>08:13:00</td>
+<td>live feed</td>
+</tr>
+<tr>
+<td>S42</td>
+<td>7</td>
+<td>—</td>
+<td>08:21:00</td>
+<td>schedule</td>
+</tr>
+<tr>
+<td>S07</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>successful empty fixture</td>
+</tr>
+</tbody>
+</table></div>
+<p>ဇယားက အချိန်တွေကို တစ်နေ့တည်း၊ တစ် timezone တည်းအဖြစ် ယူထားပါတယ်။ Actual code မှာ absolute timestamp ဖြင့် သိမ်းပြီး local display timezone ကို format လုပ်တဲ့အချိန် ရွေးပါ။</p>
+<ol>
+<li><strong>First slice</strong> — App စချိန် <code>Saved Stops</code> မှာ <code>S42</code> ကို seed data အဖြစ် ထည့်ပြပါ။ <code>S42</code> နှိပ်လိုက်ရင် Route 12 နဲ့ Route 7 မြင်ရပါမယ်။</li>
+<li><strong>Data policy</strong> — Board မှာ fake clock နဲ့ 08:10 ကို set ပါ။ Snapshot ကို အရင်ရပြီး network error simulation လုပ်ပါ။ <code>S42</code> ပြန်ဖွင့်ရင် cached rows နဲ့ timestamp ရှိရပါမယ်။</li>
+<li><strong>Reusable route</strong> — <code>RouteBadge</code> ကို summary နဲ့ detail မှာ ပြန်သုံးပါ။ Widget မှာ repository ထည့်ပေးဖို့မလိုဘဲ model နှင့် callback နဲ့ ရေးပါ။</li>
+<li><strong>Navigation</strong> — Development အစမှာ <code>Open S07 link</code> လို local dev action က URL string ကို router ဆီ ပေးစမ်းပါ။ အပြီးသတ် device test မှာ platform deep-link configuration တပ်ပြီး actual OS entry ကိုပါ စမ်းပါ။</li>
+<li><strong>Controlled failures</strong> — Test clock ကို ရွှေ့ပြီး <code>S42</code> ကို stale ဖြစ်စေပါ။ <code>S07</code> အတွက် success-empty၊ timeout နှစ်ခုကို ပြောင်းစမ်းပါ။ Cached data မရှိခင် timeout ဖြစ်ရင် retry UI ပေါ်ကြောင်း စစ်ပါ။</li>
+</ol>
+<h2 id="acceptance-checklist">Acceptance checklist</h2>
+<ul class="contains-task-list">
+<li class="task-list-item"><input type="checkbox" disabled> Cold start link <code>S42</code> ဖွင့်လျှင် Board ရောက်ပြီး Back နှိပ်လျှင် Home ရောက်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Saved Stops ကနေ <code>S42</code> ဖွင့်လျှင် Back နှိပ်တဲ့အခါ Saved Stops ပြန်ရောက်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Cache ရှိတဲ့ timeout မှာ timestamp မပြောင်းဘဲ stale board ကို ဖတ်နိုင်တယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> Cache မရှိတဲ့ timeout နဲ့ API အောင်မြင်တဲ့ empty list က မြင်ကွင်း မတူဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> လက်ရှိ <code>S07</code> board ကို ပြနေချိန် နောက်ကျရောက်လာတဲ့ <code>S42</code> response က UI ကို ပြန်မဖုံးဘူး။</li>
+<li class="task-list-item"><input type="checkbox" disabled> စာလုံးအရွယ်ကြီးနေလည်း status ကို ဖတ်လို့ရတယ်။ Screen reader က route number နဲ့ arrival status ကို ဖတ်ပေးတယ်။</li>
+<li class="task-list-item"><input type="checkbox" disabled> App process restart ဖြစ်ချိန် durable cache ရှိလျှင် board ကို ပြန်တည်ဆောက်နိုင်တယ်။</li>
+</ul>
+<h2 id="review-ကို-ရလဒ်ကနေ-စပါ">Review ကို ရလဒ်ကနေ စပါ</h2>
+<p>Architecture review မှာ ပထမဆုံး <code>S42</code> board ဖွင့်ပြပြီး <strong>user goal → failure → design decision → test</strong> အစဉ် လိုက်ပြောပါ။ ဥပမာ “လိုင်းမရတဲ့ မှတ်တိုင်မှာ user က ခရီးရွေးချင်တယ်။ Live data မရင် cache ကို timestamp နဲ့ ပြထားတယ်။ ETA ဟောင်းနေတဲ့အခါ live badge မပြတော့တာကို fake clock ဖြင့် စစ်ထားတယ်” လို့ ရှင်းနိုင်ပါတယ်။</p>
+<p>Production feedback အတွက် <code>board_opened</code> နဲ့ <code>board_rendered</code> ကြား latency ကို ကြည့်နိုင်ပါတယ်။ <code>board_rendered</code> event မှာ <code>source=cache/live</code> လို coarse category ကို သုံးပါ။ User location သို့မဟုတ် individual journey အချက်အလက် မလိုဘဲ UI timing ခွဲဝေကြည့်နိုင်ပါတယ်။ Slow devices အတွက် loading indicator သက်သာပေမယ့် board row ရောက်လာတာ တကယ်မြန်သလားကို measurement နဲ့ ပြန်ကြည့်ပါ။</p>
+<p>ဒီ Guide ထဲက figures နဲ့ tables က CityRide design ကို ဆွေးနွေးဖို့ သုံးတဲ့ နမူနာများပါ။ ကိုယ့် implementation အောင်မြင်တယ်ဆိုတာ အပေါ်က checklist ဖြင့် device နဲ့ test suite ထဲမှာ စစ်ပါ။</p>
+<p><strong>မေးခွန်း။</strong> Network request ပိုမြန်လာပေမယ့် cached data တော်တော်များများက လွဲနေတယ်ဆို feature နောက်ထပ် ဆက်ထုတ်သင့်ပြီလား။</p>
+<p><strong>အဖြေ။</strong> Release criterion မှာ data မှန်ကန်မှု ပါရမယ်။ Freshness policy နဲ့ cache write ordering ကို အရင်စစ်ပြီး ထိုစည်းကမ်းကို automatic test နဲ့ ဖမ်းထားပါ။</p>a:X
+f:X
+f:C
+0:{"buildId":"m7zVXtyIWGq_tKQQda7m0","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Mobile System Design Field Guide","href":"/learn/mobile/mobile-system-design-field-guide/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/mobile-system-design-field-guide/","backLabel":"Mobile System Design Field Guide","lesson":{"label":"Chapter 9","title":"၉။ CityRide Capstone နှင့် System Design Review","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"project-ကို-တည်ဆောက်ပါ","text":"Project ကို တည်ဆောက်ပါ","depth":2},{"id":"acceptance-checklist","text":"Acceptance checklist","depth":2},{"id":"review-ကို-ရလဒ်ကနေ-စပါ","text":"Review ကို ရလဒ်ကနေ စပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/"}],"lessons":[{"title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","label":"Chapter 1","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/","kind":"md","current":false},{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},{"title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","label":"Chapter 3","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/","kind":"md","current":false},{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false},{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},{"title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","label":"Chapter 6","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/","kind":"md","current":false},{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":false},{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":true}],"prev":{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၉။ CityRide Capstone နှင့် System Design Review · Mobile System Design Field Guide · Learn"}],["$","meta","1",{"name":"description","content":"Weekend demo မတိုင်ခင် နွယ်လာစမ်းတဲ့ phone မှာ network ပိတ်ထားတယ်ဆိုပါစို့။ S42 ကို အရင်ဖွင့်ထားလို့ board ပြန်ပေါ်လာတယ်။ S07 ကို link နဲ့ဖွင့်တော့ အရင် data မရှိလို့ Try again…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-9/"}],["$","meta","3",{"property":"og:title","content":"၉။ CityRide Capstone နှင့် System Design Review · Mobile System Design Field Guide · Learn"}],["$","meta","4",{"property":"og:description","content":"Weekend demo မတိုင်ခင် နွယ်လာစမ်းတဲ့ phone မှာ network ပိတ်ထားတယ်ဆိုပါစို့။ S42 ကို အရင်ဖွင့်ထားလို့ board ပြန်ပေါ်လာတယ်။ S07 ကို link နဲ့ဖွင့်တော့ အရင် data မရှိလို့ Try again…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-9/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၉။ CityRide Capstone နှင့် System Design Review · Mobile System Design Field Guide · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Weekend demo မတိုင်ခင် နွယ်လာစမ်းတဲ့ phone မှာ network ပိတ်ထားတယ်ဆိုပါစို့။ S42 ကို အရင်ဖွင့်ထားလို့ board ပြန်ပေါ်လာတယ်။ S07 ကို link နဲ့ဖွင့်တော့ အရင် data မရှိလို့ Try again…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

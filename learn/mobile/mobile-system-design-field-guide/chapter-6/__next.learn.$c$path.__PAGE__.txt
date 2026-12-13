@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1c42,<p>Saved Stops မှာ Route 12 ရဲ့ status ကို compact row နဲ့ မြင်ရမယ်။ Arrival Board မှာတော့ Route 12၊ arrival time နဲ့ platform ပြရမယ်။ UI နှစ်ခုလုံးမှာ route number badge တူတယ်။ Whole screen နှစ်ခုကို reuse လုပ်ဖို့ ကြိုးစားရင် show/hide flags တွေတိုးလာနိုင်တယ်။ Badge၊ row နဲ့ screen responsibilities ကို ခွဲပြီး ဘယ်အဆင့်မှာ တူသလဲ ကြည့်ပါမယ်။</p>
+<h2 id="screen-ကို-အစိတ်အပိုင်းခွဲပါ">Screen ကို အစိတ်အပိုင်းခွဲပါ</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>UI အပိုင်း</th>
+<th>Input</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>RouteBadge</code></td>
+<td>Route number၊ accessible label</td>
+<td>Route အမှတ်ဖတ်လို့ရမယ့် UI</td>
+</tr>
+<tr>
+<td><code>ArrivalRow</code></td>
+<td>Route၊ time label၊ status</td>
+<td>Row tap ဖြစ်ရင် <code>onOpenRoute(routeId)</code></td>
+</tr>
+<tr>
+<td><code>ArrivalBoardView</code></td>
+<td>Ready၊ Loading သို့မဟုတ် Unavailable state</td>
+<td><code>onRetry</code>၊ <code>onOpenRoute</code></td>
+</tr>
+<tr>
+<td><code>ArrivalBoardScreen</code></td>
+<td><code>stopId</code> နှင့် တပ်ဆင်ပြီးသော controller</td>
+<td>State ချိတ်ပြီး event ကို controller သို့မဟုတ် router ဆီပေး</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Component contract</strong> က UI component က ဘာ input လိုတယ်၊ ဘာ event ပြန်ထုတ်တယ်ဆိုတာ သဘောတူထားတဲ့ ပုံစံပါ။ <code>ArrivalRow</code> ကို API client မပေးပါဘူး။ Row ကို ထိလို့ route ဖွင့်ချင်တယ်ဆို <code>onOpenRoute</code> <strong>callback</strong> ခေါ်မယ်။ Callback က action တစ်ခုဖြစ်တဲ့အချိန် ခေါ်ဖို့ caller က ကြိုပေးထားတဲ့ function ပါ။ Route Detail ကို ဘယ် screen ကနေ ဖွင့်လဲဆိုတဲ့ ဆုံးဖြတ်ချက်ကို parent ဆီ ထားရပါတယ်။</p>
+<h2 id="ui-အပြောင်းအလဲ-တစ်ခုမှာ-ဘယ်အပိုင်းကို-ပြင်မလဲ">UI အပြောင်းအလဲ တစ်ခုမှာ ဘယ်အပိုင်းကို ပြင်မလဲ</h2>
+<p>Designer က <code>Live</code> အတွက် status badge ထဲ dot ထည့်ချင်တယ်။ Color token နဲ့ badge component ကို ပြောင်းရုံနဲ့ ပြန်သုံးထားတဲ့ screen တွေမှာ အတူပြောင်းမယ်။ <strong>Design token</strong> က app အနှံ့ တူအောင်သုံးတဲ့ color၊ spacing သို့မဟုတ် typography တန်ဖိုးအတွက် နာမည်ပေးထားတဲ့ variable ပါ။ <code>statusLiveColor</code> လို့ အဓိပ္ပါယ်ပေးထားရင် dark theme မှာ အရောင် ပြန်သတ်မှတ်နိုင်ပါတယ်။</p>
+<p>အသုံးပြုသူက အစိမ်းနဲ့ အဝါကို ခွဲလို့မရနိုင်တဲ့အတွက် dot နဲ့အတူ <code>Live</code> စာသားကိုပါ ပြပါ။ <strong>Semantics</strong> က screen reader လို assistive technology က UI ကို အဓိပ္ပါယ်နဲ့ သိနိုင်အောင် app ကပေးတဲ့ အချက်အလက်ပါ။ <code>Route 12, arrives at 8:21, scheduled</code> လို့ ကြားရရင် row သိနိုင်တယ်။ Countdown seconds ပြောင်းတိုင်း အလိုအလျောက် ကြေညာရင် screen reader သုံးသူကို အနှောင့်အယှက်ဖြစ်နိုင်လို့ status အရေးကြီးစွာ ပြောင်းတဲ့အခါ ပေးမယ့် feedback ကို ရွေးပါ။</p>
+<h2 id="board-ကို-layout-ကွဲတဲ့-host-နှစ်ခုမှာ-စမ်းပါ">Board ကို Layout ကွဲတဲ့ Host နှစ်ခုမှာ စမ်းပါ</h2>
+<p>Phone portrait အတွက် arrival rows ကို route၊ time၊ status အစဉ်ထားပါ။ Text size ကြီးချိန် status ကို နောက်တစ်ကြောင်းဆင်းနိုင်အောင် row layout ပေးပါ။ Tablet မှာ မှတ်တိုင် list နဲ့ board ကို side-by-side ပြနိုင်တယ်။ Layout မတူသော်လည်း badge ရဲ့ meaning နဲ့ tap event တူပါတယ်။ ETA စာသား၊ locale-dependent time display နဲ့ တစ်နေ့ကျော်တဲ့ခရီးတွေကို fixture နဲ့ စမ်းပါ။ <code>08:05</code> တန်ဖိုးကို model ထဲက အဆင်သင့် format ချထားရင် time format နဲ့ timezone ပြောင်းချိန် ပြန်ပြင်ရခက်နိုင်ပါတယ်။</p>
+<p>ဘယ် screen တိုင်းမှာ ရှိမှ reuse လုပ်မယ်ဆိုတဲ့ စည်းကမ်း တစ်ခု သတ်မှတ်စရာ မလိုပါဘူး။ Layout တူပေမယ့် meaning မတူတဲ့အခါ component အပြည့်ကို ချက်ချင်း စုမယ့်အစား badge နဲ့ spacing လို တည်ငြိမ်တဲ့ အစိတ်အပိုင်းကို စုပါ။ Feature-specific wording၊ state နဲ့ navigation ကို screen နားမှာပဲ ထားလို့ရပါတယ်။</p>
+<h2 id="နားလည်မှု-စစ်ဆေးရန်">နားလည်မှု စစ်ဆေးရန်</h2>
+<p><strong>မေးခွန်း။</strong> Saved Stops နဲ့ Arrival Board နှစ်ခုလုံးမှာ တူတဲ့ badge ရှိလို့ widget က bookmark အခြေအနေကိုပါ သိသင့်သလား။</p>
+<p><strong>အဖြေ။</strong> Badge contract ထဲက label နဲ့ visual state လောက် သိရင် လုံလောက်ပါတယ်။ Bookmark workflow ကို Saved Stops feature မှာ ထားပါ။ Badge ရဲ့ responsibility ကို ဆက်ထိန်းထားနိုင်ပါတယ်။</p>
+<p><a href="https://docs.flutter.dev/ui/accessibility" target="_blank" rel="noopener noreferrer">Flutter Accessibility Guide</a></p>a:X
+f:X
+f:C
+0:{"buildId":"m7zVXtyIWGq_tKQQda7m0","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Mobile System Design Field Guide","href":"/learn/mobile/mobile-system-design-field-guide/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/mobile-system-design-field-guide/","backLabel":"Mobile System Design Field Guide","lesson":{"label":"Chapter 6","title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"screen-ကို-အစိတ်အပိုင်းခွဲပါ","text":"Screen ကို အစိတ်အပိုင်းခွဲပါ","depth":2},{"id":"ui-အပြောင်းအလဲ-တစ်ခုမှာ-ဘယ်အပိုင်းကို-ပြင်မလဲ","text":"UI အပြောင်းအလဲ တစ်ခုမှာ ဘယ်အပိုင်းကို ပြင်မလဲ","depth":2},{"id":"board-ကို-layout-ကွဲတဲ့-host-နှစ်ခုမှာ-စမ်းပါ","text":"Board ကို Layout ကွဲတဲ့ Host နှစ်ခုမှာ စမ်းပါ","depth":2},{"id":"နားလည်မှု-စစ်ဆေးရန်","text":"နားလည်မှု စစ်ဆေးရန်","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/"}],"lessons":[{"title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","label":"Chapter 1","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/","kind":"md","current":false},{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},{"title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","label":"Chapter 3","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/","kind":"md","current":false},{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false},{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},{"title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","label":"Chapter 6","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/","kind":"md","current":true},{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":false},{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":false}],"prev":{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},"next":{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility · Mobile System Design Field Guide · Learn"}],["$","meta","1",{"name":"description","content":"Saved Stops မှာ Route 12 ရဲ့ status ကို compact row နဲ့ မြင်ရမယ်။ Arrival Board မှာတော့ Route 12၊ arrival time နဲ့ platform ပြရမယ်။ UI နှစ်ခုလုံးမှာ route number badge တူတယ်။ Wh…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-6/"}],["$","meta","3",{"property":"og:title","content":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility · Mobile System Design Field Guide · Learn"}],["$","meta","4",{"property":"og:description","content":"Saved Stops မှာ Route 12 ရဲ့ status ကို compact row နဲ့ မြင်ရမယ်။ Arrival Board မှာတော့ Route 12၊ arrival time နဲ့ platform ပြရမယ်။ UI နှစ်ခုလုံးမှာ route number badge တူတယ်။ Wh…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-6/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility · Mobile System Design Field Guide · Learn"}],["$","meta","14",{"name":"twitter:description","content":"Saved Stops မှာ Route 12 ရဲ့ status ကို compact row နဲ့ မြင်ရမယ်။ Arrival Board မှာတော့ Route 12၊ arrival time နဲ့ platform ပြရမယ်။ UI နှစ်ခုလုံးမှာ route number badge တူတယ်။ Wh…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

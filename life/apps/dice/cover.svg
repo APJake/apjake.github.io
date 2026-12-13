@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <rect width="1200" height="750" fill="#080809"/>
+  <g>
+    <g transform="translate(150 470) rotate(-14 75.0 75.0)" opacity="0.12">
+    <rect width="150" height="150" rx="24" fill="#f2efe9"/>
+    <circle cx="111.0" cy="39.0" r="12.8" fill="#080809"/>
+    <circle cx="39.0" cy="111.0" r="12.8" fill="#080809"/>
+    </g>
+    <g transform="translate(930 90) rotate(18 70.0 70.0)" opacity="0.12">
+    <rect width="140" height="140" rx="22" fill="#f2efe9"/>
+    <circle cx="36.4" cy="36.4" r="11.9" fill="#080809"/>
+    <circle cx="103.6" cy="36.4" r="11.9" fill="#080809"/>
+    <circle cx="36.4" cy="70.0" r="11.9" fill="#080809"/>
+    <circle cx="103.6" cy="70.0" r="11.9" fill="#080809"/>
+    <circle cx="36.4" cy="103.6" r="11.9" fill="#080809"/>
+    <circle cx="103.6" cy="103.6" r="11.9" fill="#080809"/>
+    </g>
+    <g transform="translate(330 215) rotate(-6 140.0 140.0)" opacity="1">
+    <rect width="280" height="280" rx="45" fill="#f2efe9"/>
+    <circle cx="72.8" cy="72.8" r="23.8" fill="#080809"/>
+    <circle cx="207.2" cy="72.8" r="23.8" fill="#080809"/>
+    <circle cx="72.8" cy="207.2" r="23.8" fill="#080809"/>
+    <circle cx="207.2" cy="207.2" r="23.8" fill="#080809"/>
+    </g>
+    <g transform="translate(640 235) rotate(7 140.0 140.0)" opacity="1">
+    <rect width="280" height="280" rx="45" fill="#ffb020"/>
+    <circle cx="72.8" cy="72.8" r="23.8" fill="#080809"/>
+    <circle cx="207.2" cy="72.8" r="23.8" fill="#080809"/>
+    <circle cx="140.0" cy="140.0" r="23.8" fill="#080809"/>
+    <circle cx="72.8" cy="207.2" r="23.8" fill="#080809"/>
+    <circle cx="207.2" cy="207.2" r="23.8" fill="#080809"/>
+    </g>
+  </g>
+  <g font-family="ui-monospace, monospace" font-size="26" letter-spacing="3">
+    <text x="72" y="96" fill="#8b867d">TOTAL</text>
+    <text x="72" y="140" fill="#ffb020">9 ●</text>
+    <text x="1128" y="690" text-anchor="end" fill="#8b867d">DICE</text>
+  </g>
+</svg>

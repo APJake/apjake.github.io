@@ -1,0 +1,78 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1f2b,<p>08:10 မှာ နွယ်က <code>S42</code> board ကို ဖွင့်ထားတယ်။ 08:18 မှာ network ပြတ်သွားပြီး လက်ရှိ snapshot ထဲက “3 min” ကို ထပ်မြင်ရတယ်ဆိုပါစို့။ အဲဒီတန်ဖိုးကို live countdown လို ဆက်ပြရင် နွယ်က လွန်သွားပြီးသား ကားကို စောင့်မိနိုင်တယ်။ <strong>Cache</strong> က အရင်ရထားတဲ့ data ကို ပြန်ပေးနိုင်ပေမယ့် <strong>freshness</strong> က အဲဒီ data ကို လက်ရှိအခြေအနေအဖြစ် ယူဆလို့ရသေးလား ဆိုတာ သတ်မှတ်ပါတယ်။</p>
+<figure><img src="/learn-assets/mobile/mobile-system-design-field-guide/board-sequence.png" alt="App က Repository မှ cached snapshot အရင်ရပြီး network ရလဒ်ဖြင့် update လုပ်ပုံ၊ request ပျက်လျှင် အဟောင်းကို ဆက်ပြပုံ။" loading="lazy" decoding="async"><figcaption>App က Repository မှ cached snapshot အရင်ရပြီး network ရလဒ်ဖြင့် update လုပ်ပုံ၊ request ပျက်လျှင် အဟောင်းကို ဆက်ပြပုံ။</figcaption></figure>
+<h2 id="read-policy-ကို-အရင်ဆုံး-ဆုံးဖြတ်ပါ">Read policy ကို အရင်ဆုံး ဆုံးဖြတ်ပါ</h2>
+<p>Cache ရှိရင် ချက်ချင်းပြပြီး background request တစ်ခု လုပ်ပါ။ Prediction တစ်ခုစီရဲ့ <code>estimatedArrival</code> ကို absolute timestamp နဲ့ သိမ်းပါ။ <code>observedAt</code> က provider က prediction ကို ဘယ်အချိန်တွက်ခဲ့သလဲ ပြောပါတယ်။ <code>fetchedAt</code> က device က response ကို ဘယ်အချိန်ရရှိခဲ့သလဲ ပြောပါတယ်။ CityRide မှာ <code>observedAt</code> ကို device ရဲ့ လက်ရှိအချိန်နဲ့ တိုက်ပြီး feed ဟောင်းမဟောင်း ဆုံးဖြတ်ပါမယ်။ Sample production policy သတ်မှတ်ရာမှာ feed update cadence နဲ့ device clock လွဲနိုင်မှုကို သီးသန့်စဉ်းစားပါ။</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>အခြေအနေ</th>
+<th>Board က ပြမယ့်ရလဒ်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cache မရှိ၊ request လည်နေ</td>
+<td>Initial loading</td>
+</tr>
+<tr>
+<td>Cache ရှိ၊ request လည်နေ</td>
+<td>Cached rows နဲ့ <code>Updating</code></td>
+</tr>
+<tr>
+<td>Live prediction ရပြီး ၉၀ စက္ကန့်မကျော်သေး</td>
+<td><code>Live</code> label နှင့် အနီးစပ်ဆုံး ETA</td>
+</tr>
+<tr>
+<td>Cache ထဲ prediction ဟောင်းနေ</td>
+<td><code>Last updated</code> အချိန်၊ prediction ကို live countdown မှ ဖယ်</td>
+</tr>
+<tr>
+<td>Server က rows အလွတ်ဖြင့် အောင်မြင်</td>
+<td><code>No upcoming services</code></td>
+</tr>
+<tr>
+<td>Request ပျက်ပြီး cache မရှိ</td>
+<td><code>Could not load</code> နဲ့ <code>Retry</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>၉၀ စက္ကန့်က CityRide အတွက် စမ်းသပ်ရွေးထားတဲ့ threshold ပါ။ <strong>TTL (time to live)</strong> က data တစ်ခုကို freshness ရှိသေးတယ်လို့ သတ်မှတ်ပေးတဲ့ ကြာချိန် ဖြစ်ပါတယ်။ Cache ဖျက်ချိန်နဲ့ live label သက်တမ်းကို သီးသန့်ထားပါ။ ဥပမာ prediction ကို stale ဖြစ်နေတုန်း cache မှာ ထားနိုင်သေးတယ်။ UI က prediction မပြတော့ပေမယ့် route အမည်နဲ့ နောက်ဆုံး update အချိန်ကို ဖတ်နိုင်ပါတယ်။</p>
+<h2 id="request-အဖြေ-ပြန်ရောက်တဲ့အစီအစဉ်ကို-စစ်ပါ">Request အဖြေ ပြန်ရောက်တဲ့အစီအစဉ်ကို စစ်ပါ</h2>
+<p><code>S42</code> request A ထွက်ပြီး user က <code>S07</code> ကို ပြောင်းလိုက်တယ်။ <code>S07</code> request B က အရင် ပြီးသွားတယ်။ A ကို နောက်ကျမှရရင် <code>S07</code> screen ကို overwrite မလုပ်ဖို့ <code>stopId</code> နှင့် request generation ကို တိုက်စစ်ပါ။ <strong>Generation</strong> က request အသစ်တစ်ခုစီကို နံပါတ် တိုးပေးတာပါ။ <code>S42</code> ကို refresh နှစ်ခါ တောင်းရတဲ့အခါ second request အရင်ပြီးရင် UI မှာ ပိုသစ်တဲ့ result ကို ထိန်းထားနိုင်ပါတယ်။ Cache writer ကလည်း stop ID မှန်ဖို့နဲ့ snapshot အစဉ်ဟောင်းက အသစ်ကို ပြန်မဖုံးဖို့ စစ်ပါ။</p>
+<p>Pull-to-refresh သုံးခါ ဆက်တိုက်လုပ်တာကို <code>S42</code> အတွက် in-flight request တစ်ခုပဲ စောင့်စေခြင်းက network load လျော့ပါတယ်။ <strong>In-flight</strong> ဆိုတာ server response မရသေးတဲ့ request ပါ။ လုံးဝ မပြီးတာ မရှိစေဖို့ timeout တစ်ခုရှိပါစေ။ <code>Retry</code> နှိပ်ချိန် request ရှိနေသေးရင် အဲဒီ result ကို စောင့်ပါ။</p>
+<h2 id="offline-လုပ်ရပ်တိုင်း-တူညီတဲ့-policy-မလိုပါ">Offline လုပ်ရပ်တိုင်း တူညီတဲ့ policy မလိုပါ</h2>
+<p><code>Save stop</code> ကို ဒီ app မှာ device-local preference အဖြစ် သိမ်းမယ်။ Offline မှာ တန်းသိမ်းပြီး ပြန်ဖွင့်ရင် ရှိနေမယ်။ လက်မှတ်ဝယ်တဲ့ feature ကို နောက်ပိုင်းထည့်ရင် backend က confirmation မပေးခင် <code>Purchased</code> မပြပါနဲ့။ Remote write ကို offline queue ထဲသိမ်းဖို့ ဆုံးဖြတ်ရင် user ကို pending status ပြသရပြီး duplicate လုပ်ရပ်ကို backend က ထိန်းနိုင်ဖို့ လိုပါတယ်။</p>
+<p><strong>မေးခွန်း။</strong> Response ကို 08:18 မှာ ရလာပေမယ့် feed က 08:10 မှာတွက်ထားရင် live label ထည့်မလား။</p>
+<p><strong>အဖြေ။</strong> မထည့်ပါဘူး။ ဒေတာ freshness ရွေးဖို့ အသုံးပြုမယ့် timestamp က provider ရဲ့ <code>observedAt</code> ဖြစ်ပါတယ်။</p>
+<p><a href="https://docs.flutter.dev/app-architecture/design-patterns/offline-first" target="_blank" rel="noopener noreferrer">Flutter Offline-first Architecture</a></p>a:X
+f:X
+f:C
+0:{"buildId":"m7zVXtyIWGq_tKQQda7m0","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Mobile System Design Field Guide","href":"/learn/mobile/mobile-system-design-field-guide/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/mobile-system-design-field-guide/","backLabel":"Mobile System Design Field Guide","lesson":{"label":"Chapter 3","title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"read-policy-ကို-အရင်ဆုံး-ဆုံးဖြတ်ပါ","text":"Read policy ကို အရင်ဆုံး ဆုံးဖြတ်ပါ","depth":2},{"id":"request-အဖြေ-ပြန်ရောက်တဲ့အစီအစဉ်ကို-စစ်ပါ","text":"Request အဖြေ ပြန်ရောက်တဲ့အစီအစဉ်ကို စစ်ပါ","depth":2},{"id":"offline-လုပ်ရပ်တိုင်း-တူညီတဲ့-policy-မလိုပါ","text":"Offline လုပ်ရပ်တိုင်း တူညီတဲ့ policy မလိုပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/"}],"lessons":[{"title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","label":"Chapter 1","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/","kind":"md","current":false},{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},{"title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","label":"Chapter 3","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/","kind":"md","current":true},{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false},{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},{"title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","label":"Chapter 6","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/","kind":"md","current":false},{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":false},{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":false}],"prev":{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},"next":{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၃။ Offline Board၊ Freshness နဲ့ Request Order · Mobile System Design Field Guide · Learn"}],["$","meta","1",{"name":"description","content":"08:10 မှာ နွယ်က S42 board ကို ဖွင့်ထားတယ်။ 08:18 မှာ network ပြတ်သွားပြီး လက်ရှိ snapshot ထဲက “3 min” ကို ထပ်မြင်ရတယ်ဆိုပါစို့။ အဲဒီတန်ဖိုးကို live countdown လို ဆက်ပြရင် နွယ်က…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-3/"}],["$","meta","3",{"property":"og:title","content":"၃။ Offline Board၊ Freshness နဲ့ Request Order · Mobile System Design Field Guide · Learn"}],["$","meta","4",{"property":"og:description","content":"08:10 မှာ နွယ်က S42 board ကို ဖွင့်ထားတယ်။ 08:18 မှာ network ပြတ်သွားပြီး လက်ရှိ snapshot ထဲက “3 min” ကို ထပ်မြင်ရတယ်ဆိုပါစို့။ အဲဒီတန်ဖိုးကို live countdown လို ဆက်ပြရင် နွယ်က…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-3/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၃။ Offline Board၊ Freshness နဲ့ Request Order · Mobile System Design Field Guide · Learn"}],["$","meta","14",{"name":"twitter:description","content":"08:10 မှာ နွယ်က S42 board ကို ဖွင့်ထားတယ်။ 08:18 မှာ network ပြတ်သွားပြီး လက်ရှိ snapshot ထဲက “3 min” ကို ထပ်မြင်ရတယ်ဆိုပါစို့။ အဲဒီတန်ဖိုးကို live countdown လို ဆက်ပြရင် နွယ်က…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

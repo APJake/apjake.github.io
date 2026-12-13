@@ -1,0 +1,75 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T1f89,<p><code>S42</code> အတွက် arrival rows တွေ မြင်နေရင်း route filter ကို ဖွင့်ထားတယ်။ အဲဒီအချိန် Notification က <code>S07</code> arrival board ကို ခေါ်လာတယ်။ အကြောင်းပြချက် မသတ်မှတ်ထားရင် filter ကို ဖွင့်နေတာပျောက်နိုင်သလို <code>S07</code> ပေါ်မှာ <code>S42</code> ရဲ့ filter ဆက်သုံးသွားနိုင်ပါတယ်။ Screen အတွင်း state နဲ့ app navigation state ကို ခွဲပြီး policy တစ်ခု ရွေးပါမယ်။</p>
+<h2 id="complex-screen-ကို-state-ownership-နဲ့-ရှင်းပါ">Complex screen ကို state ownership နဲ့ ရှင်းပါ</h2>
+<p>Board screen ကို status header၊ arrivals list နဲ့ route filter အပိုင်းခွဲပါ။ Header က snapshot source/time ကို၊ rows က filtered arrivals ကို၊ filter က selected route IDs ကို ဖတ်မယ်။ <strong>Derived state</strong> က သိမ်းထားတဲ့ input တွေကနေ တွက်လို့ရတဲ့ state ပါ။ Filtered arrivals ကို independent list အဖြစ် တစ်ဖက်မှာ မသိမ်းဘဲ snapshot နဲ့ selected filters ကနေ တွက်ပါ။ Snapshot အသစ်ဝင်ရင် filter လုပ်ပြီးသား list ဟောင်း မကျန်တော့ပါဘူး။</p>
+<p><code>S42</code> ရဲ့ filter ကို screen instance scope မှာ ထားမယ်။ New stop ဖွင့်ရင် filter အသစ်ရမယ်။ <code>Refresh</code> ကြောင့် board snapshot ပြောင်းတာနဲ့ filter ပြန်စ မဖြစ်ပါဘူး။ Refresh အပြင် scrolling၊ filter sheet၊ retry၊ snapshot update တွေတစ်ပြိုင်နက် ဖြစ်တတ်ပါတယ်။ Root တစ်ခုက state အားလုံးကို rebuild ဖြစ်စေပြီဆိုပေမယ့် performance ချက်ချင်း အရေးမကြီးသေးနိုင်ပါဘူး။ အရင် behavior ကို မှန်အောင်လုပ်၊ နောက်မှ frame timing တိုင်းပြီး list item key နဲ့ မလိုအပ်တဲ့ rebuild ဝန်းကျင်တွေကို ကြည့်ပါ။</p>
+<h2 id="deep-link-ကို-ပစ္စည်းတစ်ခု-ရောက်လာသလို-ကိုင်တွယ်ပါ">Deep link ကို ပစ္စည်းတစ်ခု ရောက်လာသလို ကိုင်တွယ်ပါ</h2>
+<p><strong>Deep link</strong> ဆိုတာ app ဖွင့်ပေးရုံနဲ့ မပြီးဘဲ app အတွင်း destination တစ်ခုကို ညွှန်ပေးတဲ့ link ပါ။ CityRide ဥပမာက <code>https://cityride.example/stops/S42</code> ဖြစ်ပါတယ်။ <strong>Router</strong> က URL ကို typed destination ဖြစ်တဲ့ <code>StopBoard(S42)</code> အဖြစ် parse လုပ်မယ်။ Host၊ path နဲ့ ID format စစ်ပြီး invalid link အတွက် user နားလည်မယ့် fallback ထားပါ။ ID format မှန်ပြီး stop မရှိတဲ့အချိန် <code>Stop not found</code> ပြနိုင်ပါတယ်။</p>
+<figure><img src="/learn-assets/mobile/mobile-system-design-field-guide/router-flow.png" alt="CityRide က link လက်ခံပြီး URL စစ်ဆေးကာ cold start သို့မဟုတ် app ဖွင့်ပြီးသား အခြေအနေအလိုက် route တည်ဆောက်ပုံ။" loading="lazy" decoding="async"><figcaption>CityRide က link လက်ခံပြီး URL စစ်ဆေးကာ cold start သို့မဟုတ် app ဖွင့်ပြီးသား အခြေအနေအလိုက် route တည်ဆောက်ပုံ။</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>ဝင်လာသည့် လမ်းကြောင်း</th>
+<th>CityRide route policy</th>
+<th>Back နှိပ်လျှင်</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Saved Stops ထဲက <code>S42</code></td>
+<td>Saved Stops အပေါ် Board တင်</td>
+<td>Saved Stops</td>
+</tr>
+<tr>
+<td>Cold start link <code>S42</code></td>
+<td>Home → Board ဟု app stack ဆောက်</td>
+<td>Home</td>
+</tr>
+<tr>
+<td>App ဖွင့်ပြီးသား၊ အခြား board က link <code>S07</code></td>
+<td>Overlay ပိတ်၊ Board <code>S07</code> တင်</td>
+<td>အရင် board</td>
+</tr>
+<tr>
+<td>App ဖွင့်ပြီးသား၊ <code>S42</code> ကိုပဲ ထပ် link</td>
+<td>လက်ရှိ Board ကို သုံး</td>
+<td>Original entry destination</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Back stack</strong> က user နောက်ပြန်သွားနိုင်ဖို့ app က ထိန်းထားတဲ့ destinations အစဉ်ပါ။ <strong>Cold start</strong> က app process မရှိသေးတုန်း OS က app ကို စတင်ဖွင့်တာပါ။ အပေါ်က table က CityRide ရွေးထားတဲ့ behavior ဖြစ်ပြီး OS အားလုံးရဲ့ default လို့ မယူရပါဘူး။ Bottom tabs သီးခြား history ရှိလာရင် link ကို ဘယ် tab မှာ လက်ခံမလဲ၊ back လုပ်ချိန် tab ရွှေ့မလားဆိုတာ acceptance criteria ထဲ ရေးပါ။</p>
+<h2 id="နောက်တစ်ခါ-ပြန်ဖွင့်ချိန်-restore-လုပ်ပါ">နောက်တစ်ခါ ပြန်ဖွင့်ချိန် Restore လုပ်ပါ</h2>
+<p>OS က app process ကို ရပ်ပြီး ပြန်ဖွင့်ရတဲ့အခါ in-memory controller တန်ဖိုးတွေ ပျောက်နိုင်ပါတယ်။ Restore လုပ်ဖို့ minimal route ID နဲ့ လိုအပ်တဲ့ UI input ကို platform mechanism တစ်ခု သုံးပြီး သိမ်းပါ။ Arrival snapshot က durable cache မှာ ရှိနေမယ်။ Route restore အောင်သွားပေမယ့် data မရှိသေးရင် loading၊ cached သို့မဟုတ် not-found state ပြပါ။ Notification က route တစ်ခုကို နှစ်ကြိမ်ထည့်လိုက်တာကို တားဖို့ currently displayed destination နဲ့ incoming destination ကို တိုက်စစ်ပါ။</p>
+<p><strong>မေးခွန်း။</strong> Links နှစ်ခုက path တူပြီး host အပြင် domain တစ်ခု ဖြစ်နေရင် <code>StopBoard</code> ဖွင့်သင့်သလား။</p>
+<p><strong>အဖြေ။</strong> Router က CityRide အသိအမှတ်ပြုထားတဲ့ host စည်းကမ်းနဲ့ အရင်စစ်ပါ။ Platform က link ကို ပေးလာသည်ဖြစ်စေ၊ app က string အဖြစ် ရလာသည်ဖြစ်စေ destination parser တူတူ အသုံးပြုနိုင်ပါတယ်။</p>
+<p><a href="https://docs.flutter.dev/ui/navigation/deep-linking" target="_blank" rel="noopener noreferrer">Flutter Deep Linking</a> · <a href="https://developer.android.com/guide/navigation/backstack" target="_blank" rel="noopener noreferrer">Android Back Stack</a></p>a:X
+f:X
+f:C
+0:{"buildId":"m7zVXtyIWGq_tKQQda7m0","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Mobile System Design Field Guide","href":"/learn/mobile/mobile-system-design-field-guide/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/mobile-system-design-field-guide/","backLabel":"Mobile System Design Field Guide","lesson":{"label":"Chapter 8","title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","minutes":3,"lang":"mm","html":"$3","headings":[{"id":"complex-screen-ကို-state-ownership-နဲ့-ရှင်းပါ","text":"Complex screen ကို state ownership နဲ့ ရှင်းပါ","depth":2},{"id":"deep-link-ကို-ပစ္စည်းတစ်ခု-ရောက်လာသလို-ကိုင်တွယ်ပါ","text":"Deep link ကို ပစ္စည်းတစ်ခု ရောက်လာသလို ကိုင်တွယ်ပါ","depth":2},{"id":"နောက်တစ်ခါ-ပြန်ဖွင့်ချိန်-restore-လုပ်ပါ","text":"နောက်တစ်ခါ ပြန်ဖွင့်ချိန် Restore လုပ်ပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/"}],"lessons":[{"title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","label":"Chapter 1","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/","kind":"md","current":false},{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},{"title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","label":"Chapter 3","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/","kind":"md","current":false},{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false},{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},{"title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","label":"Chapter 6","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/","kind":"md","current":false},{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":true},{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":false}],"prev":{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},"next":{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack · Mobile System Design Field Guide · Learn"}],["$","meta","1",{"name":"description","content":"S42 အတွက် arrival rows တွေ မြင်နေရင်း route filter ကို ဖွင့်ထားတယ်။ အဲဒီအချိန် Notification က S07 arrival board ကို ခေါ်လာတယ်။ အကြောင်းပြချက် မသတ်မှတ်ထားရင် filter ကို ဖွင့်နေတာ…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-8/"}],["$","meta","3",{"property":"og:title","content":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack · Mobile System Design Field Guide · Learn"}],["$","meta","4",{"property":"og:description","content":"S42 အတွက် arrival rows တွေ မြင်နေရင်း route filter ကို ဖွင့်ထားတယ်။ အဲဒီအချိန် Notification က S07 arrival board ကို ခေါ်လာတယ်။ အကြောင်းပြချက် မသတ်မှတ်ထားရင် filter ကို ဖွင့်နေတာ…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-8/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack · Mobile System Design Field Guide · Learn"}],["$","meta","14",{"name":"twitter:description","content":"S42 အတွက် arrival rows တွေ မြင်နေရင်း route filter ကို ဖွင့်ထားတယ်။ အဲဒီအချိန် Notification က S07 arrival board ကို ခေါ်လာတယ်။ အကြောင်းပြချက် မသတ်မှတ်ထားရင် filter ကို ဖွင့်နေတာ…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

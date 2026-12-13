@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0b0b0c"/>
+  <!-- Two cards, fanned. Everything sits inside the central 80% so the maskable crop keeps it. -->
+  <g transform="rotate(-12 256 280)">
+    <rect x="150" y="128" width="168" height="236" rx="22" fill="#131315" stroke="#a8a29a" stroke-width="10"/>
+  </g>
+  <g transform="rotate(9 256 280)">
+    <rect x="198" y="140" width="168" height="236" rx="22" fill="#f2efe9"/>
+    <text x="282" y="300" font-family="Helvetica,Arial,sans-serif" font-weight="800" font-size="132" fill="#0b0b0c" text-anchor="middle">J</text>
+  </g>
+  <circle cx="368" cy="366" r="30" fill="#ffb020"/>
+</svg>

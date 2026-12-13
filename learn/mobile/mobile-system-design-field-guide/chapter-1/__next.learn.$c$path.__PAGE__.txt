@@ -1,0 +1,81 @@
+1:"$Sreact.fragment"
+2:I[2798,["/_next/static/chunks/3sjpv0qzbaubz.js","/_next/static/chunks/3upkzcy6zvdmm.js","/_next/static/chunks/1wbdrws_fc91n.js"],"default"]
+3:T25dd,<p>မိုးရွာနေတုန်း ဘတ်စ်ကားမှတ်တိုင်ရောက်ခါနီးတဲ့ နွယ်က နောက်ကား ဘယ်အချိန်လာမလဲ သိချင်တယ်။ CityRide ဆိုတဲ့ စိတ်ကူးယဉ် app မှာ မြို့ထဲက မှတ်တိုင်တွေကို ရှာပြီး ကားရောက်မယ့်အချိန် ကြည့်နိုင်မယ်။ Product brief မှာ “Real-time arrivals ပြပါ” လို့ ရေးထားတယ်။ Backend က live data မပေးနိုင်တဲ့ မှတ်တိုင်လည်းရှိပြီး မြေအောက်လမ်းကထွက်လာတဲ့အချိန် ဖုန်းလိုင်း ပြတ်တတ်တယ်။ ဒီလိုအချိန်မှာ ပထမ Release က ဘာအထိ တာဝန်ယူသင့်လဲ။</p>
+<h2 id="ဒီ-guide-ကို-ဘယ်လိုသုံးမလဲ">ဒီ Guide ကို ဘယ်လိုသုံးမလဲ</h2>
+<p>Mobile screen တစ်ခုနဲ့ API call တစ်ခု ရေးဖူးရင် စလို့ရပါတယ်။ စာဖတ်တဲ့အပိုင်းအတွက် SDK မလိုပါဘူး။ Project အပိုင်းမှာ ကိုယ်ကျွမ်းကျင်တဲ့ Flutter၊ Android သို့မဟုတ် iOS stack ကို သုံးနိုင်ပါတယ်။ Fictional data နဲ့ အရင်စမ်းပါ။ CityRide ရဲ့ <code>S42</code> မှတ်တိုင်၊ Route <code>12</code> နဲ့ Route <code>7</code> တို့ကို အခန်းတိုင်းမှာ ပြန်သုံးပါမယ်။</p>
+<ul>
+<li>အခန်း ၁–၃ မှာ scope၊ architecture နဲ့ unreliable network အတွက် data policy ကို ဆုံးဖြတ်ပါမယ်။</li>
+<li>အခန်း ၄–၆ မှာ dependencies တပ်ဆင်တာ၊ behavior စမ်းတာနဲ့ UI တည်ဆောက်တာကို ဆက်ပါမယ်။</li>
+<li>အခန်း ၇–၉ မှာ feature တွေကို screens မတူတဲ့နေရာတွေမှာ ပြန်သုံးပြီး navigation နဲ့ app ပြန်ဖွင့်တဲ့ flow ကို တည်ဆောက်ပါမယ်။</li>
+</ul>
+<h2 id="screenshot-တစ်ပုံကနေ-မဆုံးဖြတ်နိုင်တဲ့အရာတွေ">Screenshot တစ်ပုံကနေ မဆုံးဖြတ်နိုင်တဲ့အရာတွေ</h2>
+<p>Design မှာ <code>Route 12 · 3 min</code> ဆိုတဲ့ row တစ်ကြောင်း မြင်ရပါတယ်။ <code>3 min</code> ဆိုတာ live prediction လား၊ timetable အရ ခန့်မှန်းထားတာလား မသိရသေးဘူး။ ဒီနှစ်ခုကို label တူတူပြရင် rider က ဘယ်လောက် ယုံကြည်ရမလဲ မသိနိုင်ပါဘူး။ Journey ကို စာကြောင်းတစ်ကြောင်းနဲ့ သတ်မှတ်ပါ။ <strong>Rider က မှတ်တိုင်တစ်ခု ရွေးပြီး နောက်ကားကို စောင့်မလား၊ အခြားလမ်းရွေးမလား ဆုံးဖြတ်နိုင်ရမယ်။</strong></p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>Team</th>
+<th>ဆုံးဖြတ်ချက်</th>
+<th>CityRide ပထမ Release</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Product</td>
+<td>ဘယ် journey ကို အရင်ထုတ်မလဲ</td>
+<td>Saved stop ကနေ arrival board ဖွင့်နိုင်ပြီး live data ရှိမရှိ ခွဲမြင်နိုင်မယ်။</td>
+</tr>
+<tr>
+<td>Design</td>
+<td>အချိန်ဟောင်းနေရင် ဘာပြမလဲ</td>
+<td><code>Last updated 08:10</code> ပြမယ်။ Schedule သီးသန့်ရှိရင် <code>Scheduled</code> လို့ label တပ်မယ်။</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Feed ပျက်တာနဲ့ data မရှိတာကို ဘယ်လိုခွဲမလဲ</td>
+<td>အောင်မြင်တဲ့ empty response နဲ့ server error ကို ခွဲမယ်။ Prediction အတွက် timestamp ပါမယ်။</td>
+</tr>
+<tr>
+<td>Mobile</td>
+<td>Network ပြတ်ရင် ဘယ်အဆင့်ထိ ဆက်သုံးနိုင်မလဲ</td>
+<td>အရင်ဖွင့်ထားတဲ့ board ကို cache ရှိနေသရွေ့ ပြန်ဖွင့်နိုင်မယ်။ Cache မရှိရင် retry ပေးမယ်။</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Acceptance criteria</strong> က အလုပ်ပြီးပြီဆိုတာ စစ်နိုင်တဲ့ အခြေအနေတွေပါ။ “Offline support ရှိရမယ်” ဆိုတာ ကျယ်လွန်းတယ်။ “<code>S42</code> ကို online ဖွင့်ထားပြီး app ပြန်စချိန် network ပိတ်ထားရင် <code>S42</code> board နဲ့ <code>Last updated</code> ပေါ်ရမယ်” ဆိုရင် tester က input နဲ့ ရလဒ်နှစ်ခုလုံး သိပါတယ်။</p>
+<figure><img src="/learn-assets/mobile/mobile-system-design-field-guide/release-paths.png" alt="မှတ်တိုင်ဖွင့်ပြီး arrival ရလာပုံနှင့် request ပျက်ချိန် သိမ်းထားသော board ရှိမရှိအလိုက် UI ပြောင်းပုံ။" loading="lazy" decoding="async"><figcaption>မှတ်တိုင်ဖွင့်ပြီး arrival ရလာပုံနှင့် request ပျက်ချိန် သိမ်းထားသော board ရှိမရှိအလိုက် UI ပြောင်းပုံ။</figcaption></figure>
+<h2 id="အလွှာလိုက်-အကုန်ရေးပြီးမှ-ချိတ်မယ့်အစား-journey-တစ်ခု-အရင်ပြီးအောင်လုပ်ပါ">အလွှာလိုက် အကုန်ရေးပြီးမှ ချိတ်မယ့်အစား Journey တစ်ခု အရင်ပြီးအောင်လုပ်ပါ</h2>
+<p><code>Saved stops → S42 → Arrival board</code> ကို fixture နဲ့ အစအဆုံး ဆောက်ပါ။ <strong>Vertical slice</strong> ဆိုတာ အသုံးပြုသူလုပ်ရပ် တစ်ခုကို screen၊ state နဲ့ data ရင်းမြစ်အထိ ဖြတ်ပြီး အလုပ်လုပ်စေတဲ့ feature အပိုင်းသေးတစ်ခုပါ။ Row design အားလုံး ပြီးဖို့ စောင့်စရာမလိုပါဘူး။ Board မှာ <code>Scheduled</code> နဲ့ <code>Live</code> ကို ပြောင်းကြည့်လို့ရပြီဆို API တစ်ခုပဲ ချိတ်တဲ့အချိန်မှာလည်း field နှစ်မျိုး ခွဲဖို့လိုကြောင်း သိထားပြီးသားပါ။</p>
+<p>Live map၊ background alert နဲ့ ကားခပေးချေမှုကို နောက် release မှာ သီးသန့် ဆွေးနွေးပါ။ Map က location permission၊ payment က payment provider တို့လိုပြီး arrival board ထက် ကွဲပြားတဲ့ အခက်အခဲရှိတယ်။ Deferred list ထဲမှာ ဘာကြောင့်ဆိုတာပါ မှတ်ထားရင် scope ပြန်လည်ဆွေးနွေးတဲ့နေ့မှာ decision အဟောင်းကို ပြန်ရှာလို့ရပါတယ်။</p>
+<h2 id="ကိုယ်တိုင်-စစ်ကြည့်ပါ">ကိုယ်တိုင် စစ်ကြည့်ပါ</h2>
+<p>Project note ထဲမှာ <code>goal</code>၊ <code>first journey</code>၊ <code>out of scope</code> နဲ့ <code>acceptance criteria</code> လေးခု ရေးပါ။ Offline case တစ်ခုအတွက် အရင်က အဲဒီမှတ်တိုင်ကို online ဖွင့်ဖူးသလား ထည့်ရေးပါ။ ဒီအချက်မပါရင် test ပြန်လုပ်သူနှစ်ယောက်က ရလဒ်မတူနိုင်ပါတယ်။</p>
+<p><strong>မေးခွန်း။</strong> API က <code>200</code> နဲ့ arrivals အလွတ်ပြန်လာတာကို <code>Could not load</code> လို့ ပြသင့်လား။</p>
+<p><strong>အဖြေ။</strong> <code>200</code> နဲ့ empty response က query အောင်မြင်ပြီး arrival entries မရှိတဲ့ state ပါ။ <code>No upcoming services</code> ကို ပြပါ။ Request မအောင်မြင်တဲ့အခါ cached data ရှိမရှိ စစ်ပြီး retry လုပ်နိုင်တဲ့ UI ပြပါ။</p>a:X
+f:X
+f:C
+0:{"buildId":"m7zVXtyIWGq_tKQQda7m0","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":["$","$L2",null,{"book":{"title":"Mobile System Design Field Guide","href":"/learn/mobile/mobile-system-design-field-guide/","shelfTitle":"Mobile","isSeries":true},"backHref":"/learn/mobile/mobile-system-design-field-guide/","backLabel":"Mobile System Design Field Guide","lesson":{"label":"Chapter 1","title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","minutes":4,"lang":"mm","html":"$3","headings":[{"id":"ဒီ-guide-ကို-ဘယ်လိုသုံးမလဲ","text":"ဒီ Guide ကို ဘယ်လိုသုံးမလဲ","depth":2},{"id":"screenshot-တစ်ပုံကနေ-မဆုံးဖြတ်နိုင်တဲ့အရာတွေ","text":"Screenshot တစ်ပုံကနေ မဆုံးဖြတ်နိုင်တဲ့အရာတွေ","depth":2},{"id":"အလွှာလိုက်-အကုန်ရေးပြီးမှ-ချိတ်မယ့်အစား-journey-တစ်ခု-အရင်ပြီးအောင်လုပ်ပါ","text":"အလွှာလိုက် အကုန်ရေးပြီးမှ ချိတ်မယ့်အစား Journey တစ်ခု အရင်ပြီးအောင်လုပ်ပါ","depth":2},{"id":"ကိုယ်တိုင်-စစ်ကြည့်ပါ","text":"ကိုယ်တိုင် စစ်ကြည့်ပါ","depth":2}]},"langs":[{"lang":"mm","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/"}],"lessons":[{"title":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း","label":"Chapter 1","href":"/learn/mobile/mobile-system-design-field-guide/chapter-1/","kind":"md","current":true},{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false},{"title":"၃။ Offline Board၊ Freshness နဲ့ Request Order","label":"Chapter 3","href":"/learn/mobile/mobile-system-design-field-guide/chapter-3/","kind":"md","current":false},{"title":"၄။ Dependencies ကို App ဝင်ပေါက်မှာ တပ်ဆင်ခြင်း","label":"Chapter 4","href":"/learn/mobile/mobile-system-design-field-guide/chapter-4/","kind":"md","current":false},{"title":"၅။ Behavior၊ Integration နဲ့ Device Tests","label":"Chapter 5","href":"/learn/mobile/mobile-system-design-field-guide/chapter-5/","kind":"md","current":false},{"title":"၆။ Reusable UI၊ Component Contract နဲ့ Accessibility","label":"Chapter 6","href":"/learn/mobile/mobile-system-design-field-guide/chapter-6/","kind":"md","current":false},{"title":"၇။ Feature Boundaries နဲ့ Screen များကြား Reuse","label":"Chapter 7","href":"/learn/mobile/mobile-system-design-field-guide/chapter-7/","kind":"md","current":false},{"title":"၈။ Complex Screen၊ Deep Links နဲ့ Back Stack","label":"Chapter 8","href":"/learn/mobile/mobile-system-design-field-guide/chapter-8/","kind":"md","current":false},{"title":"၉။ CityRide Capstone နှင့် System Design Review","label":"Chapter 9","href":"/learn/mobile/mobile-system-design-field-guide/chapter-9/","kind":"md","current":false}],"next":{"title":"၂။ Screen၊ State နဲ့ Data Ownership","label":"Chapter 2","href":"/learn/mobile/mobile-system-design-field-guide/chapter-2/","kind":"md","current":false}}]}],["$L4","$L5","$L6","$L7"],"$L8"]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":"$Lb","isPartial":"$@c","staleTime":"$a","varyParams":null},{"rsc":"$Ld","isPartial":"$@e","staleTime":"$a","varyParams":"$f"},{"rsc":"$L10","isPartial":"$@11","staleTime":"$a","varyParams":"$f"}],"isUpgradeableISRFallback":false,"a":"$@12","rootVaryParams":null,"needsRuntimeRequest":"$@13"}
+14:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"ViewportBoundary"]
+18:I[97367,["/_next/static/chunks/280abr9-vs5lr.js"],"MetadataBoundary"]
+19:I[27201,["/_next/static/chunks/280abr9-vs5lr.js"],"IconMark"]
+1a:I[39756,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+1b:I[37457,["/_next/static/chunks/280abr9-vs5lr.js"],"default"]
+:HL["/_next/static/chunks/2fq8gpilueoy5.css","style"]
+:HL["/_next/static/chunks/3kes1a8upi7th.css","style"]
+4:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2fq8gpilueoy5.css","precedence":"next"}]
+5:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3kes1a8upi7th.css","precedence":"next"}]
+6:["$","script","script-0",{"src":"/_next/static/chunks/3upkzcy6zvdmm.js","async":true}]
+7:["$","script","script-1",{"src":"/_next/static/chunks/1wbdrws_fc91n.js","async":true}]
+8:["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]
+b:["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0b0c"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","div",null,{"hidden":true,"children":["$","$L18",null,{"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း · Mobile System Design Field Guide · Learn"}],["$","meta","1",{"name":"description","content":"မိုးရွာနေတုန်း ဘတ်စ်ကားမှတ်တိုင်ရောက်ခါနီးတဲ့ နွယ်က နောက်ကား ဘယ်အချိန်လာမလဲ သိချင်တယ်။ CityRide ဆိုတဲ့ စိတ်ကူးယဉ် app မှာ မြို့ထဲက မှတ်တိုင်တွေကို ရှာပြီး ကားရောက်မယ့်အချိန် ကြည…"}],["$","link","2",{"rel":"canonical","href":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-1/"}],["$","meta","3",{"property":"og:title","content":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း · Mobile System Design Field Guide · Learn"}],["$","meta","4",{"property":"og:description","content":"မိုးရွာနေတုန်း ဘတ်စ်ကားမှတ်တိုင်ရောက်ခါနီးတဲ့ နွယ်က နောက်ကား ဘယ်အချိန်လာမလဲ သိချင်တယ်။ CityRide ဆိုတဲ့ စိတ်ကူးယဉ် app မှာ မြို့ထဲက မှတ်တိုင်တွေကို ရှာပြီး ကားရောက်မယ့်အချိန် ကြည…"}],["$","meta","5",{"property":"og:url","content":"https://aungminkhant.me/learn/mobile/mobile-system-design-field-guide/chapter-1/"}],["$","meta","6",{"property":"og:site_name","content":"Learn"}],["$","meta","7",{"property":"og:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Learn. A reading library."}],["$","meta","11",{"property":"og:type","content":"article"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"၁။ Product Brief ကနေ ပထမဆုံး Release ကို ရွေးခြင်း · Mobile System Design Field Guide · Learn"}],["$","meta","14",{"name":"twitter:description","content":"မိုးရွာနေတုန်း ဘတ်စ်ကားမှတ်တိုင်ရောက်ခါနီးတဲ့ နွယ်က နောက်ကား ဘယ်အချိန်လာမလဲ သိချင်တယ်။ CityRide ဆိုတဲ့ စိတ်ကူးယဉ် app မှာ မြို့ထဲက မှတ်တိုင်တွေကို ရှာပြီး ကားရောက်မယ့်အချိန် ကြည…"}],["$","meta","15",{"name":"twitter:image","content":"https://aungminkhant.me/learn-og.png"}],["$","meta","16",{"name":"twitter:image:alt","content":"Learn. A reading library."}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/icon.svg?icon.2hvl3iq0lvl40.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","20",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+d:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","template":["$","$L1b",null,{}]}]]}]
+13:true
+16:null
+a:300
+a:C
+12:0
+c:"$undefined"
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"
